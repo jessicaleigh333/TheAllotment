@@ -92,3 +92,9 @@
 - No new game screenshots because no graphical Godot display; existing atrium image retained. Dashboard screenshot is actual Chromium capture, not game art approval.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)
+
+## [2026-11-30T23:16:42Z · Issue 47 next execution round delegated](events/issue47-round2-started.json)
+
+- Runtime and native evidence are pending; initial source review is not a Windows or removable-media acceptance claim.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a23c211213764f0b7efb692e02fef857998b8837)

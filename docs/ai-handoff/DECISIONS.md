@@ -67,3 +67,10 @@
 - Grand greenhouse canonical target is40,000 Runes;450 is explicit editor-only acquisition. Existing saves, ownership, private balances and real growth remain intact.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)
+
+## [2026-11-30T23:16:42Z · Issue 47 next execution round delegated](events/issue47-round2-started.json)
+
+- Review #48 before #49; implement save generations in disposable roots and independently review the boundary before scoped enrollment.
+- Keep no-merge/no-release/no-live-networking/no-cloud-upload/no-payment/no-hardware boundaries from the owner assignment.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a23c211213764f0b7efb692e02fef857998b8837)

@@ -109,3 +109,10 @@
 - Reconciled only generated reporting/registry conflicts on local integration branch9373ad3; all18 source events preserved byte-for-byte, no gameplay behavior edits. The integration branch is local, not a main merge or published release.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)
+
+## [2026-11-30T23:16:42Z · Issue 47 next execution round delegated](events/issue47-round2-started.json)
+
+- Registered actual current agents, assignments and dependency gates in AGENT_REGISTRY.md; prior session history retained.
+- Reporting work starts from dependent prototype #49 at 7d883a9282953907a24bfde072683e4f9345cd9a. Existing #43/#44 are resumed rather than replaced.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a23c211213764f0b7efb692e02fef857998b8837)
