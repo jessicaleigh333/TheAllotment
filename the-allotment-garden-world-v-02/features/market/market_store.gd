@@ -11,8 +11,11 @@ var path: String
 var data := {"version":1,"runes":STARTING_RUNES,"owned":{},"favorites":[],"placed":[]}
 var last_error := ""
 var readable := true
+# Tests may supply a clock per store; gameplay always defaults to real UTC.
+var _clock: Callable
 
-func _init(save_path: String = "") -> void:
+func _init(save_path: String = "", clock: Callable = Callable()) -> void:
+	_clock = clock
 	path = Profiles.save_root()+"market.json" if save_path.is_empty() else save_path
 	if not FileAccess.file_exists(path): return
 	var file := FileAccess.open(path,FileAccess.READ)
@@ -24,6 +27,9 @@ func _init(save_path: String = "") -> void:
 	else:
 		data = parser.data
 	if not readable: last_error = "Your market save could not be read. It has been kept unchanged."
+
+func now() -> int:
+	return int(_clock.call()) if _clock.is_valid() else int(Time.get_unix_time_from_system())
 
 func _valid(value: Variant) -> bool:
 	if not value is Dictionary or value.get("version") != 1: return false
@@ -107,7 +113,7 @@ func place(id: String, point: Vector2, angle: float, area: String = "garden", el
 	if elevation > 0:
 		placement.elevation = elevation
 		placement.supports = supports.duplicate()
-	var growth := Growth.new_record(id,Time.get_unix_time_from_system())
+	var growth := Growth.new_record(id,now())
 	var bag: Dictionary = next.get("bag_growth",{}).duplicate(true)
 	if not growth.is_empty() and bag.has(id) and not bag[id].is_empty():
 		growth.initial_age_days = bag[id].pop_front()
@@ -133,7 +139,7 @@ func water(index: int) -> bool:
 	if not readable: return false
 	if index < 0 or index >= data.placed.size() or Growth.species(data.placed[index].id).is_empty():
 		return _fail("Choose a living plant in your garden.")
-	var now := int(Time.get_unix_time_from_system())
+	var now := int(now())
 	if now <= int(data.placed[index].get("last_watered_at", 0)):
 		return _fail("Watering is already recorded at a later or equal time.")
 	var next := data.duplicate(true)
@@ -146,7 +152,7 @@ func harvest(index: int) -> bool:
 	if index < 0 or index >= data.placed.size():
 		return _fail("Choose a living plant in your garden.")
 	var placement: Dictionary = data.placed[index]
-	var now := int(Time.get_unix_time_from_system())
+	var now := int(now())
 	var reason := Harvest.status(placement, now)
 	if not reason.is_empty(): return _fail(reason)
 	var species := Growth.species(placement.id)
@@ -189,7 +195,7 @@ func retrieve(index: int) -> bool:
 	var plant := Growth.species(id)
 	var age := -1.0
 	if not plant.is_empty():
-		age = Growth.age_days(data.placed[index],Time.get_unix_time_from_system())
+		age = Growth.age_days(data.placed[index],now())
 		var stage: int = Growth.state(plant,age).stage
 		# Bag stacks preserve the achieved stage; young plants never become mature on pickup.
 		id = Catalog.stage_id(id,stage if stage != 1 else 0)

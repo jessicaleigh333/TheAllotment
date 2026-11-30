@@ -86,3 +86,18 @@
 - Built a staging shell, modular framing, stair visuals, continuous collision transitions and guardrails.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- Extended existing Growing Guide/Louise with sourced soil checks, pollinator seasons and wildlife habitat; Backpack distinguishes rain forecast from measured soil.
+- Corrected Help/Diary docs and recorded phased soil/health/pollinator modeling dependencies.
+- Recorded actual delegated contribution in AGENT_REGISTRY.md; source commit precedes reporting commit.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Source 7aef6b2: Backpack basil seed route, private/local purse explanation, wrapped care notes, per-store test clock defaulting to production device UTC, deterministic seed-to-sale test and four screenshots.
+- See docs/GAMEPLAY_SEED_TO_SALE_47.md and appended actual delegation/review entries in AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)

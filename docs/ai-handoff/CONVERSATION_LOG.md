@@ -32,3 +32,10 @@
 - Codex verified the existing launcher with fixtures and recorded what still needs native evidence.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/53d77101e0b2170c75a71464f2fdc0029774384b)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Owner via issue #47 latest comment: continue a playable seed-to-harvest-to-sale slice using existing systems, deterministic tests and screenshots; review #45 pricing without a cheaper production override.
+- Codex gameplay agent: extended the existing #44 flow, preserved growth/save schema and produced isolated test and actual render evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
