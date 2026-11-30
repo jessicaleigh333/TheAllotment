@@ -155,3 +155,11 @@
 - Appended actual session-local windows-p0 delegation/status to AGENT_REGISTRY.md.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)
+
+## [2026-11-30T23:22:16Z · Issue 47 shared review handoff published; dependent lanes active](events/issue47-round2-shared-checkpoint.json)
+
+- Unioned all unique #43–45 and current architecture review source events without changing prior event bytes; appended actual registry histories and regenerated reports.
+- Registered actual enrollment delegation and added reporting draft #50 to existing issue47 routing.
+- Primary independently verified #43 collector safety and #45 production/test pricing.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c3916683e35943b997192341addce86bc628da33)

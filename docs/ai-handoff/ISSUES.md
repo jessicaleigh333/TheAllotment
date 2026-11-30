@@ -130,3 +130,10 @@
 - Existing manual workflow emits one package per invocation; repacking identical game bytes does not prove two-code-build save compatibility.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)
+
+## [2026-11-30T23:22:16Z · Issue 47 shared review handoff published; dependent lanes active](events/issue47-round2-shared-checkpoint.json)
+
+- Save reviewer has active findings under correction; no completed new save-boundary acceptance claimed.
+- No native Windows, PowerShell or Wine runner is available in this Linux environment; native cases remain NOT_RUN.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c3916683e35943b997192341addce86bc628da33)

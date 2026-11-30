@@ -1,0 +1,45 @@
+{
+  "title": "Issue 47 shared review handoff published; dependent lanes active",
+  "status": "in progress",
+  "pr": 50,
+  "summary": "Draft #50 publishes the live shared handoff. Ordered architecture/prototype verification and Windows preparation are recorded; portable generations and gameplay remain active, and enrollment stays planning-only until independent save-boundary review.",
+  "changes": [
+    "Unioned all unique #43–45 and current architecture review source events without changing prior event bytes; appended actual registry histories and regenerated reports.",
+    "Registered actual enrollment delegation and added reporting draft #50 to existing issue47 routing.",
+    "Primary independently verified #43 collector safety and #45 production/test pricing."
+  ],
+  "tests": [
+    "PASS — four handoff/dispatch tests and generated append-only check against exact #49.",
+    "PASS — primary #43 collector3/3 at report18accbd; exact-head report CI run46535590009 independently verified success by reporting agent. Native acceptance NOT_RUN.",
+    "PASS after dependency repair — primary baseline52 cases:51 passed, one missing declared CairoSVG dependency; installed declared dependencies and reran the sole thumbnail case PASS1/1.",
+    "PASS — primary #45 Godot4.6.3 production40000 and editor-flag450 regressions in fresh disposable roots; one reused-fixture duplicate-profile error was resolved by fresh-root rerun.",
+    "PASS — architecture agent covered all21 original prototype cases across20 sandbox passes plus approved rerun of blocked HTTP case; four reporting tests and original800x480 screenshot reviewed."
+  ],
+  "decisions": [
+    "Native Windows/NTFS/exFAT/unplug/power-loss and active encrypted working-save adoption remain acceptance gaps; simulated faults cannot close them.",
+    "Enrollment is planning-only until independent review of the new generation boundary. Shared inventory and Steward publication remain security-review gates."
+  ],
+  "issues": [
+    "Save reviewer has active findings under correction; no completed new save-boundary acceptance claimed.",
+    "No native Windows, PowerShell or Wine runner is available in this Linux environment; native cases remain NOT_RUN."
+  ],
+  "next": [
+    "Finish and independently review encrypted-generation boundary before enrollment implementation.",
+    "Finish playable #44 vertical slice with deterministic tests and actual screenshots; retain canonical #45 pricing.",
+    "Refresh this same reporting PR with exact final source SHAs, observed results, blockers and dependency/merge plan."
+  ],
+  "backlog": {
+    "founding-nine": "P1 · live shared handoff #50; #48/#49 baseline reviewed; new generation boundary and gated enrollment active",
+    "windows-release": "P0 · #43 disposable evidence collector prepared/tests3pass; native Windows cases NOT_RUN; approved native runner required",
+    "greenhouse-atrium": "P1 · #45 exactb4cf162 production40000/editor450 independently verified; art approval and native exported gate remain open",
+    "encrypted-local-backup": "P1 · generation implementation and independent review active; native media and working-save adoption pending"
+  },
+  "id": "issue47-round2-shared-checkpoint",
+  "timestamp": "2026-11-30T23:22:16Z",
+  "branch": "codex/issue47-execution-handoff",
+  "commit": "c3916683e35943b997192341addce86bc628da33",
+  "files": [
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/dispatch.json"
+  ]
+}

@@ -109,3 +109,10 @@
 - No workflow dispatch, live networking test, release, cloud upload, production signing operation or main merge.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)
+
+## [2026-11-30T23:22:16Z · Issue 47 shared review handoff published; dependent lanes active](events/issue47-round2-shared-checkpoint.json)
+
+- Native Windows/NTFS/exFAT/unplug/power-loss and active encrypted working-save adoption remain acceptance gaps; simulated faults cannot close them.
+- Enrollment is planning-only until independent review of the new generation boundary. Shared inventory and Steward publication remain security-review gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c3916683e35943b997192341addce86bc628da33)

@@ -172,3 +172,13 @@
 - NOT_RUN — native Windows, PowerShell, installer UI, two-code-build update, manual interruption/rollback/save and screenshots; this host has Linux runtime only.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)
+
+## [2026-11-30T23:22:16Z · Issue 47 shared review handoff published; dependent lanes active](events/issue47-round2-shared-checkpoint.json)
+
+- PASS — four handoff/dispatch tests and generated append-only check against exact #49.
+- PASS — primary #43 collector3/3 at report18accbd; exact-head report CI run46535590009 independently verified success by reporting agent. Native acceptance NOT_RUN.
+- PASS after dependency repair — primary baseline52 cases:51 passed, one missing declared CairoSVG dependency; installed declared dependencies and reran the sole thumbnail case PASS1/1.
+- PASS — primary #45 Godot4.6.3 production40000 and editor-flag450 regressions in fresh disposable roots; one reused-fixture duplicate-profile error was resolved by fresh-root rerun.
+- PASS — architecture agent covered all21 original prototype cases across20 sandbox passes plus approved rerun of blocked HTTP case; four reporting tests and original800x480 screenshot reviewed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c3916683e35943b997192341addce86bc628da33)
