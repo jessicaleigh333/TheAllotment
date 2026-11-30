@@ -54,6 +54,27 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
 
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- Preserved prior branch history; no automatic main merge, production release, live payment or deployment.
+- Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T02:17:10Z · P0 Windows pin reconciled and verification-only path prepared](events/founding-nine-windows-rechecked.json)
+
+- Preserved prior branch history; no automatic main merge, production release, live payment or deployment.
+- Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/22ab104ea9f5f348bdf6490a47afd87f8f307932)
+
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- Preserved prior branch history; no automatic main merge, production release, live payment or deployment.
+- Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
 ## [2026-11-30T02:19:48Z · Founding Nine fictional ledger and encrypted export prototypes tested](events/founding-nine-prototypes-tested.json)
 
 - Reuse existing vault ZIP bytes without extracting archive entries or modifying active saves. Encrypted exports do not yet encrypt working saves or authenticate shared economic claims.
@@ -67,3 +88,39 @@
 - Grand greenhouse canonical target is40,000 Runes;450 is explicit editor-only acquisition. Existing saves, ownership, private balances and real growth remain intact.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)
+
+## [2026-11-30T23:16:42Z · Issue 47 next execution round delegated](events/issue47-round2-started.json)
+
+- Review #48 before #49; implement save generations in disposable roots and independently review the boundary before scoped enrollment.
+- Keep no-merge/no-release/no-live-networking/no-cloud-upload/no-payment/no-hardware boundaries from the owner assignment.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a23c211213764f0b7efb692e02fef857998b8837)
+
+## [2026-11-30T23:17:30Z · Founding Nine architecture and dependent prototype reviewed at exact heads](events/founding-nine-round2-ordered-review.json)
+
+- No blocking defect found against bounded proposed architecture and fictional F1/F1b claims; preserve draft review and product gates.
+- Review new encrypted-generation boundary before scoped enrollment; keep software credentials and private offline value distinct from hardware/authenticated shared authority.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9c828e1f163167f9151f640748efe6cccde202c1)
+
+## [2026-11-30T23:19:16Z · Issue 47 Windows native evidence preparation](events/issue47-windows-native-evidence-prepared.json)
+
+- File hash equality does not mark native acceptance; all kit acceptance cases initialize NOT_RUN.
+- No workflow dispatch, live networking test, release, cloud upload, production signing operation or main merge.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)
+
+## [2026-11-30T23:22:16Z · Issue 47 shared review handoff published; dependent lanes active](events/issue47-round2-shared-checkpoint.json)
+
+- Native Windows/NTFS/exFAT/unplug/power-loss and active encrypted working-save adoption remain acceptance gaps; simulated faults cannot close them.
+- Enrollment is planning-only until independent review of the new generation boundary. Shared inventory and Steward publication remain security-review gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c3916683e35943b997192341addce86bc628da33)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Keep observation schema limited to existing watering/harvest entries; sales remain visible in purse/stock and do not invent a new Diary schema.
+- Injected clock is per test store with no player-facing clock speed override. All files and dates in tests/captures are fictional; no real save read/write.
+- Keep offline local Runes outside authoritative shared ledger provenance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)

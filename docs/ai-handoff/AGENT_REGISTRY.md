@@ -4,10 +4,17 @@ Track actual agents and their delegated assignments, not hypothetical roles or b
 
 ## Current roster
 
-No individual subagent identities or assignments have been verified in the published handoff as of 2026-11-23. Populate from actual session evidence only. Use a stable project-local ID if a platform ID is unavailable; label it as locally assigned. Do not invent identities, activity, or test results.
+The current roster below records actual assignments visible in the owner's 2026-11-30 execution round. These are project-local aliases, not external identities. Earlier session records remain in the history below; they do not imply that earlier workers are still running.
 
 | Agent ID | Display name | Specialty | Parent/delegator | Assignment ID | Status | Evidence |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- |
+| round2-primary | Codex primary | Coordination and dependent enrollment | Owner | issue47-round2 | Active | [Latest owner assignment](https://github.com/jessicaleigh333/TheAllotment/issues/47#issuecomment-7294828435) |
+| round2-architecture | Architecture review | Exact-head architecture and security boundary review | round2-primary | issue47-review-48-49 | Baseline review complete; save review active | #48 then #49 reviewed; 21 original cases covered; new boundary findings under correction |
+| round2-windows | Windows P0 | Disposable native acceptance preparation | round2-primary | issue47-windows-p0 | Preparation complete; native blocked | #43 source `3b85f26`, report `18accbd`; native Windows/PowerShell/Wine absent |
+| round2-saves | Portable saves | Authenticated encrypted save generations | round2-primary | issue47-portable-generations | Active | Builds on #49 in disposable roots; native media results cannot be inferred from fault simulation |
+| round2-gameplay | Gameplay slice | Seed-to-harvest-to-sale integration | round2-primary | issue47-gameplay-slice | Tested; source and primary review complete | #44 source `7aef6b2`, report `d114a01`; new deterministic plus seven regression suites; actual screenshots |
+| round2-reporting | Reporting | Append-only milestone and registry reconciliation | round2-primary | issue47-handoff | Active; shared draft published | [#50](https://github.com/jessicaleigh333/TheAllotment/pull/50), based on #49; source events preserved |
+| round2-enrollment | Scoped enrollment | Invitations, scoped credentials and migration fencing | round2-primary | issue47-scoped-enrollment | Planning only; implementation gated | Source `0b63ed0`; waits for independent new save-boundary review; new tests NOT_RUN |
 
 ## Issue #29 contribution
 
@@ -85,3 +92,66 @@ The primary's first combined test run in the default sandbox passed20 checks but
 | windows (second assignment) | Combined architecture/#43/#44/#45 source composed without gameplay edits;8 targeted Godot tests passed (agent report) | Local review9373ad3, `/tmp/allotment-integration-checks/`; no push/main merge | Preserve every event and regenerate reports when merging reviewed PRs |
 
 All delegated deliverables above are complete for this session's bounded scopes. Security review was internal development review, not production certification. The Founding Nine prototype and screenshot are in dependent draft #49. No GitHub Actions success is asserted: workflow-run queries returned no runs. Native Windows and game graphical screenshots remain pending; the dashboard image is actual headless Chromium evidence.
+
+## 2026-11-30 next execution round — assignments
+
+The owner explicitly resumed issue #47's latest assignments. The primary created the five independent delegated assignments below. No automatic dispatch claim or inferred takeover is asserted. Separate worktrees and focused branches preserve existing PR histories.
+
+| Agent alias | Delegator | Assignment | Observed status | Verification / dependency | Next action |
+| --- | --- | --- | --- | --- | --- |
+| round2-primary | Owner | Coordinate #47, independently verify results and handle scoped enrollment after save review | Active | Latest issue comment read; no merge or release authority inferred | Review deliverables and preserve dependency order |
+| round2-architecture | round2-primary | Review #48 then #49 at exact heads, rerun reported tests and inspect screenshot | Active | Source review reported at #48 `7d8a885`, #49 `7d883a9`; runtime rerun pending | Publish bounded review and review new save boundary |
+| round2-windows | round2-primary | Prepare disposable Windows install/update/interruption/rollback/save evidence | Active | Existing #43 history retained; no Windows run claimed | Verify runner availability; report blockers instead of publication |
+| round2-saves | round2-primary | Implement authenticated encrypted save generations with recovery/failure tests | Active | Based on #49; fictional/disposable data only | Submit focused dependent PR and independent boundary review |
+| round2-gameplay | round2-primary | Continue #44 playable seed-to-harvest-to-sale slice; review #45 pricing | Active | Existing catalog, real-time growth, inventory and journal required | Submit deterministic evidence and actual screenshot if available |
+| round2-reporting | round2-primary | Consolidate append-only events, tests, blockers, source SHAs, dependencies and agent history | Active | Reporting worktree based on exact #49 `7d883a9` | Wait for completed evidence, preserve source events and regenerate reports |
+
+Enrollment is dependent on review of the new save boundary. Shared inventory authority and Steward publication remain security-review gates. No production payment, release, live networking, cloud upload, hardware purchase or automatic merge is part of this round.
+
+## 2026-11-30 next execution round: ordered architecture review
+
+| Agent alias | Delegator | Assignment | Observed status | Evidence / next |
+| --- | --- | --- | --- | --- |
+| architecture_review | primary | Review #48 before #49 at exact heads; rerun original cases, inspect screenshot, record dependency/merge plan | Source review complete for bounded F0/F1/F1b; all 21 runtime cases passed across sandbox and approved loopback rerun; 4 handoff/dispatch checks passed | `docs/founding-nine/REVIEW-2026-11-30.md`, source `9c828e1`; awaiting new encrypted-generation boundary for separate review; no merge approval or production certification |
+
+## 2026-11-30 windows continuation
+
+| Agent alias | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| windows | primary | Existing PR #43 continuation | Tested locally; native/visual gates as recorded | Source `22ab104ea9f5f348bdf6490a47afd87f8f307932`; event `founding-nine-windows-rechecked`; primary reviewed diff | Review #43, run manual verification-only Windows workflow on agreed source, retain logs/hashes and complete clean-account two-build save-continuity acceptance. |
+
+## Issue #47 next execution round — Windows P0
+
+| Agent alias | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| windows-p0 (session-local alias) | primary | Latest #47 assignment 2; continue existing #30/#43 history | Preparation completed; native acceptance blocked | Source `3b85f26`; 3 Python collector safety regressions and existing Linux Godot signed updater protocol suite passed; native Windows/PowerShell/Wine absent | Primary reviews source and handoff. Approved Windows operator supplies two disposable signed native builds, runs clean-account UI/interruption/rollback/save checks and reviews screenshots. No dispatch/publication or native PASS claimed. |
+
+## 2026-11-30 gardening continuation
+
+| Agent alias | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| gardening | primary | Existing PR #44 continuation | Tested locally; native/visual gates as recorded | Source `abf2c9f83ffb40553175f4b3fba261ecd72d4fc5`; event `founding-nine-gardening-guidance`; primary reviewed diff | Review #44 and capture visual evidence when graphical rendering is available. |
+| gardening-ecology-sources | gardening | Read-only RHS source/provenance review | Completed (agent report) | Sourced Soil & wildlife guidance; no code edits | Preserve research-only/runtime distinction |
+
+## 2026-11-30 atrium continuation
+
+| Agent alias | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| atrium | primary | Existing PR #45 continuation | Tested locally; native/visual gates as recorded | Source `7794ca94eb0d16011d561e92bbf97b581e2e5405`; event `founding-nine-atrium-price-corrected`; primary reviewed diff | Review #45 against #46 and preserve explicit test-only acquisition. |
+
+## 2026-11-30 next execution round — shared checkpoint
+
+| Agent alias | Observed outcome | Evidence / reviewer | Remaining work |
+| --- | --- | --- | --- |
+| round2-enrollment | Actual delegated assignment registered; planning-only scope and host-authentication limits documented | Source `f188aa1` plus `0b63ed0`, reported by enrollment agent | No new enrollment implementation or tests yet; wait for independent save-boundary review |
+| round2-primary | Independently reviewed #43 collector and #45 production/test price guard; exercised existing baseline suites | #43 collector 3/3 pass; #45 production 40,000 and explicit editor 450 both pass in fresh roots; baseline 52 cases covered after one missing-dependency repair | Verify final new code and resolve native acceptance limitations |
+| round2-reporting | Published draft #50 as live shared handoff; preserved unique #43–45 and review source events byte-for-byte | Branch `codex/issue47-execution-handoff`; generator append-only check and 4 reporting tests pass | Refresh same PR after save review, gameplay and gated enrollment evidence |
+
+The primary's first 52-case baseline run had 51 passes and one missing declared CairoSVG dependency error. After installing declared development dependencies in a temporary validation environment, the sole failed thumbnail case passed. The #45 editor-price rerun initially reused a prior fixture profile and failed at fixture creation; a fresh disposable root passed. These resolutions are environment/fixture evidence, not source fixes or a claim of a clean single 52-case run.
+
+## 2026-11-30 issue 47 seed-to-sale continuation
+
+| Agent alias (locally assigned) | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| gameplay-slice-round2 | primary | Latest #47 assignment 5: continue existing #44; review #45 pricing | Implemented and locally tested; review pending | Source `7aef6b2`; [report](../GAMEPLAY_SEED_TO_SALE_47.md); four actual reviewed captures in `evidence/seed-to-sale-47/`; new deterministic Godot suite + seven existing suites pass | Primary verification and #44 review; integrate #45 Market overlaps carefully; owner visual approval remains open |
+| windows-p0-round2 | primary | Independent read-only review of gameplay delta | Completed agent review, no blocking findings reported | Reviewed optional per-instance clock/default UTC, existing seed/placement route, unchanged schema/harvest/sale authority and no pricing edit at source `7aef6b2` | Primary retains final integration responsibility |

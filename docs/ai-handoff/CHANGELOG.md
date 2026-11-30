@@ -94,6 +94,30 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
 
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- Extended existing Growing Guide/Louise with sourced soil checks, pollinator seasons and wildlife habitat; Backpack distinguishes rain forecast from measured soil.
+- Corrected Help/Diary docs and recorded phased soil/health/pollinator modeling dependencies.
+- Recorded actual delegated contribution in AGENT_REGISTRY.md; source commit precedes reporting commit.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T02:17:10Z · P0 Windows pin reconciled and verification-only path prepared](events/founding-nine-windows-rechecked.json)
+
+- Reconciled PR #43 with current main, preserving its pin change and existing updater/save identity.
+- Updated existing manual Windows workflow with disposable signing, TEST ONLY artifacts, exported save checks and verification/draft-release exclusion.
+- Recorded actual delegated contribution in AGENT_REGISTRY.md; source commit precedes reporting commit.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/22ab104ea9f5f348bdf6490a47afd87f8f307932)
+
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- Reused stable ID greenhouse_atrium_multilevel_01 and existing market/catalog extraction/placement/save flow; rebuilt canonical source/runtime catalog.
+- Added visible TEST PRICES label for editor-only --allotment-test-prices; exported runtime cannot enable discount.
+- Recorded actual delegated contribution in AGENT_REGISTRY.md; source commit precedes reporting commit.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
 ## [2026-11-30T02:19:48Z · Founding Nine fictional ledger and encrypted export prototypes tested](events/founding-nine-prototypes-tested.json)
 
 - Integrated source commits10ef518 (service) andb5200ce (encrypted export) onto architecture-dependent PR49 at ebf33a9.
@@ -109,3 +133,40 @@
 - Reconciled only generated reporting/registry conflicts on local integration branch9373ad3; all18 source events preserved byte-for-byte, no gameplay behavior edits. The integration branch is local, not a main merge or published release.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)
+
+## [2026-11-30T23:16:42Z · Issue 47 next execution round delegated](events/issue47-round2-started.json)
+
+- Registered actual current agents, assignments and dependency gates in AGENT_REGISTRY.md; prior session history retained.
+- Reporting work starts from dependent prototype #49 at 7d883a9282953907a24bfde072683e4f9345cd9a. Existing #43/#44 are resumed rather than replaced.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a23c211213764f0b7efb692e02fef857998b8837)
+
+## [2026-11-30T23:17:30Z · Founding Nine architecture and dependent prototype reviewed at exact heads](events/founding-nine-round2-ordered-review.json)
+
+- Added docs/founding-nine/REVIEW-2026-11-30.md at source 9c828e1 with pinned #48 7d8a885 and #49 7d883a9, actual evidence and dependency plan.
+- Inspected existing profile/vault boundary and original dashboard; recorded actual delegated review status in agent registry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9c828e1f163167f9151f640748efe6cccde202c1)
+
+## [2026-11-30T23:19:16Z · Issue 47 Windows native evidence preparation](events/issue47-windows-native-evidence-prepared.json)
+
+- Added distribution/tests/windows_acceptance_evidence.py and safety regressions; immutable nonempty save hash checkpoints remain separate from native acceptance.
+- Expanded docs/WINDOWS_VERIFICATION_30.md with clean-account APPDATA isolation, two distinct-code signed builds, snapshot boundaries, native NOT_RUN matrix and release gate.
+- Appended actual session-local windows-p0 delegation/status to AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)
+
+## [2026-11-30T23:22:16Z · Issue 47 shared review handoff published; dependent lanes active](events/issue47-round2-shared-checkpoint.json)
+
+- Unioned all unique #43–45 and current architecture review source events without changing prior event bytes; appended actual registry histories and regenerated reports.
+- Registered actual enrollment delegation and added reporting draft #50 to existing issue47 routing.
+- Primary independently verified #43 collector safety and #45 production/test pricing.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c3916683e35943b997192341addce86bc628da33)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Source 7aef6b2: Backpack basil seed route, private/local purse explanation, wrapped care notes, per-store test clock defaulting to production device UTC, deterministic seed-to-sale test and four screenshots.
+- See docs/GAMEPLAY_SEED_TO_SALE_47.md and appended actual delegation/review entries in AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
