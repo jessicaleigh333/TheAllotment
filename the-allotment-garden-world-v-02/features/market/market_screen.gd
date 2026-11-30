@@ -399,6 +399,7 @@ func _show_placed() -> void:
 			var today: Dictionary = weather.current_weather()
 			var forecast_note := "%s today · %d%% chance of rain. Check the soil before watering." % [today.condition, today.rain_chance]
 			details.add_child(_text(forecast_note, 13, Color("425b3c")))
+			details.add_child(_text("A neighborhood forecast is not a soil-moisture reading. A watering date records care, not whether a plant needs water now.", 13, Color("425b3c")))
 	var stock: Dictionary = store.data.get("harvest_stock", {})
 	for species in Store.Harvest.CROPS:
 		if int(stock.get(species, 0)) == 0: continue
