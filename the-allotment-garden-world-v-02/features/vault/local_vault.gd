@@ -103,12 +103,7 @@ static func atomic_json(path: String, value: Dictionary) -> bool:
 func backup() -> bool:
  var folder := save_root+"vault/"
  if DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(folder)) != OK: return false
- var files: Array[String] = []
- for name in ["market.json","session.json","avatar/appearance.json"]:
-  if FileAccess.file_exists(save_root+name): files.append(name)
- if DirAccess.dir_exists_absolute(save_root+"ground_cover"):
-  for name in DirAccess.get_files_at(save_root+"ground_cover"):
-   if name.ends_with(".json"): files.append("ground_cover/"+name)
+ var files := _checkpoint_files()
  var zip := ZIPPacker.new()
  if zip.open(folder+"latest.tmp") != OK: return false
  for name in files:
@@ -153,3 +148,62 @@ func _notification(what: int) -> void:
    dialog.canceled.connect(func() -> void: dialog.queue_free())
    add_child(dialog)
    dialog.popup_centered()
+
+func _checkpoint_files() -> Array[String]:
+ var files: Array[String] = []
+ for name in ["market.json","session.json","avatar/appearance.json"]:
+  if FileAccess.file_exists(save_root+name): files.append(name)
+ if DirAccess.dir_exists_absolute(save_root+"ground_cover"):
+  for name in DirAccess.get_files_at(save_root+"ground_cover"):
+   if name.ends_with(".json"): files.append("ground_cover/"+name)
+ files.sort()
+ return files
+
+func export_portable_snapshot(new_directory: String, garden_id: String) -> bool:
+ # Explicit companion-tool boundary. No Python subprocess, secret command-line
+ # argument or automatic at-rest encryption claim. Call synchronously on main.
+ if busy or garden_id.length() != 32 or not garden_id.is_valid_hex_number(false) or garden_id != garden_id.to_lower():
+  return fail("Portable snapshot needs an explicit permanent Garden ID.")
+ var target := ProjectSettings.globalize_path(new_directory).simplify_path()
+ var active := ProjectSettings.globalize_path(save_root).simplify_path().trim_suffix("/")
+ if not target.is_absolute_path() or target == active or target.begins_with(active+"/"):
+  return fail("Choose a new export directory outside your active save folder.")
+ var profiles := Profiles.new().read()
+ if profiles.is_empty() or profiles.active.is_empty(): return fail("Choose a named local profile before portable export.")
+ var selected: Dictionary = {}
+ for profile in profiles.profiles:
+  if profile.id == profiles.active: selected = profile
+ if selected.is_empty(): return fail("The active profile could not be identified.")
+ # Directory acquisition is exclusive: an existing destination is never reused.
+ if DirAccess.make_dir_absolute(target) != OK: return fail("Portable export needs a new directory.")
+ if not save():
+  DirAccess.remove_absolute(target)
+  return false
+ if Profiles.new().read() != profiles or Profiles.save_root() != save_root:
+  return fail("The active profile changed during checkpoint. Existing saves were kept.")
+ # Only a single game process may write this legacy profile during export.
+ # save() and capture run synchronously without yielding to market/avatar/ground
+ # mutations. Their existing schemas stay intact. Profile identity joins them.
+ var contents := {}
+ for name in _checkpoint_files():
+  var bytes := FileAccess.get_file_as_bytes(save_root+name)
+  if bytes.is_empty(): return fail("Portable snapshot could not read every checkpoint file.")
+  contents[name] = bytes
+ contents["portable-profile.json"] = JSON.stringify({"version":1,"garden_id":garden_id,"local_profile_id":selected.id,"display_name":selected.name}).to_utf8_buffer()
+ var archive := target+"/snapshot.tmp"
+ var zip := ZIPPacker.new()
+ if zip.open(archive) != OK: return fail("Portable snapshot could not be opened.")
+ for name in contents:
+  if zip.start_file(name) != OK or zip.write_file(contents[name]) != OK or zip.close_file() != OK:
+   zip.close()
+   return fail("Portable snapshot could not be completed.")
+ if zip.close() != OK: return fail("Portable snapshot could not be completed.")
+ var check := ZIPReader.new()
+ if check.open(archive) != OK: return fail("Portable snapshot could not be verified.")
+ for name in contents:
+  if check.read_file(name) != contents[name]:
+   check.close()
+   return fail("Portable snapshot verification failed.")
+ check.close()
+ if DirAccess.rename_absolute(archive,target+"/snapshot.zip") != OK: return fail("Portable snapshot could not be published.")
+ return true
