@@ -60,3 +60,10 @@
 - Software credentials are copyable, not hardware backed. Owner-report role cannot spend or mutate. Only fictional fixtures are provisioned, with no registration/payment/mint/import HTTP route.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ebf33a9d5dd1c4d357f7f036414a6eeef5c30a3c)
+
+## [2026-11-30T02:20:52Z · Founding Nine parallel development reconciled for review](events/founding-nine-parallel-reconciled.json)
+
+- Keep review split: #48 architecture first, #49 dependent prototype; review #43 release, #44 gardening and #45 greenhouse independently. When integrating their report commits preserve every event and registry block and regenerate Markdown.
+- Grand greenhouse canonical target is40,000 Runes;450 is explicit editor-only acquisition. Existing saves, ownership, private balances and real growth remain intact.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)

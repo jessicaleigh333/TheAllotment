@@ -84,3 +84,11 @@
 - GitHub workflow-run query returned no PR runs for reviewed branches; local checks passed but no CI success is claimed.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ebf33a9d5dd1c4d357f7f036414a6eeef5c30a3c)
+
+## [2026-11-30T02:20:52Z · Founding Nine parallel development reconciled for review](events/founding-nine-parallel-reconciled.json)
+
+- Native Windows clean install, two-build signed update/interruption/rollback/save continuity, production signature readback and public update channel acceptance remain open; live manifest returned HTTP404.
+- Encrypted export is not working-save encryption; native removable filesystem/power-loss and recovery remain unverified. Real auth/HTTPS, invitations/epoch migration, hardware auth, verified shared inventory and connector publication are dependent phases.
+- No new game screenshots because no graphical Godot display; existing atrium image retained. Dashboard screenshot is actual Chromium capture, not game art approval.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)

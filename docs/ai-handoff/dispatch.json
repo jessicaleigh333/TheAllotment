@@ -39,7 +39,8 @@
       "priority": 1,
       "depends_on": [],
       "pull_requests": [
-        48
+        48,
+        49
       ]
     }
   }
