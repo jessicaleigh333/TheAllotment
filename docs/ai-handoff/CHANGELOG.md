@@ -94,3 +94,11 @@
 - Recorded actual delegated contribution in AGENT_REGISTRY.md; source commit precedes reporting commit.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/22ab104ea9f5f348bdf6490a47afd87f8f307932)
+
+## [2026-11-30T23:19:16Z · Issue 47 Windows native evidence preparation](events/issue47-windows-native-evidence-prepared.json)
+
+- Added distribution/tests/windows_acceptance_evidence.py and safety regressions; immutable nonempty save hash checkpoints remain separate from native acceptance.
+- Expanded docs/WINDOWS_VERIFICATION_30.md with clean-account APPDATA isolation, two distinct-code signed builds, snapshot boundaries, native NOT_RUN matrix and release gate.
+- Appended actual session-local windows-p0 delegation/status to AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)

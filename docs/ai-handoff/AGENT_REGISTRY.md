@@ -52,3 +52,9 @@ Append one entry per material assignment or status transition. Preserve prior en
 | Agent alias | Delegator | Assignment | Status | Evidence | Next |
 | --- | --- | --- | --- | --- | --- |
 | windows | primary | Existing PR #43 continuation | Tested locally; native/visual gates as recorded | Source `22ab104ea9f5f348bdf6490a47afd87f8f307932`; event `founding-nine-windows-rechecked`; primary reviewed diff | Review #43, run manual verification-only Windows workflow on agreed source, retain logs/hashes and complete clean-account two-build save-continuity acceptance. |
+
+## Issue #47 next execution round — Windows P0
+
+| Agent alias | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| windows-p0 (session-local alias) | primary | Latest #47 assignment 2; continue existing #30/#43 history | Preparation completed; native acceptance blocked | Source `3b85f26`; 3 Python collector safety regressions and existing Linux Godot signed updater protocol suite passed; native Windows/PowerShell/Wine absent | Primary reviews source and handoff. Approved Windows operator supplies two disposable signed native builds, runs clean-account UI/interruption/rollback/save checks and reviews screenshots. No dispatch/publication or native PASS claimed. |
