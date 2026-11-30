@@ -177,3 +177,11 @@
 - Reviewed Godot explicit snapshot, encrypted manifest/generation/CAS, authenticated restore completion, recovery-new-root, CLI and boundary documentation at e243aaa5d696d8a5983786ee3cc1358542efbbc0.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
+## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
+
+- Source e243aaa adds opt-in native local_vault export_portable_snapshot, separately supplied permanent Garden ID, selected profile identity and existing market/session/avatar/ground bytes.
+- AES-GCM/scrypt envelope helpers now support bounded in-memory generation sealing; manifests authenticate current/previous references and exact member hashes. Cross-process lock and revision CAS serialize commits; recovery and restore use new roots.
+- CLI prompts for save secret; authenticated COMPLETE receipt, INCOMPLETE marker, exact restored inventory and symlink rejection prevent accepting partial or modified restore copies.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)

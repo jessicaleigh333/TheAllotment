@@ -131,3 +131,11 @@
 - Generation CAS revisions are store-local and cannot serve as shared economic or migration epochs. Authority receives no private save paths/keys.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
+## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
+
+- Retain active working files/standard ZIPs and schemas; native secure key IPC/root activation stays a separate review boundary. Capture requires other processes using the legacy profile closed.
+- One-profile capture excludes global title_settings.cfg, full index/other profiles and historical ZIPs; no private Rune/inventory authenticity or shared-ledger import follows from encryption.
+- Recovered damaged stores are read-only; recover_into creates a new encrypted root, preserving originals. Initial pre-HEAD interruption requires recommit original snapshot into a new root; orphan ciphertext is never auto-adopted.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)

@@ -11,7 +11,7 @@ The current roster below records actual assignments visible in the owner's 2026-
 | round2-primary | Codex primary | Coordination and dependent enrollment | Owner | issue47-round2 | Active | [Latest owner assignment](https://github.com/jessicaleigh333/TheAllotment/issues/47#issuecomment-7294828435) |
 | round2-architecture | Architecture review | Exact-head architecture and security boundary review | round2-primary | issue47-review-48-49 | Ordered and save-boundary reviews complete | #48/#49 reviewed; 21 original cases and exact `e243aaa` 27 generation/export cases pass; fictional enrollment gate passed |
 | round2-windows | Windows P0 | Disposable native acceptance preparation | round2-primary | issue47-windows-p0 | Preparation complete; native blocked | #43 source `3b85f26`, report `18accbd`; native Windows/PowerShell/Wine absent |
-| round2-saves | Portable saves | Authenticated encrypted save generations | round2-primary | issue47-portable-generations | Active | Builds on #49 in disposable roots; native media results cannot be inferred from fault simulation |
+| round2-saves | Portable saves | Authenticated encrypted save generations | round2-primary | issue47-portable-generations | Software boundary tested/reviewed; F2 partial | #51 source `e243aaa`, report `4492725`; 27/27 incl actual Linux Godot capture; active at-rest/native media pending |
 | round2-gameplay | Gameplay slice | Seed-to-harvest-to-sale integration | round2-primary | issue47-gameplay-slice | Tested; source and primary review complete | #44 source `7aef6b2`, report `d114a01`; new deterministic plus seven regression suites; actual screenshots |
 | round2-reporting | Reporting | Append-only milestone and registry reconciliation | round2-primary | issue47-handoff | Active; shared draft published | [#50](https://github.com/jessicaleigh333/TheAllotment/pull/50), based on #49; source events preserved |
 | round2-enrollment | Scoped enrollment | Invitations, scoped credentials and migration fencing | round2-primary | issue47-scoped-enrollment | Implementation active after gate passed | Save review source `18451e0`; fictional Authority-only scope; test evidence pending |
@@ -161,3 +161,12 @@ The primary's first 52-case baseline run had 51 passes and one missing declared 
 | UTC date | Agent | Follow-up assignment | Observed result | Boundary / next |
 | --- | --- | --- | --- | --- |
 | 2026-11-30 | architecture_review | Independent new encrypted-generation boundary review after ordered #48/#49 review | Reviewed e243aaa;27/27 backup/generation tests pass with actual native capture and no skips; confirmed and retested extra-file restore rejection; recovery/partial-restore findings addressed | Fictional scoped enrollment gate passed; active encrypted-at-rest gameplay, whole-session locking and native Windows/media F2 gates remain open. Review source18451e0. |
+
+## 2026-11-30 portable encrypted generation assignment
+
+| Agent alias | Delegator | Assignment | Deliverable/status | Verification and next gate |
+| --- | --- | --- | --- | --- |
+| portable_saves | primary | Issue #47 assignment3: portable coherent encrypted generations | [Draft #51](https://github.com/jessicaleigh333/TheAllotment/pull/51), source e243aaa, stacked on #49 | 27/27 backup/generation tests; actual isolated Godot capture+existing vault regression; native Windows/media and encrypted active-save adoption pending |
+| architecture_review | primary | Independently review save boundary before fictional enrollment | Exact e243aaa source review and independent27/27 test run PASS; extra-file/restore/recovery findings corrected before freeze | Gate supports fictional scoped-enrollment contract tests only; production/F2 acceptance remains open |
+
+Aliases identify actual delegated agents in this session. Portable source snapshot stays in disposable test data and is not committed. A first push auto-review rejection was resolved by verifying the exact public canonical remote, authenticated push permission, reviewed source-only payload and the owner's explicit reviewable-PR instruction; the same push then succeeded. No release, deployment, automatic merge or game save upload occurred.

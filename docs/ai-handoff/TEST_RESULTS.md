@@ -201,3 +201,14 @@
 - PASS — original12 backup cases remain compatible after in-memory envelope extraction; no active original saves used in fault tests.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
+## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
+
+- PASS — ALLOTMENT_NATIVE_SNAPSHOT=<isolated Godot snapshot> python -m unittest tools.garden_backup.test_backup tools.garden_backup.test_generations -v: 27/27, no skips at e243aaa.
+- PASS — Godot4.6.3 verify_portable_vault.gd on fresh XDG data: actual profile/market/session/avatar/ground ZIP and new destination protections.
+- PASS — Godot4.6.3 existing verify_local_vault.gd on fresh XDG data: checkpoints, ZIP rotation, corrupt-file preservation, profile isolation and reopen.
+- PASS — getpass-stub CLI smoke commit/check/restore/verify-restore/recover with actual native-produced ZIP; passphrase never printed.
+- PASS — independent architecture_review exact-source review and27/27 test run; process death, cross-process CAS and restore extra-file finding regression verified.
+- PASS — git diff --check. NOT RUN — native Windows/NTFS/exFAT, actual disk exhaustion, pulled USB, power loss or safe eject. ENOSPC/ENODEV tests inject faults rather than assert hardware evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
