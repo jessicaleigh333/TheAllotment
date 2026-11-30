@@ -85,3 +85,12 @@ The primary's first combined test run in the default sandbox passed20 checks but
 | windows (second assignment) | Combined architecture/#43/#44/#45 source composed without gameplay edits;8 targeted Godot tests passed (agent report) | Local review9373ad3, `/tmp/allotment-integration-checks/`; no push/main merge | Preserve every event and regenerate reports when merging reviewed PRs |
 
 All delegated deliverables above are complete for this session's bounded scopes. Security review was internal development review, not production certification. The Founding Nine prototype and screenshot are in dependent draft #49. No GitHub Actions success is asserted: workflow-run queries returned no runs. Native Windows and game graphical screenshots remain pending; the dashboard image is actual headless Chromium evidence.
+
+## 2026-11-30 portable encrypted generation assignment
+
+| Agent alias | Delegator | Assignment | Deliverable/status | Verification and next gate |
+| --- | --- | --- | --- | --- |
+| portable_saves | primary | Issue #47 assignment3: portable coherent encrypted generations | [Draft #51](https://github.com/jessicaleigh333/TheAllotment/pull/51), source e243aaa, stacked on #49 | 27/27 backup/generation tests; actual isolated Godot capture+existing vault regression; native Windows/media and encrypted active-save adoption pending |
+| architecture_review | primary | Independently review save boundary before fictional enrollment | Exact e243aaa source review and independent27/27 test run PASS; extra-file/restore/recovery findings corrected before freeze | Gate supports fictional scoped-enrollment contract tests only; production/F2 acceptance remains open |
+
+Aliases identify actual delegated agents in this session. Portable source snapshot stays in disposable test data and is not committed. A first push auto-review rejection was resolved by verifying the exact public canonical remote, authenticated push permission, reviewed source-only payload and the owner's explicit reviewable-PR instruction; the same push then succeeded. No release, deployment, automatic merge or game save upload occurred.
