@@ -100,3 +100,59 @@ The existing Windows beta workflow now defaults to `verification_only: true`, us
 Remaining release gates: reviewed Windows workflow execution; actual Windows USB/install UI; two signed native builds with update/cancel/interruption/rollback and save continuity; production signature/hash readback; Authenticode policy; and an owner-approved public channel. This Linux environment has neither Wine nor PowerShell/native Windows. No native installer screenshots were possible. No production private signing key was requested, used or committed, and no release was created or published.
 
 Next assignment: review PR #43's reconciled pin/workflow changes, then run verification mode on the agreed revision, retain the native logs/artifact hashes, and complete the manual acceptance sequence above on a clean Windows account. Keep #30 open. The proposed Garden Key portable storage/encryption work must remain additive to this installer and must not redirect or migrate existing saves before its own recovery tests pass.
+
+## Issue #47 next round: disposable native evidence kit
+
+The next assignment was read from [the latest #47 comment](https://github.com/jessicaleigh333/TheAllotment/issues/47#issuecomment-7294828435). This continuation resumes #43 at `414a163`; it does not replace the launcher or change its save paths. The selected computer is Linux with Godot 4.6.3, and has no native Windows runtime, PowerShell or Wine. **No native acceptance case below has run in this round.** The manual Windows workflow has not been dispatched. Native execution and screenshots remain blocked on an approved Windows VM/account and two disposable signed native packages.
+
+`distribution/tests/windows_acceptance_evidence.py` prepares an absent, explicitly disposable directory, initializes every acceptance case as `NOT_RUN`, and collects immutable save-file hash snapshots only beneath that directory's APPDATA. It refuses an existing root, missing/empty saves, overwritten snapshots, symbolic links and Windows reparse points. It does not launch the game, access installed profiles, read keys, change acceptance statuses, upload evidence or contact any service. A byte-identical comparison proves only those two file inventories match. Reopening the profile, checking elapsed growth and native UI remain separate observations.
+
+On a clean Windows account, use PowerShell and Python 3.11+ with an agreed checkout. Keep the machine disconnected from external networking. Use a new directory under the account's temporary area and restore APPDATA in the same shell after the session:
+
+```powershell
+$source = git rev-parse HEAD
+$evidence = Join-Path $env:TEMP ("Allotment-native-" + [guid]::NewGuid())
+python distribution/tests/windows_acceptance_evidence.py prepare $evidence --source $source
+if ($LASTEXITCODE -ne 0) { throw 'Evidence workspace creation failed' }
+$originalAppData = $env:APPDATA
+try {
+    $env:APPDATA = Join-Path $evidence 'appdata'
+    # Extract the TEST ONLY baseline USB package into a NEW directory containing spaces.
+    # Launch its exported launcher from this same shell so it inherits this APPDATA.
+    # Create a fictional profile; place a trellis/plant, alter ground cover, save,
+    # close both game and launcher, then capture the first immutable checkpoint:
+    python distribution/tests/windows_acceptance_evidence.py snapshot $evidence before-update
+    if ($LASTEXITCODE -ne 0) { throw 'Missing baseline save evidence' }
+    # Apply candidate offline media, close launcher WITHOUT launching the game:
+    python distribution/tests/windows_acceptance_evidence.py snapshot $evidence after-update-before-launch
+    python distribution/tests/windows_acceptance_evidence.py compare $evidence before-update after-update-before-launch
+    if ($LASTEXITCODE -ne 0) { throw 'Update changed save bytes before game launch' }
+    # Reopen, inspect existing profile/placement/ground/growth, save and close.
+    python distribution/tests/windows_acceptance_evidence.py snapshot $evidence after-candidate-save
+    # Select Use previous version, close launcher WITHOUT starting the old game:
+    python distribution/tests/windows_acceptance_evidence.py snapshot $evidence after-rollback-before-launch
+    python distribution/tests/windows_acceptance_evidence.py compare $evidence after-candidate-save after-rollback-before-launch
+    if ($LASTEXITCODE -ne 0) { throw 'Rollback changed save bytes before game launch' }
+    # Reopen the previous build and inspect the same profile again.
+} finally {
+    $env:APPDATA = $originalAppData
+}
+```
+
+Check every snapshot command's exit code before proceeding. Expected game writes after launch mean comparisons must be made at the stated boundaries. Logs under the Godot data root can change during game execution too; inspect any mismatch rather than deleting it or treating it as proof of corruption. Keep an untouched copy of each disposable checkpoint. Do not copy real profiles into this kit. Raw local evidence can contain profile names and paths; review and summarize before committing screenshots or reports to the public repository.
+
+The two-package prerequisite is explicit: build baseline and candidate in **separate disposable checkouts** with agreed source SHAs and official matching 4.6.3 templates; sign both with the same disposable key and test-only public pin. Use a strictly higher candidate build and distinguishable versions, label both TEST ONLY, and keep the key out of all artifacts. Record both source SHAs, signed manifest build/version, artifact SHA-256 and public-key fingerprint. Verify signatures, ZIP and individual file hashes using the existing launcher protocol. Repacking identical game bytes with different build numbers exercises updater mechanics but is **not** distinct-code save compatibility evidence. The current workflow builds one package per invocation; the preparation kit does not claim to supply a native pair or authorize its dispatch.
+
+| Native acceptance case | Required evidence | This round |
+| --- | --- | --- |
+| Offline USB install from a path containing spaces | Native launcher screenshot, signed artifact IDs, initial slot/build | NOT_RUN |
+| Profile creation, placement, landscaping, save and reopen | Fictional profile, visible state, first checkpoint | NOT_RUN |
+| Higher-build offline upgrade | Candidate signed build, slot/version, unchanged pre-launch checkpoint | NOT_RUN |
+| Running-game update guard | Attempt while game is open; unchanged active slot | NOT_RUN |
+| Cancel/truncated download | Native local-only HTTP fixture log and prior install/save preserved | NOT_RUN |
+| Interrupted activation recovery | Disposable VM snapshot, process-stop point, recovered verified slot, unchanged saves | NOT_RUN |
+| Previous-version rollback | Native UI and old build reopening candidate-saved profile, unchanged rollback checkpoint | NOT_RUN |
+| Elapsed growth retention | Same saved planting timestamp before/after, no accelerated test clock in production | NOT_RUN |
+| Production signature/public channel/Authenticode | Separate owner-approved release verification | BLOCKED; outside this execution round |
+
+Use the existing protocol and HTTP suites on Windows for controlled signed/truncated/interruption fixtures; they supplement the actual native two-build UI sequence. Do not kill a process or unplug media while using real saves. The Linux collector regression exercises refusal of existing/linked roots, immutable checkpoints and changed-save detection; it does not establish Windows filesystem, updater or UI behavior. Keep #30 open until native evidence and review are complete. No workflow dispatch, release, live network test, cloud upload, production signing operation or main merge was performed by this preparation.
