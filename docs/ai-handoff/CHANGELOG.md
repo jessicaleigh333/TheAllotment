@@ -163,3 +163,10 @@
 - Primary independently verified #43 collector safety and #45 production/test pricing.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c3916683e35943b997192341addce86bc628da33)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Source 7aef6b2: Backpack basil seed route, private/local purse explanation, wrapped care notes, per-store test clock defaulting to production device UTC, deterministic seed-to-sale test and four screenshots.
+- See docs/GAMEPLAY_SEED_TO_SALE_47.md and appended actual delegation/review entries in AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)

@@ -12,7 +12,7 @@ The current roster below records actual assignments visible in the owner's 2026-
 | round2-architecture | Architecture review | Exact-head architecture and security boundary review | round2-primary | issue47-review-48-49 | Baseline review complete; save review active | #48 then #49 reviewed; 21 original cases covered; new boundary findings under correction |
 | round2-windows | Windows P0 | Disposable native acceptance preparation | round2-primary | issue47-windows-p0 | Preparation complete; native blocked | #43 source `3b85f26`, report `18accbd`; native Windows/PowerShell/Wine absent |
 | round2-saves | Portable saves | Authenticated encrypted save generations | round2-primary | issue47-portable-generations | Active | Builds on #49 in disposable roots; native media results cannot be inferred from fault simulation |
-| round2-gameplay | Gameplay slice | Seed-to-harvest-to-sale integration | round2-primary | issue47-gameplay-slice | Active | Continues #44; reviews #45 production/test price separation |
+| round2-gameplay | Gameplay slice | Seed-to-harvest-to-sale integration | round2-primary | issue47-gameplay-slice | Tested; source and primary review complete | #44 source `7aef6b2`, report `d114a01`; new deterministic plus seven regression suites; actual screenshots |
 | round2-reporting | Reporting | Append-only milestone and registry reconciliation | round2-primary | issue47-handoff | Active; shared draft published | [#50](https://github.com/jessicaleigh333/TheAllotment/pull/50), based on #49; source events preserved |
 | round2-enrollment | Scoped enrollment | Invitations, scoped credentials and migration fencing | round2-primary | issue47-scoped-enrollment | Planning only; implementation gated | Source `0b63ed0`; waits for independent new save-boundary review; new tests NOT_RUN |
 
@@ -148,3 +148,10 @@ Enrollment is dependent on review of the new save boundary. Shared inventory aut
 | round2-reporting | Published draft #50 as live shared handoff; preserved unique #43–45 and review source events byte-for-byte | Branch `codex/issue47-execution-handoff`; generator append-only check and 4 reporting tests pass | Refresh same PR after save review, gameplay and gated enrollment evidence |
 
 The primary's first 52-case baseline run had 51 passes and one missing declared CairoSVG dependency error. After installing declared development dependencies in a temporary validation environment, the sole failed thumbnail case passed. The #45 editor-price rerun initially reused a prior fixture profile and failed at fixture creation; a fresh disposable root passed. These resolutions are environment/fixture evidence, not source fixes or a claim of a clean single 52-case run.
+
+## 2026-11-30 issue 47 seed-to-sale continuation
+
+| Agent alias (locally assigned) | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| gameplay-slice-round2 | primary | Latest #47 assignment 5: continue existing #44; review #45 pricing | Implemented and locally tested; review pending | Source `7aef6b2`; [report](../GAMEPLAY_SEED_TO_SALE_47.md); four actual reviewed captures in `evidence/seed-to-sale-47/`; new deterministic Godot suite + seven existing suites pass | Primary verification and #44 review; integrate #45 Market overlaps carefully; owner visual approval remains open |
+| windows-p0-round2 | primary | Independent read-only review of gameplay delta | Completed agent review, no blocking findings reported | Reviewed optional per-instance clock/default UTC, existing seed/placement route, unchanged schema/harvest/sale authority and no pricing edit at source `7aef6b2` | Primary retains final integration responsibility |

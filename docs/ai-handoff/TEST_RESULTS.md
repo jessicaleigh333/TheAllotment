@@ -182,3 +182,13 @@
 - PASS — architecture agent covered all21 original prototype cases across20 sandbox passes plus approved rerun of blocked HTTP case; four reporting tests and original800x480 screenshot reviewed.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c3916683e35943b997192341addce86bc628da33)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- PASS Godot4.6.3 verify_seed_to_sale: UI seed route, Garden01 placement, exact56-real-day maturity/offline reopen, harvest3/sale1/stock2/+2Runes, wrong-species/repeat/clock-rollback rejection, vault and Diary retention.
+- PASS existing verify_plant_care, verify_plant_harvest, verify_garden_guides, verify_market, verify_plant_growth(all16profiles), verify_local_vault and verify_local_profiles with separate disposable XDG roots.
+- PASS import (sandbox auxiliary TCP listener diagnostics) and actual Xorg/Compatibility/llvmpipe render test with reviewed1364x767captures.
+- Independent windows-p0-round2 source review: no blocking gameplay findings; primary rerun remains separate.
+- #45 b4cf162 source/test review only: 40000 canonical;450 requires editor feature plus explicit flag; #45 runtime/export tests not newly rerun by this agent.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)

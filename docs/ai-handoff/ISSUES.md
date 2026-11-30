@@ -137,3 +137,10 @@
 - No native Windows, PowerShell or Wine runner is available in this Linux environment; native cases remain NOT_RUN.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c3916683e35943b997192341addce86bc628da33)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Owner art/visual approval remains open. Native exported-template rejection of the test-price flag is not newly verified here.
+- #44/#45 both edit Market screen/store; review integration must preserve both focused changes and rerun combined suites.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)

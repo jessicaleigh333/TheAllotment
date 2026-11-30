@@ -47,3 +47,12 @@
 - [Fictional local dashboard,800×480](https://github.com/jessicaleigh333/TheAllotment/blob/codex/founding-nine-software/docs/ai-handoff/evidence/founding-nine/dashboard.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ebf33a9d5dd1c4d357f7f036414a6eeef5c30a3c)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- [Growing steps](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/growing-steps.png)
+- [Ready harvest](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/ready-to-harvest.png)
+- [Sale and remaining stock](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/harvest-sale.png)
+- [Diary after reopen](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/garden-diary.png)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
