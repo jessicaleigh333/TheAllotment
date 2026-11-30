@@ -10,6 +10,28 @@ func _initialize() -> void:
 
 func _verify() -> void:
 	assert(not Profiles.new().create("Atrium verification").is_empty())
+	var item := Catalog.by_id(ID)
+	assert(item.price == 40000 and item.test_price == 450)
+	var cost := Catalog.rune_cost(item)
+	assert(cost == (450 if Catalog.test_prices_enabled() else 40000))
+	# Supply isolated fixture funds rather than changing the starter grant or a real save.
+	var fixture := Store.new()
+	var existing: Dictionary = fixture.data.duplicate(true)
+	existing.runes = 40007
+	existing.owned[ID] = 1
+	assert(fixture._commit(existing))
+	var saved_bytes := FileAccess.get_file_as_bytes(fixture.path)
+	var reopened := Store.new()
+	assert(reopened.readable and reopened.data.runes == 40007 and reopened.count(ID) == 1)
+	assert(FileAccess.get_file_as_bytes(fixture.path) == saved_bytes, "Loading never rewrites or reprices an existing save")
+	assert(fixture.buy(ID) and fixture.data.runes == 40007 - cost and fixture.count(ID) == 2)
+	var poor: Dictionary = fixture.data.duplicate(true)
+	poor.runes = cost - 1
+	assert(fixture._commit(poor) and not fixture.buy(ID) and fixture.data == poor)
+	var baseline: Dictionary = fixture.data.duplicate(true)
+	baseline.runes = cost
+	baseline.owned = {}
+	assert(fixture._commit(baseline))
 	var world = preload("res://main.tscn").instantiate()
 	root.add_child(world)
 	await process_frame
@@ -19,8 +41,8 @@ func _verify() -> void:
 	var shop = hud.market_screen
 	shop._select(ID)
 	var purchase: Button = shop.details.get_node("Buy")
-	var cost := Catalog.rune_cost(Catalog.by_id(ID))
 	assert(purchase.text.contains(str(cost)) and not purchase.disabled)
+	assert(shop.balance.text.contains("TEST PRICES") == Catalog.test_prices_enabled())
 	var store: Store = garden.store
 	assert(not store.place(ID, Vector2.ZERO, 0, "garden"))
 	var before: int = shop.store.data.runes
@@ -54,11 +76,11 @@ func _verify() -> void:
 	assert(store.retrieve(0) and store.count(ID) == 1 and store.data.runes == before - cost)
 	garden.reload_items()
 	assert(garden.roots.garden.get_child_count() == 0)
-	var poor: Dictionary = store.data.duplicate(true)
+	poor = store.data.duplicate(true)
 	poor.runes = cost - 1
 	assert(store._commit(poor) and not store.buy(ID) and store.data == poor)
 	world.free()
-	print("PASS: atrium Rune purchase, footprint, live avatar traversal, rail collision, save/reopen and retrieval")
+	print("PASS: atrium price %d, insufficient funds, ownership preservation, footprint, live avatar traversal, rail collision, save/reopen and retrieval" % cost)
 	quit()
 
 

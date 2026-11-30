@@ -209,6 +209,7 @@ func _set_mode(value: String) -> void:
 
 func refresh() -> void:
 	balance.text = "%d Runes" % store.data.runes
+	if Catalog.test_prices_enabled(): balance.text += " · TEST PRICES"
 	stage_choice.disabled = mode == "backpack"
 	planted_items_button.visible = mode == "backpack"
 	heading.text = "The Allotment · "+{"market":"MARKET","backpack":"BACKPACK","catalog":"BOTANICAL CATALOG"}[mode]
@@ -344,6 +345,8 @@ func _refresh_details() -> void:
 		details.add_child(_text("%s · %s\nWater: %s" % [item.season,item.sun,item.water],14,Color("5a664a")))
 	details.add_child(_text("In backpack: %d" % store.count(item.id),16,Color("334632")))
 	var cost := Catalog.rune_cost(item)
+	if Catalog.test_prices_enabled() and item.has("test_price"):
+		details.add_child(_text("Test acquisition only · Production target: %d Runes" % int(item.price),12,Color("657058")))
 	if mode != "backpack":
 		var buy_label := "Add to backpack · Free" if cost == 0 else "Buy · %d Runes" % cost
 		var buy := _button(buy_label,_buy.bind(item.id),true)

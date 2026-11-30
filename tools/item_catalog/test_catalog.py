@@ -58,7 +58,9 @@ class ItemTests(unittest.TestCase):
 
     def test_rune_purchase_and_legacy_free_prices(self):
         with self.db() as db:
-            self.assertEqual(db.execute("SELECT item_id, effective_price FROM listing WHERE effective_price!=0").fetchall(),[("greenhouse_atrium_multilevel_01",450)])
+            self.assertEqual(db.execute("SELECT item_id, effective_price FROM listing WHERE effective_price!=0").fetchall(),[("greenhouse_atrium_multilevel_01",40000)])
+            atrium=next(row for row in self.bundle["items"] if row["item_id"]=="greenhouse_atrium_multilevel_01")
+            self.assertEqual(atrium["legacy_shop_data"]["test_price"],450)
             self.assertEqual(db.execute("SELECT count(*) FROM listing WHERE sale_value IS NOT NULL").fetchone()[0],0)
             self.assertEqual(db.execute("SELECT source_price FROM listing WHERE item_id='bench'").fetchone()[0],180)
             self.assertEqual(db.execute("SELECT stack_limit FROM listing WHERE item_id='bench'").fetchone()[0],999)

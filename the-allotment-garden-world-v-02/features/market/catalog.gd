@@ -4,7 +4,7 @@ const MasterIndex := preload("res://features/item_catalog/master_catalog.gd")
 static var _source_index := {}
 const ATLAS := preload("res://features/market/item_atlas.png")
 const BASE_ITEMS := [
-	{"id":"greenhouse_atrium_multilevel_01","name":"Greenhouse atrium","category":"Decor","price":450,"rune_purchase":true,"icon":8,"radius":6.60,"description":"A walkable two-level greenhouse with a glazed roof, stair and mezzanine. Place on level ground in Garden 01."},
+	{"id":"greenhouse_atrium_multilevel_01","name":"Greenhouse atrium","category":"Decor","price":40000,"test_price":450,"rune_purchase":true,"icon":8,"radius":6.60,"description":"A walkable two-level greenhouse with a glazed roof, stair and mezzanine. Place on level ground in Garden 01."},
 	{"id":"garden_gate","name":"Wrought-iron garden gates","category":"Decor","price":0,"icon":8,"radius":1.9,"featured":true,"description":"Paired scrolling iron gates on limestone piers. Opens automatically as the gardener approaches. 3 m wide, 2 m tall."},
 	{"id":"timber_gate","name":"Timber garden gates","category":"Decor","price":0,"icon":8,"radius":1.7,"description":"An arched pair of timber gates with metal hinges. Opens as the gardener approaches. 2.4 m wide, 1.3 m tall."},
 	{"id":"rock_wall","name":"Rock wall · straight","category":"Decor","price":0,"icon":10,"radius":1.05,"description":"A 2 m limestone and fieldstone border with staggered stones and a coping cap. Place near another wall end to connect."},
@@ -69,7 +69,13 @@ static func stage_id(id: String, stage: int) -> String:
 	return plant+{0:"@seed",2:"@seedling",3:"@young",4:""}.get(stage,"")
 
 static func rune_cost(item: Dictionary) -> int:
-	return int(item.price) if item.get("rune_purchase",false) else 0
+	if not item.get("rune_purchase",false): return 0
+	return int(item.get("test_price",item.price)) if test_prices_enabled() else int(item.price)
+
+static func test_prices_enabled() -> bool:
+	# Test-only acquisition is explicit and unavailable in exported game templates.
+	# It does not change canonical catalog prices or migrate existing saves.
+	return OS.has_feature("editor") and OS.get_cmdline_user_args().has("--allotment-test-prices")
 
 static func icon(item: Dictionary) -> Texture2D:
 	if item.id == ATRIUM.ID: return preload("res://assets/garden_art/icons/greenhouse_atrium.svg")
