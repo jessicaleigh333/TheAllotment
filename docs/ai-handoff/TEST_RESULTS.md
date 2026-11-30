@@ -99,3 +99,21 @@
 - PASS — visual review of OpenGL staging captures.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:14:19Z · The Founding Nine architecture and security boundaries documented](events/founding-nine-architecture-documented.json)
+
+- PASS — python -m unittest tools.ai_handoff.test_handoff tools.ai_handoff.test_dispatch: 4 tests, including concurrent single-winner claim fixture.
+- PASS — git diff --check.
+- REVIEW — delegated security agent inspected actual profile/vault/market/updater seams and reviewed architecture trust boundaries; this is not independent production security certification.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
+
+## [2026-11-30T02:20:52Z · Founding Nine parallel development reconciled for review](events/founding-nine-parallel-reconciled.json)
+
+- PASS — combined architecture/#43/#44/#45 at local9373ad3: Godot4.6.3 import and8 targeted isolated suites (guides, care, Market, atrium40,000, test450, vault, profiles, profile entry). Agent logs retained in /tmp/allotment-integration-checks.
+- PASS — primary independently reran guide/Diary and default40,000 atrium suites after clean resource import.
+- PASS — #49 primary21 prototype tests and4 handoff/dispatch checks; actual reviewed800×480 browser dashboard screenshot.
+- PASS — #43 Linux protocol/HTTP fixtures, pack exports/boots and exported save checks; #45 catalog/botanical48 Python tests and existing save regressions reported by delegated agents.
+- UNVERIFIED — GitHub workflow queries returned no PR runs; no Windows workflow dispatch or CI success claim.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)

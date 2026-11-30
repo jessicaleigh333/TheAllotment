@@ -70,3 +70,18 @@
 - Acquisition rule awaits owner decision. Final arched bays, camera clearance in the real garden, catalog extraction, thumbnail, placement permissions and save/reopen still need implementation or acceptance.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:14:19Z · The Founding Nine architecture and security boundaries documented](events/founding-nine-architecture-documented.json)
+
+- Native Windows install/update/rollback and production artifact signing remain open under #30. No desktop/control tools are currently exposed for new gameplay screenshots.
+- Hardware authentication, working-save encryption, real auth/recovery, migration fencing and connector publishing remain unimplemented dependent phases.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
+
+## [2026-11-30T02:20:52Z · Founding Nine parallel development reconciled for review](events/founding-nine-parallel-reconciled.json)
+
+- Native Windows clean install, two-build signed update/interruption/rollback/save continuity, production signature readback and public update channel acceptance remain open; live manifest returned HTTP404.
+- Encrypted export is not working-save encryption; native removable filesystem/power-loss and recovery remain unverified. Real auth/HTTPS, invitations/epoch migration, hardware auth, verified shared inventory and connector publication are dependent phases.
+- No new game screenshots because no graphical Godot display; existing atrium image retained. Dashboard screenshot is actual Chromium capture, not game art approval.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)

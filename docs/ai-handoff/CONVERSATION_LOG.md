@@ -32,3 +32,10 @@
 - Codex verified the existing launcher with fixtures and recorded what still needs native evidence.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/53d77101e0b2170c75a71464f2fdc0029774384b)
+
+## [2026-11-30T02:14:19Z · The Founding Nine architecture and security boundaries documented](events/founding-nine-architecture-documented.json)
+
+- Owner (2026-11-30): resume P0 Windows verification, establish The Founding Nine, reconcile #46 and preserve saves; continue gardening and correct greenhouse target.
+- Codex: delegated isolated release, gardening, price and security work; documented actual integration seams before prototype implementation.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)

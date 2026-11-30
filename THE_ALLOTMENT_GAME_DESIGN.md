@@ -1,6 +1,16 @@
 # The Allotment — Game Design
 Status: Living design reference. Updated 2026-10-14.
 
+## The Founding Nine — owner direction, 2026-11-30
+
+Planned product: one privately owned dedicated Linux mini PC neighborhood server with nine physical USB Garden Keys, one for the owner and eight for other gardeners. The nine gardens are independently owned. Permanent Garden IDs must survive replacement of authentication credentials and neighborhood migration. Portable Windows gameplay and encrypted local saves must support offline gardening; free encrypted local backup remains available alongside an optional paid cloud backup. Hardware authentication is a feasibility study, not a claim that ordinary USB storage is uncopyable.
+
+The shared Rune economy requires one authoritative ledger; offline private saves and owner-administered neighborhood hosts cannot mint tradable value. Private read-only ChatGPT Steward reporting uses the same service's scoped aggregate reports. Secure home-network isolation, garden permissions, recovery and migration are prerequisites for connected operation. No hardware purchases, live payments, unattended deployment or production release are authorized by a software prototype.
+
+The grand greenhouse `greenhouse_atrium_multilevel_01` production target is **40,000 Runes**; affordable acquisition may remain in explicit test-only mode. Existing local saves, owned items and balances must be preserved. The existing 1,250-Rune local prototype balance is not the future one-time 1,000-Rune authoritative starter grant from economy handoff #46. Do not retroactively charge or reset old saves.
+
+Architecture, current implementation crosswalk and phased acceptance: [The Founding Nine ADR](docs/founding-nine/ADR-001.md), [threat model](docs/founding-nine/THREAT_MODEL.md), [plan](docs/founding-nine/IMPLEMENTATION_PLAN.md). These distinguish intended behavior from implementation and reconcile the earlier installed Windows, free sandbox, growth and profile decisions below.
+
 ## Purpose
 The Allotment is a beautiful, welcoming, softly stylized 3D gardening and social game. Players should be able to create extraordinary gardens through time and effort, without needing to spend real money. This document records design decisions and intended features; it is **not** proof that a feature is already implemented.
 
