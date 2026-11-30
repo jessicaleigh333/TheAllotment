@@ -9,12 +9,12 @@ The current roster below records actual assignments visible in the owner's 2026-
 | Agent ID | Display name | Specialty | Parent/delegator | Assignment ID | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | round2-primary | Codex primary | Coordination and dependent enrollment | Owner | issue47-round2 | Active | [Latest owner assignment](https://github.com/jessicaleigh333/TheAllotment/issues/47#issuecomment-7294828435) |
-| round2-architecture | Architecture review | Exact-head architecture and security boundary review | round2-primary | issue47-review-48-49 | Baseline review complete; save review active | #48 then #49 reviewed; 21 original cases covered; new boundary findings under correction |
+| round2-architecture | Architecture review | Exact-head architecture and security boundary review | round2-primary | issue47-review-48-49 | Ordered and save-boundary reviews complete | #48/#49 reviewed; 21 original cases and exact `e243aaa` 27 generation/export cases pass; fictional enrollment gate passed |
 | round2-windows | Windows P0 | Disposable native acceptance preparation | round2-primary | issue47-windows-p0 | Preparation complete; native blocked | #43 source `3b85f26`, report `18accbd`; native Windows/PowerShell/Wine absent |
 | round2-saves | Portable saves | Authenticated encrypted save generations | round2-primary | issue47-portable-generations | Active | Builds on #49 in disposable roots; native media results cannot be inferred from fault simulation |
 | round2-gameplay | Gameplay slice | Seed-to-harvest-to-sale integration | round2-primary | issue47-gameplay-slice | Tested; source and primary review complete | #44 source `7aef6b2`, report `d114a01`; new deterministic plus seven regression suites; actual screenshots |
 | round2-reporting | Reporting | Append-only milestone and registry reconciliation | round2-primary | issue47-handoff | Active; shared draft published | [#50](https://github.com/jessicaleigh333/TheAllotment/pull/50), based on #49; source events preserved |
-| round2-enrollment | Scoped enrollment | Invitations, scoped credentials and migration fencing | round2-primary | issue47-scoped-enrollment | Planning only; implementation gated | Source `0b63ed0`; waits for independent new save-boundary review; new tests NOT_RUN |
+| round2-enrollment | Scoped enrollment | Invitations, scoped credentials and migration fencing | round2-primary | issue47-scoped-enrollment | Implementation active after gate passed | Save review source `18451e0`; fictional Authority-only scope; test evidence pending |
 
 ## Issue #29 contribution
 
@@ -155,3 +155,9 @@ The primary's first 52-case baseline run had 51 passes and one missing declared 
 | --- | --- | --- | --- | --- | --- |
 | gameplay-slice-round2 | primary | Latest #47 assignment 5: continue existing #44; review #45 pricing | Implemented and locally tested; review pending | Source `7aef6b2`; [report](../GAMEPLAY_SEED_TO_SALE_47.md); four actual reviewed captures in `evidence/seed-to-sale-47/`; new deterministic Godot suite + seven existing suites pass | Primary verification and #44 review; integrate #45 Market overlaps carefully; owner visual approval remains open |
 | windows-p0-round2 | primary | Independent read-only review of gameplay delta | Completed agent review, no blocking findings reported | Reviewed optional per-instance clock/default UTC, existing seed/placement route, unchanged schema/harvest/sale authority and no pricing edit at source `7aef6b2` | Primary retains final integration responsibility |
+
+## 2026-11-30 next execution round: save boundary review
+
+| UTC date | Agent | Follow-up assignment | Observed result | Boundary / next |
+| --- | --- | --- | --- | --- |
+| 2026-11-30 | architecture_review | Independent new encrypted-generation boundary review after ordered #48/#49 review | Reviewed e243aaa;27/27 backup/generation tests pass with actual native capture and no skips; confirmed and retested extra-file restore rejection; recovery/partial-restore findings addressed | Fictional scoped enrollment gate passed; active encrypted-at-rest gameplay, whole-session locking and native Windows/media F2 gates remain open. Review source18451e0. |

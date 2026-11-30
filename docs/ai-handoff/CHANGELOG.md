@@ -170,3 +170,10 @@
 - See docs/GAMEPLAY_SEED_TO_SALE_47.md and appended actual delegation/review entries in AGENT_REGISTRY.md.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-11-30T23:24:55Z · Encrypted generation boundary independently reviewed before enrollment](events/founding-nine-round2-save-boundary-reviewed.json)
+
+- Extended docs/founding-nine/REVIEW-2026-11-30.md at source18451e0 with exact new save-boundary review and findings disposition.
+- Reviewed Godot explicit snapshot, encrypted manifest/generation/CAS, authenticated restore completion, recovery-new-root, CLI and boundary documentation at e243aaa5d696d8a5983786ee3cc1358542efbbc0.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)

@@ -192,3 +192,12 @@
 - #45 b4cf162 source/test review only: 40000 canonical;450 requires editor feature plus explicit flag; #45 runtime/export tests not newly rerun by this agent.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-11-30T23:24:55Z · Encrypted generation boundary independently reviewed before enrollment](events/founding-nine-round2-save-boundary-reviewed.json)
+
+- PASS — independent exact-e243aaa backup+generation suite27/27, no skips, using actual author-produced native Godot snapshot ZIP.
+- PASS — actual child-process publication/restore death and two-process CAS; wrong key/Garden; manifest/ciphertext tamper; previous recovery; initial orphan handling; copied restore; additive legacy migration; ENOSPC/ENODEV fault injection.
+- FINDING FIXED — independent injected extra ground_cover JSON was accepted before exact-inventory fix; retest rejects it, authored extra-file/symlink regression passes.
+- PASS — original12 backup cases remain compatible after in-memory envelope extraction; no active original saves used in fault tests.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)

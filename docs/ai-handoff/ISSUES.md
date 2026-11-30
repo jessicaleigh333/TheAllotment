@@ -144,3 +144,11 @@
 - #44/#45 both edit Market screen/store; review integration must preserve both focused changes and rerun combined suites.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-11-30T23:24:55Z · Encrypted generation boundary independently reviewed before enrollment](events/founding-nine-round2-save-boundary-reviewed.json)
+
+- Active Godot files and ordinary vault ZIPs remain plaintext; secure key IPC/native code, profile activation and whole-session locking are still required.
+- Godot checkpoint coherence requires a sole legacy game writer. Native Windows, NTFS/exFAT, actual full disk, physical unplug and power-loss durability remain NOT RUN; injection and Linux tests do not close those gates.
+- This is internal development boundary review, not independent production security certification or F2 completion.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
