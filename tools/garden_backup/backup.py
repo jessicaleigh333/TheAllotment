@@ -99,9 +99,16 @@ def _kek(passphrase, salt):
 
 def encrypt_snapshot(source, destination, garden_id, passphrase):
     """Encrypt explicit snapshot bytes to a new file, preserving source bytes."""
+    plaintext = _read_bounded(source, MAX_SNAPSHOT)
+    _publish_new(destination, seal_bytes(plaintext, garden_id, passphrase))
+
+
+def seal_bytes(plaintext, garden_id, passphrase):
+    """Seal bounded bytes in memory; no plaintext staging files."""
     garden_id = _garden_id(garden_id)
     password = _passphrase(passphrase)
-    plaintext = _read_bounded(source, MAX_SNAPSHOT)
+    if not isinstance(plaintext, bytes) or len(plaintext) > MAX_SNAPSHOT:
+        raise ValueError("Input exceeds the export size limit.")
     salt, wrap_nonce, data_nonce, data_key = os.urandom(16), os.urandom(12), os.urandom(12), os.urandom(32)
     header = {"version": VERSION, "garden_id": garden_id, "kdf": KDF,
               "salt": _b64(salt), "wrap_nonce": _b64(wrap_nonce),
@@ -110,14 +117,21 @@ def encrypt_snapshot(source, destination, garden_id, passphrase):
     prefix = MAGIC + struct.pack(">I", len(encoded)) + encoded
     wrapped = AESGCM(_kek(password, salt)).encrypt(wrap_nonce, data_key, b"wrap\x00" + prefix)
     ciphertext = AESGCM(data_key).encrypt(data_nonce, plaintext, b"data\x00" + prefix + wrapped)
-    _publish_new(destination, prefix + wrapped + ciphertext)
+    return prefix + wrapped + ciphertext
 
 
 def decrypt_snapshot(source, destination, expected_garden_id, passphrase):
     """Authenticate and restore opaque bytes to a new file; never extract ZIPs."""
+    envelope = _read_bounded(source, MAX_ENVELOPE)
+    _publish_new(destination, open_bytes(envelope, expected_garden_id, passphrase))
+
+
+def open_bytes(envelope, expected_garden_id, passphrase):
+    """Authenticate bounded bytes before returning any plaintext."""
     expected_garden_id = _garden_id(expected_garden_id)
     password = _passphrase(passphrase)
-    envelope = _read_bounded(source, MAX_ENVELOPE)
+    if not isinstance(envelope, bytes) or len(envelope) > MAX_ENVELOPE:
+        raise ValueError("Input exceeds the export size limit.")
     offset = len(MAGIC)
     if not envelope.startswith(MAGIC) or len(envelope) < offset + 4:
         raise ValueError("Invalid backup format.")
@@ -150,4 +164,4 @@ def decrypt_snapshot(source, destination, expected_garden_id, passphrase):
         plaintext = AESGCM(key).decrypt(data_nonce, ciphertext, b"data\x00" + prefix + wrapped)
     except InvalidTag as error:
         raise ValueError("Unable to unlock backup: wrong passphrase or damaged data.") from error
-    _publish_new(destination, plaintext)
+    return plaintext
