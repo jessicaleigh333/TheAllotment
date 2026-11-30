@@ -1,7 +1,44 @@
 {
   "repository": "jessicaleigh333/TheAllotment",
   "tasks": {
-    "architecture-audit": {"issue": 29, "priority": 0, "depends_on": [], "pull_requests": [32]},
-    "windows-release": {"issue": 30, "priority": 0, "depends_on": [], "pull_requests": [33]}
+    "architecture-audit": {
+      "issue": 29,
+      "priority": 0,
+      "depends_on": [],
+      "pull_requests": [
+        32
+      ]
+    },
+    "windows-release": {
+      "issue": 30,
+      "priority": 0,
+      "depends_on": [],
+      "pull_requests": [
+        33,
+        43
+      ]
+    },
+    "gardening-observations": {
+      "issue": 34,
+      "priority": 1,
+      "depends_on": [],
+      "pull_requests": [
+        44
+      ]
+    },
+    "greenhouse-atrium": {
+      "issue": 42,
+      "priority": 1,
+      "depends_on": [],
+      "pull_requests": [
+        45
+      ]
+    },
+    "founding-nine": {
+      "issue": 47,
+      "priority": 1,
+      "depends_on": [],
+      "pull_requests": []
+    }
   }
 }
