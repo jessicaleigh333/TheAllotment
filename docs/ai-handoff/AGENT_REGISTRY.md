@@ -9,11 +9,12 @@ The current roster below records actual assignments visible in the owner's 2026-
 | Agent ID | Display name | Specialty | Parent/delegator | Assignment ID | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | round2-primary | Codex primary | Coordination and dependent enrollment | Owner | issue47-round2 | Active | [Latest owner assignment](https://github.com/jessicaleigh333/TheAllotment/issues/47#issuecomment-7294828435) |
-| round2-architecture | Architecture review | Exact-head architecture and security boundary review | round2-primary | issue47-review-48-49 | Active | Reviews #48 then #49; new save boundary review required before enrollment |
-| round2-windows | Windows P0 | Disposable native acceptance preparation | round2-primary | issue47-windows-p0 | Active | Continues #30 / #43; native runner and approval availability to verify |
+| round2-architecture | Architecture review | Exact-head architecture and security boundary review | round2-primary | issue47-review-48-49 | Baseline review complete; save review active | #48 then #49 reviewed; 21 original cases covered; new boundary findings under correction |
+| round2-windows | Windows P0 | Disposable native acceptance preparation | round2-primary | issue47-windows-p0 | Preparation complete; native blocked | #43 source `3b85f26`, report `18accbd`; native Windows/PowerShell/Wine absent |
 | round2-saves | Portable saves | Authenticated encrypted save generations | round2-primary | issue47-portable-generations | Active | Builds on #49 in disposable roots; native media results cannot be inferred from fault simulation |
 | round2-gameplay | Gameplay slice | Seed-to-harvest-to-sale integration | round2-primary | issue47-gameplay-slice | Active | Continues #44; reviews #45 production/test price separation |
-| round2-reporting | Reporting | Append-only milestone and registry reconciliation | round2-primary | issue47-handoff | Active | Reporting branch based on #49; exact source and test evidence gathered from current agents |
+| round2-reporting | Reporting | Append-only milestone and registry reconciliation | round2-primary | issue47-handoff | Active; shared draft published | [#50](https://github.com/jessicaleigh333/TheAllotment/pull/50), based on #49; source events preserved |
+| round2-enrollment | Scoped enrollment | Invitations, scoped credentials and migration fencing | round2-primary | issue47-scoped-enrollment | Planning only; implementation gated | Source `0b63ed0`; waits for independent new save-boundary review; new tests NOT_RUN |
 
 ## Issue #29 contribution
 
@@ -137,3 +138,13 @@ Enrollment is dependent on review of the new save boundary. Shared inventory aut
 | Agent alias | Delegator | Assignment | Status | Evidence | Next |
 | --- | --- | --- | --- | --- | --- |
 | atrium | primary | Existing PR #45 continuation | Tested locally; native/visual gates as recorded | Source `7794ca94eb0d16011d561e92bbf97b581e2e5405`; event `founding-nine-atrium-price-corrected`; primary reviewed diff | Review #45 against #46 and preserve explicit test-only acquisition. |
+
+## 2026-11-30 next execution round — shared checkpoint
+
+| Agent alias | Observed outcome | Evidence / reviewer | Remaining work |
+| --- | --- | --- | --- |
+| round2-enrollment | Actual delegated assignment registered; planning-only scope and host-authentication limits documented | Source `f188aa1` plus `0b63ed0`, reported by enrollment agent | No new enrollment implementation or tests yet; wait for independent save-boundary review |
+| round2-primary | Independently reviewed #43 collector and #45 production/test price guard; exercised existing baseline suites | #43 collector 3/3 pass; #45 production 40,000 and explicit editor 450 both pass in fresh roots; baseline 52 cases covered after one missing-dependency repair | Verify final new code and resolve native acceptance limitations |
+| round2-reporting | Published draft #50 as live shared handoff; preserved unique #43–45 and review source events byte-for-byte | Branch `codex/issue47-execution-handoff`; generator append-only check and 4 reporting tests pass | Refresh same PR after save review, gameplay and gated enrollment evidence |
+
+The primary's first 52-case baseline run had 51 passes and one missing declared CairoSVG dependency error. After installing declared development dependencies in a temporary validation environment, the sole failed thumbnail case passed. The #45 editor-price rerun initially reused a prior fixture profile and failed at fixture creation; a fresh disposable root passed. These resolutions are environment/fixture evidence, not source fixes or a claim of a clean single 52-case run.
