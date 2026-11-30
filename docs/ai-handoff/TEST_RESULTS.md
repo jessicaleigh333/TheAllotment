@@ -99,3 +99,11 @@
 - PASS — visual review of OpenGL staging captures.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- PASS — delegated seven isolated Godot4.6.3 suites: garden guides, plant care, Market, weather, HUD, all16 growth profiles and local vault.
+- PASS — primary independently imported review worktree and reran guide navigation/source links/Diary save-reopen/Escape, exit0.
+- SETUP RECOVERED — primary initial rerun before resource import failed PNG preloads; importing resources resolved it. Import exits0 with sandbox auxiliary TCP-listen diagnostics.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)

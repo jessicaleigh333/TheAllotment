@@ -45,3 +45,10 @@
 - Watering is recorded as care for the current planting. No weather, moisture or pest inference modifies growth or yield.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/557dede47225180eab0b75d1eb8e5416bceb19aa)
+
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- Preserved prior branch history; no automatic main merge, production release, live payment or deployment.
+- Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)

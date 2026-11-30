@@ -86,3 +86,11 @@
 - Built a staging shell, modular framing, stair visuals, continuous collision transitions and guardrails.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- Extended existing Growing Guide/Louise with sourced soil checks, pollinator seasons and wildlife habitat; Backpack distinguishes rain forecast from measured soil.
+- Corrected Help/Diary docs and recorded phased soil/health/pollinator modeling dependencies.
+- Recorded actual delegated contribution in AGENT_REGISTRY.md; source commit precedes reporting commit.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)

@@ -46,3 +46,10 @@ Append one entry per material assignment or status transition. Preserve prior en
 | UTC date | Agent | Assignment and contribution | Status | Evidence |
 | --- | --- | --- | --- | --- |
 | 2026-11-27 | Codex (primary session) | Rechecked Windows release gates, fixed and tested the HUD Settings regression, reconciled the three reporting branches and exercised the dispatch claim race. This session had no delegated assignments. | Locally tested and awaiting review. Native Windows evidence remains open. | [#34](https://github.com/jessicaleigh333/TheAllotment/issues/34), [HUD PR #35](https://github.com/jessicaleigh333/TheAllotment/pull/35) |
+
+## 2026-11-30 gardening continuation
+
+| Agent alias | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| gardening | primary | Existing PR #44 continuation | Tested locally; native/visual gates as recorded | Source `abf2c9f83ffb40553175f4b3fba261ecd72d4fc5`; event `founding-nine-gardening-guidance`; primary reviewed diff | Review #44 and capture visual evidence when graphical rendering is available. |
+| gardening-ecology-sources | gardening | Read-only RHS source/provenance review | Completed (agent report) | Sourced Soil & wildlife guidance; no code edits | Preserve research-only/runtime distinction |
