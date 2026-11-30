@@ -70,3 +70,9 @@
 - Acquisition rule awaits owner decision. Final arched bays, camera clearance in the real garden, catalog extraction, thumbnail, placement permissions and save/reopen still need implementation or acceptance.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:17:10Z · P0 Windows pin reconciled and verification-only path prepared](events/founding-nine-windows-rechecked.json)
+
+- Native Windows, production artifact/readback/signature verification, Authenticode policy and publication approval remain open. No workflow was dispatched or release published.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/22ab104ea9f5f348bdf6490a47afd87f8f307932)

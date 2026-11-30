@@ -99,3 +99,12 @@
 - PASS — visual review of OpenGL staging captures.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:17:10Z · P0 Windows pin reconciled and verification-only path prepared](events/founding-nine-windows-rechecked.json)
+
+- PASS — Godot4.6.3 signed updater protocol and real HTTP fixture suites, Windows-preset game/launcher PCK exports and Linux pack boots.
+- PASS — exported profile entry, local vault and climbing-vine save/reopen suites at reconciled7e87b6d.
+- PASS — workflow YAML parse and disposable key-generation command in copied distribution; production public pin unchanged.
+- BLOCKED — native Windows/PowerShell and two-build install/update/rollback were not available or run; public manifest and latest-release API returned HTTP404.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/22ab104ea9f5f348bdf6490a47afd87f8f307932)

@@ -46,3 +46,9 @@ Append one entry per material assignment or status transition. Preserve prior en
 | UTC date | Agent | Assignment and contribution | Status | Evidence |
 | --- | --- | --- | --- | --- |
 | 2026-11-27 | Codex (primary session) | Rechecked Windows release gates, fixed and tested the HUD Settings regression, reconciled the three reporting branches and exercised the dispatch claim race. This session had no delegated assignments. | Locally tested and awaiting review. Native Windows evidence remains open. | [#34](https://github.com/jessicaleigh333/TheAllotment/issues/34), [HUD PR #35](https://github.com/jessicaleigh333/TheAllotment/pull/35) |
+
+## 2026-11-30 windows continuation
+
+| Agent alias | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| windows | primary | Existing PR #43 continuation | Tested locally; native/visual gates as recorded | Source `22ab104ea9f5f348bdf6490a47afd87f8f307932`; event `founding-nine-windows-rechecked`; primary reviewed diff | Review #43, run manual verification-only Windows workflow on agreed source, retain logs/hashes and complete clean-account two-build save-continuity acceptance. |
