@@ -46,3 +46,9 @@ Append one entry per material assignment or status transition. Preserve prior en
 | UTC date | Agent | Assignment and contribution | Status | Evidence |
 | --- | --- | --- | --- | --- |
 | 2026-11-27 | Codex (primary session) | Rechecked Windows release gates, fixed and tested the HUD Settings regression, reconciled the three reporting branches and exercised the dispatch claim race. This session had no delegated assignments. | Locally tested and awaiting review. Native Windows evidence remains open. | [#34](https://github.com/jessicaleigh333/TheAllotment/issues/34), [HUD PR #35](https://github.com/jessicaleigh333/TheAllotment/pull/35) |
+
+## 2026-11-30 atrium continuation
+
+| Agent alias | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| atrium | primary | Existing PR #45 continuation | Tested locally; native/visual gates as recorded | Source `7794ca94eb0d16011d561e92bbf97b581e2e5405`; event `founding-nine-atrium-price-corrected`; primary reviewed diff | Review #45 against #46 and preserve explicit test-only acquisition. |
