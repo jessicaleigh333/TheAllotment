@@ -37,6 +37,16 @@ func _verify() -> void:
 	assert(not pages.get_child(1).visible and pages.get_child(2).visible)
 	var links = pages.get_child(2).find_children("*", "LinkButton", true, false)
 	assert(links.size() == 2 and links[0].uri.begins_with("https://"))
+	var ecology: Button = tabs.get_child(2)
+	assert(ecology.text == "Soil & wildlife")
+	ecology.pressed.emit()
+	assert(not pages.get_child(1).visible and not pages.get_child(2).visible and pages.get_child(3).visible)
+	var ecology_links = pages.get_child(3).find_children("*", "LinkButton", true, false)
+	assert(ecology_links.size() == 3)
+	for link in ecology_links:
+		assert(link.uri.begins_with("https://www.rhs.org.uk/"), "Ecology guidance retains its evidence links")
+	guide.pressed.emit()
+	assert(pages.get_child(2).visible and not pages.get_child(3).visible, "Returning to the plant guide hides ecology")
 	var escape := InputEventKey.new()
 	escape.keycode = KEY_ESCAPE
 	escape.pressed = true
@@ -53,5 +63,5 @@ func _verify() -> void:
 	root.push_input(escape)
 	assert(not hud.dialog.visible and journal.has_focus())
 	world.free()
-	print("PASS: Louise and Growing Guide navigation, source links, Diary save/reopen and Escape")
+	print("PASS: Louise, Growing Guide and Soil & wildlife navigation, source links, Diary save/reopen and Escape")
 	quit()
