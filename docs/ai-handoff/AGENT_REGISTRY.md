@@ -4,10 +4,16 @@ Track actual agents and their delegated assignments, not hypothetical roles or b
 
 ## Current roster
 
-No individual subagent identities or assignments have been verified in the published handoff as of 2026-11-23. Populate from actual session evidence only. Use a stable project-local ID if a platform ID is unavailable; label it as locally assigned. Do not invent identities, activity, or test results.
+The current roster below records actual assignments visible in the owner's 2026-11-30 execution round. These are project-local aliases, not external identities. Earlier session records remain in the history below; they do not imply that earlier workers are still running.
 
 | Agent ID | Display name | Specialty | Parent/delegator | Assignment ID | Status | Evidence |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- |
+| round2-primary | Codex primary | Coordination and dependent enrollment | Owner | issue47-round2 | Active | [Latest owner assignment](https://github.com/jessicaleigh333/TheAllotment/issues/47#issuecomment-7294828435) |
+| round2-architecture | Architecture review | Exact-head architecture and security boundary review | round2-primary | issue47-review-48-49 | Active | Reviews #48 then #49; new save boundary review required before enrollment |
+| round2-windows | Windows P0 | Disposable native acceptance preparation | round2-primary | issue47-windows-p0 | Active | Continues #30 / #43; native runner and approval availability to verify |
+| round2-saves | Portable saves | Authenticated encrypted save generations | round2-primary | issue47-portable-generations | Active | Builds on #49 in disposable roots; native media results cannot be inferred from fault simulation |
+| round2-gameplay | Gameplay slice | Seed-to-harvest-to-sale integration | round2-primary | issue47-gameplay-slice | Active | Continues #44; reviews #45 production/test price separation |
+| round2-reporting | Reporting | Append-only milestone and registry reconciliation | round2-primary | issue47-handoff | Active | Reporting branch based on #49; exact source and test evidence gathered from current agents |
 
 ## Issue #29 contribution
 
@@ -85,3 +91,18 @@ The primary's first combined test run in the default sandbox passed20 checks but
 | windows (second assignment) | Combined architecture/#43/#44/#45 source composed without gameplay edits;8 targeted Godot tests passed (agent report) | Local review9373ad3, `/tmp/allotment-integration-checks/`; no push/main merge | Preserve every event and regenerate reports when merging reviewed PRs |
 
 All delegated deliverables above are complete for this session's bounded scopes. Security review was internal development review, not production certification. The Founding Nine prototype and screenshot are in dependent draft #49. No GitHub Actions success is asserted: workflow-run queries returned no runs. Native Windows and game graphical screenshots remain pending; the dashboard image is actual headless Chromium evidence.
+
+## 2026-11-30 next execution round — assignments
+
+The owner explicitly resumed issue #47's latest assignments. The primary created the five independent delegated assignments below. No automatic dispatch claim or inferred takeover is asserted. Separate worktrees and focused branches preserve existing PR histories.
+
+| Agent alias | Delegator | Assignment | Observed status | Verification / dependency | Next action |
+| --- | --- | --- | --- | --- | --- |
+| round2-primary | Owner | Coordinate #47, independently verify results and handle scoped enrollment after save review | Active | Latest issue comment read; no merge or release authority inferred | Review deliverables and preserve dependency order |
+| round2-architecture | round2-primary | Review #48 then #49 at exact heads, rerun reported tests and inspect screenshot | Active | Source review reported at #48 `7d8a885`, #49 `7d883a9`; runtime rerun pending | Publish bounded review and review new save boundary |
+| round2-windows | round2-primary | Prepare disposable Windows install/update/interruption/rollback/save evidence | Active | Existing #43 history retained; no Windows run claimed | Verify runner availability; report blockers instead of publication |
+| round2-saves | round2-primary | Implement authenticated encrypted save generations with recovery/failure tests | Active | Based on #49; fictional/disposable data only | Submit focused dependent PR and independent boundary review |
+| round2-gameplay | round2-primary | Continue #44 playable seed-to-harvest-to-sale slice; review #45 pricing | Active | Existing catalog, real-time growth, inventory and journal required | Submit deterministic evidence and actual screenshot if available |
+| round2-reporting | round2-primary | Consolidate append-only events, tests, blockers, source SHAs, dependencies and agent history | Active | Reporting worktree based on exact #49 `7d883a9` | Wait for completed evidence, preserve source events and regenerate reports |
+
+Enrollment is dependent on review of the new save boundary. Shared inventory authority and Steward publication remain security-review gates. No production payment, release, live networking, cloud upload, hardware purchase or automatic merge is part of this round.
