@@ -53,3 +53,10 @@
 - Architecture committed at 509d433 before service/encrypted-export spike implementation; no hardware purchases or live deployment.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
+
+## [2026-11-30T02:20:52Z · Founding Nine parallel development reconciled for review](events/founding-nine-parallel-reconciled.json)
+
+- Keep review split: #48 architecture first, #49 dependent prototype; review #43 release, #44 gardening and #45 greenhouse independently. When integrating their report commits preserve every event and registry block and regenerate Markdown.
+- Grand greenhouse canonical target is40,000 Runes;450 is explicit editor-only acquisition. Existing saves, ownership, private balances and real growth remain intact.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)

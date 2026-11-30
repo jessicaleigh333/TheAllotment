@@ -1,0 +1,53 @@
+{
+  "title": "Founding Nine parallel development reconciled for review",
+  "status": "tested",
+  "pr": 48,
+  "summary": "Architecture #48 and dependent fictional prototype #49 are ready for review; existing #43–45 branches updated and tested together without a main merge. Release/security/visual gates remain explicit.",
+  "changes": [
+    "Updated existing PR #43 (source22ab104, report414a163), #44 (sourceabf2c9f, report790da74) and #45 (source7794ca9, reportb4cf162), preserving original histories.",
+    "Published architecture #48 and dependent software-only prototype #49 (sourceebf33a9, reportc65ec63); updated actual agent registry and dispatch mappings.",
+    "Reconciled only generated reporting/registry conflicts on local integration branch9373ad3; all18 source events preserved byte-for-byte, no gameplay behavior edits. The integration branch is local, not a main merge or published release."
+  ],
+  "tests": [
+    "PASS — combined architecture/#43/#44/#45 at local9373ad3: Godot4.6.3 import and8 targeted isolated suites (guides, care, Market, atrium40,000, test450, vault, profiles, profile entry). Agent logs retained in /tmp/allotment-integration-checks.",
+    "PASS — primary independently reran guide/Diary and default40,000 atrium suites after clean resource import.",
+    "PASS — #49 primary21 prototype tests and4 handoff/dispatch checks; actual reviewed800×480 browser dashboard screenshot.",
+    "PASS — #43 Linux protocol/HTTP fixtures, pack exports/boots and exported save checks; #45 catalog/botanical48 Python tests and existing save regressions reported by delegated agents.",
+    "UNVERIFIED — GitHub workflow queries returned no PR runs; no Windows workflow dispatch or CI success claim."
+  ],
+  "decisions": [
+    "Keep review split: #48 architecture first, #49 dependent prototype; review #43 release, #44 gardening and #45 greenhouse independently. When integrating their report commits preserve every event and registry block and regenerate Markdown.",
+    "Grand greenhouse canonical target is40,000 Runes;450 is explicit editor-only acquisition. Existing saves, ownership, private balances and real growth remain intact."
+  ],
+  "issues": [
+    "Native Windows clean install, two-build signed update/interruption/rollback/save continuity, production signature readback and public update channel acceptance remain open; live manifest returned HTTP404.",
+    "Encrypted export is not working-save encryption; native removable filesystem/power-loss and recovery remain unverified. Real auth/HTTPS, invitations/epoch migration, hardware auth, verified shared inventory and connector publication are dependent phases.",
+    "No new game screenshots because no graphical Godot display; existing atrium image retained. Dashboard screenshot is actual Chromium capture, not game art approval."
+  ],
+  "next": [
+    "Review #48/#49; complete #30 native verification on an approved Windows environment, retaining test-only artifacts/logs.",
+    "Implement coherent encrypted save generations and explicit portable-root adapter only after native recovery/interruption tests are specified.",
+    "Continue source-reviewed soil/health/wildlife modeling through existing records, not duplicate systems.",
+    "Add real scoped authentication, recovery and fenced migration before connected lab; keep live payments/deployment/release gated."
+  ],
+  "backlog": {
+    "windows-release": "P0 · #43 verification-only native path ready; Linux checks pass · native/two-build/public-release gates open",
+    "founding-nine": "P1 · architecture #48 and local fictional prototype #49 tested · secure connected and portable phases pending",
+    "greenhouse-atrium": "P1 · #45 canonical40,000 and explicit editor test450 tested together with #44 · art/camera review open",
+    "plant-health": "P1 · #44 sourced soil/diagnostic guidance tested · persistent model remains planned",
+    "environment": "P1 · weather/soil observation boundary tested in #44 · simulation coupling pending",
+    "game-guides": "P2 · Louise/guide/Diary/Soil & wildlife tested in #44 and combined review",
+    "pollinators-and-wildlife": "P2 · sourced observation guidance in #44 · seasonal behavior model planned",
+    "encrypted-local-backup": "P1 · #49 authenticated export spike passes12 tests · encrypted working saves/native media pending",
+    "central-rune-ledger": "P1 · #49 fictional SQLite idempotency/concurrency/crash tests pass · production auth/inventory/restore pending",
+    "steward-reporting": "P2 · #49 fictional owner-only read-only report/dashboard tested · private connector auth/publication pending"
+  },
+  "id": "founding-nine-parallel-reconciled",
+  "timestamp": "2026-11-30T02:20:52Z",
+  "branch": "codex/founding-nine-architecture",
+  "commit": "2a4f8068faf5bc1cb7a2c36db926dde615cb41ee",
+  "files": [
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/dispatch.json"
+  ]
+}
