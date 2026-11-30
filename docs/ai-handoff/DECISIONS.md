@@ -53,3 +53,10 @@
 - Architecture committed at 509d433 before service/encrypted-export spike implementation; no hardware purchases or live deployment.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
+
+## [2026-11-30T02:19:48Z · Founding Nine fictional ledger and encrypted export prototypes tested](events/founding-nine-prototypes-tested.json)
+
+- Reuse existing vault ZIP bytes without extracting archive entries or modifying active saves. Encrypted exports do not yet encrypt working saves or authenticate shared economic claims.
+- Software credentials are copyable, not hardware backed. Owner-report role cannot spend or mutate. Only fictional fixtures are provisioned, with no registration/payment/mint/import HTTP route.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ebf33a9d5dd1c4d357f7f036414a6eeef5c30a3c)

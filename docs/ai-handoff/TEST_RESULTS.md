@@ -107,3 +107,14 @@
 - REVIEW — delegated security agent inspected actual profile/vault/market/updater seams and reviewed architecture trust boundaries; this is not independent production security certification.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
+
+## [2026-11-30T02:19:48Z · Founding Nine fictional ledger and encrypted export prototypes tested](events/founding-nine-prototypes-tested.json)
+
+- PASS — primary python -m unittest tools.founding_nine.test_service tools.garden_backup.test_backup -v:21 tests. Includes final-slot race, overspend, duplicate replay, credential rotation, process-death rollback, role denials, per-account reconciliation, wrong key/tamper/metadata/size/no-overwrite and byte-exact restore.
+- PASS — primary4 handoff/dispatch tests, generated handoff check and git diff --check.
+- PASS — delegated isolated Godot4.6.3 vault suite and actual latest.zip encrypted/decrypted byte-exact; original snapshot unchanged.
+- PASS — delegated CLI seeds9 independent gardens with9000 fictional issued Runes,0600 credential file and overwrite refusal; no credentials printed.
+- PASS — actual Chromium800×480 dashboard capture, no overflow; primary reviewed image and no private data found.
+- ENVIRONMENT RECOVERED — socket-restricted sandbox denied HTTP bind; identical21-test suite passed under approved loopback execution. A first root encryption command used architecture rather than software cwd and could not import new module; corrected cwd passes.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ebf33a9d5dd1c4d357f7f036414a6eeef5c30a3c)

@@ -77,3 +77,10 @@
 - Hardware authentication, working-save encryption, real auth/recovery, migration fencing and connector publishing remain unimplemented dependent phases.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
+
+## [2026-11-30T02:19:48Z · Founding Nine fictional ledger and encrypted export prototypes tested](events/founding-nine-prototypes-tested.json)
+
+- Native Windows/NTFS/exFAT/power-loss, lost-key recovery, portable encrypted working saves, real auth/HTTPS, invitations/epoch migration, verified shared inventory, PostgreSQL and connector publication remain unverified dependent phases.
+- GitHub workflow-run query returned no PR runs for reviewed branches; local checks passed but no CI success is claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ebf33a9d5dd1c4d357f7f036414a6eeef5c30a3c)

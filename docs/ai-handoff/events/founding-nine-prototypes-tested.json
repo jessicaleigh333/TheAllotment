@@ -1,0 +1,53 @@
+{
+  "title": "Founding Nine fictional ledger and encrypted export prototypes tested",
+  "status": "tested",
+  "pr": 49,
+  "summary": "Architecture preceded two bounded software spikes: fictional nine-garden authority/reporting and authenticated export of existing vault bytes. All21 new tests pass; active game saves and production services are untouched.",
+  "changes": [
+    "Integrated source commits10ef518 (service) andb5200ce (encrypted export) onto architecture-dependent PR49 at ebf33a9.",
+    "Added CLI fixtures, fixed127.0.0.1 owner-only aggregate report/dashboard and free AES-GCM/scrypt encrypted snapshot export/decrypt-to-new-file.",
+    "Recorded actual delegated agents, primary review and test environment recovery in AGENT_REGISTRY.md."
+  ],
+  "tests": [
+    "PASS — primary python -m unittest tools.founding_nine.test_service tools.garden_backup.test_backup -v:21 tests. Includes final-slot race, overspend, duplicate replay, credential rotation, process-death rollback, role denials, per-account reconciliation, wrong key/tamper/metadata/size/no-overwrite and byte-exact restore.",
+    "PASS — primary4 handoff/dispatch tests, generated handoff check and git diff --check.",
+    "PASS — delegated isolated Godot4.6.3 vault suite and actual latest.zip encrypted/decrypted byte-exact; original snapshot unchanged.",
+    "PASS — delegated CLI seeds9 independent gardens with9000 fictional issued Runes,0600 credential file and overwrite refusal; no credentials printed.",
+    "PASS — actual Chromium800×480 dashboard capture, no overflow; primary reviewed image and no private data found.",
+    "ENVIRONMENT RECOVERED — socket-restricted sandbox denied HTTP bind; identical21-test suite passed under approved loopback execution. A first root encryption command used architecture rather than software cwd and could not import new module; corrected cwd passes."
+  ],
+  "decisions": [
+    "Reuse existing vault ZIP bytes without extracting archive entries or modifying active saves. Encrypted exports do not yet encrypt working saves or authenticate shared economic claims.",
+    "Software credentials are copyable, not hardware backed. Owner-report role cannot spend or mutate. Only fictional fixtures are provisioned, with no registration/payment/mint/import HTTP route."
+  ],
+  "issues": [
+    "Native Windows/NTFS/exFAT/power-loss, lost-key recovery, portable encrypted working saves, real auth/HTTPS, invitations/epoch migration, verified shared inventory, PostgreSQL and connector publication remain unverified dependent phases.",
+    "GitHub workflow-run query returned no PR runs for reviewed branches; local checks passed but no CI success is claimed."
+  ],
+  "screenshots": [
+    "[Fictional local dashboard,800×480](https://github.com/jessicaleigh333/TheAllotment/blob/codex/founding-nine-software/docs/ai-handoff/evidence/founding-nine/dashboard.png)"
+  ],
+  "next": [
+    "Review architecture #48 before dependent prototype #49; do not deploy lab HTTP server.",
+    "Continue #30 native verification and build encrypted-save adapter only after coherent generations, recovery and removable-media tests.",
+    "Add real scoped auth, invitation/race tests and fenced migration; keep offline unverified value outside shared economy."
+  ],
+  "backlog": {
+    "founding-nine": "P1 · architecture #48 and fictional local prototype #49 tested · production auth/hardware/network/migration gates open",
+    "encrypted-local-backup": "P1 · free authenticated export/decrypt-to-new-file spike passes12 tests · working-save encryption and Windows filesystem acceptance pending",
+    "steward-reporting": "P2 · fictional owner-only read-only local report/dashboard contract tested · OAuth/privacy/date-range/connector work pending",
+    "central-rune-ledger": "P1 · fictional SQLite concurrency/idempotency/crash invariants pass · production authority/inventory/recovery review pending"
+  },
+  "id": "founding-nine-prototypes-tested",
+  "timestamp": "2026-11-30T02:19:48Z",
+  "branch": "codex/founding-nine-software",
+  "commit": "ebf33a9d5dd1c4d357f7f036414a6eeef5c30a3c",
+  "files": [
+    "docs/ai-handoff/evidence/founding-nine/dashboard.png",
+    "tools/founding_nine/README.md",
+    "tools/founding_nine/__init__.py",
+    "tools/founding_nine/__main__.py",
+    "tools/founding_nine/service.py",
+    "tools/founding_nine/test_service.py"
+  ]
+}
