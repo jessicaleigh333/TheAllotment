@@ -72,3 +72,31 @@ Keep the game identity `The Allotment - Garden World v0.2`, the Windows game dat
 ## November 27 queue follow-up
 
 Rechecked the public manifest at main `861f686` for [issue #34](https://github.com/jessicaleigh333/TheAllotment/issues/34). It still returned HTTP 404. The project descriptor declares 4.7 while the Windows workflow and distribution instructions pin official Godot 4.6.3. Linux import and the #33 fixture and pack evidence establish compatibility for those tested paths on 4.6.3. Native exports and two-build Windows save continuity still require an approved Windows workflow or owner-operated Windows machine and signed packages. Use an agreed editor and matching templates before accepting a release. No project version change was made during verification.
+
+
+## November 30 PR #43 reconciliation and verification
+
+The PR #43 marker correction is reconciled with main `e9cb3f1` at `7e87b6d` in an isolated worktree. The descriptor now declares 4.6, matching the installed official Godot 4.6.3 and existing Windows workflow/template pin. No save root, schema, application identity or updater storage path changed.
+
+Actual checks on Linux Godot 4.6.3, using disposable XDG data/config/cache directories:
+
+| Check | November 30 result |
+| --- | --- |
+| Existing signed updater protocol suite | PASS, exit 0; signature, integrity, unsafe ZIP, locks, rollback/recovery, save sentinel and running-game assertions. The malformed-input Unicode warning remains. |
+| Existing real HTTP updater suite | PASS, exit 0; first install, upgrade, 404, truncated response, cancellation, preservation and running-game guard, against a local-only fixture server. |
+| Game import and both Windows Desktop PCK exports | PASS, exit 0. Import emitted sandbox TCP-listen diagnostics; no script parse failure. This is resource-pack evidence, not native Windows executable evidence. |
+| Both exported packs booted with Linux runtime | PASS, exit 0; game retains its ObjectDB shutdown warning. |
+| Exported game profile entry, local vault and climbing-vine suites | All three PASS, exit 0; named profile separation, save/reopen, landscaping, validated latest/previous ZIPs, corrupt-file preservation and real/offline vine clocks. Existing saves were untouched. |
+| Public update manifest | HTTP 404. GitHub latest-release API also returned 404. No public signed artifact exists to read back in this check. |
+| Revised workflow validation | YAML parsed; disposable key-generation command ran successfully in a copied distribution; production public key unchanged. PowerShell and native Windows execution are unverified. |
+
+Pack SHA-256 values for these disposable test exports:
+
+- Game: `03bfa1d9f49e18f2198e40bca6aae86b549b92ca5eb6bb9c3db6b012e6c4e49a`
+- Launcher: `5ddbd022826c294340c9afb235464d26739eca0d8aedb57df24ff20f52875874`
+
+The existing Windows beta workflow now defaults to `verification_only: true`, using a new disposable test signing key and public pin only inside the CI checkout. It reuses the current packaging/signature tools, marks the USB wrapper and artifact names TEST ONLY, checks exported save regression scripts in independent APPDATA directories and uploads checksums and those logs. Combining verification with draft-release creation fails before checkout; the production-key read and release steps are disabled in verification mode. The production public pin in Git remains unchanged. This prepares a safer native evidence path; no workflow was dispatched and these workflow changes are not evidence of a passing native build.
+
+Remaining release gates: reviewed Windows workflow execution; actual Windows USB/install UI; two signed native builds with update/cancel/interruption/rollback and save continuity; production signature/hash readback; Authenticode policy; and an owner-approved public channel. This Linux environment has neither Wine nor PowerShell/native Windows. No native installer screenshots were possible. No production private signing key was requested, used or committed, and no release was created or published.
+
+Next assignment: review PR #43's reconciled pin/workflow changes, then run verification mode on the agreed revision, retain the native logs/artifact hashes, and complete the manual acceptance sequence above on a clean Windows account. Keep #30 open. The proposed Garden Key portable storage/encryption work must remain additive to this installer and must not redirect or migrate existing saves before its own recovery tests pass.
