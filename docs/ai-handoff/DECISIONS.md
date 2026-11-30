@@ -45,3 +45,11 @@
 - Watering is recorded as care for the current planting. No weather, moisture or pest inference modifies growth or yield.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/557dede47225180eab0b75d1eb8e5416bceb19aa)
+
+## [2026-11-30T02:14:19Z · The Founding Nine architecture and security boundaries documented](events/founding-nine-architecture-documented.json)
+
+- A permanent Garden ID is independent of local profile, neighborhood slot and replaceable credentials.
+- Local saves and independently administered neighborhood servers cannot mint shared Runes. One logical authority serializes shared value; private offline gardening remains available.
+- Architecture committed at 509d433 before service/encrypted-export spike implementation; no hardware purchases or live deployment.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)

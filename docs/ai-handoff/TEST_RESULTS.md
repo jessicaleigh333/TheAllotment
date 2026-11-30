@@ -99,3 +99,11 @@
 - PASS — visual review of OpenGL staging captures.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:14:19Z · The Founding Nine architecture and security boundaries documented](events/founding-nine-architecture-documented.json)
+
+- PASS — python -m unittest tools.ai_handoff.test_handoff tools.ai_handoff.test_dispatch: 4 tests, including concurrent single-winner claim fixture.
+- PASS — git diff --check.
+- REVIEW — delegated security agent inspected actual profile/vault/market/updater seams and reviewed architecture trust boundaries; this is not independent production security certification.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)

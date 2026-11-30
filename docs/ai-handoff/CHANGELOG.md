@@ -86,3 +86,10 @@
 - Built a staging shell, modular framing, stair visuals, continuous collision transitions and guardrails.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:14:19Z · The Founding Nine architecture and security boundaries documented](events/founding-nine-architecture-documented.json)
+
+- Added ADR, threat model and phased compatibility plan in docs/founding-nine; updated design with owner direction.
+- Recorded actual delegated agent assignments in AGENT_REGISTRY.md and extended dispatch mapping for existing PRs #43–45 and workstream #47.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)

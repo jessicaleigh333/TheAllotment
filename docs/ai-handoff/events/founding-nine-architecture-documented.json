@@ -1,0 +1,47 @@
+{
+  "title": "The Founding Nine architecture and security boundaries documented",
+  "status": "in progress",
+  "summary": "Dedicated Linux neighborhood, nine independent gardens, portable encrypted-state direction and central shared Rune authority documented before fictional local prototypes. Implementation remains gated by phased security and platform verification.",
+  "conversation": [
+    "Owner (2026-11-30): resume P0 Windows verification, establish The Founding Nine, reconcile #46 and preserve saves; continue gardening and correct greenhouse target.",
+    "Codex: delegated isolated release, gardening, price and security work; documented actual integration seams before prototype implementation."
+  ],
+  "changes": [
+    "Added ADR, threat model and phased compatibility plan in docs/founding-nine; updated design with owner direction.",
+    "Recorded actual delegated agent assignments in AGENT_REGISTRY.md and extended dispatch mapping for existing PRs #43–45 and workstream #47."
+  ],
+  "tests": [
+    "PASS — python -m unittest tools.ai_handoff.test_handoff tools.ai_handoff.test_dispatch: 4 tests, including concurrent single-winner claim fixture.",
+    "PASS — git diff --check.",
+    "REVIEW — delegated security agent inspected actual profile/vault/market/updater seams and reviewed architecture trust boundaries; this is not independent production security certification."
+  ],
+  "decisions": [
+    "A permanent Garden ID is independent of local profile, neighborhood slot and replaceable credentials.",
+    "Local saves and independently administered neighborhood servers cannot mint shared Runes. One logical authority serializes shared value; private offline gardening remains available.",
+    "Architecture committed at 509d433 before service/encrypted-export spike implementation; no hardware purchases or live deployment."
+  ],
+  "issues": [
+    "Native Windows install/update/rollback and production artifact signing remain open under #30. No desktop/control tools are currently exposed for new gameplay screenshots.",
+    "Hardware authentication, working-save encryption, real auth/recovery, migration fencing and connector publishing remain unimplemented dependent phases."
+  ],
+  "next": [
+    "Publish and review #43–45 evidence without merging main.",
+    "Implement and test fictional loopback-only identity/ledger/report contracts and encrypted export of existing vault bytes."
+  ],
+  "backlog": {
+    "founding-nine": "P1 · architecture and threat boundaries documented · fictional software-only prototype in progress (#47)",
+    "economy-master": "P1 · #46 reconciled against actual private local market/profile/vault · no live payments or destructive migration"
+  },
+  "id": "founding-nine-architecture-documented",
+  "timestamp": "2026-11-30T02:14:19Z",
+  "branch": "codex/founding-nine-architecture",
+  "commit": "509d43380ab6c084fac4933c4de5f4408032b0fb",
+  "files": [
+    "THE_ALLOTMENT_GAME_DESIGN.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/dispatch.json",
+    "docs/founding-nine/ADR-001.md",
+    "docs/founding-nine/IMPLEMENTATION_PLAN.md",
+    "docs/founding-nine/THREAT_MODEL.md"
+  ]
+}
