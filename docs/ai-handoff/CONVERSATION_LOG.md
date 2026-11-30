@@ -39,3 +39,10 @@
 - Codex: delegated isolated release, gardening, price and security work; documented actual integration seams before prototype implementation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
+
+## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
+
+- Owner issue #47 latest comment assigned authenticated portable save generations, prior-good recovery and fault/copy/migration evidence without touching real saves.
+- Codex portable_saves implemented a new dependent review branch on #49; architecture_review independently reviewed exact e243aaa and cleared fictional enrollment contract testing only.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)

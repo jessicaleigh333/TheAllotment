@@ -92,3 +92,11 @@
 - No new game screenshots because no graphical Godot display; existing atrium image retained. Dashboard screenshot is actual Chromium capture, not game art approval.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)
+
+## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
+
+- F2 remains partial: encrypted generation adapter is usable, but active at-rest gameplay, native media semantics and secure key handoff are not implemented or accepted.
+- Source review clears only fictional scoped enrollment tests; production shared inventory authority and Steward connector publication remain gated.
+- Native capture produces a plaintext ZIP in explicit disposable/private storage. It is not committed or uploaded.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
