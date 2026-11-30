@@ -67,6 +67,7 @@ jobs:
         run: |
           python -c "import os,sys,pathlib,shutil; sys.path.insert(0,'distribution/tools'); from publish_release import init_key; init_key(pathlib.Path(os.environ['RUNNER_TEMP'])/'release-private.pem',pathlib.Path(os.environ['RUNNER_TEMP'])/'verification-public.pem'); shutil.copyfile(pathlib.Path(os.environ['RUNNER_TEMP'])/'verification-public.pem','distribution/launcher/release-public.pem')"
           if ($LASTEXITCODE -ne 0) { throw 'Disposable key generation failed' }
+          'BETA_VERSION=0.0.0-verification-only' >> $env:GITHUB_ENV
       - name: Read owner release key
         if: ${{ !inputs.verification_only }}
         env:
@@ -76,7 +77,8 @@ jobs:
       - name: Build Windows USB package and signed release assets
         shell: pwsh
         run: |
-          & python distribution/tools/build_distribution.py --godot $env:GODOT_BIN --game-project the-allotment-garden-world-v-02 --templates "$env:RUNNER_TEMP/templates" --out "$env:RUNNER_TEMP/output" --key "$env:RUNNER_TEMP/release-private.pem" --version $env:BETA_VERSION --build $env:BETA_BUILD
+          $notes = if ('${{ inputs.verification_only }}' -eq 'true') { 'TEST ONLY: disposable signing key, do not distribute or publish' } else { 'Garden beta update' }
+          & python distribution/tools/build_distribution.py --notes $notes --godot $env:GODOT_BIN --game-project the-allotment-garden-world-v-02 --templates "$env:RUNNER_TEMP/templates" --out "$env:RUNNER_TEMP/output" --key "$env:RUNNER_TEMP/release-private.pem" --version $env:BETA_VERSION --build $env:BETA_BUILD
           if ($LASTEXITCODE -ne 0) { throw 'Windows export failed' }
       - name: Smoke-test the Windows game
         shell: pwsh
@@ -105,13 +107,14 @@ jobs:
             'TEST ONLY: signed with a disposable key. Do not distribute or publish.' | Set-Content "$env:RUNNER_TEMP/output/TEST-ONLY.txt"
             python -c "import os,zipfile,pathlib; root=pathlib.Path(os.environ['RUNNER_TEMP'])/'output'; archive=zipfile.ZipFile(root/'The_Allotment_Windows_USB.zip','a',zipfile.ZIP_DEFLATED); archive.write(root/'TEST-ONLY.txt','The Allotment/TEST-ONLY.txt'); archive.close()"
             if ($LASTEXITCODE -ne 0) { throw 'Test package labeling failed' }
+            Move-Item "$env:RUNNER_TEMP/output/The_Allotment_Windows_USB.zip" "$env:RUNNER_TEMP/output/The_Allotment_Windows_TEST_ONLY.zip"
           }
           Get-ChildItem "$env:RUNNER_TEMP/output/*.zip", "$env:RUNNER_TEMP/output/release-assets/*.zip" | Get-FileHash -Algorithm SHA256 | Format-List | Out-File "$env:RUNNER_TEMP/output/SHA256.txt"
       - uses: actions/upload-artifact@v4
         with:
           name: The-Allotment-Windows-${{ inputs.verification_only && 'TEST-ONLY' || 'USB' }}
           path: |
-            ${{ runner.temp }}/output/The_Allotment_Windows_USB.zip
+            ${{ runner.temp }}/output/The_Allotment_Windows_${{ inputs.verification_only && 'TEST_ONLY' || 'USB' }}.zip
             ${{ runner.temp }}/output/TEST-ONLY.txt
             ${{ runner.temp }}/output/SHA256.txt
             ${{ runner.temp }}/save-checks/*.log
