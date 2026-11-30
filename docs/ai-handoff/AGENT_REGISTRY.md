@@ -61,3 +61,17 @@ Project-local aliases below represent actual delegated agents in this session; r
 | security-review | primary | #47 read-only seam/threat review, then local F1 service prototype | Active | Reviewed save/profile/updater/market code and ADR; clear private/shared value boundary | Fictional loopback-only ledger/identity prototype and invariant tests |
 
 These are manual owner-authorized resumptions of #43–45, not automated takeover of an active remote worker. No prior worker is running in this session. No automatic deployment/merge was performed. Each branch publishes its own event; primary integration will preserve all branch histories.
+
+## 2026-11-30 primary reconciliation checkpoint
+
+| Agent alias | Outcome verified by primary | Review/source | Remaining assignment |
+| --- | --- | --- | --- |
+| windows | Source reviewed; fixture/PCK/save evidence and verification-only workflow gates inspected | #43 code22ab104, handoff414a163 | Native Windows two-build acceptance; no workflow dispatched |
+| gardening | Source reviewed; primary independently reran guide/Diary after resource import | #44 codeabf2c9f, handoff790da74 | Graphical UI preview and optional soil/health model |
+| gardening-ecology-sources | Actual read-only delegated review reported by gardening | #44 sourced RHS guidance | Research-only status preserved |
+| atrium | Source reviewed; primary independently reran default40,000 gameplay suite | #45 code7794ca9, handoffb4cf162 | Manual art/camera review; no retroactive save charges |
+| security-review | Primary reviewed service; independently reran9 invariant/HTTP tests and inspected screenshot | #49 serviceebf33a9 | Real auth/recovery/migration and shared inventory |
+| encrypted-export | Primary reviewed crypto format and reran12 tests | #49 encrypted exportd709d32 | Coherent working-save adapter and native filesystem tests |
+| windows (second assignment) | Combined architecture/#43/#44/#45 source composed without gameplay edits;8 targeted Godot tests passed (agent report) | Local review9373ad3, `/tmp/allotment-integration-checks/`; no push/main merge | Preserve every event and regenerate reports when merging reviewed PRs |
+
+All delegated deliverables above are complete for this session's bounded scopes. Security review was internal development review, not production certification. The Founding Nine prototype and screenshot are in dependent draft #49. No GitHub Actions success is asserted: workflow-run queries returned no runs. Native Windows and game graphical screenshots remain pending; the dashboard image is actual headless Chromium evidence.
