@@ -85,3 +85,9 @@ The primary's first combined test run in the default sandbox passed20 checks but
 | windows (second assignment) | Combined architecture/#43/#44/#45 source composed without gameplay edits;8 targeted Godot tests passed (agent report) | Local review9373ad3, `/tmp/allotment-integration-checks/`; no push/main merge | Preserve every event and regenerate reports when merging reviewed PRs |
 
 All delegated deliverables above are complete for this session's bounded scopes. Security review was internal development review, not production certification. The Founding Nine prototype and screenshot are in dependent draft #49. No GitHub Actions success is asserted: workflow-run queries returned no runs. Native Windows and game graphical screenshots remain pending; the dashboard image is actual headless Chromium evidence.
+
+## 2026-11-30 next execution round: ordered architecture review
+
+| Agent alias | Delegator | Assignment | Observed status | Evidence / next |
+| --- | --- | --- | --- | --- |
+| architecture_review | primary | Review #48 before #49 at exact heads; rerun original cases, inspect screenshot, record dependency/merge plan | Source review complete for bounded F0/F1/F1b; all 21 runtime cases passed across sandbox and approved loopback rerun; 4 handoff/dispatch checks passed | `docs/founding-nine/REVIEW-2026-11-30.md`, source `9c828e1`; awaiting new encrypted-generation boundary for separate review; no merge approval or production certification |
