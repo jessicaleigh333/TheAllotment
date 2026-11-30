@@ -99,3 +99,21 @@
 - PASS — visual review of OpenGL staging captures.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:17:10Z · P0 Windows pin reconciled and verification-only path prepared](events/founding-nine-windows-rechecked.json)
+
+- PASS — Godot4.6.3 signed updater protocol and real HTTP fixture suites, Windows-preset game/launcher PCK exports and Linux pack boots.
+- PASS — exported profile entry, local vault and climbing-vine save/reopen suites at reconciled7e87b6d.
+- PASS — workflow YAML parse and disposable key-generation command in copied distribution; production public pin unchanged.
+- BLOCKED — native Windows/PowerShell and two-build install/update/rollback were not available or run; public manifest and latest-release API returned HTTP404.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/22ab104ea9f5f348bdf6490a47afd87f8f307932)
+
+## [2026-11-30T23:19:16Z · Issue 47 Windows native evidence preparation](events/issue47-windows-native-evidence-prepared.json)
+
+- PASS — python -m unittest discover -s distribution/tests -p test_windows_acceptance_evidence.py -v: 3 safety regressions; existing-root refusal, missing/changed save checks and symlink isolation.
+- PASS — Godot 4.6.3 Linux existing res://tests/test_protocol.gd with disposable signed fixtures: RSA/hash/archive, locks, rollback/downgrade, interrupted pointer/tamper recovery, unchanged sentinel and running-game guard; expected malformed-input NUL warning.
+- PASS — git diff --check and python -m tools.ai_handoff check before report recording.
+- NOT_RUN — native Windows, PowerShell, installer UI, two-code-build update, manual interruption/rollback/save and screenshots; this host has Linux runtime only.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)

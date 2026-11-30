@@ -10,6 +10,10 @@ on:
         description: Increasing release number (must exceed every previous build)
         required: true
         default: '2'
+      verification_only:
+        description: Use a disposable signing key; TEST ONLY artifacts, no release creation
+        type: boolean
+        default: true
       draft_release:
         description: Also create a draft GitHub release for owner review
         type: boolean
@@ -27,6 +31,10 @@ jobs:
       BETA_VERSION: ${{ inputs.version }}
       BETA_BUILD: ${{ inputs.build }}
     steps:
+      - name: Reject release publication in verification mode
+        if: ${{ inputs.verification_only && inputs.draft_release }}
+        shell: pwsh
+        run: throw 'Verification packages use a disposable key and cannot become releases'
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
@@ -53,7 +61,15 @@ jobs:
           $env:APPDATA = "$env:RUNNER_TEMP/test-appdata"
           & $env:GODOT_BIN --headless --path distribution/launcher --script res://tests/test_protocol.gd -- "$env:RUNNER_TEMP/fixtures"
           if ($LASTEXITCODE -ne 0) { throw 'Updater tests failed' }
+      - name: Generate isolated verification signing key
+        if: ${{ inputs.verification_only }}
+        shell: pwsh
+        run: |
+          python -c "import os,sys,pathlib,shutil; sys.path.insert(0,'distribution/tools'); from publish_release import init_key; init_key(pathlib.Path(os.environ['RUNNER_TEMP'])/'release-private.pem',pathlib.Path(os.environ['RUNNER_TEMP'])/'verification-public.pem'); shutil.copyfile(pathlib.Path(os.environ['RUNNER_TEMP'])/'verification-public.pem','distribution/launcher/release-public.pem')"
+          if ($LASTEXITCODE -ne 0) { throw 'Disposable key generation failed' }
+          'BETA_VERSION=0.0.0-verification-only' >> $env:GITHUB_ENV
       - name: Read owner release key
+        if: ${{ !inputs.verification_only }}
         env:
           ALLOTMENT_UPDATE_SIGNING_KEY: ${{ secrets.ALLOTMENT_UPDATE_SIGNING_KEY }}
         run: |
@@ -61,7 +77,8 @@ jobs:
       - name: Build Windows USB package and signed release assets
         shell: pwsh
         run: |
-          & python distribution/tools/build_distribution.py --godot $env:GODOT_BIN --game-project the-allotment-garden-world-v-02 --templates "$env:RUNNER_TEMP/templates" --out "$env:RUNNER_TEMP/output" --key "$env:RUNNER_TEMP/release-private.pem" --version $env:BETA_VERSION --build $env:BETA_BUILD
+          $notes = if ('${{ inputs.verification_only }}' -eq 'true') { 'TEST ONLY: disposable signing key, do not distribute or publish' } else { 'Garden beta update' }
+          & python distribution/tools/build_distribution.py --notes $notes --godot $env:GODOT_BIN --game-project the-allotment-garden-world-v-02 --templates "$env:RUNNER_TEMP/templates" --out "$env:RUNNER_TEMP/output" --key "$env:RUNNER_TEMP/release-private.pem" --version $env:BETA_VERSION --build $env:BETA_BUILD
           if ($LASTEXITCODE -ne 0) { throw 'Windows export failed' }
       - name: Smoke-test the Windows game
         shell: pwsh
@@ -69,16 +86,44 @@ jobs:
           $game = Start-Process "$env:RUNNER_TEMP/output/exported-game/TheAllotment.exe" -ArgumentList '--headless','--quit-after','8' -PassThru
           if (-not $game.WaitForExit(30000)) { $game.Kill(); throw 'Game did not exit its smoke test' }
           if ($game.ExitCode -ne 0) { throw 'Game failed its smoke test' }
+      - name: Verify exported save continuity
+        timeout-minutes: 5
+        shell: pwsh
+        run: |
+          $pack = "$env:RUNNER_TEMP/output/exported-game/TheAllotment.pck"
+          foreach ($test in 'verify_profile_entry','verify_local_vault','verify_climbing_vines') {
+            $env:APPDATA = "$env:RUNNER_TEMP/save-checks/$test"
+            New-Item -ItemType Directory -Force $env:APPDATA | Out-Null
+            $script = (Resolve-Path "the-allotment-garden-world-v-02/tests/$test.gd").Path
+            $log = & $env:GODOT_BIN --headless --main-pack $pack --script $script 2>&1
+            $code = $LASTEXITCODE
+            $log | Tee-Object -FilePath "$env:RUNNER_TEMP/save-checks/$test.log"
+            if ($code -ne 0 -or ($log -match 'SCRIPT ERROR') -or -not ($log -match 'PASS ')) { throw "$test failed" }
+          }
+      - name: Mark disposable packages and record checksums
+        shell: pwsh
+        run: |
+          if ('${{ inputs.verification_only }}' -eq 'true') {
+            'TEST ONLY: signed with a disposable key. Do not distribute or publish.' | Set-Content "$env:RUNNER_TEMP/output/TEST-ONLY.txt"
+            python -c "import os,zipfile,pathlib; root=pathlib.Path(os.environ['RUNNER_TEMP'])/'output'; archive=zipfile.ZipFile(root/'The_Allotment_Windows_USB.zip','a',zipfile.ZIP_DEFLATED); archive.write(root/'TEST-ONLY.txt','The Allotment/TEST-ONLY.txt'); archive.close()"
+            if ($LASTEXITCODE -ne 0) { throw 'Test package labeling failed' }
+            Move-Item "$env:RUNNER_TEMP/output/The_Allotment_Windows_USB.zip" "$env:RUNNER_TEMP/output/The_Allotment_Windows_TEST_ONLY.zip"
+          }
+          Get-ChildItem "$env:RUNNER_TEMP/output/*.zip", "$env:RUNNER_TEMP/output/release-assets/*.zip" | Get-FileHash -Algorithm SHA256 | Format-List | Out-File "$env:RUNNER_TEMP/output/SHA256.txt"
       - uses: actions/upload-artifact@v4
         with:
-          name: The-Allotment-Windows-USB
-          path: ${{ runner.temp }}/output/The_Allotment_Windows_USB.zip
+          name: The-Allotment-Windows-${{ inputs.verification_only && 'TEST-ONLY' || 'USB' }}
+          path: |
+            ${{ runner.temp }}/output/The_Allotment_Windows_${{ inputs.verification_only && 'TEST_ONLY' || 'USB' }}.zip
+            ${{ runner.temp }}/output/TEST-ONLY.txt
+            ${{ runner.temp }}/output/SHA256.txt
+            ${{ runner.temp }}/save-checks/*.log
       - uses: actions/upload-artifact@v4
         with:
-          name: Signed-release-assets
+          name: Signed-${{ inputs.verification_only && 'TEST-ONLY' || 'release' }}-assets
           path: ${{ runner.temp }}/output/release-assets/*
       - name: Create draft release only
-        if: ${{ inputs.draft_release }}
+        if: ${{ inputs.draft_release && !inputs.verification_only }}
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
