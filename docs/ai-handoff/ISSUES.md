@@ -78,6 +78,24 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
 
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- No fresh screenshot: no graphical display/control tools exposed in this session. Soil moisture/health/wildlife remain unmodeled; approved botanical runtime export remains empty.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T02:17:10Z · P0 Windows pin reconciled and verification-only path prepared](events/founding-nine-windows-rechecked.json)
+
+- Native Windows, production artifact/readback/signature verification, Authenticode policy and publication approval remain open. No workflow was dispatched or release published.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/22ab104ea9f5f348bdf6490a47afd87f8f307932)
+
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- No new screenshot: graphical display unavailable; existing PR45 garden.png depicts unchanged artwork. Owner final material/door and manual camera/art review remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
 ## [2026-11-30T02:19:48Z · Founding Nine fictional ledger and encrypted export prototypes tested](events/founding-nine-prototypes-tested.json)
 
 - Native Windows/NTFS/exFAT/power-loss, lost-key recovery, portable encrypted working saves, real auth/HTTPS, invitations/epoch migration, verified shared inventory, PostgreSQL and connector publication remain unverified dependent phases.
@@ -105,3 +123,10 @@
 - Existing export hard-link requirement and potential plaintext restore temporary after abrupt death are documented spike limits.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9c828e1f163167f9151f640748efe6cccde202c1)
+
+## [2026-11-30T23:19:16Z · Issue 47 Windows native evidence preparation](events/issue47-windows-native-evidence-prepared.json)
+
+- Native runner/account and reviewed two-package evidence are unavailable in this session. Existing #30 remains open.
+- Existing manual workflow emits one package per invocation; repacking identical game bytes does not prove two-code-build save compatibility.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)

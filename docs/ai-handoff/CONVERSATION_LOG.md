@@ -52,3 +52,10 @@
 - Owner requested next execution assignments from issue #47's latest comment; primary delegated ordered architecture review.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9c828e1f163167f9151f640748efe6cccde202c1)
+
+## [2026-11-30T23:19:16Z · Issue 47 Windows native evidence preparation](events/issue47-windows-native-evidence-prepared.json)
+
+- Owner: latest issue #47 comment requests native Windows install/update/interruption/rollback/save-retention preparation without publication.
+- Codex windows-p0: resumed existing PR #43 at 414a163, prepared a disposable evidence kit and retained explicit native blockers.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)

@@ -54,6 +54,27 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
 
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- Preserved prior branch history; no automatic main merge, production release, live payment or deployment.
+- Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T02:17:10Z · P0 Windows pin reconciled and verification-only path prepared](events/founding-nine-windows-rechecked.json)
+
+- Preserved prior branch history; no automatic main merge, production release, live payment or deployment.
+- Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/22ab104ea9f5f348bdf6490a47afd87f8f307932)
+
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- Preserved prior branch history; no automatic main merge, production release, live payment or deployment.
+- Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
 ## [2026-11-30T02:19:48Z · Founding Nine fictional ledger and encrypted export prototypes tested](events/founding-nine-prototypes-tested.json)
 
 - Reuse existing vault ZIP bytes without extracting archive entries or modifying active saves. Encrypted exports do not yet encrypt working saves or authenticate shared economic claims.
@@ -81,3 +102,10 @@
 - Review new encrypted-generation boundary before scoped enrollment; keep software credentials and private offline value distinct from hardware/authenticated shared authority.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9c828e1f163167f9151f640748efe6cccde202c1)
+
+## [2026-11-30T23:19:16Z · Issue 47 Windows native evidence preparation](events/issue47-windows-native-evidence-prepared.json)
+
+- File hash equality does not mark native acceptance; all kit acceptance cases initialize NOT_RUN.
+- No workflow dispatch, live networking test, release, cloud upload, production signing operation or main merge.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)

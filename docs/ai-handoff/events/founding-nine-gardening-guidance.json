@@ -1,0 +1,45 @@
+{
+  "pr": 44,
+  "title": "Sourced soil and wildlife observations extend Louise and plant care",
+  "summary": "PR #44 now includes Soil & wildlife guidance with explicit diagnostic uncertainty, without adding unmodeled simulation or changing saved plant records.",
+  "changes": [
+    "Extended existing Growing Guide/Louise with sourced soil checks, pollinator seasons and wildlife habitat; Backpack distinguishes rain forecast from measured soil.",
+    "Corrected Help/Diary docs and recorded phased soil/health/pollinator modeling dependencies.",
+    "Recorded actual delegated contribution in AGENT_REGISTRY.md; source commit precedes reporting commit."
+  ],
+  "tests": [
+    "PASS — delegated seven isolated Godot4.6.3 suites: garden guides, plant care, Market, weather, HUD, all16 growth profiles and local vault.",
+    "PASS — primary independently imported review worktree and reran guide navigation/source links/Diary save-reopen/Escape, exit0.",
+    "SETUP RECOVERED — primary initial rerun before resource import failed PNG preloads; importing resources resolved it. Import exits0 with sandbox auxiliary TCP-listen diagnostics."
+  ],
+  "issues": [
+    "No fresh screenshot: no graphical display/control tools exposed in this session. Soil moisture/health/wildlife remain unmodeled; approved botanical runtime export remains empty."
+  ],
+  "next": [
+    "Review #44 and capture visual evidence when graphical rendering is available.",
+    "Specify optional soil observations and real elapsed moisture calibration in existing plant record; test weather/watering online-offline equivalence before adding health or wildlife simulation."
+  ],
+  "backlog": {
+    "plant-health": "P1 · sourced observation guidance tested in #44 · persistent soil/health model remains open",
+    "environment": "P1 · forecast-versus-measured-soil boundary clarified · soil/weather simulation coupling pending",
+    "game-guides": "P2 · Louise, guide and Soil & wildlife navigation/Diary reopen tested in #44",
+    "pollinators-and-wildlife": "P2 · sourced habitat/observation guidance tested · seasonal behavior model planned"
+  },
+  "status": "tested",
+  "decisions": [
+    "Preserved prior branch history; no automatic main merge, production release, live payment or deployment.",
+    "Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems."
+  ],
+  "id": "founding-nine-gardening-guidance",
+  "timestamp": "2026-11-30T02:17:10Z",
+  "branch": "codex/34-ecology-observations",
+  "commit": "abf2c9f83ffb40553175f4b3fba261ecd72d4fc5",
+  "files": [
+    "docs/BOTANICAL_STARTER_OBSERVATIONS_34.md",
+    "the-allotment-garden-world-v-02/features/help/README.md",
+    "the-allotment-garden-world-v-02/features/help/screen.gd",
+    "the-allotment-garden-world-v-02/features/journal/README.md",
+    "the-allotment-garden-world-v-02/features/market/market_screen.gd",
+    "the-allotment-garden-world-v-02/tests/verify_garden_guides.gd"
+  ]
+}

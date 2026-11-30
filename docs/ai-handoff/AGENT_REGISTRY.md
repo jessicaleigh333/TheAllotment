@@ -112,3 +112,28 @@ Enrollment is dependent on review of the new save boundary. Shared inventory aut
 | Agent alias | Delegator | Assignment | Observed status | Evidence / next |
 | --- | --- | --- | --- | --- |
 | architecture_review | primary | Review #48 before #49 at exact heads; rerun original cases, inspect screenshot, record dependency/merge plan | Source review complete for bounded F0/F1/F1b; all 21 runtime cases passed across sandbox and approved loopback rerun; 4 handoff/dispatch checks passed | `docs/founding-nine/REVIEW-2026-11-30.md`, source `9c828e1`; awaiting new encrypted-generation boundary for separate review; no merge approval or production certification |
+
+## 2026-11-30 windows continuation
+
+| Agent alias | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| windows | primary | Existing PR #43 continuation | Tested locally; native/visual gates as recorded | Source `22ab104ea9f5f348bdf6490a47afd87f8f307932`; event `founding-nine-windows-rechecked`; primary reviewed diff | Review #43, run manual verification-only Windows workflow on agreed source, retain logs/hashes and complete clean-account two-build save-continuity acceptance. |
+
+## Issue #47 next execution round — Windows P0
+
+| Agent alias | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| windows-p0 (session-local alias) | primary | Latest #47 assignment 2; continue existing #30/#43 history | Preparation completed; native acceptance blocked | Source `3b85f26`; 3 Python collector safety regressions and existing Linux Godot signed updater protocol suite passed; native Windows/PowerShell/Wine absent | Primary reviews source and handoff. Approved Windows operator supplies two disposable signed native builds, runs clean-account UI/interruption/rollback/save checks and reviews screenshots. No dispatch/publication or native PASS claimed. |
+
+## 2026-11-30 gardening continuation
+
+| Agent alias | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| gardening | primary | Existing PR #44 continuation | Tested locally; native/visual gates as recorded | Source `abf2c9f83ffb40553175f4b3fba261ecd72d4fc5`; event `founding-nine-gardening-guidance`; primary reviewed diff | Review #44 and capture visual evidence when graphical rendering is available. |
+| gardening-ecology-sources | gardening | Read-only RHS source/provenance review | Completed (agent report) | Sourced Soil & wildlife guidance; no code edits | Preserve research-only/runtime distinction |
+
+## 2026-11-30 atrium continuation
+
+| Agent alias | Delegator | Assignment | Status | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| atrium | primary | Existing PR #45 continuation | Tested locally; native/visual gates as recorded | Source `7794ca94eb0d16011d561e92bbf97b581e2e5405`; event `founding-nine-atrium-price-corrected`; primary reviewed diff | Review #45 against #46 and preserve explicit test-only acquisition. |
