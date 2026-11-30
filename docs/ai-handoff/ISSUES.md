@@ -98,3 +98,10 @@
 - Runtime and native evidence are pending; initial source review is not a Windows or removable-media acceptance claim.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a23c211213764f0b7efb692e02fef857998b8837)
+
+## [2026-11-30T23:17:30Z · Founding Nine architecture and dependent prototype reviewed at exact heads](events/founding-nine-round2-ordered-review.json)
+
+- Native Windows/NTFS/exFAT/unplug evidence, encryption of active working saves, connected auth/recovery, shared inventory and independent production security review remain open.
+- Existing export hard-link requirement and potential plaintext restore temporary after abrupt death are documented spike limits.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9c828e1f163167f9151f640748efe6cccde202c1)

@@ -116,3 +116,10 @@
 - Reporting work starts from dependent prototype #49 at 7d883a9282953907a24bfde072683e4f9345cd9a. Existing #43/#44 are resumed rather than replaced.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a23c211213764f0b7efb692e02fef857998b8837)
+
+## [2026-11-30T23:17:30Z · Founding Nine architecture and dependent prototype reviewed at exact heads](events/founding-nine-round2-ordered-review.json)
+
+- Added docs/founding-nine/REVIEW-2026-11-30.md at source 9c828e1 with pinned #48 7d8a885 and #49 7d883a9, actual evidence and dependency plan.
+- Inspected existing profile/vault boundary and original dashboard; recorded actual delegated review status in agent registry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9c828e1f163167f9151f640748efe6cccde202c1)
