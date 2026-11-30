@@ -55,6 +55,8 @@ commit recovery is forward-only; there is no source-revival operation.
 | Private state | No save/key columns or save read endpoint; owner/report credentials cannot use gardener wallet/transfer/rotation. Integration verifies another secret cannot open authenticated ciphertext. |
 | Migration | Active source works; freeze denies source and target; commit still denies both; target ack activates new epoch; old source/epoch and wrong target denied. |
 | Recovery/races | Reopen after each phase preserves fence; concurrent freeze/write linearizes through authority transaction; failed transitions roll back. |
+| Host spoofing | Host ID alone or a different host's credential cannot satisfy the fence; revoked host credentials cannot write. |
+| Central clone limit | Two copied central SQLite authorities can each accept their copy of the same epoch; this expected limitation keeps connected/distributed deployment blocked. |
 | Scope | Loopback HTTP remains aggregate GET only; no network mutations, balance import, hardware claims or public service. |
 
 Implementation and final evidence will be appended after the save review gate.
