@@ -99,3 +99,12 @@
 - PASS — visual review of OpenGL staging captures.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- PASS — delegated normal40,000 and test450 gameplay checks: exact deduction, insufficient funds, existing ownership/load preservation, placement/footprint, entrance/stairs/rail collision, save/reopen and retrieval.
+- PASS — primary independently imported review worktree and reran normal40,000 greenhouse gameplay suite, exit0.
+- PASS — Godot catalog/Market/vault/profile suites; extraction160 shop definitions and14 recipes;48 Python catalog/botanical tests after installing declared dependencies in temporary location.
+- SETUP RECOVERED — primary initial rerun before import failed PNG preloads; resource import resolved. Initial delegated Python suite lacked CairoSVG; declared dependency installation resolved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
