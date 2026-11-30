@@ -41,3 +41,12 @@
 - [Stairs](https://github.com/jessicaleigh333/TheAllotment/blob/codex/34-greenhouse-atrium/docs/ai-handoff/evidence/greenhouse-34/stairs.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- [Growing steps](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/growing-steps.png)
+- [Ready harvest](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/ready-to-harvest.png)
+- [Sale and remaining stock](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/harvest-sale.png)
+- [Diary after reopen](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/garden-diary.png)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)

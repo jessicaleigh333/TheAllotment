@@ -76,3 +76,10 @@
 - No fresh screenshot: no graphical display/control tools exposed in this session. Soil moisture/health/wildlife remain unmodeled; approved botanical runtime export remains empty.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Owner art/visual approval remains open. Native exported-template rejection of the test-price flag is not newly verified here.
+- #44/#45 both edit Market screen/store; review integration must preserve both focused changes and rerun combined suites.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)

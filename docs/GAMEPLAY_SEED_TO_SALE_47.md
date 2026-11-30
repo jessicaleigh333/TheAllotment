@@ -18,6 +18,7 @@ Godot **4.6.3.stable.official.7d41c59c4** on Linux. Each test used a separate em
 Run from repository root, with the environment variables pointing to a newly created disposable directory:
 
 ```sh
+godot --headless --path the-allotment-garden-world-v-02 --editor --import --quit
 godot --headless --path the-allotment-garden-world-v-02 --script res://tests/verify_seed_to_sale.gd
 ```
 

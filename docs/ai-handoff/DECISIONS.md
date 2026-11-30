@@ -52,3 +52,11 @@
 - Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Keep observation schema limited to existing watering/harvest entries; sales remain visible in purse/stock and do not invent a new Diary schema.
+- Injected clock is per test store with no player-facing clock speed override. All files and dates in tests/captures are fictional; no real save read/write.
+- Keep offline local Runes outside authoritative shared ledger provenance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
