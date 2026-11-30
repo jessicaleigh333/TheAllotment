@@ -74,3 +74,10 @@
 - Review new encrypted-generation boundary before scoped enrollment; keep software credentials and private offline value distinct from hardware/authenticated shared authority.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9c828e1f163167f9151f640748efe6cccde202c1)
+
+## [2026-11-30T23:24:55Z · Encrypted generation boundary independently reviewed before enrollment](events/founding-nine-round2-save-boundary-reviewed.json)
+
+- Private-save software boundary is adequate to start fictional scoped enrollment; relayed gate only after independent exact-head suite passed.
+- Generation CAS revisions are store-local and cannot serve as shared economic or migration epochs. Authority receives no private save paths/keys.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)

@@ -137,3 +137,12 @@
 - VERIFIED — exact-head AI handoff success: #48 run 46340346912; #49 runs 46340344385 and 46340344188. Reporting validation only, no native/runtime CI claim.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9c828e1f163167f9151f640748efe6cccde202c1)
+
+## [2026-11-30T23:24:55Z · Encrypted generation boundary independently reviewed before enrollment](events/founding-nine-round2-save-boundary-reviewed.json)
+
+- PASS — independent exact-e243aaa backup+generation suite27/27, no skips, using actual author-produced native Godot snapshot ZIP.
+- PASS — actual child-process publication/restore death and two-process CAS; wrong key/Garden; manifest/ciphertext tamper; previous recovery; initial orphan handling; copied restore; additive legacy migration; ENOSPC/ENODEV fault injection.
+- FINDING FIXED — independent injected extra ground_cover JSON was accepted before exact-inventory fix; retest rejects it, authored extra-file/symlink regression passes.
+- PASS — original12 backup cases remain compatible after in-memory envelope extraction; no active original saves used in fault tests.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)

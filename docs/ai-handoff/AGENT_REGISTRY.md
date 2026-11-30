@@ -91,3 +91,7 @@ All delegated deliverables above are complete for this session's bounded scopes.
 | Agent alias | Delegator | Assignment | Observed status | Evidence / next |
 | --- | --- | --- | --- | --- |
 | architecture_review | primary | Review #48 before #49 at exact heads; rerun original cases, inspect screenshot, record dependency/merge plan | Source review complete for bounded F0/F1/F1b; all 21 runtime cases passed across sandbox and approved loopback rerun; 4 handoff/dispatch checks passed | `docs/founding-nine/REVIEW-2026-11-30.md`, source `9c828e1`; awaiting new encrypted-generation boundary for separate review; no merge approval or production certification |
+
+| UTC date | Agent | Follow-up assignment | Observed result | Boundary / next |
+| --- | --- | --- | --- | --- |
+| 2026-11-30 | architecture_review | Independent new encrypted-generation boundary review after ordered #48/#49 review | Reviewed e243aaa;27/27 backup/generation tests pass with actual native capture and no skips; confirmed and retested extra-file restore rejection; recovery/partial-restore findings addressed | Fictional scoped enrollment gate passed; active encrypted-at-rest gameplay, whole-session locking and native Windows/media F2 gates remain open. Review source18451e0. |
