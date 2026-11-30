@@ -62,6 +62,16 @@ Project-local aliases below represent actual delegated agents in this session; r
 
 These are manual owner-authorized resumptions of #43–45, not automated takeover of an active remote worker. No prior worker is running in this session. No automatic deployment/merge was performed. Each branch publishes its own event; primary integration will preserve all branch histories.
 
+## 2026-11-30 prototype delivery and primary verification
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence / review | Next |
+| --- | --- | --- | --- | --- | --- |
+| security-review | primary | F1 fictional nine-garden identity/ledger/reports | Completed local spike | Original10ef518, integratedebf33a9; primary reviewed source and reran9 tests incl crash/concurrency/HTTP | Real auth/recovery, invitations and fenced migration remain later phases |
+| encrypted-export | primary | F1b authenticated vault-byte export | Completed local spike | Originalb5200ce, integratedd709d32; primary reviewed source and reran12 tests; agent round-tripped actual isolated Godot ZIP | Portable encrypted working-save adapter and native filesystem tests |
+| primary | Owner | Integration review and public handoff | All21 prototype tests and4 handoff/dispatch tests passed | [Draft #49](https://github.com/jessicaleigh333/TheAllotment/pull/49), reviewed800×480 dashboard screenshot | Preserve production approval gates; no main merge |
+
+The primary's first combined test run in the default sandbox passed20 checks but HTTP socket creation was denied; the same21-test suite passed with approved loopback execution. No live service was exposed. Source credentials/DB fixtures and decrypted snapshots stayed in temporary directories outside Git.
+
 ## 2026-11-30 primary reconciliation checkpoint
 
 | Agent alias | Outcome verified by primary | Review/source | Remaining assignment |

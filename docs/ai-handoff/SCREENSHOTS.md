@@ -41,3 +41,9 @@
 - [Stairs](https://github.com/jessicaleigh333/TheAllotment/blob/codex/34-greenhouse-atrium/docs/ai-handoff/evidence/greenhouse-34/stairs.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:19:48Z · Founding Nine fictional ledger and encrypted export prototypes tested](events/founding-nine-prototypes-tested.json)
+
+- [Fictional local dashboard,800×480](https://github.com/jessicaleigh333/TheAllotment/blob/codex/founding-nine-software/docs/ai-handoff/evidence/founding-nine/dashboard.png)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ebf33a9d5dd1c4d357f7f036414a6eeef5c30a3c)

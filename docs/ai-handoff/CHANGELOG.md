@@ -94,6 +94,14 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
 
+## [2026-11-30T02:19:48Z · Founding Nine fictional ledger and encrypted export prototypes tested](events/founding-nine-prototypes-tested.json)
+
+- Integrated source commits10ef518 (service) andb5200ce (encrypted export) onto architecture-dependent PR49 at ebf33a9.
+- Added CLI fixtures, fixed127.0.0.1 owner-only aggregate report/dashboard and free AES-GCM/scrypt encrypted snapshot export/decrypt-to-new-file.
+- Recorded actual delegated agents, primary review and test environment recovery in AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ebf33a9d5dd1c4d357f7f036414a6eeef5c30a3c)
+
 ## [2026-11-30T02:20:52Z · Founding Nine parallel development reconciled for review](events/founding-nine-parallel-reconciled.json)
 
 - Updated existing PR #43 (source22ab104, report414a163), #44 (sourceabf2c9f, report790da74) and #45 (source7794ca9, reportb4cf162), preserving original histories.
