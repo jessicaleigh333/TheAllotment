@@ -38,7 +38,9 @@
       "issue": 47,
       "priority": 1,
       "depends_on": [],
-      "pull_requests": []
+      "pull_requests": [
+        48
+      ]
     }
   }
 }
