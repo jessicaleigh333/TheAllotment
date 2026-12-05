@@ -218,3 +218,11 @@
 - NOT_RUN in this resumption milestone — final enrollment and remaining combined integration checks pending; earlier exact-source results remain historical events.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
+## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
+
+- PASS — python -m unittest tools.founding_nine.test_enrollment tools.founding_nine.test_service -v: 20/20 no skips at 095c4da with approved loopback execution.
+- Initial authored test fixture errors corrected before freeze; sandbox HTTP permission denial resolved using approved loopback execution.
+- PASS — git diff --check and handoff generator check.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)

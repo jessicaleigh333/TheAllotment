@@ -191,3 +191,11 @@ The interrupted local integration had reported seed-to-sale and portable-vault c
 | resumed-reporting | resumed-primary | Preserved all prior histories and published resume checkpoint | Source `529db68`, report `dc1f860`; generated validation, diff check and four reporting/dispatch tests pass | Final enrollment evidence and review still pending |
 
 The combined source composes the saved generation boundary with #43, #44 and #45. The resumed integration agent reported PASS for `verify_seed_to_sale`, `verify_portable_vault` (actual snapshot), `verify_greenhouse_market` (40,000 production price), `verify_local_vault` and `verify_garden_guides`, each on fresh independent disposable XDG roots using Godot 4.6.3. Import exited 0 with auxiliary sandbox TCP/editor-settings warnings. These are Linux software checks, not native Windows or removable-media verification.
+
+## 2026-12-05 resumed scoped enrollment
+
+| Agent alias | Parent | Assignment | Observed outcome | Verification / next |
+| --- | --- | --- | --- | --- |
+| resume_enrollment | primary | Resume preserved #47 scoped enrollment after reviewed save boundary | Runtime source095c4da; local20/20 tests PASS; history preservation697a655 | Independent resume_review reviewing; GitHub publication blocked by automatic approval review citing no-cloud-upload instruction |
+
+No live credentials or saves used. A canonical public-remote/explicit reviewable-PR evidence check preceded the same rejected push retry. No workaround upload, release, deployment or main merge was performed. Explicit source/handoff publication approval remains necessary.

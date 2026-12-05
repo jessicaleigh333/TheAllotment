@@ -192,3 +192,10 @@
 - Existing published source evidence: Windows #43 at18accbd, gameplay #44 atd114a01, encrypted generations #51 at4492725/sourcee243aaa.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
+## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
+
+- Runtime source 095c4da extends the existing Authority with recipient-bound expiring invitations, self revocation and central host/epoch migration.
+- Restored prior #51 event byte-exact and registry history at 697a655; generated reports rendered.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)

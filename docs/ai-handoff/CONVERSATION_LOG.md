@@ -80,3 +80,10 @@
 - Codex: Inspected published handoff and preserved existing work; resumed enrollment and reporting delegates.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
+## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
+
+- Owner issue #47 requested scoped enrollment after save boundary review and concrete reviewable PRs.
+- Resumed preserved partial enrollment after interruption; completed tests and documentation without touching real saves.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)

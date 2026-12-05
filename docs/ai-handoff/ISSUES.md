@@ -166,3 +166,10 @@
 - Interruption occurred before final enrollment and combined-suite handoff; do not infer completion.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
+## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
+
+- Automatic approval review rejected source/handoff Git push twice, citing issue no-cloud-upload restriction despite verified canonical public destination and requested PR work. Explicit publication approval is needed; no alternate upload path attempted.
+- Native Windows/media acceptance, active encrypted gameplay, real authentication and independent durable epoch/quorum remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)

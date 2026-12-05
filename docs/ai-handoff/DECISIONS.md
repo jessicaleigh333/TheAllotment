@@ -146,3 +146,11 @@
 - Keep native Windows/media and active encrypted-at-rest gameplay acceptance open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
+## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
+
+- Permanent Garden IDs and one-time starter grants survive credential replacement.
+- Clone-database test intentionally demonstrates unresolved distributed authority fork risk; connected deployment remains blocked.
+- No private save/password inputs or file read API; unrelated owner credential fails authenticated private ciphertext unlock. Host-root compromise is outside this guarantee.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
