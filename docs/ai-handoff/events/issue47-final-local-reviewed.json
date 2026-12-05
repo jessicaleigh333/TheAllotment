@@ -1,0 +1,57 @@
+{
+  "title": "Issue 47 local execution and review complete; new publication blocked",
+  "status": "tested",
+  "summary": "Ordered review, Windows preparation, gameplay, encrypted generations, scoped fictional enrollment and combined Linux verification are ready for review. Newly completed enrollment and this final handoff remain local because automatic approval review rejected GitHub publication; existing published PRs are preserved.",
+  "pr": 50,
+  "conversation": [
+    "Owner: Resume the assignments in issue #47 using parallel agents where appropriate and maintain the shared handoff.",
+    "Codex: Preserved existing PR histories, completed local scoped enrollment and independent review, and stopped publication after repeated automatic rejection."
+  ],
+  "changes": [
+    "Published #43 head18accbd, #44 headd114a01, #45 headb4cf162 and #51 head4492725 remain separate drafts; #50 published checkpoint remainsdc1f860.",
+    "Local enrollment source095c4da, history correction697a655, report752e854; independent review source648690d/report30de8ad. No new enrollment PR was created.",
+    "Combined-source verification sourcefc323f1108d9e3067e5eb1a7cecdca4cd4fa5d89 is retained on codex/47-integration-verification.",
+    "Union preserves exact earlier event bytes and actual agent contribution histories; generated reports are rendered from events."
+  ],
+  "tests": [
+    "PASS — primary independent enrollment11/11 at095c4da; reviewer covered20 combined enrollment/service cases across19 sandbox passes and one approved loopback HTTP rerun, no skips.",
+    "PASS — resumed integration five Godot4.6.3 suites on fresh disposable XDG roots: seed-to-sale, portable vault, production40000 greenhouse, legacy vault and garden guides.",
+    "PASS — earlier exacte243aaa encrypted generation/export27/27 including actual Godot snapshot, independently rerun by primary and reviewer.",
+    "PASS — resumed reporting/dispatch4/4, generated validation and diff check; prior #51 event/registry restoration verified byte-exact.",
+    "NOT_RUN — native Windows/media acceptance, active encrypted-at-rest gameplay adoption, distributed restored-authority split-brain protection and production security acceptance."
+  ],
+  "decisions": [
+    "Review dependency order remains #48 -> #49 -> #51 -> local enrollment; #43/#44/#45 are separate focused PRs. No automatic merge.",
+    "Central single-coordinator epoch tests do not establish safety for copied/restored coordinator databases; distributed activation remains blocked.",
+    "Keep private offline saves and harvest Runes separate from authoritative shared value; software bearer credentials are not hardware-backed."
+  ],
+  "issues": [
+    "BLOCKED PUBLICATION — automatic approval review rejected the enrollment push twice, including after authorization/public-remote evidence, interpreting no-cloud-upload as covering GitHub source/handoff publication. No alternate publication route was used.",
+    "Native Windows runner/build-pair acceptance, removable-media recovery, active encrypted working saves, owner visual approval and independent production security review remain open."
+  ],
+  "next": [
+    "Obtain explicit authorization to publish the local enrollment branch and updated shared handoff after automatic approval rejection.",
+    "After authorization publish the prepared commits, open the dependent draft enrollment PR and verify exact-head checks; do not merge automatically.",
+    "Complete native Windows/media and runtime encrypted-save acceptance before portable gameplay/product claims."
+  ],
+  "backlog": {
+    "founding-nine": "P1 · local scoped enrollment and review/tests complete · GitHub publication blocked; product/distributed security gates open",
+    "scoped-enrollment": "P1 · source095c4da tested11primary/20reviewer · local only; publication approval pending",
+    "execution-handoff": "P1 · local final union/checks complete · published #50 remainsdc1f860; final publication blocked"
+  },
+  "id": "issue47-final-local-reviewed",
+  "timestamp": "2026-12-05T10:03:03Z",
+  "branch": "codex/issue47-execution-handoff",
+  "commit": "36cb6318e448c774b88a6abffe5246b04af8e982",
+  "files": [
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/BACKLOG.md",
+    "docs/ai-handoff/CHANGELOG.md",
+    "docs/ai-handoff/CONVERSATION_LOG.md",
+    "docs/ai-handoff/DECISIONS.md",
+    "docs/ai-handoff/ISSUES.md",
+    "docs/ai-handoff/LATEST.md",
+    "docs/ai-handoff/TEST_RESULTS.md",
+    "docs/ai-handoff/events/founding-nine-resumed-enrollment-reviewed.json"
+  ]
+}

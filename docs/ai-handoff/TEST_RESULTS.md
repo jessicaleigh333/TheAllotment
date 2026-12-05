@@ -108,6 +108,32 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
 
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- PASS — delegated seven isolated Godot4.6.3 suites: garden guides, plant care, Market, weather, HUD, all16 growth profiles and local vault.
+- PASS — primary independently imported review worktree and reran guide navigation/source links/Diary save-reopen/Escape, exit0.
+- SETUP RECOVERED — primary initial rerun before resource import failed PNG preloads; importing resources resolved it. Import exits0 with sandbox auxiliary TCP-listen diagnostics.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T02:17:10Z · P0 Windows pin reconciled and verification-only path prepared](events/founding-nine-windows-rechecked.json)
+
+- PASS — Godot4.6.3 signed updater protocol and real HTTP fixture suites, Windows-preset game/launcher PCK exports and Linux pack boots.
+- PASS — exported profile entry, local vault and climbing-vine save/reopen suites at reconciled7e87b6d.
+- PASS — workflow YAML parse and disposable key-generation command in copied distribution; production public pin unchanged.
+- BLOCKED — native Windows/PowerShell and two-build install/update/rollback were not available or run; public manifest and latest-release API returned HTTP404.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/22ab104ea9f5f348bdf6490a47afd87f8f307932)
+
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- PASS — delegated normal40,000 and test450 gameplay checks: exact deduction, insufficient funds, existing ownership/load preservation, placement/footprint, entrance/stairs/rail collision, save/reopen and retrieval.
+- PASS — primary independently imported review worktree and reran normal40,000 greenhouse gameplay suite, exit0.
+- PASS — Godot catalog/Market/vault/profile suites; extraction160 shop definitions and14 recipes;48 Python catalog/botanical tests after installing declared dependencies in temporary location.
+- SETUP RECOVERED — primary initial rerun before import failed PNG preloads; resource import resolved. Initial delegated Python suite lacked CairoSVG; declared dependency installation resolved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
 ## [2026-11-30T02:19:48Z · Founding Nine fictional ledger and encrypted export prototypes tested](events/founding-nine-prototypes-tested.json)
 
 - PASS — primary python -m unittest tools.founding_nine.test_service tools.garden_backup.test_backup -v:21 tests. Includes final-slot race, overspend, duplicate replay, credential rotation, process-death rollback, role denials, per-account reconciliation, wrong key/tamper/metadata/size/no-overwrite and byte-exact restore.
@@ -128,3 +154,100 @@
 - UNVERIFIED — GitHub workflow queries returned no PR runs; no Windows workflow dispatch or CI success claim.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)
+
+## [2026-11-30T23:17:30Z · Founding Nine architecture and dependent prototype reviewed at exact heads](events/founding-nine-round2-ordered-review.json)
+
+- PASS — original 21-case suite: 20 cases passed in sandbox; HTTP socket blocked by PermissionError; approved loopback rerun of the single blocked test passed.
+- PASS — 4 handoff/dispatch tests, generated handoff check and diff whitespace check.
+- PASS — inspected actual 800x480 committed dashboard: fictional aggregates readable, no overflow/private identifiers visible.
+- VERIFIED — exact-head AI handoff success: #48 run 46340346912; #49 runs 46340344385 and 46340344188. Reporting validation only, no native/runtime CI claim.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9c828e1f163167f9151f640748efe6cccde202c1)
+
+## [2026-11-30T23:19:16Z · Issue 47 Windows native evidence preparation](events/issue47-windows-native-evidence-prepared.json)
+
+- PASS — python -m unittest discover -s distribution/tests -p test_windows_acceptance_evidence.py -v: 3 safety regressions; existing-root refusal, missing/changed save checks and symlink isolation.
+- PASS — Godot 4.6.3 Linux existing res://tests/test_protocol.gd with disposable signed fixtures: RSA/hash/archive, locks, rollback/downgrade, interrupted pointer/tamper recovery, unchanged sentinel and running-game guard; expected malformed-input NUL warning.
+- PASS — git diff --check and python -m tools.ai_handoff check before report recording.
+- NOT_RUN — native Windows, PowerShell, installer UI, two-code-build update, manual interruption/rollback/save and screenshots; this host has Linux runtime only.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)
+
+## [2026-11-30T23:22:16Z · Issue 47 shared review handoff published; dependent lanes active](events/issue47-round2-shared-checkpoint.json)
+
+- PASS — four handoff/dispatch tests and generated append-only check against exact #49.
+- PASS — primary #43 collector3/3 at report18accbd; exact-head report CI run46535590009 independently verified success by reporting agent. Native acceptance NOT_RUN.
+- PASS after dependency repair — primary baseline52 cases:51 passed, one missing declared CairoSVG dependency; installed declared dependencies and reran the sole thumbnail case PASS1/1.
+- PASS — primary #45 Godot4.6.3 production40000 and editor-flag450 regressions in fresh disposable roots; one reused-fixture duplicate-profile error was resolved by fresh-root rerun.
+- PASS — architecture agent covered all21 original prototype cases across20 sandbox passes plus approved rerun of blocked HTTP case; four reporting tests and original800x480 screenshot reviewed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c3916683e35943b997192341addce86bc628da33)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- PASS Godot4.6.3 verify_seed_to_sale: UI seed route, Garden01 placement, exact56-real-day maturity/offline reopen, harvest3/sale1/stock2/+2Runes, wrong-species/repeat/clock-rollback rejection, vault and Diary retention.
+- PASS existing verify_plant_care, verify_plant_harvest, verify_garden_guides, verify_market, verify_plant_growth(all16profiles), verify_local_vault and verify_local_profiles with separate disposable XDG roots.
+- PASS import (sandbox auxiliary TCP listener diagnostics) and actual Xorg/Compatibility/llvmpipe render test with reviewed1364x767captures.
+- Independent windows-p0-round2 source review: no blocking gameplay findings; primary rerun remains separate.
+- #45 b4cf162 source/test review only: 40000 canonical;450 requires editor feature plus explicit flag; #45 runtime/export tests not newly rerun by this agent.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-11-30T23:24:55Z · Encrypted generation boundary independently reviewed before enrollment](events/founding-nine-round2-save-boundary-reviewed.json)
+
+- PASS — independent exact-e243aaa backup+generation suite27/27, no skips, using actual author-produced native Godot snapshot ZIP.
+- PASS — actual child-process publication/restore death and two-process CAS; wrong key/Garden; manifest/ciphertext tamper; previous recovery; initial orphan handling; copied restore; additive legacy migration; ENOSPC/ENODEV fault injection.
+- FINDING FIXED — independent injected extra ground_cover JSON was accepted before exact-inventory fix; retest rejects it, authored extra-file/symlink regression passes.
+- PASS — original12 backup cases remain compatible after in-memory envelope extraction; no active original saves used in fault tests.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
+## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
+
+- PASS — ALLOTMENT_NATIVE_SNAPSHOT=<isolated Godot snapshot> python -m unittest tools.garden_backup.test_backup tools.garden_backup.test_generations -v: 27/27, no skips at e243aaa.
+- PASS — Godot4.6.3 verify_portable_vault.gd on fresh XDG data: actual profile/market/session/avatar/ground ZIP and new destination protections.
+- PASS — Godot4.6.3 existing verify_local_vault.gd on fresh XDG data: checkpoints, ZIP rotation, corrupt-file preservation, profile isolation and reopen.
+- PASS — getpass-stub CLI smoke commit/check/restore/verify-restore/recover with actual native-produced ZIP; passphrase never printed.
+- PASS — independent architecture_review exact-source review and27/27 test run; process death, cross-process CAS and restore extra-file finding regression verified.
+- PASS — git diff --check. NOT RUN — native Windows/NTFS/exFAT, actual disk exhaustion, pulled USB, power loss or safe eject. ENOSPC/ENODEV tests inject faults rather than assert hardware evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-05T09:59:02Z · Issue 47 execution resumed with preserved review evidence](events/issue47-execution-resumed.json)
+
+- NOT_RUN in this resumption milestone — final enrollment and remaining combined integration checks pending; earlier exact-source results remain historical events.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
+## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
+
+- PASS — python -m unittest tools.founding_nine.test_enrollment tools.founding_nine.test_service -v: 20/20 no skips at 095c4da with approved loopback execution.
+- Initial authored test fixture errors corrected before freeze; sandbox HTTP permission denial resolved using approved loopback execution.
+- PASS — git diff --check and handoff generator check.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- PASS — independent enrollment+service run:19/20 passed; existing HTTP test blocked by sandbox socket PermissionError.
+- PASS — approved rerun of only the blocked owner-only read-only loopback HTTP test:1/1; all20 cases covered passing across two executions.
+- PASS — empty diffs against4492725 for portable-generations-native-boundary-tested.json and AGENT_REGISTRY.md at697a655; generated handoff check passed.
+- PASS — git diff --check.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
+
+## [2026-12-05T10:03:03Z · Issue 47 local execution and review complete; new publication blocked](events/issue47-final-local-reviewed.json)
+
+- PASS — primary independent enrollment11/11 at095c4da; reviewer covered20 combined enrollment/service cases across19 sandbox passes and one approved loopback HTTP rerun, no skips.
+- PASS — resumed integration five Godot4.6.3 suites on fresh disposable XDG roots: seed-to-sale, portable vault, production40000 greenhouse, legacy vault and garden guides.
+- PASS — earlier exacte243aaa encrypted generation/export27/27 including actual Godot snapshot, independently rerun by primary and reviewer.
+- PASS — resumed reporting/dispatch4/4, generated validation and diff check; prior #51 event/registry restoration verified byte-exact.
+- NOT_RUN — native Windows/media acceptance, active encrypted-at-rest gameplay adoption, distributed restored-authority split-brain protection and production security acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
+
+## [2026-12-05T10:04:36Z · Issue 47 GitHub publication authorized and enrollment published](events/issue47-publication-approved.json)
+
+- PASS — generator and diff validation after report-history merge; runtime source unchanged from reviewed20-case suite.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)

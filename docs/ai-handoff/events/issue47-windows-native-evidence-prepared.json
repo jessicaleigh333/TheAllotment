@@ -1,0 +1,45 @@
+{
+  "title": "Issue 47 Windows native evidence preparation",
+  "status": "tested",
+  "summary": "Prepared a scratch-only save-retention evidence collector and explicit native two-build acceptance sequence on existing PR #43; Linux checks passed. Native Windows remains NOT_RUN and blocked on an approved Windows environment and disposable signed pair.",
+  "pr": 43,
+  "conversation": [
+    "Owner: latest issue #47 comment requests native Windows install/update/interruption/rollback/save-retention preparation without publication.",
+    "Codex windows-p0: resumed existing PR #43 at 414a163, prepared a disposable evidence kit and retained explicit native blockers."
+  ],
+  "changes": [
+    "Added distribution/tests/windows_acceptance_evidence.py and safety regressions; immutable nonempty save hash checkpoints remain separate from native acceptance.",
+    "Expanded docs/WINDOWS_VERIFICATION_30.md with clean-account APPDATA isolation, two distinct-code signed builds, snapshot boundaries, native NOT_RUN matrix and release gate.",
+    "Appended actual session-local windows-p0 delegation/status to AGENT_REGISTRY.md."
+  ],
+  "tests": [
+    "PASS — python -m unittest discover -s distribution/tests -p test_windows_acceptance_evidence.py -v: 3 safety regressions; existing-root refusal, missing/changed save checks and symlink isolation.",
+    "PASS — Godot 4.6.3 Linux existing res://tests/test_protocol.gd with disposable signed fixtures: RSA/hash/archive, locks, rollback/downgrade, interrupted pointer/tamper recovery, unchanged sentinel and running-game guard; expected malformed-input NUL warning.",
+    "PASS — git diff --check and python -m tools.ai_handoff check before report recording.",
+    "NOT_RUN — native Windows, PowerShell, installer UI, two-code-build update, manual interruption/rollback/save and screenshots; this host has Linux runtime only."
+  ],
+  "decisions": [
+    "File hash equality does not mark native acceptance; all kit acceptance cases initialize NOT_RUN.",
+    "No workflow dispatch, live networking test, release, cloud upload, production signing operation or main merge."
+  ],
+  "issues": [
+    "Native runner/account and reviewed two-package evidence are unavailable in this session. Existing #30 remains open.",
+    "Existing manual workflow emits one package per invocation; repacking identical game bytes does not prove two-code-build save compatibility."
+  ],
+  "next": [
+    "Review #43 kit and agreed native source revisions; approved Windows operator runs disposable signed two-build sequence and reports reviewed logs/artifact hashes/screenshots.",
+    "Retain production channel, Authenticode and publication as separate owner-approved gates."
+  ],
+  "backlog": {
+    "windows-release": "P0 · #43 native evidence kit safety checks pass; native Windows/two-build/manual acceptance blocked and NOT_RUN"
+  },
+  "id": "issue47-windows-native-evidence-prepared",
+  "timestamp": "2026-11-30T23:19:16Z",
+  "branch": "codex/30-godot-pin",
+  "commit": "3b85f2689e47f930c7b922a2ea76effd8d86c7e5",
+  "files": [
+    "distribution/tests/test_windows_acceptance_evidence.py",
+    "distribution/tests/windows_acceptance_evidence.py",
+    "docs/WINDOWS_VERIFICATION_30.md"
+  ]
+}

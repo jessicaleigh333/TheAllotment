@@ -78,6 +78,24 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
 
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- No fresh screenshot: no graphical display/control tools exposed in this session. Soil moisture/health/wildlife remain unmodeled; approved botanical runtime export remains empty.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T02:17:10Z · P0 Windows pin reconciled and verification-only path prepared](events/founding-nine-windows-rechecked.json)
+
+- Native Windows, production artifact/readback/signature verification, Authenticode policy and publication approval remain open. No workflow was dispatched or release published.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/22ab104ea9f5f348bdf6490a47afd87f8f307932)
+
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- No new screenshot: graphical display unavailable; existing PR45 garden.png depicts unchanged artwork. Owner final material/door and manual camera/art review remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
 ## [2026-11-30T02:19:48Z · Founding Nine fictional ledger and encrypted export prototypes tested](events/founding-nine-prototypes-tested.json)
 
 - Native Windows/NTFS/exFAT/power-loss, lost-key recovery, portable encrypted working saves, real auth/HTTPS, invitations/epoch migration, verified shared inventory, PostgreSQL and connector publication remain unverified dependent phases.
@@ -92,3 +110,80 @@
 - No new game screenshots because no graphical Godot display; existing atrium image retained. Dashboard screenshot is actual Chromium capture, not game art approval.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a4f8068faf5bc1cb7a2c36db926dde615cb41ee)
+
+## [2026-11-30T23:16:42Z · Issue 47 next execution round delegated](events/issue47-round2-started.json)
+
+- Runtime and native evidence are pending; initial source review is not a Windows or removable-media acceptance claim.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a23c211213764f0b7efb692e02fef857998b8837)
+
+## [2026-11-30T23:17:30Z · Founding Nine architecture and dependent prototype reviewed at exact heads](events/founding-nine-round2-ordered-review.json)
+
+- Native Windows/NTFS/exFAT/unplug evidence, encryption of active working saves, connected auth/recovery, shared inventory and independent production security review remain open.
+- Existing export hard-link requirement and potential plaintext restore temporary after abrupt death are documented spike limits.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9c828e1f163167f9151f640748efe6cccde202c1)
+
+## [2026-11-30T23:19:16Z · Issue 47 Windows native evidence preparation](events/issue47-windows-native-evidence-prepared.json)
+
+- Native runner/account and reviewed two-package evidence are unavailable in this session. Existing #30 remains open.
+- Existing manual workflow emits one package per invocation; repacking identical game bytes does not prove two-code-build save compatibility.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)
+
+## [2026-11-30T23:22:16Z · Issue 47 shared review handoff published; dependent lanes active](events/issue47-round2-shared-checkpoint.json)
+
+- Save reviewer has active findings under correction; no completed new save-boundary acceptance claimed.
+- No native Windows, PowerShell or Wine runner is available in this Linux environment; native cases remain NOT_RUN.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c3916683e35943b997192341addce86bc628da33)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Owner art/visual approval remains open. Native exported-template rejection of the test-price flag is not newly verified here.
+- #44/#45 both edit Market screen/store; review integration must preserve both focused changes and rerun combined suites.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-11-30T23:24:55Z · Encrypted generation boundary independently reviewed before enrollment](events/founding-nine-round2-save-boundary-reviewed.json)
+
+- Active Godot files and ordinary vault ZIPs remain plaintext; secure key IPC/native code, profile activation and whole-session locking are still required.
+- Godot checkpoint coherence requires a sole legacy game writer. Native Windows, NTFS/exFAT, actual full disk, physical unplug and power-loss durability remain NOT RUN; injection and Linux tests do not close those gates.
+- This is internal development boundary review, not independent production security certification or F2 completion.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
+## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
+
+- F2 remains partial: encrypted generation adapter is usable, but active at-rest gameplay, native media semantics and secure key handoff are not implemented or accepted.
+- Source review clears only fictional scoped enrollment tests; production shared inventory authority and Steward connector publication remain gated.
+- Native capture produces a plaintext ZIP in explicit disposable/private storage. It is not committed or uploaded.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-05T09:59:02Z · Issue 47 execution resumed with preserved review evidence](events/issue47-execution-resumed.json)
+
+- Interruption occurred before final enrollment and combined-suite handoff; do not infer completion.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
+## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
+
+- Automatic approval review rejected source/handoff Git push twice, citing issue no-cloud-upload restriction despite verified canonical public destination and requested PR work. Explicit publication approval is needed; no alternate upload path attempted.
+- Native Windows/media acceptance, active encrypted gameplay, real authentication and independent durable epoch/quorum remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- Automatic approval review rejected enrollment push twice after evidence, citing no-cloud-upload constraint; publication needs explicit approval.
+- Active encrypted working saves, native Windows/media, trusted distributed authority recovery, shared inventory and connector publication remain gated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
+
+## [2026-12-05T10:03:03Z · Issue 47 local execution and review complete; new publication blocked](events/issue47-final-local-reviewed.json)
+
+- BLOCKED PUBLICATION — automatic approval review rejected the enrollment push twice, including after authorization/public-remote evidence, interpreting no-cloud-upload as covering GitHub source/handoff publication. No alternate publication route was used.
+- Native Windows runner/build-pair acceptance, removable-media recovery, active encrypted working saves, owner visual approval and independent production security review remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)

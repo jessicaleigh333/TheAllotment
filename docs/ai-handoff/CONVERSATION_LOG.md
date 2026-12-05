@@ -39,3 +39,70 @@
 - Codex: delegated isolated release, gardening, price and security work; documented actual integration seams before prototype implementation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/509d43380ab6c084fac4933c4de5f4408032b0fb)
+
+## [2026-11-30T23:16:42Z · Issue 47 next execution round delegated](events/issue47-round2-started.json)
+
+- Owner: read the latest issue 47 comment, execute its assignments in parallel where appropriate, and maintain shared handoff.
+- Codex: read the latest comment and existing reporting guide, preserved current checkout, fetched review branches and delegated five actual agents.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a23c211213764f0b7efb692e02fef857998b8837)
+
+## [2026-11-30T23:17:30Z · Founding Nine architecture and dependent prototype reviewed at exact heads](events/founding-nine-round2-ordered-review.json)
+
+- Owner requested next execution assignments from issue #47's latest comment; primary delegated ordered architecture review.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9c828e1f163167f9151f640748efe6cccde202c1)
+
+## [2026-11-30T23:19:16Z · Issue 47 Windows native evidence preparation](events/issue47-windows-native-evidence-prepared.json)
+
+- Owner: latest issue #47 comment requests native Windows install/update/interruption/rollback/save-retention preparation without publication.
+- Codex windows-p0: resumed existing PR #43 at 414a163, prepared a disposable evidence kit and retained explicit native blockers.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Owner via issue #47 latest comment: continue a playable seed-to-harvest-to-sale slice using existing systems, deterministic tests and screenshots; review #45 pricing without a cheaper production override.
+- Codex gameplay agent: extended the existing #44 flow, preserved growth/save schema and produced isolated test and actual render evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
+
+- Owner issue #47 latest comment assigned authenticated portable save generations, prior-good recovery and fault/copy/migration evidence without touching real saves.
+- Codex portable_saves implemented a new dependent review branch on #49; architecture_review independently reviewed exact e243aaa and cleared fictional enrollment contract testing only.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-05T09:59:02Z · Issue 47 execution resumed with preserved review evidence](events/issue47-execution-resumed.json)
+
+- Owner: Please resume.
+- Codex: Inspected published handoff and preserved existing work; resumed enrollment and reporting delegates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
+## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
+
+- Owner issue #47 requested scoped enrollment after save boundary review and concrete reviewable PRs.
+- Resumed preserved partial enrollment after interruption; completed tests and documentation without touching real saves.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- Owner requested resuming issue47 execution and shared handoff; primary delegated independent enrollment review.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
+
+## [2026-12-05T10:03:03Z · Issue 47 local execution and review complete; new publication blocked](events/issue47-final-local-reviewed.json)
+
+- Owner: Resume the assignments in issue #47 using parallel agents where appropriate and maintain the shared handoff.
+- Codex: Preserved existing PR histories, completed local scoped enrollment and independent review, and stopped publication after repeated automatic rejection.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
+
+## [2026-12-05T10:04:36Z · Issue 47 GitHub publication authorized and enrollment published](events/issue47-publication-approved.json)
+
+- Owner: Yes — approved publishing enrollment source as a draft GitHub PR and updating handoff PR #50.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)

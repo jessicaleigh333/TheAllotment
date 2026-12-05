@@ -1,0 +1,45 @@
+{
+  "pr": 45,
+  "title": "Grand greenhouse target corrected to 40,000 Runes",
+  "summary": "PR #45 canonical catalog and purchase target are40,000 Runes; explicit editor-only test pricing retains450 acquisition. Existing owned atria and saves are preserved.",
+  "changes": [
+    "Reused stable ID greenhouse_atrium_multilevel_01 and existing market/catalog extraction/placement/save flow; rebuilt canonical source/runtime catalog.",
+    "Added visible TEST PRICES label for editor-only --allotment-test-prices; exported runtime cannot enable discount.",
+    "Recorded actual delegated contribution in AGENT_REGISTRY.md; source commit precedes reporting commit."
+  ],
+  "tests": [
+    "PASS — delegated normal40,000 and test450 gameplay checks: exact deduction, insufficient funds, existing ownership/load preservation, placement/footprint, entrance/stairs/rail collision, save/reopen and retrieval.",
+    "PASS — primary independently imported review worktree and reran normal40,000 greenhouse gameplay suite, exit0.",
+    "PASS — Godot catalog/Market/vault/profile suites; extraction160 shop definitions and14 recipes;48 Python catalog/botanical tests after installing declared dependencies in temporary location.",
+    "SETUP RECOVERED — primary initial rerun before import failed PNG preloads; resource import resolved. Initial delegated Python suite lacked CairoSVG; declared dependency installation resolved."
+  ],
+  "issues": [
+    "No new screenshot: graphical display unavailable; existing PR45 garden.png depicts unchanged artwork. Owner final material/door and manual camera/art review remain open."
+  ],
+  "next": [
+    "Review #45 against #46 and preserve explicit test-only acquisition.",
+    "Capture production/test price UI and manual garden camera pass when graphical rendering is available; keep art approval separate from price/runtime tests."
+  ],
+  "backlog": {
+    "greenhouse-atrium": "P1 · 40,000 Rune canonical target and explicit test450 verified in #45 · owner visual approval remains open"
+  },
+  "status": "tested",
+  "decisions": [
+    "Preserved prior branch history; no automatic main merge, production release, live payment or deployment.",
+    "Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems."
+  ],
+  "id": "founding-nine-atrium-price-corrected",
+  "timestamp": "2026-11-30T02:17:11Z",
+  "branch": "codex/42-price-correction",
+  "commit": "7794ca94eb0d16011d561e92bbf97b581e2e5405",
+  "files": [
+    "docs/item_concepts/GREENHOUSE_ATRIUM_BUILD_STUDY.md",
+    "the-allotment-garden-world-v-02/data/items/catalog.v1.json",
+    "the-allotment-garden-world-v-02/features/market/catalog.gd",
+    "the-allotment-garden-world-v-02/features/market/market_screen.gd",
+    "the-allotment-garden-world-v-02/tests/verify_greenhouse_market.gd",
+    "tools/item_catalog/README.md",
+    "tools/item_catalog/source_snapshot.json",
+    "tools/item_catalog/test_catalog.py"
+  ]
+}
