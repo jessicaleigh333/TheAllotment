@@ -75,3 +75,11 @@
 - Recovered damaged stores are read-only; recover_into creates a new encrypted root, preserving originals. Initial pre-HEAD interruption requires recommit original snapshot into a new root; orphan ciphertext is never auto-adopted.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
+
+- Permanent Garden IDs and one-time starter grants survive credential replacement.
+- Clone-database test intentionally demonstrates unresolved distributed authority fork risk; connected deployment remains blocked.
+- No private save/password inputs or file read API; unrelated owner credential fails authenticated private ciphertext unlock. Host-root compromise is outside this guarantee.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)

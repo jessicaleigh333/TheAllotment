@@ -139,3 +139,11 @@
 - PASS — git diff --check. NOT RUN — native Windows/NTFS/exFAT, actual disk exhaustion, pulled USB, power loss or safe eject. ENOSPC/ENODEV tests inject faults rather than assert hardware evidence.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
+
+- PASS — python -m unittest tools.founding_nine.test_enrollment tools.founding_nine.test_service -v: 20/20 no skips at 095c4da with approved loopback execution.
+- Initial authored test fixture errors corrected before freeze; sandbox HTTP permission denial resolved using approved loopback execution.
+- PASS — git diff --check and handoff generator check.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
