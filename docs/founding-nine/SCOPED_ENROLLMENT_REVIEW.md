@@ -60,3 +60,47 @@ commit recovery is forward-only; there is no source-revival operation.
 | Scope | Loopback HTTP remains aggregate GET only; no network mutations, balance import, hardware claims or public service. |
 
 Implementation and final evidence will be appended after the save review gate.
+
+## Implemented software boundary (2026-12-05)
+
+The save boundary was independently reviewed at `e243aaa` with 27 passing tests
+before enrollment implementation. `tools/founding_nine/enrollment.py` now extends
+the same `Authority` and SQLite ledger; no second wallet or game save system was
+introduced. The eleven deterministic enrollment tests cover the matrix above,
+including an expected clone-fork demonstration. Existing nine authority tests
+remain applicable, including actual subprocess rollback and loopback HTTP.
+
+Run from the repository root:
+
+```sh
+python -m unittest tools.founding_nine.test_enrollment tools.founding_nine.test_service -v
+```
+
+Use a disposable temporary directory only. Library setup order is
+`EnrollmentAuthority(path)`, `register_host()`, `bootstrap_owner(host_credential)`,
+then independent `create_recipient()`, owner `invite(...)`, recipient `accept(...)`.
+Keep the returned software credentials outside logs and Git. Accept retains the
+recipient credential; `rotate()` revokes all that principal's prior credentials.
+Owner invitation capability does not grant another participant's credential.
+Enrolled `transfer()` requires both gardener and active host credentials plus
+current epoch. Freeze increments the epoch before denying both writers; commit
+leaves target pending; target acknowledgment alone activates it. Cancellation is
+possible only before commit, and retains the increased epoch. Replays on stale
+hosts are denied before looking up an earlier receipt.
+
+The source has no private save/key inputs or file-reading API. Authenticated
+ciphertext tests deny the owner's unrelated credential. This is an API/key
+separation claim, not filesystem confidentiality from an appliance root operator
+or unlocked-client compromise. Report access remains aggregate GET-only on
+loopback, with authorization inside its coherent read transaction. No mutation
+HTTP endpoint, live identity provider, remote transport or hardware credential
+was added. Trusted fixture provisioning remains a test/admin library primitive;
+it is not an admission endpoint.
+
+All route safety relies on one current central SQLite coordinator. The test
+copies that database and demonstrates both copies can accept the same epoch.
+Therefore distributed activation, restoring central authority from stale backups,
+and cross-neighborhood membership moves remain BLOCKED pending an independent
+nonrollbackable epoch/quorum design, capacity/receipt handoff and security review.
+Private offline saves cannot credit this authoritative ledger. F2 encrypted active
+working saves and native Windows/removable-media acceptance remain incomplete.
