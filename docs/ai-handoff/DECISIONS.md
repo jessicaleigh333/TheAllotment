@@ -154,3 +154,10 @@
 - No private save/password inputs or file read API; unrelated owner credential fails authenticated private ciphertext unlock. Host-root compromise is outside this guarantee.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- Scope remains fictional software credentials and one current central SQLite coordinator, with explicit clone/fork limitation.
+- No private save filesystem access or production security certification is claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)

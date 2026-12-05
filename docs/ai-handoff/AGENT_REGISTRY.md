@@ -199,3 +199,20 @@ The combined source composes the saved generation boundary with #43, #44 and #45
 | resume_enrollment | primary | Resume preserved #47 scoped enrollment after reviewed save boundary | Runtime source095c4da; local20/20 tests PASS; history preservation697a655 | Independent resume_review reviewing; GitHub publication blocked by automatic approval review citing no-cloud-upload instruction |
 
 No live credentials or saves used. A canonical public-remote/explicit reviewable-PR evidence check preceded the same rejected push retry. No workaround upload, release, deployment or main merge was performed. Explicit source/handoff publication approval remains necessary.
+
+## 2026-12-05 resumed independent enrollment review
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence / next |
+| --- | --- | --- | --- | --- |
+| resume-review (project-local) | primary | Independently review resumed issue #47 scoped enrollment | Runtime095c4da reviewed;20 cases covered passing across19 sandbox cases plus approved sole HTTP rerun; reporting correction697a655 independently verified | Review document648690d; no blocking local-scope finding; publication remains blocked by automatic approval review, no alternate push attempted |
+
+## 2026-12-05 final local coordination
+
+| Agent alias | Final observed outcome | Evidence | Remaining action |
+| --- | --- | --- | --- |
+| resumed-enrollment | Local prototype and tests complete; source publication blocked | Source095c4da, history correction697a655, report752e854; independent reviewer20 cases and primary11 cases pass | Obtain explicit authorization for GitHub source publication after automatic rejection; do not bypass via another branch/tool |
+| resumed-review | Local review complete; no blocking finding within fictional central-coordinator scope | Doc648690d and report30de8ad; prior #51 history restoration verified | Product/distributed authority/security acceptance stays open |
+| resumed-integration | Five Linux combined-source Godot checks complete | Durable sourcefc323f1 | Native Windows/media acceptance remains unverified |
+| resumed-reporting | Final event union and review docs ready locally; publication blocked | Existing published #50 remainsdc1f860; additional source/reports remain local | Explicit approval required for blocked enrollment and updated handoff publication |
+
+Automatic approval review rejected the enrollment push twice, including after public-remote and owner-assignment evidence, stating that the no-cloud-upload constraint covered GitHub source/handoff publication. The primary stopped publication rather than using another branch or tool. Earlier approved published commits remain intact. This blocker concerns publishing the new local enrollment and consolidated handoff, not a runtime test failure. No new enrollment PR was created.

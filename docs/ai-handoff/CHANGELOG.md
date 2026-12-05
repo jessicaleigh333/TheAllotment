@@ -199,3 +199,10 @@
 - Restored prior #51 event byte-exact and registry history at 697a655; generated reports rendered.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- Reviewed enrollment095c4da and corrected handoff697a655; review document source648690d.
+- Appended actual resumed reviewer contribution to agent registry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)

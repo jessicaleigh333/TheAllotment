@@ -173,3 +173,10 @@
 - Native Windows/media acceptance, active encrypted gameplay, real authentication and independent durable epoch/quorum remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- Automatic approval review rejected enrollment push twice after evidence, citing no-cloud-upload constraint; publication needs explicit approval.
+- Active encrypted working saves, native Windows/media, trusted distributed authority recovery, shared inventory and connector publication remain gated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
