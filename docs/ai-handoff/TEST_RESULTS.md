@@ -212,3 +212,9 @@
 - PASS — git diff --check. NOT RUN — native Windows/NTFS/exFAT, actual disk exhaustion, pulled USB, power loss or safe eject. ENOSPC/ENODEV tests inject faults rather than assert hardware evidence.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-05T09:59:02Z · Issue 47 execution resumed with preserved review evidence](events/issue47-execution-resumed.json)
+
+- NOT_RUN in this resumption milestone — final enrollment and remaining combined integration checks pending; earlier exact-source results remain historical events.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)

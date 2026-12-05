@@ -160,3 +160,9 @@
 - Native capture produces a plaintext ZIP in explicit disposable/private storage. It is not committed or uploaded.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-05T09:59:02Z · Issue 47 execution resumed with preserved review evidence](events/issue47-execution-resumed.json)
+
+- Interruption occurred before final enrollment and combined-suite handoff; do not infer completion.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)

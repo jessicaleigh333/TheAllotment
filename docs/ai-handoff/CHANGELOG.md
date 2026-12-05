@@ -185,3 +185,10 @@
 - CLI prompts for save secret; authenticated COMPLETE receipt, INCOMPLETE marker, exact restored inventory and symlink rejection prevent accepting partial or modified restore copies.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-05T09:59:02Z · Issue 47 execution resumed with preserved review evidence](events/issue47-execution-resumed.json)
+
+- Updated actual agent continuation history without inferring prior workers are still active.
+- Existing published source evidence: Windows #43 at18accbd, gameplay #44 atd114a01, encrypted generations #51 at4492725/sourcee243aaa.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)

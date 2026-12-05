@@ -139,3 +139,10 @@
 - Recovered damaged stores are read-only; recover_into creates a new encrypted root, preserving originals. Initial pre-HEAD interruption requires recommit original snapshot into a new root; orphan ciphertext is never auto-adopted.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-05T09:59:02Z · Issue 47 execution resumed with preserved review evidence](events/issue47-execution-resumed.json)
+
+- Keep review order #48 -> #49 -> #51 -> enrollment; no automatic merge.
+- Keep native Windows/media and active encrypted-at-rest gameplay acceptance open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
