@@ -170,3 +170,18 @@
 - See docs/GAMEPLAY_SEED_TO_SALE_47.md and appended actual delegation/review entries in AGENT_REGISTRY.md.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
+
+- Source e243aaa adds opt-in native local_vault export_portable_snapshot, separately supplied permanent Garden ID, selected profile identity and existing market/session/avatar/ground bytes.
+- AES-GCM/scrypt envelope helpers now support bounded in-memory generation sealing; manifests authenticate current/previous references and exact member hashes. Cross-process lock and revision CAS serialize commits; recovery and restore use new roots.
+- CLI prompts for save secret; authenticated COMPLETE receipt, INCOMPLETE marker, exact restored inventory and symlink rejection prevent accepting partial or modified restore copies.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
+
+- Runtime source 095c4da extends the existing Authority with recipient-bound expiring invitations, self revocation and central host/epoch migration.
+- Restored prior #51 event byte-exact and registry history at 697a655; generated reports rendered.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)

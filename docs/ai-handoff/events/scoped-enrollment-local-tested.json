@@ -1,0 +1,45 @@
+{
+  "title": "Scoped fictional enrollment and central migration tested locally",
+  "status": "tested",
+  "summary": "Owner-plus-eight enrollment and central route fences implemented after save review; twenty tests pass. Source publication blocked by automatic approval review; no draft PR created.",
+  "conversation": [
+    "Owner issue #47 requested scoped enrollment after save boundary review and concrete reviewable PRs.",
+    "Resumed preserved partial enrollment after interruption; completed tests and documentation without touching real saves."
+  ],
+  "changes": [
+    "Runtime source 095c4da extends the existing Authority with recipient-bound expiring invitations, self revocation and central host/epoch migration.",
+    "Restored prior #51 event byte-exact and registry history at 697a655; generated reports rendered."
+  ],
+  "tests": [
+    "PASS — python -m unittest tools.founding_nine.test_enrollment tools.founding_nine.test_service -v: 20/20 no skips at 095c4da with approved loopback execution.",
+    "Initial authored test fixture errors corrected before freeze; sandbox HTTP permission denial resolved using approved loopback execution.",
+    "PASS — git diff --check and handoff generator check."
+  ],
+  "decisions": [
+    "Permanent Garden IDs and one-time starter grants survive credential replacement.",
+    "Clone-database test intentionally demonstrates unresolved distributed authority fork risk; connected deployment remains blocked.",
+    "No private save/password inputs or file read API; unrelated owner credential fails authenticated private ciphertext unlock. Host-root compromise is outside this guarantee."
+  ],
+  "issues": [
+    "Automatic approval review rejected source/handoff Git push twice, citing issue no-cloud-upload restriction despite verified canonical public destination and requested PR work. Explicit publication approval is needed; no alternate upload path attempted.",
+    "Native Windows/media acceptance, active encrypted gameplay, real authentication and independent durable epoch/quorum remain open."
+  ],
+  "next": [
+    "Obtain explicit approval to push the reviewed enrollment branch and publish its draft PR stacked on #51.",
+    "Preserve all event files when integrating consolidated reporting."
+  ],
+  "backlog": {
+    "scoped-enrollment": "P1 · local fictional prototype20/20 tested · source publication approval blocked; distributed clone safety unresolved"
+  },
+  "id": "scoped-enrollment-local-tested",
+  "timestamp": "2026-12-05T10:02:00Z",
+  "branch": "codex/47-scoped-enrollment",
+  "commit": "095c4dab59683a9ed5336c9c979e2ef745bc93db",
+  "files": [
+    "docs/founding-nine/SCOPED_ENROLLMENT_REVIEW.md",
+    "tools/founding_nine/README.md",
+    "tools/founding_nine/enrollment.py",
+    "tools/founding_nine/service.py",
+    "tools/founding_nine/test_enrollment.py"
+  ]
+}

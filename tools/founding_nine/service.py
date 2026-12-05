@@ -43,6 +43,14 @@ class Authority:
                 CREATE TABLE IF NOT EXISTS credentials (
                     hash TEXT PRIMARY KEY, principal TEXT NOT NULL REFERENCES principals(id),
                     revoked INTEGER NOT NULL DEFAULT 0 CHECK(revoked IN (0,1)));
+                CREATE TABLE IF NOT EXISTS authority_hosts (
+                    id TEXT PRIMARY KEY, hash TEXT NOT NULL UNIQUE,
+                    revoked INTEGER NOT NULL DEFAULT 0 CHECK(revoked IN (0,1)));
+                CREATE TABLE IF NOT EXISTS garden_routes (
+                    garden TEXT PRIMARY KEY REFERENCES gardens(id),
+                    host TEXT NOT NULL REFERENCES authority_hosts(id),
+                    epoch INTEGER NOT NULL CHECK(epoch BETWEEN 1 AND 9007199254740991),
+                    state TEXT NOT NULL CHECK(state IN ('active','frozen','pending')));
                 CREATE TABLE IF NOT EXISTS accounts (
                     id TEXT PRIMARY KEY, garden TEXT UNIQUE REFERENCES gardens(id),
                     balance INTEGER NOT NULL CHECK(typeof(balance)='integer'),
@@ -111,22 +119,31 @@ class Authority:
     def provision_garden(self):
         """Trusted fictional fixture provisioning, deliberately absent from HTTP."""
         with self.connection(write=True) as db:
-            occupied = {row[0] for row in db.execute("SELECT slot FROM gardens")}
-            available = set(range(1, 10)) - occupied
-            if not available:
-                raise Rejected("Neighborhood has nine gardens")
-            principal, garden, receipt = opaque(), opaque(), opaque()
+            return self._provision_garden(db)
+
+    def _provision_garden(self, db, principal=None):
+        """Shared atomic fixture/enrollment grant; caller owns transaction."""
+        occupied = {row[0] for row in db.execute("SELECT slot FROM gardens")}
+        available = set(range(1, 10)) - occupied
+        if not available:
+            raise Rejected("Neighborhood has nine gardens")
+        create_credential = principal is None
+        if create_credential:
+            principal = opaque()
             db.execute("INSERT INTO principals VALUES (?,'gardener')", (principal,))
-            db.execute("INSERT INTO gardens VALUES (?,?,?)", (garden, principal, min(available)))
-            db.execute("INSERT INTO accounts VALUES (?,?,?)", (garden, garden, STARTER_RUNES))
-            db.execute("UPDATE accounts SET balance=balance-? WHERE id='starter-issuance'", (STARTER_RUNES,))
-            db.execute("INSERT INTO receipts VALUES (?,?,?,'fixture-starter','starter',?)",
-                       (receipt, principal, 'starter', int(time.time())))
-            db.executemany("INSERT INTO postings VALUES (?,?,?)", [
-                (receipt, garden, STARTER_RUNES), (receipt, 'starter-issuance', -STARTER_RUNES)])
-            db.execute("INSERT INTO starter_grants VALUES (?,?,?)", (principal, garden, receipt))
-            token = self._credential(db, principal)
-        return {'principal_id': principal, 'garden_id': garden, 'credential': token}
+        garden, receipt = opaque(), opaque()
+        db.execute("INSERT INTO gardens VALUES (?,?,?)", (garden, principal, min(available)))
+        db.execute("INSERT INTO accounts VALUES (?,?,?)", (garden, garden, STARTER_RUNES))
+        db.execute("UPDATE accounts SET balance=balance-? WHERE id='starter-issuance'", (STARTER_RUNES,))
+        db.execute("INSERT INTO receipts VALUES (?,?,?,'fixture-starter','starter',?)",
+                   (receipt, principal, 'starter', int(time.time())))
+        db.executemany("INSERT INTO postings VALUES (?,?,?)", [
+            (receipt, garden, STARTER_RUNES), (receipt, 'starter-issuance', -STARTER_RUNES)])
+        db.execute("INSERT INTO starter_grants VALUES (?,?,?)", (principal, garden, receipt))
+        result = {'principal_id': principal, 'garden_id': garden}
+        if create_credential:
+            result['credential'] = self._credential(db, principal)
+        return result
 
     def provision_report_owner(self):
         """Report role has no garden, transfer or mint privileges."""
@@ -149,7 +166,26 @@ class Authority:
                     db.execute("SELECT account,delta FROM postings WHERE receipt=? ORDER BY account", (receipt,))]
         return {**dict(row), 'postings': postings, 'environment': 'fictional-local'}
 
-    def transfer(self, token, destination, amount, operation_key):
+    @staticmethod
+    def _host(db, token):
+        if not isinstance(token, str) or len(token) != 64 or any(c not in '0123456789abcdef' for c in token):
+            raise Rejected("Host credential denied")
+        host = db.execute("SELECT id FROM authority_hosts WHERE hash=? AND revoked=0", (digest(token),)).fetchone()
+        if host is None:
+            raise Rejected("Host credential denied")
+        return host['id']
+
+    @classmethod
+    def _fence(cls, db, garden, host_credential, epoch):
+        route = db.execute("SELECT host,epoch,state FROM garden_routes WHERE garden=?", (garden,)).fetchone()
+        if route is not None:
+            host = cls._host(db, host_credential)
+            if type(epoch) is not int or route['state'] != 'active' or route['host'] != host or route['epoch'] != epoch:
+                raise Rejected("Stale or inactive authority route")
+        elif host_credential is not None or epoch is not None:
+            raise Rejected("No enrolled authority route")
+
+    def transfer(self, token, destination, amount, operation_key, *, host_credential=None, epoch=None):
         # JSON booleans and floats must never be treated as Rune integers.
         if type(amount) is not int or not 1 <= amount <= MAX_RUNES:
             raise Rejected("Amount must be a positive bounded integer")
@@ -161,7 +197,11 @@ class Authority:
             {'destination': destination, 'amount': amount}, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
         with self.connection(write=True) as db:
             principal = self._authenticate(db, token, 'gardener')
-            source = db.execute("SELECT id FROM gardens WHERE owner=?", (principal,)).fetchone()['id']
+            garden = db.execute("SELECT id FROM gardens WHERE owner=?", (principal,)).fetchone()
+            if garden is None:
+                raise Rejected("Garden enrollment required")
+            source = garden['id']
+            self._fence(db, source, host_credential, epoch)
             prior = db.execute("SELECT id,request_hash FROM receipts WHERE principal=? AND operation_key=?",
                                (principal, operation_key)).fetchone()
             if prior is not None:
@@ -189,16 +229,19 @@ class Authority:
 
     def wallet(self, token):
         with self.connection() as db:
+            db.execute("BEGIN")
             principal = self._authenticate(db, token, 'gardener')
             row = db.execute("""SELECT g.id garden_id,a.balance FROM gardens g
                                JOIN accounts a ON a.garden=g.id WHERE g.owner=?""", (principal,)).fetchone()
+            if row is None:
+                raise Rejected("Garden enrollment required")
             return dict(row)
 
     def report(self, token):
         with self.connection() as db:
-            self._authenticate(db, token, 'owner_reports')
             # One read transaction gives a coherent projection while transfers run.
             db.execute("BEGIN")
+            self._authenticate(db, token, 'owner_reports')
             occupied = db.execute("SELECT count(*) FROM gardens").fetchone()[0]
             circulation = db.execute("SELECT coalesce(sum(balance),0) FROM accounts WHERE garden IS NOT NULL").fetchone()[0]
             issued = -db.execute("SELECT balance FROM accounts WHERE id='starter-issuance'").fetchone()[0]
