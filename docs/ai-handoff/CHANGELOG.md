@@ -215,3 +215,10 @@
 - Union preserves exact earlier event bytes and actual agent contribution histories; generated reports are rendered from events.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
+
+## [2026-12-05T10:04:36Z · Issue 47 GitHub publication authorized and enrollment published](events/issue47-publication-approved.json)
+
+- Enrollment #52 runtime095c4da, report752e854, dependency-history mergeacd39cd; base #51.
+- Preserved prior events; appended publication correction without changing historical blocked milestones.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)

@@ -1,0 +1,40 @@
+{
+  "title": "Issue 47 GitHub publication authorized and enrollment published",
+  "status": "tested",
+  "summary": "Owner explicitly approved GitHub source and development-report publication. Enrollment draft PR #52 is published; prior automatic publication blocker is resolved. Native and production gates remain open.",
+  "pr": 50,
+  "conversation": [
+    "Owner: Yes — approved publishing enrollment source as a draft GitHub PR and updating handoff PR #50."
+  ],
+  "changes": [
+    "Enrollment #52 runtime095c4da, report752e854, dependency-history mergeacd39cd; base #51.",
+    "Preserved prior events; appended publication correction without changing historical blocked milestones."
+  ],
+  "tests": [
+    "PASS — generator and diff validation after report-history merge; runtime source unchanged from reviewed20-case suite."
+  ],
+  "decisions": [
+    "Publish code and development reports only; no player-data/cloud-save upload, release, deployment or main merge."
+  ],
+  "next": [
+    "Review #48 then #49 then #51 then #52; review separate #43/#44/#45 and resolve native/security acceptance gates."
+  ],
+  "backlog": {
+    "founding-nine": "P1 · enrollment draft #52 published after owner approval · production security gates open",
+    "scoped-enrollment": "P1 · #52 reviewed fictional single-coordinator prototype · distributed migration blocked"
+  },
+  "id": "issue47-publication-approved",
+  "timestamp": "2026-12-05T10:04:36Z",
+  "branch": "codex/issue47-execution-handoff",
+  "commit": "7304d3ad9cb06c64529eb6adf54cf52bf3dfa952",
+  "files": [
+    "docs/ai-handoff/BACKLOG.md",
+    "docs/ai-handoff/CHANGELOG.md",
+    "docs/ai-handoff/CONVERSATION_LOG.md",
+    "docs/ai-handoff/DECISIONS.md",
+    "docs/ai-handoff/ISSUES.md",
+    "docs/ai-handoff/LATEST.md",
+    "docs/ai-handoff/TEST_RESULTS.md",
+    "docs/ai-handoff/events/issue47-final-local-reviewed.json"
+  ]
+}

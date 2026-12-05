@@ -245,3 +245,9 @@
 - NOT_RUN — native Windows/media acceptance, active encrypted-at-rest gameplay adoption, distributed restored-authority split-brain protection and production security acceptance.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
+
+## [2026-12-05T10:04:36Z · Issue 47 GitHub publication authorized and enrollment published](events/issue47-publication-approved.json)
+
+- PASS — generator and diff validation after report-history merge; runtime source unchanged from reviewed20-case suite.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)
