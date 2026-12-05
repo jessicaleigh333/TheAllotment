@@ -46,3 +46,10 @@
 - Codex portable_saves implemented a new dependent review branch on #49; architecture_review independently reviewed exact e243aaa and cleared fictional enrollment contract testing only.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
+
+- Owner issue #47 requested scoped enrollment after save boundary review and concrete reviewable PRs.
+- Resumed preserved partial enrollment after interruption; completed tests and documentation without touching real saves.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)

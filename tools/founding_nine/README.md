@@ -39,7 +39,7 @@ Trusted local fixture provisioning creates independent random principal/Garden I
 
 `Authority.rotate(existing_credential)` revokes that gardener's prior credentials and returns a fresh one while retaining the principal, Garden ID, balance and starter receipt. Revoked tokens stop working at the service. This is replacement while the old credential is available, not lost-key recovery. An owner-report credential cannot rotate another gardener. Reopening the same SQLite database preserves those invariants. There is no local-save balance upload or conversion of private harvests into verified Runes.
 
-Receipts/postings have append-only SQL triggers. Reconciliation checks zero-sum balances, two zero-sum postings per receipt and every account's balance against its postings. A database administrator can bypass these local controls; independent audit and secure authority recovery remain production requirements. The prototype has no asset/inventory transfer, gardener mutation API, invitations, epoch migration, economy reversals, real auth/recovery, token expiry/rate limiting, durable audit export or PostgreSQL support. Those are separate F3/F4 acceptance work, not implied by passing SQLite tests.
+Receipts/postings have append-only SQL triggers. Reconciliation checks zero-sum balances, two zero-sum postings per receipt and every account's balance against its postings. A database administrator can bypass these local controls; independent audit and secure authority recovery remain production requirements. The original F1 baseline has no asset/inventory transfer, gardener mutation API, invitations, epoch migration, economy reversals, real auth/recovery, token expiry/rate limiting, durable audit export or PostgreSQL support. The scoped enrollment follow-up below adds invitations and central route epochs only. Those are separate F3/F4 acceptance work, not implied by passing SQLite tests.
 
 ## Actual verification
 
@@ -50,3 +50,12 @@ python -m unittest tools.founding_nine.test_service -v
 Nine tests pass on Linux/Python 3.12, including two simultaneous final-slot requests; credential rotation/reopen and single grant continuity; actor-scoped retries and payload mismatch; parallel overspend and concurrent duplicate request; invalid numeric inputs/role denial; actual subprocess death after debit and subsequent rollback/reopen; append-only posting guards and balanced-account tamper detection; full posting/account reconciliation; and real loopback HTTP owner-only, read-only, no-private-fields checks. The sandbox initially denied socket creation (`PermissionError: Operation not permitted`); the identical suite passed with approved loopback execution outside that sandbox. No native Windows, public TLS, hardware, production concurrency or live deployment was tested.
 
 The [fictional dashboard capture](../../docs/ai-handoff/evidence/founding-nine/dashboard.png) was rendered from the actual authorized loopback service in Chromium at 800×480 after one committed transfer between nine fixture gardens. Browser assertions confirmed nine slot indicators, 9,000 circulating Runes, reconciliation and a 426px body without vertical overflow. The first layout assertion found overflow; reduced spacing fixed it. The capture was reviewed for private data and contains only fictional aggregates. This demonstrates a compact software layout, not final display hardware or a fully monitored appliance.
+
+## Scoped enrollment follow-up
+
+The library-only enrollment extension and its precise central-coordinator limits
+are documented in [the scoped enrollment report](../../docs/founding-nine/SCOPED_ENROLLMENT_REVIEW.md).
+It adds fictional owner-plus-eight admission, recipient-bound expiring invitations,
+self credential revocation and centrally fenced route migration. It does not add
+HTTP mutations, distributed consensus, private-save access or production auth.
+Run `python -m unittest tools.founding_nine.test_enrollment -v` for its eleven cases.
