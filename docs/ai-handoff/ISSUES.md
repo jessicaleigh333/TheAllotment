@@ -180,3 +180,10 @@
 - Active encrypted working saves, native Windows/media, trusted distributed authority recovery, shared inventory and connector publication remain gated.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
+
+## [2026-12-05T10:03:03Z · Issue 47 local execution and review complete; new publication blocked](events/issue47-final-local-reviewed.json)
+
+- BLOCKED PUBLICATION — automatic approval review rejected the enrollment push twice, including after authorization/public-remote evidence, interpreting no-cloud-upload as covering GitHub source/handoff publication. No alternate publication route was used.
+- Native Windows runner/build-pair acceptance, removable-media recovery, active encrypted working saves, owner visual approval and independent production security review remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)

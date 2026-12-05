@@ -161,3 +161,11 @@
 - No private save filesystem access or production security certification is claimed.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
+
+## [2026-12-05T10:03:03Z · Issue 47 local execution and review complete; new publication blocked](events/issue47-final-local-reviewed.json)
+
+- Review dependency order remains #48 -> #49 -> #51 -> local enrollment; #43/#44/#45 are separate focused PRs. No automatic merge.
+- Central single-coordinator epoch tests do not establish safety for copied/restored coordinator databases; distributed activation remains blocked.
+- Keep private offline saves and harvest Runes separate from authoritative shared value; software bearer credentials are not hardware-backed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)

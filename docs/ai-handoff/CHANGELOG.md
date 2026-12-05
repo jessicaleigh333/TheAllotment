@@ -206,3 +206,12 @@
 - Appended actual resumed reviewer contribution to agent registry.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
+
+## [2026-12-05T10:03:03Z · Issue 47 local execution and review complete; new publication blocked](events/issue47-final-local-reviewed.json)
+
+- Published #43 head18accbd, #44 headd114a01, #45 headb4cf162 and #51 head4492725 remain separate drafts; #50 published checkpoint remainsdc1f860.
+- Local enrollment source095c4da, history correction697a655, report752e854; independent review source648690d/report30de8ad. No new enrollment PR was created.
+- Combined-source verification sourcefc323f1108d9e3067e5eb1a7cecdca4cd4fa5d89 is retained on codex/47-integration-verification.
+- Union preserves exact earlier event bytes and actual agent contribution histories; generated reports are rendered from events.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)

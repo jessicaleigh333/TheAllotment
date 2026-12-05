@@ -235,3 +235,13 @@
 - PASS — git diff --check.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
+
+## [2026-12-05T10:03:03Z · Issue 47 local execution and review complete; new publication blocked](events/issue47-final-local-reviewed.json)
+
+- PASS — primary independent enrollment11/11 at095c4da; reviewer covered20 combined enrollment/service cases across19 sandbox passes and one approved loopback HTTP rerun, no skips.
+- PASS — resumed integration five Godot4.6.3 suites on fresh disposable XDG roots: seed-to-sale, portable vault, production40000 greenhouse, legacy vault and garden guides.
+- PASS — earlier exacte243aaa encrypted generation/export27/27 including actual Godot snapshot, independently rerun by primary and reviewer.
+- PASS — resumed reporting/dispatch4/4, generated validation and diff check; prior #51 event/registry restoration verified byte-exact.
+- NOT_RUN — native Windows/media acceptance, active encrypted-at-rest gameplay adoption, distributed restored-authority split-brain protection and production security acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
