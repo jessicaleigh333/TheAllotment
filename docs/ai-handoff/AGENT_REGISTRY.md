@@ -216,3 +216,7 @@ No live credentials or saves used. A canonical public-remote/explicit reviewable
 | resumed-reporting | Final event union and review docs ready locally; publication blocked | Existing published #50 remainsdc1f860; additional source/reports remain local | Explicit approval required for blocked enrollment and updated handoff publication |
 
 Automatic approval review rejected the enrollment push twice, including after public-remote and owner-assignment evidence, stating that the no-cloud-upload constraint covered GitHub source/handoff publication. The primary stopped publication rather than using another branch or tool. Earlier approved published commits remain intact. This blocker concerns publishing the new local enrollment and consolidated handoff, not a runtime test failure. No new enrollment PR was created.
+
+## 2026-12-05 publication approval follow-up
+
+Owner explicitly approved GitHub enrollment source and updated development handoff publication. Primary published draft #52 (runtime095c4da, dependency reconciliationacd39cd); the earlier automatic publication blocker is resolved. Prior blocked entries remain historical. No player-data upload, main merge, deployment or release.
