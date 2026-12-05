@@ -107,3 +107,10 @@
 - This is internal development boundary review, not independent production security certification or F2 completion.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- Automatic approval review rejected enrollment push twice after evidence, citing no-cloud-upload constraint; publication needs explicit approval.
+- Active encrypted working saves, native Windows/media, trusted distributed authority recovery, shared inventory and connector publication remain gated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)

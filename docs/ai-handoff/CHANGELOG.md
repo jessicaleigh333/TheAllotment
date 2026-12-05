@@ -123,3 +123,10 @@
 - Reviewed Godot explicit snapshot, encrypted manifest/generation/CAS, authenticated restore completion, recovery-new-root, CLI and boundary documentation at e243aaa5d696d8a5983786ee3cc1358542efbbc0.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- Reviewed enrollment095c4da and corrected handoff697a655; review document source648690d.
+- Appended actual resumed reviewer contribution to agent registry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)

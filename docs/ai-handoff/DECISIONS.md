@@ -81,3 +81,10 @@
 - Generation CAS revisions are store-local and cannot serve as shared economic or migration epochs. Authority receives no private save paths/keys.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- Scope remains fictional software credentials and one current central SQLite coordinator, with explicit clone/fork limitation.
+- No private save filesystem access or production security certification is claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)

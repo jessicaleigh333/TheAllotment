@@ -146,3 +146,12 @@
 - PASS — original12 backup cases remain compatible after in-memory envelope extraction; no active original saves used in fault tests.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- PASS — independent enrollment+service run:19/20 passed; existing HTTP test blocked by sandbox socket PermissionError.
+- PASS — approved rerun of only the blocked owner-only read-only loopback HTTP test:1/1; all20 cases covered passing across two executions.
+- PASS — empty diffs against4492725 for portable-generations-native-boundary-tested.json and AGENT_REGISTRY.md at697a655; generated handoff check passed.
+- PASS — git diff --check.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)

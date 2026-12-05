@@ -95,3 +95,9 @@ All delegated deliverables above are complete for this session's bounded scopes.
 | UTC date | Agent | Follow-up assignment | Observed result | Boundary / next |
 | --- | --- | --- | --- | --- |
 | 2026-11-30 | architecture_review | Independent new encrypted-generation boundary review after ordered #48/#49 review | Reviewed e243aaa;27/27 backup/generation tests pass with actual native capture and no skips; confirmed and retested extra-file restore rejection; recovery/partial-restore findings addressed | Fictional scoped enrollment gate passed; active encrypted-at-rest gameplay, whole-session locking and native Windows/media F2 gates remain open. Review source18451e0. |
+
+## 2026-12-05 resumed independent enrollment review
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence / next |
+| --- | --- | --- | --- | --- |
+| resume-review (project-local) | primary | Independently review resumed issue #47 scoped enrollment | Runtime095c4da reviewed;20 cases covered passing across19 sandbox cases plus approved sole HTTP rerun; reporting correction697a655 independently verified | Review document648690d; no blocking local-scope finding; publication remains blocked by automatic approval review, no alternate push attempted |

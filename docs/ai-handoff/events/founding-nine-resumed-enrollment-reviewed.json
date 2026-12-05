@@ -1,0 +1,40 @@
+{
+  "title": "Scoped enrollment independently reviewed locally; publication blocked",
+  "status": "tested",
+  "summary": "Internal review found no blocking defect for fictional single-coordinator enrollment at095c4da; corrected697a655 restores prior save event/history. New review and handoff stay local after automatic push rejection.",
+  "pr": 50,
+  "conversation": [
+    "Owner requested resuming issue47 execution and shared handoff; primary delegated independent enrollment review."
+  ],
+  "changes": [
+    "Reviewed enrollment095c4da and corrected handoff697a655; review document source648690d.",
+    "Appended actual resumed reviewer contribution to agent registry."
+  ],
+  "tests": [
+    "PASS — independent enrollment+service run:19/20 passed; existing HTTP test blocked by sandbox socket PermissionError.",
+    "PASS — approved rerun of only the blocked owner-only read-only loopback HTTP test:1/1; all20 cases covered passing across two executions.",
+    "PASS — empty diffs against4492725 for portable-generations-native-boundary-tested.json and AGENT_REGISTRY.md at697a655; generated handoff check passed.",
+    "PASS — git diff --check."
+  ],
+  "decisions": [
+    "Scope remains fictional software credentials and one current central SQLite coordinator, with explicit clone/fork limitation.",
+    "No private save filesystem access or production security certification is claimed."
+  ],
+  "issues": [
+    "Automatic approval review rejected enrollment push twice after evidence, citing no-cloud-upload constraint; publication needs explicit approval.",
+    "Active encrypted working saves, native Windows/media, trusted distributed authority recovery, shared inventory and connector publication remain gated."
+  ],
+  "next": [
+    "Obtain explicit authorization for publishing source and reviewed handoff to GitHub, then publish draft enrollment PR stacked on51 and refresh50 without merging."
+  ],
+  "backlog": {
+    "founding-nine-enrollment": "P1 · local prototype reviewed/tested20cases · GitHub publication blocked; distributed/native/product gates open"
+  },
+  "id": "founding-nine-resumed-enrollment-reviewed",
+  "timestamp": "2026-12-05T10:02:19Z",
+  "branch": "codex/founding-nine-review-round2",
+  "commit": "648690d02dd64e35dc313e1932882b5650c7a961",
+  "files": [
+    "docs/founding-nine/ENROLLMENT_REVIEW_2026-12-05.md"
+  ]
+}
