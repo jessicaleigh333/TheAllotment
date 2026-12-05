@@ -4,7 +4,7 @@ Track actual agents and their delegated assignments, not hypothetical roles or b
 
 ## Current roster
 
-The current roster below records actual assignments visible in the owner's 2026-11-30 execution round. These are project-local aliases, not external identities. Earlier session records remain in the history below; they do not imply that earlier workers are still running.
+The roster below records the 2026-11-30 execution round; current resumed workers are recorded in the 2026-12-05 continuation section. These are project-local aliases, not external identities. Earlier session records remain in the history below; they do not imply that earlier workers are still running.
 
 | Agent ID | Display name | Specialty | Parent/delegator | Assignment ID | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -170,3 +170,15 @@ The primary's first 52-case baseline run had 51 passes and one missing declared 
 | architecture_review | primary | Independently review save boundary before fictional enrollment | Exact e243aaa source review and independent27/27 test run PASS; extra-file/restore/recovery findings corrected before freeze | Gate supports fictional scoped-enrollment contract tests only; production/F2 acceptance remains open |
 
 Aliases identify actual delegated agents in this session. Portable source snapshot stays in disposable test data and is not committed. A first push auto-review rejection was resolved by verifying the exact public canonical remote, authenticated push permission, reviewed source-only payload and the owner's explicit reviewable-PR instruction; the same push then succeeded. No release, deployment, automatic merge or game save upload occurred.
+
+## 2026-12-05 resumed execution
+
+The owner asked to resume the interrupted execution round. Earlier workers are historical contributors; they are not assumed to remain active. The primary inspected the published PRs and preserved existing worktrees. These are actual newly delegated project-local aliases.
+
+| Agent alias | Delegator | Assignment | Observed status | Verification / next |
+| --- | --- | --- | --- | --- |
+| resumed-primary | Owner | Resume #47, independently verify remaining integration/enrollment and final handoff | Active | Published #43/#44/#50/#51 evidence preserved; no automatic merge or release |
+| resumed-enrollment | resumed-primary | Resume partially written scoped enrollment on existing worktree/branch | Active | Save boundary gate was independently passed at e243aaa; implementation/test evidence pending |
+| resumed-reporting | resumed-primary | Reconcile final events and refresh existing draft #50 | Active | Reporting clean at f5dc1e5 matching published #50; retain every earlier event and registry history |
+
+The interrupted local integration had reported seed-to-sale and portable-vault checks passing; remaining integration results must be inspected or rerun before a complete combined-suite claim. Native Windows/media acceptance and active encrypted working-save adoption remain open. No release, production network, hardware purchase, cloud upload or merge is authorized by resumption.
