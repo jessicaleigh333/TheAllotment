@@ -182,3 +182,12 @@ The owner asked to resume the interrupted execution round. Earlier workers are h
 | resumed-reporting | resumed-primary | Reconcile final events and refresh existing draft #50 | Active | Reporting clean at f5dc1e5 matching published #50; retain every earlier event and registry history |
 
 The interrupted local integration had reported seed-to-sale and portable-vault checks passing; remaining integration results must be inspected or rerun before a complete combined-suite claim. Native Windows/media acceptance and active encrypted working-save adoption remain open. No release, production network, hardware purchase, cloud upload or merge is authorized by resumption.
+
+## 2026-12-05 combined-source verification
+
+| Agent alias | Delegator | Observed contribution | Evidence | Remaining gate |
+| --- | --- | --- | --- | --- |
+| resumed-integration | resumed-primary | Independently reran five combined Godot regressions on preserved local integration | Exact source `fc323f1108d9e3067e5eb1a7cecdca4cd4fa5d89`, durable branch `codex/47-integration-verification`; all five exit 0 with no SCRIPT ERROR | No main merge, native Windows/media or production acceptance inferred |
+| resumed-reporting | resumed-primary | Preserved all prior histories and published resume checkpoint | Source `529db68`, report `dc1f860`; generated validation, diff check and four reporting/dispatch tests pass | Final enrollment evidence and review still pending |
+
+The combined source composes the saved generation boundary with #43, #44 and #45. The resumed integration agent reported PASS for `verify_seed_to_sale`, `verify_portable_vault` (actual snapshot), `verify_greenhouse_market` (40,000 production price), `verify_local_vault` and `verify_garden_guides`, each on fresh independent disposable XDG roots using Godot 4.6.3. Import exited 0 with auxiliary sandbox TCP/editor-settings warnings. These are Linux software checks, not native Windows or removable-media verification.
