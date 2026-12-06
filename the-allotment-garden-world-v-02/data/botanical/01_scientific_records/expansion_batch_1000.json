@@ -55,22 +55,29 @@
       "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Abeliophyllum%20distichum",
-        "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/"
+        "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/",
+        "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/"
       ],
       "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun or partial shade",
+        "soil": "Drained clay, loam or sand",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Drought tolerant",
+        "hardiness_zones": [
+          "4a",
+          "8b"
+        ]
       },
       "growth": {
         "mature_height_m": [
           0.914,
           1.524
         ],
-        "mature_width_m": null,
+        "mature_width_m": [
+          0.9144,
+          1.2192
+        ],
         "maturity_days": null
       },
       "propagation": null,
@@ -83,8 +90,182 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flowering_sequence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flower_petals": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flower_scent": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/leaf_margin": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/stem_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/common-name/miseonnamu/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
         }
-      }
+      },
+      "family": "Oleaceae",
+      "life_cycle": "Deciduous woody perennial",
+      "native_range": "Korea",
+      "growth_rate": "Rapid",
+      "growth_habit": "Rounded multistem shrub with arching branches",
+      "fruit_type": "Samara",
+      "flower_color": "White to pale pink",
+      "flowering_season": "March–April",
+      "flowering_sequence": "Flowers precede foliage",
+      "flower_petals": 4,
+      "flower_scent": "Mild",
+      "leaf_arrangement": "Opposite",
+      "leaf_shape": "Elliptical or ovate",
+      "leaf_margin": "Entire",
+      "leaf_length_m": [
+        0.0508,
+        0.0889
+      ],
+      "stem_note": "Four-sided stems with corky ridges",
+      "maintenance": "Low"
     },
     {
       "id": "species-acanthus-mollis",
@@ -99,21 +280,35 @@
       ],
       "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
+        "light": "Sun or partial shade; shade reduces scorch in hot climates",
         "soil": "Fertile, freely draining soil; tolerates varied soil types except wet ground",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Drought tolerant after establishment",
+        "hardiness_zones": [
+          "7a",
+          "10b"
+        ]
       },
       "growth": {
         "mature_height_m": [
           0.914,
           1.829
         ],
-        "mature_width_m": null,
-        "maturity_days": null
+        "mature_width_m": [
+          0.6096,
+          0.9144
+        ],
+        "maturity_days": null,
+        "reported_flowering_height_m": [
+          1.524,
+          1.8288
+        ]
       },
-      "propagation": null,
+      "propagation": [
+        "root cutting",
+        "division",
+        "seed"
+      ],
       "ecology": null,
       "safety": null,
       "publication_status": "research_only",
@@ -129,8 +324,189 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/growth/reported_flowering_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/propagation_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/spread_method": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/dormancy": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flower_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/inflorescence_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/pest_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/regional_invasiveness_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/historical_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
         }
-      }
+      },
+      "family": "Acanthaceae",
+      "life_cycle": "Herbaceous perennial",
+      "native_range": "Europe and Africa",
+      "growth_rate": "Rapid",
+      "propagation_season": "Early spring for cuttings or division",
+      "spread_method": "Rhizomes",
+      "dormancy": "May become dormant during dry summers",
+      "flowering_season": "May–July",
+      "flower_color": "White with purple upper lip",
+      "flower_length_m": 0.0508,
+      "inflorescence_length_m": [
+        0.3048,
+        0.6096
+      ],
+      "fruit_type": "Capsule",
+      "pest_note": "Slugs and snails",
+      "disease_note": "Powdery mildew",
+      "maintenance": "Root barriers can limit spread; winter mulch protects roots",
+      "regional_invasiveness_note": "Invasive in parts of the United States",
+      "historical_uses": "Foliage inspired Corinthian architectural ornament"
     },
     {
       "id": "species-adiantum-pedatum",
@@ -145,22 +521,28 @@
       ],
       "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Dappled to deep shade",
+        "soil": "Humus-rich, freely draining soil",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Moist preferred; mild drought tolerated",
+        "hardiness_zones": [
+          "3a",
+          "8b"
+        ]
       },
       "growth": {
         "mature_height_m": [
           0.305,
           0.914
         ],
-        "mature_width_m": null,
+        "mature_width_m": [
+          0.4572,
+          0.9144
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": "Division",
+      "ecology": "Shelter for small mammals; nesting material for birds",
       "safety": null,
       "publication_status": "research_only",
       "field_evidence": {
@@ -169,8 +551,169 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/spread_method": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/dormancy": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/reproductive_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/stem_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/pest_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/stress_symptoms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
         }
-      }
+      },
+      "family": "Pteridaceae",
+      "life_cycle": "Perennial fern",
+      "native_range": "North America",
+      "natural_habitat": "Shaded moist woodland slopes and ravines",
+      "growth_rate": "Medium",
+      "spread_method": "Slowly branching creeping rhizomes",
+      "dormancy": "Winter frond dieback",
+      "reproductive_note": "Spore-bearing; no flowers or fruits",
+      "leaf_color": "Blue-green",
+      "leaf_shape": "Fan-shaped divisions",
+      "stem_color": "Dark reddish brown to black",
+      "resistance": "Deer and deep shade",
+      "pest_note": "Florida fern caterpillar",
+      "stress_symptoms": "Frond browning under hot, dry or excessively sunny conditions"
     },
     {
       "id": "species-acorus-americanus",
@@ -836,7 +1379,8 @@
       "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Aronia%20melanocarpa",
-        "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/"
+        "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/",
+        "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/"
       ],
       "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
@@ -844,18 +1388,24 @@
         "soil": "Wide range of soils, including boggy ground",
         "ph_range": null,
         "water": "Tolerates wet soil",
-        "hardiness_zones": null
+        "hardiness_zones": [
+          "3a",
+          "8b"
+        ]
       },
       "growth": {
         "mature_height_m": [
           0.914,
           3.048
         ],
-        "mature_width_m": null,
+        "mature_width_m": [
+          0.9144,
+          1.8288
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": "Seed",
+      "ecology": "Fruit attracts birds; flowers support pollinators",
       "safety": null,
       "publication_status": "research_only",
       "field_evidence": {
@@ -882,8 +1432,199 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/edibility": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/fruit_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/harvest_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/fruit_production_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flower_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flower_petals": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/flowers_per_cluster": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/leaf_margin": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/common-name/black-berried-aronia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Horticultural profile; dimensions converted to SI; regional flowering windows and qualitative tolerance not universal simulation coefficients."
         }
-      }
+      },
+      "family": "Rosaceae",
+      "life_cycle": "Deciduous woody perennial",
+      "native_range": "Eastern North America",
+      "growth_habit": "Spreading multistem shrub",
+      "resistance": "Drought and variable soil moisture",
+      "edibility": "Astringent edible fruit suitable for preserves",
+      "fruit_type": "Pome",
+      "fruit_color": "Purple-black",
+      "fruit_width_m": 0.0127,
+      "harvest_season": "August–September",
+      "fruit_production_note": "Best production in full sun",
+      "flower_color": "Cream-white to pink",
+      "flowering_season": "May–June",
+      "flower_length_m": 0.00762,
+      "flower_petals": 5,
+      "flowers_per_cluster": [
+        5,
+        6
+      ],
+      "leaf_arrangement": "Alternate",
+      "leaf_margin": "Serrated",
+      "fall_color": "Red to burgundy",
+      "maintenance": "Low"
     },
     {
       "id": "species-acanthus-spinosus",
