@@ -17686,17 +17686,17 @@
       "name": "Yellowwood",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Cladrastis%20kentukea",
         "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Inspected university profile; dimensions converted to SI. Source-reported values retained separately when appropriate. No numerical water coefficients inferred. Runtime approval unchanged.",
       "environment": {
         "light": null,
-        "soil": null,
+        "soil": "Average garden soil",
         "ph_range": null,
-        "water": null,
+        "water": "Moist; drought tolerant after establishment",
         "hardiness_zones": null
       },
       "growth": {
@@ -17705,9 +17705,167 @@
         "maturity_days": null
       },
       "propagation": null,
-      "ecology": null,
+      "ecology": "Provides pollen and nectar for pollinators and nesting sites for songbirds",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_synonyms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pruning_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pruning_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/winter_damage": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/frost_damage": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "scientific_synonyms": [
+        "Cladrastis lutea"
+      ],
+      "habit": "Open spreading crown",
+      "root_system": "Deep roots",
+      "transplant_note": "Difficult to transplant due to deep roots",
+      "drought_tolerance": "After establishment",
+      "wind_tolerance": "Shelter from winter winds",
+      "flowering_season": "Spring",
+      "inflorescence": "Pendulous panicles",
+      "fruit_color": "Yellow-brown",
+      "fruit_type": "Pod",
+      "fall_color": [
+        "yellow",
+        "orange"
+      ],
+      "bark": "Smooth gray",
+      "pruning_season": "Summer to avoid sap bleeding",
+      "pruning_note": "Correct weak branch forks",
+      "common_diseases": [
+        "Verticillium wilt"
+      ],
+      "winter_damage": "Wind and snow can break limbs",
+      "frost_damage": "Late frost may damage flowers",
+      "landscape_uses": [
+        "shade tree",
+        "woodland",
+        "meadow",
+        "wildlife garden"
+      ]
     },
     {
       "id": "species-rhododendron-maximum",
@@ -17929,28 +18087,266 @@
       "name": "Kousa dogwood",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Cornus%20kousa",
         "https://plants.ces.ncsu.edu/plants/cornus-kousa/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Inspected university profile; dimensions converted to SI. Source-reported values retained separately when appropriate. No numerical water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Sun or moderate shade; light afternoon shade preferred",
+        "soil": "Well drained",
+        "ph_range": "Acidic",
+        "water": "Some dryness tolerated; intolerant of waterlogging",
         "hardiness_zones": null
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_mature_height_m": 9.144
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_bract_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_bract_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color_duration_days": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spread_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-kousa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Cornaceae",
+      "life_cycle": "Deciduous woody tree",
+      "habit": "Young upright conical or vase form; older trees broad and rounded with horizontal limbs",
+      "growth_rate": "Slow",
+      "root_system": "Shallow",
+      "transplant_season": "Early spring",
+      "drought_tolerance": "Greater than Cornus florida according to source",
+      "deer_resistance": "Mild",
+      "flowering_season": "Late spring after leaf emergence",
+      "flower_bract_color": [
+        "cream",
+        "white",
+        "pink"
+      ],
+      "flower_bract_shape": "Pointed",
+      "fruit_type": "Drupe",
+      "fruit_color": [
+        "red",
+        "pink"
+      ],
+      "fruiting_season": "Late summer to autumn",
+      "leaf_color": "Glossy dark green",
+      "fall_color": [
+        "reddish-purple",
+        "scarlet"
+      ],
+      "fall_color_duration_days": [
+        21,
+        35
+      ],
+      "bark": "Mature bark exfoliates in tan and brown patches",
+      "spread_note": "Numerous volunteer seedlings possible",
+      "common_pests": [
+        "calico scale",
+        "dogwood borer",
+        "dogwood sawfly",
+        "Japanese maple scale",
+        "leafhoppers",
+        "oystershell scale"
+      ],
+      "common_diseases": [
+        "Botrytis blight",
+        "crown canker",
+        "bacterial leaf scorch",
+        "powdery mildew",
+        "Septoria leaf spot"
+      ],
+      "landscape_uses": [
+        "specimen",
+        "shrub border",
+        "woodland",
+        "pollinator garden"
+      ],
+      "cultivar_examples": [
+        "Blue Shadow",
+        "Gold Cup",
+        "Gold Star",
+        "Greensleeves",
+        "Lustgarden Weeping",
+        "Milky Way",
+        "Moonbeam",
+        "Rutpink",
+        "Samaritan",
+        "Satomi",
+        "Summer Fun",
+        "Wolf Eyes"
+      ]
     },
     {
       "id": "species-rhododendron-periclymenoides",
@@ -18376,28 +18772,236 @@
       "name": "Cornelian cherry",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Cornus%20mas",
         "https://plants.ces.ncsu.edu/plants/cornus-mas/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Inspected university profile; dimensions converted to SI. Source-reported values retained separately when appropriate. No numerical water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Partial to full shade per source narrative",
+        "soil": "Rich, well drained",
         "ph_range": null,
-        "water": null,
+        "water": "Moist",
         "hardiness_zones": null
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_max_height_m": 7.62,
+        "reported_max_width_m": 6.096
       },
-      "propagation": null,
+      "propagation": [
+        "semi-hardwood cuttings",
+        "hardwood cuttings",
+        "grafting"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_max_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_max_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spread_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/disease_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Cornaceae",
+      "life_cycle": "Deciduous shrub or small tree",
+      "native_range": "Europe and Caucasus",
+      "maintenance": "Low",
+      "spread_note": "Produces suckers; remove to control spread",
+      "flowering_season": "Late winter to early spring before leaves emerge",
+      "flower_color": "Yellow",
+      "inflorescence": "Small clusters",
+      "leaf_color": "Glossy green",
+      "fruit_color": "Dark red",
+      "fruit_shape": "Olive-like",
+      "fruiting_season": "Mid-summer ripening",
+      "fall_color": [
+        "green",
+        "yellow",
+        "occasional reddish-purple"
+      ],
+      "bark": "Scaly exfoliating mature bark",
+      "disease_resistance": "Strong resistance to dogwood anthracnose and dogwood borer",
+      "common_pests": [
+        "calico scale",
+        "dogwood sawfly",
+        "Japanese maple scale",
+        "leafhoppers",
+        "oystershell scale"
+      ],
+      "common_diseases": [
+        "Botrytis blight",
+        "crown canker",
+        "bacterial leaf scorch",
+        "powdery mildew",
+        "Septoria leaf spot"
+      ],
+      "landscape_uses": [
+        "hedge",
+        "screen",
+        "woodland",
+        "shrub border"
+      ],
+      "cultivar_examples": [
+        "Alba",
+        "Elegantissima",
+        "Flava",
+        "Golden Glory",
+        "Macrocarpa",
+        "Nana",
+        "Spring Glow",
+        "Variegata",
+        "Xanthocarpa"
+      ]
     },
     {
       "id": "species-rosa-carolina",
@@ -18823,28 +19427,214 @@
       "name": "Japanese cedar",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Cryptomeria%20japonica",
         "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Inspected university profile; dimensions converted to SI. Source-reported values retained separately when appropriate. No numerical water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Full sun, dappled light or partial shade",
+        "soil": "Rich, well drained; adaptable",
+        "ph_range": "Acidic preferred",
+        "water": "Moist",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          15.24,
+          21.336
+        ],
+        "mature_width_m": [
+          6.096,
+          9.144
+        ],
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/salt_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_size_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/male_cone_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/source_reported_male_cone_size_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/historical_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_dimension_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Cupressaceae",
+      "life_cycle": "Needled evergreen tree",
+      "native_range": "Central and southern Japan and China per source",
+      "habit": "Conical to pyramidal",
+      "maintenance": "Low",
+      "deer_resistance": true,
+      "salt_tolerance": "Slight",
+      "bark": "Reddish-brown exfoliating",
+      "leaf_shape": "Saber-shaped, curved inward toward branch",
+      "leaf_size_note": "Needle lengths vary along a branch",
+      "male_cone_shape": "Rounded terminal clusters",
+      "source_reported_male_cone_size_m": [
+        0.0127,
+        0.0254
+      ],
+      "common_diseases": [
+        "leaf spot",
+        "leaf blight",
+        "fungal problems"
+      ],
+      "landscape_uses": [
+        "specimen",
+        "screen",
+        "naturalized garden"
+      ],
+      "historical_uses": "Construction timber",
+      "cultivar_examples": [
+        "Benjamin Franklin",
+        "Black Dragon",
+        "Chapel View",
+        "Compacta",
+        "Dragon Prince",
+        "Elegans",
+        "Giokumo",
+        "Globosa Nana",
+        "Magic Dragon",
+        "Tenzan",
+        "Yoshino"
+      ],
+      "cultivar_dimension_note": "Dwarf and taller cultivars must have separate size profiles"
     },
     {
       "id": "species-rosa-virginiana",
