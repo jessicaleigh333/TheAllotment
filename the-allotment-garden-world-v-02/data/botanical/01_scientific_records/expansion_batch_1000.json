@@ -20027,28 +20027,228 @@
       "name": "American beech",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Fagus%20grandifolia",
         "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; dimensions converted to SI. No water coefficients or growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Sun preferred; shade tolerated",
+        "soil": "Well drained, uncompacted",
+        "ph_range": "Acidic",
+        "water": "Moist; intolerant of saturated soil",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
-        "maturity_days": null
+        "mature_height_m": [
+          18.288,
+          24.384
+        ],
+        "mature_width_m": [
+          12.192,
+          24.384
+        ],
+        "maturity_days": null,
+        "size_note": "May exceed typical height range"
       },
-      "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "propagation": [
+        "seed"
+      ],
+      "ecology": "Nuts feed birds and mammals; beech blight aphid colonies support carnivorous harvester butterfly larvae",
+      "safety": "Extension lists low severity toxicity; edibility and preparation require separate review",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/size_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/soil_compaction_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/salt_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spread_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/winter_interest": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Fagaceae",
+      "life_cycle": "Deciduous perennial tree",
+      "native_range": "Eastern North America",
+      "habit": "Low branching",
+      "soil_compaction_tolerance": false,
+      "salt_tolerance": "Slight",
+      "deer_resistance": true,
+      "root_system": "Extensive shallow roots",
+      "spread_note": "Root suckers can form clonal groves",
+      "bark": "Smooth pale gray even with age",
+      "fall_color": "Golden bronze",
+      "winter_interest": "Dead leaves may persist into winter",
+      "fruit_type": "Triangular nut",
+      "fruiting_season": "Autumn",
+      "fruit_color": [
+        "brown",
+        "copper"
+      ],
+      "common_pests": [
+        "beech scale",
+        "beech blight aphid"
+      ],
+      "landscape_uses": [
+        "large woodland garden",
+        "shade tree",
+        "windbreak"
+      ]
     },
     {
       "id": "species-sarcococca-confusa",
@@ -20441,28 +20641,259 @@
       "name": "European beech",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Fagus%20sylvatica",
         "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; dimensions converted to SI. No water coefficients or growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun to partial shade",
+        "soil": "Well drained; more adaptable texture than American beech",
         "ph_range": null,
-        "water": null,
+        "water": "Moist; intolerant of waterlogging",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          15.24,
+          18.288
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "safety": "Raw nuts in large quantities and unripe nuts are toxic; no consumption recommendation",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/heat_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/urban_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pruning_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_margin": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/male_flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/female_flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/male_inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/female_inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Fagaceae",
+      "scientific_synonyms": [
+        "Castanea fagus",
+        "Fagus cuprea"
+      ],
+      "life_cycle": "Deciduous tree",
+      "native_range": "Central and southern Europe to Caucasus",
+      "natural_habitat": "Woodland",
+      "habit": "Short trunk, low branching and dense oval to rounded crown",
+      "heat_tolerance": false,
+      "urban_tolerance": false,
+      "deer_resistance": true,
+      "transplant_note": "Difficult to transplant",
+      "pruning_note": "Tolerates clipping for hedges",
+      "bark": "Thin smooth dark gray",
+      "leaf_shape": "Oval to elliptic",
+      "leaf_color": "Glossy dark green",
+      "leaf_margin": "Wavy with marginal hairs",
+      "flowering_season": "April–May",
+      "male_flower_color": "Yellow-green",
+      "female_flower_color": "Reddish brown",
+      "male_inflorescence": "Pendant round clusters on long stalks",
+      "female_inflorescence": "Short spikes",
+      "fruit_type": "Triangular nut in spiny bracts",
+      "fruiting_season": "Autumn",
+      "common_pests": [
+        "aphids",
+        "Japanese beetles",
+        "caterpillars",
+        "scale",
+        "borers on stressed trees"
+      ],
+      "common_diseases": [
+        "canker",
+        "beech bark disease",
+        "powdery mildew"
+      ],
+      "cultivar_examples": [
+        "Asplenifolia",
+        "Dawyck Purple",
+        "Pendula",
+        "Purple Fountain",
+        "Riversii",
+        "Tricolor",
+        "Zlatia"
+      ]
     },
     {
       "id": "species-vaccinium-arboreum",
@@ -20935,28 +21366,222 @@
       "name": "Ginkgo",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Ginkgo%20biloba",
         "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; dimensions converted to SI. No water coefficients or growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Full sun",
+        "soil": "Adaptable texture with good drainage",
+        "ph_range": "Broad tolerance",
+        "water": "Avoid saturated soil",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          15.24,
+          24.384
+        ],
+        "mature_width_m": [
+          9.144,
+          12.192
+        ],
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "grafting"
+      ],
       "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "safety": "Contact dermatitis possible; Extension lists low severity poison characteristics",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/heat_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pollution_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/salt_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seasonal_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/reproductive_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_size_examples_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Ginkgoaceae",
+      "life_cycle": "Long-lived deciduous woody tree",
+      "native_range": "South-central and southeastern China",
+      "habit": "Pyramidal",
+      "drought_tolerance": true,
+      "heat_tolerance": true,
+      "pollution_tolerance": true,
+      "salt_tolerance": "Moderate",
+      "leaf_shape": "Fan shaped, typically two lobes",
+      "fall_color": "Golden yellow",
+      "seasonal_note": "Autumn leaf fall creates a golden ground layer",
+      "reproductive_note": "Female trees bear fleshy-coated seeds with unpleasant odor; male grafted cultivars avoid seed litter",
+      "landscape_uses": [
+        "street tree",
+        "bonsai",
+        "winter garden"
+      ],
+      "cultivar_examples": [
+        "Autumn Gold",
+        "Chi Chi",
+        "Golden Globe",
+        "Jade Butterfly",
+        "Mariken",
+        "Princeton Sentry",
+        "Saratoga",
+        "Sky Tower",
+        "Weeping Wonder"
+      ],
+      "cultivar_size_examples_m": {
+        "Autumn_Gold": {
+          "height": 13.716,
+          "width": 7.62
+        },
+        "Chi_Chi": {
+          "height": 1.8288,
+          "width": 1.524
+        },
+        "Jade_Butterfly": {
+          "height": 4.2672,
+          "width": 2.4384
+        },
+        "Sky_Tower": {
+          "height": 5.4864,
+          "width": 2.4384
+        }
+      }
     },
     {
       "id": "species-viburnum-acerifolium",
@@ -21336,28 +21961,254 @@
       "name": "Honey locust",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Gleditsia%20triacanthos",
         "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; dimensions converted to SI. No water coefficients or growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun preferred; partial shade tolerated; not deep shade",
+        "soil": "Organic-rich and freely draining preferred; adaptable",
         "ph_range": null,
-        "water": null,
+        "water": "Moist preferred; broad tolerance",
         "hardiness_zones": null
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_max_height_m": 24.384,
+        "trunk_diameter_m": [
+          0.6096,
+          0.9144
+        ]
       },
-      "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "propagation": [
+        "seed",
+        "stem cutting"
+      ],
+      "ecology": "Supports bees, butterflies, moths and small mammals",
+      "safety": "Large thorns pose physical injury risk; prefer thornless cultivars near paths",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_max_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/trunk_diameter_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/salt_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pollution_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/thorn_length_m_max": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/thorn_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spread_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Fabaceae",
+      "scientific_synonyms": [
+        "Gleditsia ferox"
+      ],
+      "life_cycle": "Deciduous tree",
+      "native_range": "Central and eastern North America extending to Mexico",
+      "natural_habitat": "Open fields, roadsides and forests",
+      "habit": "Single trunk with broad flattened crown",
+      "growth_rate": "Rapid",
+      "drought_tolerance": "High after establishment",
+      "salt_tolerance": "High after establishment",
+      "wind_tolerance": "High after establishment",
+      "deer_resistance": true,
+      "pollution_tolerance": true,
+      "thorn_length_m_max": 0.0762,
+      "thorn_structure": "Stout single or three-branched thorns on trunk and branches",
+      "fruit_type": "Legume pod",
+      "spread_note": "Can become weedy in pasture; cutting promotes sprouts",
+      "common_pests": [
+        "borers",
+        "webworms",
+        "locust leafminers"
+      ],
+      "common_diseases": [
+        "leaf spot",
+        "canker",
+        "witches' broom",
+        "powdery mildew",
+        "rust"
+      ],
+      "cultivar_examples": [
+        "Skyline",
+        "Sunburst",
+        "Impcole",
+        "Harve"
+      ],
+      "cultivar_note": "Thornless forms available; Sunburst described as thornless and podless",
+      "landscape_uses": [
+        "native garden",
+        "street tree",
+        "light shade"
+      ]
     },
     {
       "id": "species-viburnum-nudum",
