@@ -5352,7 +5352,8 @@
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Hylocereus%20undatus",
         "https://plants.ces.ncsu.edu/plants/hylocereus-undatus/",
-        "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/"
+        "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+        "https://ask.ifas.ufl.edu/publication/hs303"
       ],
       "evidence_note": "Enumerated fields supported by retrieved university source text. Converted dimensions and reported water depths are contextual horticultural values, not irrigation coefficients or growth curves. Stable IDs retained; research only.",
       "environment": {
@@ -5365,7 +5366,8 @@
           "11b"
         ],
         "humidity_note": "Moderate humidity and ventilation",
-        "cold_tolerance_note": "Frost kills plant"
+        "cold_tolerance_note": "Frost kills plant",
+        "reported_cultivated_pitaya_flower_induction_note": "Relatively dry winter and early spring favor bloom initiation; drought during bloom can reduce yield"
       },
       "growth": {
         "mature_height_m": [
@@ -5376,7 +5378,16 @@
           0.914,
           3.048
         ],
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_cultivated_pitaya_cutting_growth_m_day": 0.03,
+        "reported_cultivated_pitaya_cutting_first_fruit_months": [
+          6,
+          9
+        ],
+        "reported_cultivated_pitaya_room_temperature_storage_days": [
+          4,
+          5
+        ]
       },
       "propagation": "Seed or stem cutting",
       "ecology": "Bees, bats and night-active insects in native habitat",
@@ -5568,6 +5579,34 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/growth/reported_cultivated_pitaya_cutting_growth_m_day": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/hs303",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated pitayas as a group; not independently species-specific"
+        },
+        "/growth/reported_cultivated_pitaya_cutting_first_fruit_months": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/hs303",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated pitayas as a group; not independently species-specific"
+        },
+        "/growth/reported_cultivated_pitaya_room_temperature_storage_days": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/hs303",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated pitayas as a group; not independently species-specific"
+        },
+        "/environment/reported_cultivated_pitaya_flower_induction_note": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/hs303",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated pitayas as a group; not independently species-specific"
         }
       },
       "source_taxonomic_name": "Selenicereus undatus",
@@ -14297,7 +14336,9 @@
       "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Ananas%20comosus",
-        "https://plants.ces.ncsu.edu/plants/ananas-comosus/"
+        "https://plants.ces.ncsu.edu/plants/ananas-comosus/",
+        "https://ask.ifas.ufl.edu/publication/mg055",
+        "https://discover.pbcgov.org/coextension/ArticleArchives/PineappleGrowing.pdf#page=1"
       ],
       "evidence_note": "Only fields enumerated in field_evidence are supported by consulted university profile. Dimensions converted from feet to metres; ranges are not growth curves. Runtime approval unchanged.",
       "environment": {
@@ -14316,7 +14357,12 @@
           0.914,
           1.219
         ],
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_planting_to_harvest_months": [
+          18,
+          24
+        ],
+        "reported_large_fruit_spacing_m": 0.9144
       },
       "propagation": [
         "stem cuttings"
@@ -14420,6 +14466,20 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/growth/reported_planting_to_harvest_months": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/mg055",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Florida cultivation; cultivar and temperature dependent"
+        },
+        "/growth/reported_large_fruit_spacing_m": {
+          "source_url": "https://discover.pbcgov.org/coextension/ArticleArchives/PineappleGrowing.pdf#page=1",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Palm Beach County Extension planting recommendation for large fruit"
         }
       },
       "family": "Bromeliaceae",
@@ -15308,7 +15368,11 @@
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Musa%20acuminata",
         "https://plants.ces.ncsu.edu/plants/musa-acuminata/",
-        "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/"
+        "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+        "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=3",
+        "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=6",
+        "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=8",
+        "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=5"
       ],
       "evidence_note": "Enumerated fields supported by retrieved university source text. Converted dimensions and reported water depths are contextual horticultural values, not irrigation coefficients or growth curves. Stable IDs retained; research only.",
       "environment": {
@@ -15320,7 +15384,39 @@
           "10a",
           "11b"
         ],
-        "exposure_note": "Shelter foliage from strong winds"
+        "exposure_note": "Shelter foliage from strong winds",
+        "reported_cultivated_banana_shoot_optimum_c": [
+          26,
+          28
+        ],
+        "reported_cultivated_banana_fruit_optimum_c": [
+          29,
+          30
+        ],
+        "reported_cultivated_banana_growth_slow_below_c": 16,
+        "reported_cultivated_banana_growth_stop_c": 10,
+        "reported_cultivated_banana_freeze_damage_c": 0,
+        "reported_cultivated_banana_heat_scorch_c": 37,
+        "reported_cultivated_banana_ph_range": [
+          5.5,
+          7
+        ],
+        "reported_cultivated_banana_moving_flood_survival_hours": [
+          24,
+          48
+        ],
+        "reported_cultivated_banana_altitude_m": [
+          0,
+          2000
+        ],
+        "reported_cultivated_banana_water_mm_month": [
+          102,
+          152
+        ],
+        "reported_cultivated_banana_water_mm_week": [
+          25,
+          40
+        ]
       },
       "growth": {
         "mature_height_m": [
@@ -15332,7 +15428,25 @@
         "reported_first_flowering_fruiting_years": [
           2,
           3
-        ]
+        ],
+        "reported_cultivated_banana_root_extension_beyond_mat_m": [
+          1.829,
+          3.048
+        ],
+        "reported_cultivated_banana_bunch_kg": [
+          11.34,
+          18.14
+        ],
+        "reported_cultivated_banana_pre_ripening_harvest_days": [
+          7,
+          14
+        ],
+        "reported_cultivated_banana_first_harvest_months": [
+          10,
+          24
+        ],
+        "reported_cultivated_banana_dwarf_spacing_min_m": 2.4384,
+        "reported_cultivated_banana_large_spacing_min_m": 3.6576
       },
       "propagation": null,
       "ecology": null,
@@ -15440,6 +15554,125 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/environment/reported_cultivated_banana_shoot_optimum_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated bananas, including hybrids; Florida horticultural reference, not verified for wild Musa acuminata"
+        },
+        "/environment/reported_cultivated_banana_fruit_optimum_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated bananas, including hybrids; Florida horticultural reference, not verified for wild Musa acuminata"
+        },
+        "/environment/reported_cultivated_banana_growth_slow_below_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated bananas, including hybrids; Florida horticultural reference, not verified for wild Musa acuminata"
+        },
+        "/environment/reported_cultivated_banana_growth_stop_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated bananas, including hybrids; Florida horticultural reference, not verified for wild Musa acuminata"
+        },
+        "/environment/reported_cultivated_banana_freeze_damage_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated bananas, including hybrids; Florida horticultural reference, not verified for wild Musa acuminata"
+        },
+        "/environment/reported_cultivated_banana_heat_scorch_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated bananas, including hybrids; Florida horticultural reference, not verified for wild Musa acuminata"
+        },
+        "/environment/reported_cultivated_banana_ph_range": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated bananas, including hybrids; Florida horticultural reference, not verified for wild Musa acuminata"
+        },
+        "/environment/reported_cultivated_banana_moving_flood_survival_hours": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated bananas, including hybrids; Florida horticultural reference, not verified for wild Musa acuminata"
+        },
+        "/environment/reported_cultivated_banana_altitude_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated bananas, including hybrids; Florida horticultural reference, not verified for wild Musa acuminata"
+        },
+        "/environment/reported_cultivated_banana_water_mm_month": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=6",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated banana mat in Florida; total water guidance, not an ET coefficient"
+        },
+        "/environment/reported_cultivated_banana_water_mm_week": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=6",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated banana mat in Florida; total water guidance, not an ET coefficient"
+        },
+        "/growth/reported_cultivated_banana_root_extension_beyond_mat_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=8",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated banana mat; horizontal root spread beyond mat, not root depth"
+        },
+        "/growth/reported_cultivated_banana_bunch_kg": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=8",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated banana mat; horizontal root spread beyond mat, not root depth"
+        },
+        "/growth/reported_cultivated_banana_pre_ripening_harvest_days": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=8",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated banana mat; horizontal root spread beyond mat, not root depth"
+        },
+        "/growth/reported_cultivated_banana_first_harvest_months": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=5",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated bananas from large healthy suckers under favorable Florida conditions"
+        },
+        "/growth/reported_cultivated_banana_dwarf_spacing_min_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=5",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated bananas from large healthy suckers under favorable Florida conditions"
+        },
+        "/growth/reported_cultivated_banana_large_spacing_min_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG040/pdf#page=5",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Cultivated bananas from large healthy suckers under favorable Florida conditions"
         }
       },
       "family": "Musaceae",
