@@ -60,3 +60,11 @@ Append one entry per material assignment or status transition. Preserve prior en
 | --- | --- | --- | --- | --- | --- |
 | gameplay-slice-round2 | primary | Latest #47 assignment 5: continue existing #44; review #45 pricing | Implemented and locally tested; review pending | Source `7aef6b2`; [report](../GAMEPLAY_SEED_TO_SALE_47.md); four actual reviewed captures in `evidence/seed-to-sale-47/`; new deterministic Godot suite + seven existing suites pass | Primary verification and #44 review; integrate #45 Market overlaps carefully; owner visual approval remains open |
 | windows-p0-round2 | primary | Independent read-only review of gameplay delta | Completed agent review, no blocking findings reported | Reviewed optional per-instance clock/default UTC, existing seed/placement route, unchanged schema/harvest/sale authority and no pricing edit at source `7aef6b2` | Primary retains final integration responsibility |
+
+## 2026-12-06 four-variety harvest continuation
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| finish-plants (project-local alias) | primary | Resume interrupted plant-varieties lane; extend existing private seed-to-sale loop | Source9a9ae23 tested: new four-variety headless/render flow + nine prior Godot suites pass; three actual captures reviewed | [Draft #56](https://github.com/jessicaleigh333/TheAllotment/pull/56), [source report](../HARVEST_VARIETIES_47.md) | Primary independent verification and owner visual review; retain private/shared separation |
+
+Preserved the interrupted agent’s partial edits; no earlier incomplete work was represented as tested. Current agent corrected two unfinished fixture assertions and completed runtime verification. No main merge, deployment or release.

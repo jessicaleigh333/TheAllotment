@@ -1,0 +1,56 @@
+{
+  "title": "Four private harvest varieties verified through the playable loop",
+  "status": "tested",
+  "summary": "Daisy and lavender decorative harvest recipes extend existing basil/cosmos gameplay using stable IDs, real-day growth, private inventory and Diary. New headless/render loop and nine regressions pass; three actual screenshots reviewed.",
+  "pr": 56,
+  "conversation": [
+    "Owner: Expand playable seed-to-harvest-to-sale across additional plant varieties and publish reviewable development evidence.",
+    "Codex: Resumed preserved partial work, completed four-variety tests, documented source-backed harvest types versus calibrated local tuning, and published draft #56 stacked on #44."
+  ],
+  "changes": [
+    "Source9a9ae23 adds daisy/lavender recipes and four seed shortcuts without new species, schemas or geometry; existing basil/cosmos values remain unchanged.",
+    "Maintained agent registry with actual resumed contributor; all prior event files remain intact."
+  ],
+  "tests": [
+    "PASS — official Godot4.6.3 new verify_harvest_varieties headless and actual Compatibility/llvmpipe render: playable seed/terrain routes, four exact maturity boundaries, per-species cooldown, replay/rollback rejection, stock/Rune conservation, stable IDs, vault/reopen and twelve Diary observations.",
+    "PASS — nine prior suites: verify_seed_to_sale, verify_plant_care, verify_plant_harvest, verify_garden_guides, verify_market, verify_plant_growth(all16profiles), verify_local_vault, verify_local_profiles, verify_real_scale.",
+    "Resolved unfinished fixture errors: profile label exceeded existing24-character limit, and Diary assertion used English-lavender alias instead of canonical Lavender catalog label; production rules preserved.",
+    "PASS — import and diff checks; auxiliary sandbox TCP and initial audio fallback diagnostics are environment limitations, not native platform acceptance."
+  ],
+  "decisions": [
+    "Existing seed-to-full-size ages remain56/90/365/730real days. No artificial production acceleration or save timestamp rewrite.",
+    "Daisy/lavender quantities, local prices and intervals are prototype calibration, not biological yield claims or approved shared wholesale pricing; flowering seasons absent and visible limitation disclosed.",
+    "Private offline harvests and sale Runes do not enter shared authoritative provenance; canonical40000production greenhouse decision unchanged."
+  ],
+  "issues": [
+    "Native Windows execution and owner visual approval remain open.",
+    "No new biology/season simulation or shared item minting is claimed."
+  ],
+  "screenshots": [
+    "[Four seed shortcuts](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-plant-varieties/docs/ai-handoff/evidence/harvest-varieties-47/variety-seeds.png)",
+    "[Lavender sale result/cooldown](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-plant-varieties/docs/ai-handoff/evidence/harvest-varieties-47/lavender-sale.png)",
+    "[Persisted Diary](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-plant-varieties/docs/ai-handoff/evidence/harvest-varieties-47/varieties-diary.png)"
+  ],
+  "next": [
+    "Primary independently review/test #56 after #44; retain original events during integration.",
+    "Review owner art/UI and future flowering/health model separately; shared inventory authority remains a different lane."
+  ],
+  "backlog": {
+    "harvesting": "P1 · #56 four private harvest varieties tested headless/render + nine regressions · independent/visual review open",
+    "game-guides": "P2 · four seed shortcuts and twelve persisted Diary care/harvest observations verified · flowering simulation absent"
+  },
+  "id": "harvest-varieties-round3-tested",
+  "timestamp": "2026-12-06T03:05:35Z",
+  "branch": "codex/47-plant-varieties",
+  "commit": "9a9ae2304a2e8fa7e2a429de05f8a09fe454d681",
+  "files": [
+    "docs/HARVEST_VARIETIES_47.md",
+    "docs/ai-handoff/evidence/harvest-varieties-47/lavender-sale.png",
+    "docs/ai-handoff/evidence/harvest-varieties-47/varieties-diary.png",
+    "docs/ai-handoff/evidence/harvest-varieties-47/variety-seeds.png",
+    "the-allotment-garden-world-v-02/features/market/market_screen.gd",
+    "the-allotment-garden-world-v-02/features/market/plant_harvest.gd",
+    "the-allotment-garden-world-v-02/tests/verify_harvest_varieties.gd",
+    "the-allotment-garden-world-v-02/tests/verify_harvest_varieties.gd.uid"
+  ]
+}
