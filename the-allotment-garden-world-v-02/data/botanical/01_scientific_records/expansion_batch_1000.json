@@ -986,28 +986,148 @@
       "name": "American beautyberry",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Callicarpa%20americana",
         "https://plants.ces.ncsu.edu/plants/callicarpa-americana/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field evidence drawn from consulted university profile; dimensions converted from feet to metres, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun or partial shade",
+        "soil": "Clay, loam, sand or organic-rich soil with drainage",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Moist; occasional dryness tolerated",
+        "hardiness_zones": "6a–10b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.914,
+          2.438
+        ],
+        "mature_width_m": [
+          0.914,
+          1.829
+        ],
         "maturity_days": null
       },
       "propagation": null,
-      "ecology": null,
+      "ecology": "Fruit supports songbirds and mammals; deer browse foliage.",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-americana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "native_range": "Central and southeastern US, Bermuda and Cuba",
+      "life_cycle": "Deciduous perennial shrub",
+      "growth_rate": "medium",
+      "maintenance": "low",
+      "flowering_season": "June–July",
+      "fruiting_season": "August–October",
+      "fruit_color": "blue-purple",
+      "leaf_arrangement": "opposite",
+      "leaf_shape": "elliptic to ovate",
+      "fall_color": "yellow"
     },
     {
       "id": "species-agastache-rugosa",
@@ -1652,28 +1772,155 @@
       "name": "Carolina allspice",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Calycanthus%20floridus",
         "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field evidence drawn from consulted university profile; dimensions converted from feet to metres, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun through deep shade",
+        "soil": "Moderately fertile to rich, well-drained soil",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Moist; occasional flooding or dryness tolerated",
+        "hardiness_zones": "4a–9b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          1.829,
+          3.658
+        ],
+        "mature_width_m": [
+          1.829,
+          3.658
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "propagation": [
+        "seed"
+      ],
+      "ecology": "Butterflies visit flowers; beetles also feed there.",
+      "safety": "Listed as poisonous by NC State; do not treat as culinary allspice.",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fragrance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Calycanthaceae",
+      "native_range": "Pennsylvania south to southeastern US",
+      "life_cycle": "Deciduous woody perennial",
+      "growth_rate": "medium",
+      "maintenance": "medium",
+      "flowering_season": "Mid-April to mid-May; sporadic later blooms",
+      "flower_color": "brown to dark red",
+      "fragrance": true,
+      "fruit_type": "capsule"
     },
     {
       "id": "species-amsonia-hubrichtii",
@@ -1942,28 +2189,156 @@
       "name": "New Jersey tea",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Ceanothus%20americanus",
         "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field evidence drawn from consulted university profile; dimensions converted from feet to metres, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun to partial shade per cultivation narrative; source trait table also lists deep shade",
+        "soil": "Freely draining sandy loam or rocky ground",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Drought tolerant after establishment; avoid saturated soil",
+        "hardiness_zones": "4a–8b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.61,
+          0.914
+        ],
+        "mature_width_m": [
+          0.914,
+          1.524
+        ],
         "maturity_days": null
       },
       "propagation": null,
-      "ecology": null,
+      "ecology": "Larval host for mottled duskywing, spring azure and summer azure; nectar for multiple insects; seeds feed birds.",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Rhamnaceae",
+      "native_range": "Eastern and central North America",
+      "life_cycle": "Deciduous shrub",
+      "growth_rate": "medium",
+      "maintenance": "low",
+      "flowering_season": "May–June",
+      "flower_color": "cream-white",
+      "root_system": "deep; transplanting difficult",
+      "landscape_uses": [
+        "erosion control",
+        "native borders"
+      ],
+      "common_diseases": [
+        "leaf spot",
+        "powdery mildew",
+        "root rot in wet soil",
+        "canker"
+      ]
     },
     {
       "id": "species-anemone-virginiana",
@@ -2116,28 +2491,165 @@
       "name": "Summersweet",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Clethra%20alnifolia",
         "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field evidence drawn from consulted university profile; dimensions converted from feet to metres, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun or partial shade",
+        "soil": "Clay, loam, sand or organic-rich soil; acidic to neutral",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Moist; occasional wetness tolerated",
+        "hardiness_zones": "3a–9b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          1.524,
+          3.048
+        ],
+        "mature_width_m": [
+          1.219,
+          1.829
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "division",
+        "seed",
+        "stem cuttings"
+      ],
+      "ecology": "Nectar for hummingbirds, bees and butterflies; fruits feed birds and small mammals.",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fragrance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/soil_compaction_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/common-name/summersweet/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Clethraceae",
+      "native_range": "Eastern North America",
+      "life_cycle": "Deciduous woody perennial",
+      "growth_rate": "medium",
+      "maintenance": "low",
+      "flowering_season": "June–August",
+      "flower_color": "white or pink",
+      "fragrance": true,
+      "fruit_type": "capsule",
+      "fall_color": "yellow to golden brown",
+      "soil_compaction_tolerance": true
     },
     {
       "id": "species-aquilegia-vulgaris",
@@ -2290,28 +2802,158 @@
       "name": "Red osier dogwood",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Cornus%20sericea",
         "https://plants.ces.ncsu.edu/plants/cornus-sericea/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field evidence drawn from consulted university profile; dimensions converted from feet to metres, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun to partial shade; southern summer heat can cause stress",
+        "soil": "Clay, loam, sand or organic-rich soil",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Moist; tolerates episodic flooding or dryness",
+        "hardiness_zones": "2a–7b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          1.524,
+          2.743
+        ],
+        "mature_width_m": [
+          1.524,
+          3.048
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "root cuttings",
+        "seed",
+        "stem cuttings"
+      ],
+      "ecology": "Fruit for birds and mammals; nesting cover; spring azure butterfly host.",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/winter_interest": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/historical_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cornus-sericea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Cornaceae",
+      "native_range": "North America",
+      "life_cycle": "Deciduous perennial shrub",
+      "growth_rate": "rapid",
+      "maintenance": "medium",
+      "flowering_season": "Spring to early summer",
+      "leaf_arrangement": "opposite",
+      "winter_interest": "Red young stems",
+      "pruning_season": "Early spring for vigorous colorful shoots",
+      "historical_uses": "Indigenous North American basketry and tool making"
     },
     {
       "id": "species-aruncus-dioicus",
@@ -2464,28 +3106,159 @@
       "name": "Smoketree",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Cotinus%20coggygria",
         "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field evidence drawn from consulted university profile; dimensions converted from feet to metres, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun",
+        "soil": "Well-drained soil; broad pH tolerance",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Moist soil; established plants tolerate drought",
+        "hardiness_zones": "4a–8b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          3.048,
+          4.572
+        ],
+        "mature_width_m": [
+          3.048,
+          4.572
+        ],
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "safety": "Sap may cause contact dermatitis.",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Anacardiaceae",
+      "native_range": "South-central Europe to China",
+      "life_cycle": "Deciduous woody perennial",
+      "growth_rate": "rapid",
+      "maintenance": "low to medium",
+      "flowering_season": "Spring to summer",
+      "flower_color": "Small yellow flowers; pink hairy stalks",
+      "root_system": "fibrous",
+      "fall_color": "yellow, red or purple",
+      "pruning_season": "Late winter; severe rejuvenation sacrifices flowering",
+      "common_diseases": [
+        "rust",
+        "leaf spot",
+        "verticillium wilt"
+      ]
     },
     {
       "id": "species-asarum-canadense",
