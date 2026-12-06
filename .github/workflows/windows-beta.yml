@@ -98,7 +98,8 @@ jobs:
             $log = & $env:GODOT_BIN --headless --main-pack $pack --script $script 2>&1
             $code = $LASTEXITCODE
             $log | Tee-Object -FilePath "$env:RUNNER_TEMP/save-checks/$test.log"
-            if ($code -ne 0 -or ($log -match 'SCRIPT ERROR') -or -not ($log -match 'PASS ')) { throw "$test failed" }
+            python distribution/tests/check_godot_log.py "$env:RUNNER_TEMP/save-checks/$test.log" --exit-code $code
+            if ($LASTEXITCODE -ne 0) { throw "$test failed" }
           }
       - name: Mark disposable packages and record checksums
         shell: pwsh
