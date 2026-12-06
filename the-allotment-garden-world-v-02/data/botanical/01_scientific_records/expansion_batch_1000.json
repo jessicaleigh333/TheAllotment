@@ -15366,28 +15366,242 @@
       "name": "Common hackberry",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Celtis%20occidentalis",
         "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; dimensions converted to SI. Exceptional and cultivated dimensions kept separate. No numerical water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Sun to partial shade",
+        "soil": "Well-drained, adaptable texture",
         "ph_range": null,
-        "water": null,
+        "water": "Moist preferred",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
-        "maturity_days": null
+        "mature_height_m": [
+          12.192,
+          18.288
+        ],
+        "mature_width_m": [
+          12.192,
+          18.288
+        ],
+        "maturity_days": null,
+        "reported_exceptional_height_m": 39.624,
+        "trunk_diameter_m": [
+          0.3048,
+          0.6096
+        ],
+        "reported_exceptional_trunk_diameter_m": 1.2192
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "seed"
+      ],
+      "ecology": "Fruits feed wildlife",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_exceptional_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/trunk_diameter_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_exceptional_trunk_diameter_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/urban_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/coastal_exposure_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/other_issues": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/wood_properties": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Cannabaceae",
+      "life_cycle": "Deciduous woody tree",
+      "native_range": "Eastern and central North America",
+      "natural_habitat": "Lowland sites, often limestone-rich",
+      "habit": "Spreading cylindrical crown with curved branches and central leader",
+      "wind_tolerance": true,
+      "urban_tolerance": true,
+      "coastal_exposure_tolerance": false,
+      "transplant_note": "Relatively easy to move",
+      "bark": "Corky ridges and pronounced furrows",
+      "fruit_type": "Drupe",
+      "fruit_color": [
+        "red",
+        "purple"
+      ],
+      "common_pests": [
+        "Asian woolly hackberry aphid",
+        "lacebugs",
+        "scale"
+      ],
+      "common_diseases": [
+        "witches' broom",
+        "powdery mildew",
+        "leaf spot",
+        "root rot"
+      ],
+      "other_issues": [
+        "nipple gall",
+        "fruit litter"
+      ],
+      "landscape_uses": [
+        "shade tree",
+        "street tree",
+        "wildlife garden"
+      ],
+      "wood_properties": "Heavy, relatively weak; deteriorates in damp conditions"
     },
     {
       "id": "species-lyonia-lucida",
@@ -15748,28 +15962,246 @@
       "name": "Katsura",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Cercidiphyllum%20japonicum",
         "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; dimensions converted to SI. Exceptional and cultivated dimensions kept separate. No numerical water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Sun with shelter from intense afternoon exposure",
+        "soil": "Organic-rich and freely draining",
+        "ph_range": "Acidic preferred for autumn color",
+        "water": "Moist; ample water during establishment",
         "hardiness_zones": null
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_cultivated_max_height_m": 18.288,
+        "reported_wild_max_height_m": 30.48
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_cultivated_max_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_wild_max_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/establishment_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_symptom": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spring_leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_arrangement_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/branch_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_sequence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seed_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fragrance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/other_issues": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Cercidiphyllaceae",
+      "life_cycle": "Deciduous woody tree",
+      "native_range": "Japan and China",
+      "habit": "Dense pyramidal juvenile crown; variable mature form with arching limbs",
+      "establishment_note": "High initial watering requirement, not quantified",
+      "wind_tolerance": "Shelter from strong winds",
+      "drought_symptom": "Leaf scorch",
+      "spring_leaf_color": "Red-purple",
+      "leaf_color": "Green with blue tint",
+      "fall_color": [
+        "red",
+        "gold",
+        "orange",
+        "apricot yellow"
+      ],
+      "leaf_shape": "Cordate",
+      "leaf_arrangement_note": "Opposite or alternate reported",
+      "branch_structure": "Short leafy spurs",
+      "bark": "Loose shaggy strips on old trunks",
+      "flowering_season": "March–April",
+      "flowering_sequence": "Male flowers precede foliage; female flowers emerge during leaf expansion",
+      "seed_structure": "Winged",
+      "fragrance": "Fallen leaves may smell of caramel or cinnamon",
+      "transplant_note": "May be difficult",
+      "health_note": "No major pest or disease issues reported",
+      "other_issues": [
+        "bark splitting",
+        "poor foliage color in alkaline soil"
+      ],
+      "cultivar_examples": [
+        "Aureum",
+        "Heronswood Globe",
+        "Pendula",
+        "Ruby"
+      ],
+      "landscape_uses": [
+        "large garden",
+        "street tree",
+        "park"
+      ]
     },
     {
       "id": "species-morella-cerifera",
@@ -16170,28 +16602,206 @@
       "name": "Hinoki cypress",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Chamaecyparis%20obtusa",
         "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; dimensions converted to SI. Exceptional and cultivated dimensions kept separate. No numerical water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun; some shade tolerated",
+        "soil": "Fertile loam preferred; drainage essential",
         "ph_range": null,
-        "water": null,
+        "water": "Moist preferred",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          15.24,
+          22.86
+        ],
+        "mature_width_m": [
+          3.048,
+          7.62
+        ],
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "root cuttings (as reported by source)"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_texture": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/branch_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cone_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cone_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/historical_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_dimension_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Cupressaceae",
+      "life_cycle": "Evergreen woody conifer",
+      "native_range": "Japan and Taiwan",
+      "habit": "Broad pyramidal crown with horizontal branches",
+      "wind_tolerance": "Sheltered site preferred",
+      "transplant_note": "Difficult to transplant",
+      "leaf_shape": "Scale-like",
+      "leaf_texture": "Glaucous margins",
+      "branch_structure": "Flattened fanlike foliage sprays",
+      "cone_shape": "Small",
+      "cone_color": "Orange-brown",
+      "common_pests": [
+        "bagworms"
+      ],
+      "common_diseases": [
+        "root rot",
+        "juniper blight"
+      ],
+      "historical_uses": "Timber used in Japanese architecture",
+      "landscape_uses": [
+        "specimen tree",
+        "meadow"
+      ],
+      "cultivar_examples": [
+        "Blue Feathers",
+        "Nana Gracilis",
+        "Golden Pillar",
+        "Fernspray Gold"
+      ],
+      "cultivar_dimension_note": "Dwarf cultivars require separate size profiles"
     },
     {
       "id": "species-osmanthus-heterophyllus",
@@ -16617,28 +17227,186 @@
       "name": "Sawara cypress",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Chamaecyparis%20pisifera",
         "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; dimensions converted to SI. Exceptional and cultivated dimensions kept separate. No numerical water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun to partial shade",
+        "soil": "Freely draining",
         "ph_range": null,
-        "water": null,
+        "water": "Moist preferred",
         "hardiness_zones": null
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_cultivated_height_m": [
+          6.096,
+          9.144
+        ]
       },
-      "propagation": null,
+      "propagation": [
+        "stem cuttings"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_cultivated_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/branch_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cutting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cone_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_dimension_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Cupressaceae",
+      "life_cycle": "Evergreen woody conifer",
+      "native_range": "Japan",
+      "habit": "Pyramidal when young, opens up with age",
+      "drought_tolerance": "High after establishment",
+      "growth_rate": "Moderate",
+      "branch_structure": "Multiple branches; lower limbs may die as tree ages",
+      "cutting_season": "Mid to late autumn",
+      "cone_shape": "Small and rounded",
+      "leaf_shape": "Appressed scales",
+      "common_pests": [
+        "bagworms"
+      ],
+      "common_diseases": [
+        "root rot",
+        "juniper blight"
+      ],
+      "landscape_uses": [
+        "specimen tree",
+        "foundation shrub (cultivars)"
+      ],
+      "cultivar_examples": [
+        "Blue Moon",
+        "Boulevard",
+        "Filifera",
+        "Golden Mop",
+        "Lemon Thread",
+        "Sungold"
+      ],
+      "cultivar_dimension_note": "Commercially available plants often compact; do not apply species dimensions to dwarf cultivars"
     },
     {
       "id": "species-potentilla-fruticosa",
