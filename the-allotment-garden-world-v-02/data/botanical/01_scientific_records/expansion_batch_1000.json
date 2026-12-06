@@ -5931,11 +5931,14 @@
       ],
       "evidence_note": "Only fields enumerated in field_evidence are supported by consulted university profile. Dimensions converted from feet to metres; ranges are not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Full sun favors flowering and fruiting; partial shade tolerated",
+        "soil": "Drained clay, loam or sand",
+        "ph_range": "Acidic or neutral per source categories",
+        "water": "Drought tolerant once established",
+        "hardiness_zones": [
+          "5a",
+          "8b"
+        ]
       },
       "growth": {
         "mature_height_m": [
@@ -6002,6 +6005,174 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/fruit_diameter_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/fruit_persistence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/pollination_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/flowering_wood": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/stress_symptoms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/leaf_margin": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/fire_risk_rating": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
         }
       },
       "family": "Lamiaceae",
@@ -6010,7 +6181,29 @@
       "stress_tolerance": [
         "drought",
         "deer browsing"
-      ]
+      ],
+      "growth_rate": "Rapid",
+      "growth_habit": "Dense rounded shrub with arching stems",
+      "flower_color": "Pink to lavender",
+      "flowering_season": "Late spring through summer",
+      "fruiting_season": "September–October",
+      "fruit_color": "Lilac-violet; white in selected cultivars",
+      "fruit_diameter_m": 0.003175,
+      "fruit_persistence": "May persist into early winter after foliage drops",
+      "pollination_note": "Grouping shrubs improves cross-pollination and fruit set",
+      "flowering_wood": "Current-season shoots",
+      "maintenance": "Prune in late winter or early spring",
+      "stress_symptoms": "Excess shade causes elongated stems",
+      "leaf_arrangement": "Opposite",
+      "leaf_shape": "Elliptic to ovate",
+      "leaf_length_m": [
+        0.0254,
+        0.0762
+      ],
+      "leaf_margin": "Serrated",
+      "fall_color": "Yellow",
+      "disease_note": "Leaf spot, stem disease and black mold",
+      "fire_risk_rating": "Low flammability per source"
     },
     {
       "id": "species-amsonia-tabernaemontana",
@@ -9337,23 +9530,35 @@
         "https://plants.ces.ncsu.edu/plants/aquilegia-vulgaris/",
         "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=snapdragon&isprofile=1&taxonid=286072",
         "https://plantgenome.uga.edu/genome-by-species/Avul",
-        "https://plants.ces.ncsu.edu/plants/aquilegia-x-hybrida/common-name/hybrid-columbines/"
+        "https://plants.ces.ncsu.edu/plants/aquilegia-x-hybrida/common-name/hybrid-columbines/",
+        "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details"
       ],
       "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from reported horticultural measurements, not growth curves. Taxonomic source name retained without changing stable ID. Research only.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Sun or partial shade",
+        "soil": "Fertile, freely draining loam or sand",
+        "ph_range": "Acidic, neutral or alkaline",
+        "water": "Moist but freely draining",
+        "hardiness_zones": null,
+        "reported_rhs_hardiness": "H7 (UK rating; below -20°C category, not a lethal threshold)"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
-        "maturity_days": null
+        "mature_height_m": [
+          0.5,
+          1
+        ],
+        "mature_width_m": [
+          0.1,
+          0.5
+        ],
+        "maturity_days": null,
+        "reported_maturity_years": [
+          2,
+          5
+        ]
       },
       "propagation": "Seed; self-seeds under suitable garden conditions",
-      "ecology": null,
+      "ecology": "Pollinator resource",
       "safety": null,
       "publication_status": "research_only",
       "field_evidence": {
@@ -9403,6 +9608,125 @@
           "classification": "academically_verified",
           "accessed": "2026-12-06",
           "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/growth/reported_maturity_years": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/light": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/soil": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/water": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/ph_range": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/reported_rhs_hardiness": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/leaf_persistence": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/growth_habit": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/flower_color": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/flowering_season": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/propagation_season": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/maintenance": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/pest_note": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/disease_note": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/ecology": {
+          "source_url": "https://www.rhs.org.uk/plants/100859/aquilegia-vulgaris/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
         }
       },
       "native_range": "Europe",
@@ -9412,7 +9736,15 @@
       "genome_assembly_accession": "GCA_964291825.1",
       "hybridization_partners": [
         "Aquilegia canadensis"
-      ]
+      ],
+      "leaf_persistence": "Deciduous",
+      "growth_habit": "Bushy",
+      "flower_color": "Blue or purple in species profile",
+      "flowering_season": "Spring and summer in UK",
+      "propagation_season": "Sow in spring, late summer or early autumn",
+      "maintenance": "Cut back after flowering",
+      "pest_note": "Aphids",
+      "disease_note": "Powdery mildew and aquilegia downy mildew"
     },
     {
       "id": "species-osmundastrum-cinnamomeum",
@@ -17150,11 +17482,17 @@
       ],
       "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from reported horticultural measurements, not growth curves. Taxonomic source name retained without changing stable ID. Research only.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Full sun preferred; partial shade tolerated",
+        "soil": "Clay or sand; drainage recommended",
+        "ph_range": [
+          6,
+          8
+        ],
+        "water": "Moist; occasional flooding tolerated",
+        "hardiness_zones": [
+          "3a",
+          "10b"
+        ]
       },
       "growth": {
         "mature_height_m": [
@@ -17219,12 +17557,191 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/spread_method": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/flower_diameter_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/leaf_length_max_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/leaf_hairs_present": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/support_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/stress_symptoms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
+        },
+        "/uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed species horticultural profile; SI conversions; regional observations, not runtime coefficients."
         }
       },
       "family": "Asteraceae",
       "life_cycle": "Perennial",
       "natural_habitat": "Native to eastern USA",
-      "resistance": "Deer resistant"
+      "resistance": "Deer resistant",
+      "growth_habit": "Erect branching stems",
+      "spread_method": "Creeping rhizomes and seed",
+      "flower_color": "White rays, occasionally pink or violet, with yellow center",
+      "flowering_season": "August–October; may continue until frost",
+      "flower_diameter_m": 0.01905,
+      "inflorescence": "Heads in panicles",
+      "fruit_type": "Achene",
+      "fruiting_season": "September–October",
+      "leaf_arrangement": "Alternate",
+      "leaf_shape": "Linear to lanceolate",
+      "leaf_color": "Gray-green",
+      "leaf_length_max_m": 0.127,
+      "leaf_hairs_present": false,
+      "disease_note": "Powdery mildew possible",
+      "maintenance": "Spring cutback reduces height and support needs",
+      "support_note": "Wet-site plants may require staking",
+      "stress_symptoms": "Dry ground reduces height and floral display",
+      "uses": "Cut flowers and native garden borders"
     },
     {
       "id": "species-deschampsia-cespitosa",
