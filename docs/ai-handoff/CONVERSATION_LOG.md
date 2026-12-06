@@ -74,9 +74,35 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
 
+## [2026-12-05T09:59:02Z · Issue 47 execution resumed with preserved review evidence](events/issue47-execution-resumed.json)
+
+- Owner: Please resume.
+- Codex: Inspected published handoff and preserved existing work; resumed enrollment and reporting delegates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
 ## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
 
 - Owner issue #47 requested scoped enrollment after save boundary review and concrete reviewable PRs.
 - Resumed preserved partial enrollment after interruption; completed tests and documentation without touching real saves.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- Owner requested resuming issue47 execution and shared handoff; primary delegated independent enrollment review.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
+
+## [2026-12-05T10:03:03Z · Issue 47 local execution and review complete; new publication blocked](events/issue47-final-local-reviewed.json)
+
+- Owner: Resume the assignments in issue #47 using parallel agents where appropriate and maintain the shared handoff.
+- Codex: Preserved existing PR histories, completed local scoped enrollment and independent review, and stopped publication after repeated automatic rejection.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
+
+## [2026-12-05T10:04:36Z · Issue 47 GitHub publication authorized and enrollment published](events/issue47-publication-approved.json)
+
+- Owner: Yes — approved publishing enrollment source as a draft GitHub PR and updating handoff PR #50.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)

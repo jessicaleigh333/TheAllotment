@@ -193,6 +193,15 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
 
+## [2026-11-30T23:24:55Z · Encrypted generation boundary independently reviewed before enrollment](events/founding-nine-round2-save-boundary-reviewed.json)
+
+- PASS — independent exact-e243aaa backup+generation suite27/27, no skips, using actual author-produced native Godot snapshot ZIP.
+- PASS — actual child-process publication/restore death and two-process CAS; wrong key/Garden; manifest/ciphertext tamper; previous recovery; initial orphan handling; copied restore; additive legacy migration; ENOSPC/ENODEV fault injection.
+- FINDING FIXED — independent injected extra ground_cover JSON was accepted before exact-inventory fix; retest rejects it, authored extra-file/symlink regression passes.
+- PASS — original12 backup cases remain compatible after in-memory envelope extraction; no active original saves used in fault tests.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
 ## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
 
 - PASS — ALLOTMENT_NATIVE_SNAPSHOT=<isolated Godot snapshot> python -m unittest tools.garden_backup.test_backup tools.garden_backup.test_generations -v: 27/27, no skips at e243aaa.
@@ -204,6 +213,12 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
 
+## [2026-12-05T09:59:02Z · Issue 47 execution resumed with preserved review evidence](events/issue47-execution-resumed.json)
+
+- NOT_RUN in this resumption milestone — final enrollment and remaining combined integration checks pending; earlier exact-source results remain historical events.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
 ## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
 
 - PASS — python -m unittest tools.founding_nine.test_enrollment tools.founding_nine.test_service -v: 20/20 no skips at 095c4da with approved loopback execution.
@@ -211,3 +226,28 @@
 - PASS — git diff --check and handoff generator check.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- PASS — independent enrollment+service run:19/20 passed; existing HTTP test blocked by sandbox socket PermissionError.
+- PASS — approved rerun of only the blocked owner-only read-only loopback HTTP test:1/1; all20 cases covered passing across two executions.
+- PASS — empty diffs against4492725 for portable-generations-native-boundary-tested.json and AGENT_REGISTRY.md at697a655; generated handoff check passed.
+- PASS — git diff --check.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
+
+## [2026-12-05T10:03:03Z · Issue 47 local execution and review complete; new publication blocked](events/issue47-final-local-reviewed.json)
+
+- PASS — primary independent enrollment11/11 at095c4da; reviewer covered20 combined enrollment/service cases across19 sandbox passes and one approved loopback HTTP rerun, no skips.
+- PASS — resumed integration five Godot4.6.3 suites on fresh disposable XDG roots: seed-to-sale, portable vault, production40000 greenhouse, legacy vault and garden guides.
+- PASS — earlier exacte243aaa encrypted generation/export27/27 including actual Godot snapshot, independently rerun by primary and reviewer.
+- PASS — resumed reporting/dispatch4/4, generated validation and diff check; prior #51 event/registry restoration verified byte-exact.
+- NOT_RUN — native Windows/media acceptance, active encrypted-at-rest gameplay adoption, distributed restored-authority split-brain protection and production security acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
+
+## [2026-12-05T10:04:36Z · Issue 47 GitHub publication authorized and enrollment published](events/issue47-publication-approved.json)
+
+- PASS — generator and diff validation after report-history merge; runtime source unchanged from reviewed20-case suite.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)

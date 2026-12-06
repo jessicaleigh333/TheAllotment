@@ -125,6 +125,13 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
 
+## [2026-11-30T23:24:55Z · Encrypted generation boundary independently reviewed before enrollment](events/founding-nine-round2-save-boundary-reviewed.json)
+
+- Private-save software boundary is adequate to start fictional scoped enrollment; relayed gate only after independent exact-head suite passed.
+- Generation CAS revisions are store-local and cannot serve as shared economic or migration epochs. Authority receives no private save paths/keys.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
 ## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
 
 - Retain active working files/standard ZIPs and schemas; native secure key IPC/root activation stays a separate review boundary. Capture requires other processes using the legacy profile closed.
@@ -133,6 +140,13 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
 
+## [2026-12-05T09:59:02Z · Issue 47 execution resumed with preserved review evidence](events/issue47-execution-resumed.json)
+
+- Keep review order #48 -> #49 -> #51 -> enrollment; no automatic merge.
+- Keep native Windows/media and active encrypted-at-rest gameplay acceptance open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
 ## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
 
 - Permanent Garden IDs and one-time starter grants survive credential replacement.
@@ -140,3 +154,24 @@
 - No private save/password inputs or file read API; unrelated owner credential fails authenticated private ciphertext unlock. Host-root compromise is outside this guarantee.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- Scope remains fictional software credentials and one current central SQLite coordinator, with explicit clone/fork limitation.
+- No private save filesystem access or production security certification is claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
+
+## [2026-12-05T10:03:03Z · Issue 47 local execution and review complete; new publication blocked](events/issue47-final-local-reviewed.json)
+
+- Review dependency order remains #48 -> #49 -> #51 -> local enrollment; #43/#44/#45 are separate focused PRs. No automatic merge.
+- Central single-coordinator epoch tests do not establish safety for copied/restored coordinator databases; distributed activation remains blocked.
+- Keep private offline saves and harvest Runes separate from authoritative shared value; software bearer credentials are not hardware-backed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
+
+## [2026-12-05T10:04:36Z · Issue 47 GitHub publication authorized and enrollment published](events/issue47-publication-approved.json)
+
+- Publish code and development reports only; no player-data/cloud-save upload, release, deployment or main merge.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)

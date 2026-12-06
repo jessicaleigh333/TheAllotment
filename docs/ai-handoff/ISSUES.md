@@ -145,6 +145,14 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
 
+## [2026-11-30T23:24:55Z · Encrypted generation boundary independently reviewed before enrollment](events/founding-nine-round2-save-boundary-reviewed.json)
+
+- Active Godot files and ordinary vault ZIPs remain plaintext; secure key IPC/native code, profile activation and whole-session locking are still required.
+- Godot checkpoint coherence requires a sole legacy game writer. Native Windows, NTFS/exFAT, actual full disk, physical unplug and power-loss durability remain NOT RUN; injection and Linux tests do not close those gates.
+- This is internal development boundary review, not independent production security certification or F2 completion.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
 ## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
 
 - F2 remains partial: encrypted generation adapter is usable, but active at-rest gameplay, native media semantics and secure key handoff are not implemented or accepted.
@@ -153,9 +161,29 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
 
+## [2026-12-05T09:59:02Z · Issue 47 execution resumed with preserved review evidence](events/issue47-execution-resumed.json)
+
+- Interruption occurred before final enrollment and combined-suite handoff; do not infer completion.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
 ## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
 
 - Automatic approval review rejected source/handoff Git push twice, citing issue no-cloud-upload restriction despite verified canonical public destination and requested PR work. Explicit publication approval is needed; no alternate upload path attempted.
 - Native Windows/media acceptance, active encrypted gameplay, real authentication and independent durable epoch/quorum remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- Automatic approval review rejected enrollment push twice after evidence, citing no-cloud-upload constraint; publication needs explicit approval.
+- Active encrypted working saves, native Windows/media, trusted distributed authority recovery, shared inventory and connector publication remain gated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
+
+## [2026-12-05T10:03:03Z · Issue 47 local execution and review complete; new publication blocked](events/issue47-final-local-reviewed.json)
+
+- BLOCKED PUBLICATION — automatic approval review rejected the enrollment push twice, including after authorization/public-remote evidence, interpreting no-cloud-upload as covering GitHub source/handoff publication. No alternate publication route was used.
+- Native Windows runner/build-pair acceptance, removable-media recovery, active encrypted working saves, owner visual approval and independent production security review remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)

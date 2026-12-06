@@ -171,6 +171,13 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
 
+## [2026-11-30T23:24:55Z · Encrypted generation boundary independently reviewed before enrollment](events/founding-nine-round2-save-boundary-reviewed.json)
+
+- Extended docs/founding-nine/REVIEW-2026-11-30.md at source18451e0 with exact new save-boundary review and findings disposition.
+- Reviewed Godot explicit snapshot, encrypted manifest/generation/CAS, authenticated restore completion, recovery-new-root, CLI and boundary documentation at e243aaa5d696d8a5983786ee3cc1358542efbbc0.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/18451e08df877e5161dd625d783cdcbb92446f15)
+
 ## [2026-11-30T23:25:09Z · Portable encrypted generation boundary verified with native vault snapshot](events/portable-generations-native-boundary-tested.json)
 
 - Source e243aaa adds opt-in native local_vault export_portable_snapshot, separately supplied permanent Garden ID, selected profile identity and existing market/session/avatar/ground bytes.
@@ -179,9 +186,39 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
 
+## [2026-12-05T09:59:02Z · Issue 47 execution resumed with preserved review evidence](events/issue47-execution-resumed.json)
+
+- Updated actual agent continuation history without inferring prior workers are still active.
+- Existing published source evidence: Windows #43 at18accbd, gameplay #44 atd114a01, encrypted generations #51 at4492725/sourcee243aaa.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/529db680db9535735f8dec0f65cf708782c341a0)
+
 ## [2026-12-05T10:02:00Z · Scoped fictional enrollment and central migration tested locally](events/scoped-enrollment-local-tested.json)
 
 - Runtime source 095c4da extends the existing Authority with recipient-bound expiring invitations, self revocation and central host/epoch migration.
 - Restored prior #51 event byte-exact and registry history at 697a655; generated reports rendered.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-05T10:02:19Z · Scoped enrollment independently reviewed locally; publication blocked](events/founding-nine-resumed-enrollment-reviewed.json)
+
+- Reviewed enrollment095c4da and corrected handoff697a655; review document source648690d.
+- Appended actual resumed reviewer contribution to agent registry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/648690d02dd64e35dc313e1932882b5650c7a961)
+
+## [2026-12-05T10:03:03Z · Issue 47 local execution and review complete; new publication blocked](events/issue47-final-local-reviewed.json)
+
+- Published #43 head18accbd, #44 headd114a01, #45 headb4cf162 and #51 head4492725 remain separate drafts; #50 published checkpoint remainsdc1f860.
+- Local enrollment source095c4da, history correction697a655, report752e854; independent review source648690d/report30de8ad. No new enrollment PR was created.
+- Combined-source verification sourcefc323f1108d9e3067e5eb1a7cecdca4cd4fa5d89 is retained on codex/47-integration-verification.
+- Union preserves exact earlier event bytes and actual agent contribution histories; generated reports are rendered from events.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
+
+## [2026-12-05T10:04:36Z · Issue 47 GitHub publication authorized and enrollment published](events/issue47-publication-approved.json)
+
+- Enrollment #52 runtime095c4da, report752e854, dependency-history mergeacd39cd; base #51.
+- Preserved prior events; appended publication correction without changing historical blocked milestones.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)

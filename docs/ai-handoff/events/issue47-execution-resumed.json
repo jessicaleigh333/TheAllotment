@@ -1,0 +1,35 @@
+{
+  "title": "Issue 47 execution resumed with preserved review evidence",
+  "status": "in progress",
+  "summary": "Owner resumed the interrupted round. Existing draft PRs and source milestones remain intact; enrollment and remaining integration verification continue before final reporting.",
+  "pr": 50,
+  "conversation": [
+    "Owner: Please resume.",
+    "Codex: Inspected published handoff and preserved existing work; resumed enrollment and reporting delegates."
+  ],
+  "changes": [
+    "Updated actual agent continuation history without inferring prior workers are still active.",
+    "Existing published source evidence: Windows #43 at18accbd, gameplay #44 atd114a01, encrypted generations #51 at4492725/sourcee243aaa."
+  ],
+  "tests": [
+    "NOT_RUN in this resumption milestone — final enrollment and remaining combined integration checks pending; earlier exact-source results remain historical events."
+  ],
+  "decisions": [
+    "Keep review order #48 -> #49 -> #51 -> enrollment; no automatic merge.",
+    "Keep native Windows/media and active encrypted-at-rest gameplay acceptance open."
+  ],
+  "issues": [
+    "Interruption occurred before final enrollment and combined-suite handoff; do not infer completion."
+  ],
+  "next": [
+    "Finish scoped fictional enrollment and independent review.",
+    "Inspect or rerun remaining integration checks, then publish final shared evidence on #50."
+  ],
+  "id": "issue47-execution-resumed",
+  "timestamp": "2026-12-05T09:59:02Z",
+  "branch": "codex/issue47-execution-handoff",
+  "commit": "529db680db9535735f8dec0f65cf708782c341a0",
+  "files": [
+    "docs/ai-handoff/AGENT_REGISTRY.md"
+  ]
+}
