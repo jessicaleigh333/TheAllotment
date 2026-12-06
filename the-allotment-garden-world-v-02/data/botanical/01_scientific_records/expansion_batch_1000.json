@@ -2222,28 +2222,171 @@
       "name": "Male fern",
       "category": "ferns_grasses",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Dryopteris%20filix-mas",
         "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Source taxonomy recorded separately where reconciliation is needed. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Dappled light to full shade",
+        "soil": "Organic-rich, well drained; clay tolerated",
         "ph_range": null,
-        "water": null,
+        "water": "Moist",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.9144,
+          1.2192
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "division",
+        "spores"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/source_reported_family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "source_reported_taxonomy_pending_reconciliation",
+          "accessed": "2026-12-05"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/spacing_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/rabbit_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/award_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "life_cycle": "Deciduous perennial fern",
+      "native_range": "Northern temperate Europe, Asia, North Africa and North America",
+      "source_reported_family": "Polypodiaceae (NC State classification; taxonomic reconciliation pending)",
+      "scientific_synonyms": [
+        "Thelypteris filix-mas"
+      ],
+      "spacing_m": 0.9144,
+      "habit": "Upright fronds",
+      "leaf_color": "Dull green",
+      "fall_color": "Copper",
+      "wind_tolerance": "Shelter from strong winds to prevent frond damage",
+      "deer_resistance": true,
+      "rabbit_resistance": true,
+      "health_note": "No major insect or disease issues reported",
+      "landscape_uses": [
+        "woodland",
+        "shade border",
+        "underplanting",
+        "rock garden"
+      ],
+      "award_note": "RHS Award of Garden Merit reported by Extension"
     },
     {
       "id": "species-nuphar-advena",
@@ -2662,28 +2805,201 @@
       "name": "Ostrich fern",
       "category": "ferns_grasses",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Matteuccia%20struthiopteris",
-        "https://plants.ces.ncsu.edu/plants/matteuccia-struthiopteris/"
+        "https://plants.ces.ncsu.edu/plants/matteuccia-struthiopteris/",
+        "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Source taxonomy recorded separately where reconciliation is needed. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Partial to full shade; sun tolerated in cool moist conditions",
+        "soil": "Clay, loam or sand; rich soil suitable",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Consistent moisture; occasional wetness tolerated",
+        "hardiness_zones": "3a–8b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.9144,
+          1.524
+        ],
+        "mature_width_m": [
+          0.6096,
+          1.2192
+        ],
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "crown division"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/source_taxonomic_name": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "source_reported_taxonomy_pending_reconciliation",
+          "accessed": "2026-12-05"
+        },
+        "/source_reported_family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "source_reported_taxonomy_pending_reconciliation",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/division_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/spread_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_texture": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/reproduction_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/onoclea-struthiopteris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "source_taxonomic_name": "Onoclea struthiopteris",
+      "source_reported_family": "Aspleniaceae (NC State classification; taxonomic reconciliation pending)",
+      "life_cycle": "Deciduous herbaceous perennial fern",
+      "native_range": "Temperate Eurasia and eastern North America (source attributes)",
+      "division_season": "Spring",
+      "habit": "Upright vase-shaped rosette with arching fronds",
+      "growth_rate": "Rapid",
+      "maintenance": "Medium",
+      "root_system": "Rhizomes with underground runners",
+      "spread_note": "Can form extensive colonies",
+      "leaf_color": "Bright green",
+      "fall_color": [
+        "copper",
+        "yellow",
+        "orange"
+      ],
+      "leaf_texture": "Soft",
+      "reproduction_note": "Spores; no flowers or fruits",
+      "health_note": "No serious problems reported",
+      "landscape_uses": [
+        "woodland",
+        "rain garden",
+        "erosion control"
+      ]
     },
     {
       "id": "species-peltandra-virginica",
@@ -2964,28 +3280,170 @@
       "name": "Royal fern",
       "category": "ferns_grasses",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Osmunda%20regalis",
         "https://plants.ces.ncsu.edu/plants/osmunda-regalis/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Source taxonomy recorded separately where reconciliation is needed. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Partial shade or dappled sunlight; near-full sun in cool moist climates",
+        "soil": "Humus-rich",
+        "ph_range": "Acidic",
+        "water": "Consistent moisture; sometimes grows in standing water",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          1.524,
+          1.8288
+        ],
+        "mature_width_m": [
+          0.6096,
+          0.9144
+        ],
         "maturity_days": null
       },
       "propagation": null,
-      "ecology": null,
+      "ecology": "Shelter for small animals and birds",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/reproduction_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/historical_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmunda-regalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Osmundaceae",
+      "life_cycle": "Herbaceous perennial fern",
+      "native_range": "Europe, Africa and Asia",
+      "habit": "Arching fronds with widely separated leaflets",
+      "natural_habitat": "Moist rock ledges and stream margins",
+      "fall_color": [
+        "yellow",
+        "brown"
+      ],
+      "reproduction_note": "Brown spore-bearing clusters at frond tips; no true flowers",
+      "root_system": "Fibrous",
+      "deer_resistance": true,
+      "health_note": "No significant problems reported",
+      "landscape_uses": [
+        "woodland",
+        "riparian planting",
+        "rain garden",
+        "water garden"
+      ],
+      "historical_uses": "Root fiber used as orchid potting material"
     },
     {
       "id": "species-sagittaria-latifolia",
@@ -3750,17 +4208,17 @@
       "name": "Christmas fern",
       "category": "ferns_grasses",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Polystichum%20acrostichoides",
         "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Source taxonomy recorded separately where reconciliation is needed. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Partial to full shade",
+        "soil": "Organic-rich, well drained",
         "ph_range": null,
-        "water": null,
+        "water": "Dry to medium moisture",
         "hardiness_zones": null
       },
       "growth": {
@@ -3768,10 +4226,147 @@
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "division"
+      ],
+      "ecology": "Winter ground cover and nesting materials for songbirds",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/source_reported_family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "source_reported_taxonomy_pending_reconciliation",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/reproduction_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/spring_appearance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "source_reported_family": "Polypodiaceae (NC State classification; taxonomic reconciliation pending)",
+      "life_cycle": "Evergreen rhizomatous perennial fern",
+      "native_range": "Eastern North America from Canada to northeastern Mexico",
+      "scientific_synonyms": [
+        "Nephrodium acrostichoides",
+        "Polypodium acrostichoides"
+      ],
+      "natural_habitat": "Rocky woods, streamsides, swamps and thickets",
+      "habit": "Rosette-forming clumps",
+      "growth_rate": "Slow",
+      "reproduction_note": "Fertile fronds bear dark spores underneath; fertile tips narrower",
+      "spring_appearance": "Silvery emerging fiddleheads",
+      "root_system": "Rhizomatous",
+      "common_diseases": [
+        "crown rot in poorly drained soil, especially winter"
+      ],
+      "common_pests": [
+        "Florida fern caterpillar"
+      ],
+      "landscape_uses": [
+        "erosion control",
+        "woodland",
+        "shade garden",
+        "winter garden"
+      ]
     },
     {
       "id": "species-sarracenia-purpurea",
