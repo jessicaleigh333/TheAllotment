@@ -3411,28 +3411,184 @@
       "name": "Winter daphne",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Daphne%20odora",
         "https://plants.ces.ncsu.edu/plants/daphne-odora/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Fields listed in field_evidence are supported by reviewed university source. Dimensions are rounded conversions from feet, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Sun or partial shade",
+        "soil": "Organic-rich loam with excellent drainage",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Moist, allowing drying between irrigation",
+        "hardiness_zones": "7a–9b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.914,
+          1.981
+        ],
+        "mature_width_m": [
+          0.61,
+          1.219
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "propagation": [
+        "stem cuttings"
+      ],
+      "ecology": "Winter flowers supply nectar to bees, butterflies, moths and flies.",
+      "safety": "High severity human toxicity; all listed plant parts potentially poisonous; contact dermatitis possible.",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fragrance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_texture": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/salt_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Thymelaeaceae",
+      "native_range": "Southern China to Vietnam and Taiwan",
+      "life_cycle": "Broadleaf evergreen perennial shrub",
+      "flower_color": [
+        "pink",
+        "lavender",
+        "white"
+      ],
+      "flowering_season": "Late winter to early spring",
+      "fragrance": true,
+      "fruit_type": "drupe",
+      "leaf_arrangement": "alternate",
+      "leaf_texture": "glossy and leathery",
+      "salt_tolerance": "moderate",
+      "pruning_season": "After flowering",
+      "landscape_uses": [
+        "containers",
+        "woodland gardens",
+        "winter gardens"
+      ]
     },
     {
       "id": "species-baptisia-australis",
@@ -3585,28 +3741,178 @@
       "name": "Slender deutzia",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Deutzia%20gracilis",
         "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Fields listed in field_evidence are supported by reviewed university source. Dimensions are rounded conversions from feet, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun for maximum flowering; afternoon shade in hot climates",
+        "soil": "Well-drained soil; adaptable pH",
         "ph_range": null,
-        "water": null,
+        "water": "Prefers moist soil; tolerates drought",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.61,
+          1.524
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "summer softwood cuttings"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_margin": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/frost_sensitivity": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Hydrangeaceae",
+      "native_range": "Central and southern Japan",
+      "life_cycle": "Deciduous perennial shrub",
+      "flower_color": "white",
+      "flower_shape": "bell to star",
+      "habit": "rounded, arching branches",
+      "leaf_arrangement": "opposite",
+      "leaf_shape": "ovate to lanceolate",
+      "leaf_margin": "serrate",
+      "fruit_type": "capsule",
+      "pruning_season": "Immediately after flowering; flowers on previous growth",
+      "common_pests": [
+        "aphids",
+        "leaf miners"
+      ],
+      "frost_sensitivity": "Protect against late spring frost",
+      "deer_resistance": "seldom browsed",
+      "landscape_uses": [
+        "cottage garden",
+        "hedge",
+        "foundation",
+        "border"
+      ]
     },
     {
       "id": "species-baptisia-alba",
@@ -3759,28 +4065,147 @@
       "name": "Northern bush honeysuckle",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Diervilla%20lonicera",
-        "https://plants.ces.ncsu.edu/plants/diervilla-lonicera/"
+        "https://plants.ces.ncsu.edu/plants/diervilla-lonicera/",
+        "https://tnyards.utk.edu/diervilla-lonicera/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Fields listed in field_evidence are supported by reviewed university source. Dimensions are rounded conversions from feet, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Sun to light shade; heavy shade reduces ornamental quality",
+        "soil": "Tolerates sand, gravel, loam and heavy clay",
+        "ph_range": "Slightly acidic",
+        "water": "Moderate to dry; richer moist ground increases spread",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.61,
+          1.219
+        ],
+        "mature_width_m": [
+          0.61,
+          1.524
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "stem cuttings",
+        "root cuttings",
+        "seed"
+      ],
+      "ecology": "Attracts hummingbirds, butterflies and bees.",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/growth/mature_height_m": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_type": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/conservation_note": {
+          "source_url": "https://tnyards.utk.edu/diervilla-lonicera/",
+          "source_name": "University of Tennessee Institute of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "growth_rate": "fast",
+      "maintenance": "low",
+      "habit": "freely suckering shrub",
+      "flowering_season": "summer",
+      "flower_color": "yellow aging to red",
+      "fruit_type": "pointed dry capsule",
+      "landscape_uses": [
+        "bank stabilization"
+      ],
+      "conservation_note": "Listed as threatened in Tennessee by this source; not a global status."
     },
     {
       "id": "species-bergenia-crassifolia",
@@ -3904,28 +4329,198 @@
       "name": "Dwarf fothergilla",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Fothergilla%20gardenii",
         "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Fields listed in field_evidence are supported by reviewed university source. Dimensions are rounded conversions from feet, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Sun to dappled shade; afternoon shade beneficial",
+        "soil": "Organic-rich well-drained loam or sand",
+        "ph_range": "Acidic; source lists below 6",
+        "water": "Moist preferred; tolerates wet conditions and drought",
+        "hardiness_zones": "5a–8b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.457,
+          0.914
+        ],
+        "mature_width_m": [
+          0.61,
+          1.219
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "stem cuttings"
+      ],
+      "ecology": "Nectar supports bees and other pollinators.",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fragrance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/seed_dispersal": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/soil_compaction_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Hamamelidaceae",
+      "native_range": "Southern US coastal plains",
+      "life_cycle": "Deciduous perennial shrub",
+      "growth_rate": "slow",
+      "maintenance": "low",
+      "flower_color": "cream-white",
+      "flowering_season": "April–May before foliage",
+      "fragrance": true,
+      "fruit_type": "two-seeded capsule",
+      "seed_dispersal": "Explosive release in autumn",
+      "leaf_arrangement": "alternate",
+      "fall_color": [
+        "yellow",
+        "orange",
+        "scarlet"
+      ],
+      "soil_compaction_tolerance": true,
+      "landscape_uses": [
+        "informal hedge",
+        "woodland",
+        "pollinator garden"
+      ]
     },
     {
       "id": "species-boltonia-asteroides",
@@ -4307,28 +4902,169 @@
       "name": "Ozark witch hazel",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Hamamelis%20vernalis",
-        "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/"
+        "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/",
+        "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Fields listed in field_evidence are supported by reviewed university source. Dimensions are rounded conversions from feet, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun to partial shade; best bloom in sun",
+        "soil": "Tolerates clay if drainage is adequate",
         "ph_range": null,
-        "water": null,
+        "water": "Steady moisture preferred; drought tolerant but susceptible to scorch in hot dry summers",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          1.829,
+          4.877
+        ],
+        "mature_width_m": [
+          3.048,
+          4.572
+        ],
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fragrance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/common-name/ozark-witch-hazel/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Hamamelidaceae",
+      "native_range": "Ozark Plateau in Missouri, Oklahoma and Arkansas",
+      "life_cycle": "Deciduous shrub",
+      "habit": "Spreads by root suckers",
+      "pruning_note": "Remove suckers to limit spread; flowers on previous growth",
+      "flowering_season": "January to early March",
+      "flower_color": [
+        "yellow",
+        "red",
+        "reddish purple"
+      ],
+      "flower_shape": "four narrow ribbonlike petals",
+      "fragrance": true,
+      "common_pests": [
+        "Japanese beetles",
+        "scale",
+        "weevils",
+        "leaf gall aphids",
+        "leaf miners",
+        "leaf rollers",
+        "caterpillars"
+      ],
+      "common_diseases": [
+        "powdery mildew",
+        "leaf spots",
+        "rots"
+      ],
+      "landscape_uses": [
+        "winter interest"
+      ]
     },
     {
       "id": "species-campanula-carpatica",
