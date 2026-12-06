@@ -6400,28 +6400,179 @@
       "name": "Wax myrtle",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Morella%20cerifera",
-        "https://plants.ces.ncsu.edu/plants/morella-cerifera/"
+        "https://plants.ces.ncsu.edu/plants/morella-cerifera/",
+        "https://plants.ces.ncsu.edu/plants/myrica-cerifera/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from reviewed university profile; dimensions converted from feet to metres, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
+        "light": "Sun to partial shade; tolerates dry shade",
         "soil": null,
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Regular moisture during establishment; tolerates wet and dry sites thereafter",
+        "hardiness_zones": "7–10"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          6.096,
+          7.62
+        ],
+        "mature_width_m": [
+          2.438,
+          3.048
+        ],
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/source_taxonomic_name": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/size_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pollination": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/salt_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fire_risk": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruiting_wood": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/cold_damage": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/myrica-cerifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Myricaceae",
+      "source_taxonomic_name": "Myrica cerifera",
+      "life_cycle": "Evergreen woody perennial; partly deciduous at colder limits",
+      "native_range": "New Jersey south to Central America and Caribbean",
+      "size_note": "Potential upper stature; commonly shorter",
+      "pollination": "Usually separate male and female plants needed for berries",
+      "habit": "Suckering shrub or small tree",
+      "wind_tolerance": "High",
+      "salt_tolerance": "High",
+      "fire_risk": "High due to aromatic flammable tissues",
+      "fruit_color": "Gray",
+      "fruiting_wood": "Second-year wood",
+      "common_diseases": [
+        "anthracnose",
+        "leaf mosaic"
+      ],
+      "cold_damage": "Leaf browning or shedding",
+      "landscape_uses": [
+        "screen",
+        "erosion control",
+        "pond margin"
+      ]
     },
     {
       "id": "species-dianthus-deltoides",
@@ -6487,17 +6638,17 @@
       "name": "Holly olive",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Osmanthus%20heterophyllus",
         "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from reviewed university profile; dimensions converted from feet to metres, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Partial shade to full sun",
+        "soil": "Well drained",
+        "ph_range": "Prefers acidic; tolerates alkaline",
+        "water": "Moist preferred; drought tolerant",
         "hardiness_zones": null
       },
       "growth": {
@@ -6508,7 +6659,152 @@
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fragrance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruiting_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/heat_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Oleaceae",
+      "native_range": "Taiwan, Japan and Korean peninsula",
+      "life_cycle": "Broadleaf evergreen shrub or small tree",
+      "growth_rate": "Slow",
+      "habit": "Dense upright rounded crown",
+      "flowering_season": "Late autumn into winter",
+      "flower_color": "White",
+      "fragrance": true,
+      "leaf_arrangement": "Opposite",
+      "leaf_shape": "Elliptic; juvenile foliage toothed, adult foliage smooth-edged",
+      "fruiting_note": "Fruit matures following year; seldom seen in cultivation",
+      "pruning_note": "Tolerates heavy pruning but blooms on older wood",
+      "common_pests": [
+        "scale",
+        "aphids"
+      ],
+      "deer_resistance": true,
+      "heat_tolerance": true,
+      "landscape_uses": [
+        "hedge",
+        "screen",
+        "specimen"
+      ]
     },
     {
       "id": "species-dicentra-eximia",
@@ -6661,28 +6957,184 @@
       "name": "Rosebay rhododendron",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Rhododendron%20maximum",
         "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from reviewed university profile; dimensions converted from feet to metres, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Dappled shade; shelter from afternoon sun",
+        "soil": "Organic-rich freely draining soil; unsuitable dense clay",
+        "ph_range": "Acidic",
+        "water": "Moist without saturation",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          3.048,
+          6.096
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "ecology": "Flowers attract bees, butterflies and hummingbirds",
+      "safety": "NC State lists low severity poison characteristics",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/mulching": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/planting_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fire_risk": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Ericaceae",
+      "life_cycle": "Evergreen shrub",
+      "native_range": "Eastern North America, especially southern Appalachians",
+      "root_system": "Shallow fibrous roots",
+      "mulching": "Wood chips, bark or pine needles",
+      "planting_note": "Set root ball high to improve drainage; avoid cultivation near roots",
+      "habit": "Loose upright multi-stemmed",
+      "pruning_season": "After flowering before next buds form",
+      "common_pests": [
+        "aphids",
+        "borers",
+        "lace bugs",
+        "mites",
+        "scale",
+        "thrips",
+        "whiteflies"
+      ],
+      "common_diseases": [
+        "canker",
+        "crown rot",
+        "root rot",
+        "leaf spot",
+        "rust",
+        "powdery mildew"
+      ],
+      "deer_resistance": false,
+      "fire_risk": "Medium",
+      "landscape_uses": [
+        "woodland understory",
+        "winter garden"
+      ]
     },
     {
       "id": "species-dodecatheon-meadia",
@@ -6748,28 +7200,181 @@
       "name": "Pinxterbloom azalea",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Rhododendron%20periclymenoides",
         "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from reviewed university profile; dimensions converted from feet to metres, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Dappled shade; avoid hot afternoon sun",
+        "soil": "Well drained; avoid dense clay",
+        "ph_range": "Acidic",
+        "water": "Moist without overwatering",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.61,
+          1.829
+        ],
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_max_height_m": 3.048
       },
       "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "ecology": "Flowers attract hummingbirds and bees",
+      "safety": "NC State lists low severity poison characteristics",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/reported_max_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fire_risk": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Ericaceae",
+      "scientific_synonyms": [
+        "Rhododendron nudiflorum"
+      ],
+      "life_cycle": "Deciduous woody shrub",
+      "native_range": "Massachusetts south to South Carolina and Tennessee",
+      "natural_habitat": "Moist woodland and swamp edges",
+      "growth_rate": "Slow",
+      "habit": "Dense suckering shrub",
+      "pruning_season": "After flowering",
+      "fire_risk": "Medium",
+      "common_pests": [
+        "aphids",
+        "borers",
+        "lace bugs",
+        "mites",
+        "scale",
+        "thrips"
+      ],
+      "common_diseases": [
+        "canker",
+        "root rot",
+        "leaf spot",
+        "rust",
+        "powdery mildew"
+      ],
+      "deer_resistance": false
     },
     {
       "id": "species-echinops-ritro",
@@ -6835,28 +7440,189 @@
       "name": "Carolina rose",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Rosa%20carolina",
         "https://plants.ces.ncsu.edu/plants/rosa-carolina/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from reviewed university profile; dimensions converted from feet to metres, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Sun to partial shade; full sun improves bloom and disease resistance",
+        "soil": "Well drained",
         "ph_range": null,
-        "water": null,
+        "water": "Moist; tolerates occasional dryness",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.152,
+          1.524
+        ],
+        "mature_width_m": [
+          0.305,
+          1.524
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "root cuttings",
+        "stem cuttings",
+        "seed"
+      ],
+      "ecology": "Pollinator flowers; Polyphemus moth host; hips feed birds and mammals",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/heat_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/winter_protection": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/disease_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/wildlife_shelter": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/harvestable_part": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/culinary_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-carolina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Rosaceae",
+      "life_cycle": "Deciduous woody shrub",
+      "native_range": "Eastern and central North America",
+      "heat_tolerance": true,
+      "winter_protection": "Protect crowns in cold climates",
+      "pruning_season": "Late winter or early spring",
+      "habit": "Spreads via suckers",
+      "disease_resistance": "Rose rosette virus",
+      "wildlife_shelter": "Dead hollow stems provide native bee nesting sites",
+      "fruit_color": "Red",
+      "harvestable_part": "Rose hips",
+      "culinary_uses": "Hips used for tea or jelly",
+      "common_pests": [
+        "rose beetles",
+        "Japanese beetles",
+        "thrips",
+        "aphids",
+        "spider mites"
+      ],
+      "landscape_uses": [
+        "hedge",
+        "native pollinator garden"
+      ]
     },
     {
       "id": "species-eryngium-yuccifolium",
@@ -6922,28 +7688,173 @@
       "name": "Virginia rose",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Rosa%20virginiana",
         "https://plants.ces.ncsu.edu/plants/rosa-virginiana/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from reviewed university profile; dimensions converted from feet to metres, not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
+        "light": "Sun to partial shade",
+        "soil": "Sandy or loamy freely draining soil",
+        "ph_range": "Acidic to neutral",
         "water": null,
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          1.219,
+          1.829
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "seed",
+        "stem cuttings"
+      ],
+      "ecology": "Attracts birds, bees, butterflies and hoverflies",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/salt_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/stem_defenses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/wildlife_shelter": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/harvestable_part": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/rosa-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Rosaceae",
+      "life_cycle": "Deciduous woody perennial shrub",
+      "native_range": "Eastern North America",
+      "growth_rate": "Rapid",
+      "salt_tolerance": true,
+      "flowering_season": "June–August",
+      "flower_color": "Pink",
+      "stem_defenses": "Hooked prickles",
+      "wildlife_shelter": "Dead stems provide native bee nesting habitat",
+      "harvestable_part": "Rose hips",
+      "common_diseases": [
+        "black spot",
+        "powdery mildew"
+      ],
+      "common_pests": [
+        "aphids",
+        "thrips",
+        "mites"
+      ],
+      "landscape_uses": [
+        "coastal planting",
+        "native pollinator garden"
+      ]
     },
     {
       "id": "species-eryngium-planum",
