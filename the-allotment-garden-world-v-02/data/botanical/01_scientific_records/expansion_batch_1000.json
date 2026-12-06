@@ -3007,18 +3007,22 @@
       "name": "Arrow arum",
       "category": "aquatic_bog",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Peltandra%20virginica",
         "https://plants.ces.ncsu.edu/plants/peltandra-virginica/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Sun to partial shade; full shade tolerated",
+        "soil": "Organic muck, sand or peat in boggy conditions",
+        "ph_range": [
+          4,
+          6
+        ],
+        "water": "Continuously wet freshwater",
+        "hardiness_zones": null,
+        "preferred_ph": 4.8
       },
       "growth": {
         "mature_height_m": null,
@@ -3027,8 +3031,175 @@
       },
       "propagation": null,
       "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "safety": "NC State lists medium severity poison characteristics",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/preferred_ph": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/standing_water_depth_m_max": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/low_oxygen_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/seasonal_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/spathe_length_m_approx": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/spread_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/container_suitability": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/peltandra-virginica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Araceae",
+      "life_cycle": "Aquatic herbaceous perennial",
+      "native_range": "Canada and eastern/central North America",
+      "natural_habitat": "Freshwater bogs, ponds and marshes",
+      "habit": "Expanding clumps",
+      "standing_water_depth_m_max": 0.1524,
+      "root_system": "Large submerged rhizome",
+      "low_oxygen_tolerance": true,
+      "seasonal_note": "Deciduous in northern range; evergreen in far south",
+      "leaf_shape": "Variable, often arrow-shaped",
+      "flowering_season": "Spring",
+      "flower_color": "Greenish white or yellow",
+      "inflorescence": "Spadix enclosed by light green spathe",
+      "spathe_length_m_approx": 0.2032,
+      "spread_note": "Forms dense colonies over time but is not aggressive",
+      "container_suitability": "Large tubs or containers",
+      "health_note": "No known pests or diseases reported by source",
+      "landscape_uses": [
+        "shallow pond",
+        "freshwater shoreline"
+      ]
     },
     {
       "id": "species-garcinia-mangostana",
@@ -3451,28 +3622,245 @@
       "name": "Broadleaf arrowhead",
       "category": "aquatic_bog",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Sagittaria%20latifolia",
         "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Full sun to partial shade",
+        "soil": "Sandy loam",
+        "ph_range": "Acidic to neutral",
+        "water": "Wet soil or shallow still or slow-moving water",
+        "hardiness_zones": "5–10"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.3048,
+          1.2192
+        ],
+        "mature_width_m": [
+          0.3048,
+          0.9144
+        ],
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "seed",
+        "rootstock",
+        "corm transplanting"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/standing_water_depth_m_max": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/harvestable_part": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/petiole_cross_section": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_petals": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_color_transition": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/spread_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Alismataceae",
+      "life_cycle": "Aquatic perennial",
+      "native_range": "Canada, central/eastern USA, Cuba and western South America",
+      "natural_habitat": "Marshes, swamps, bogs and ponds",
+      "habit": "Clumping and colonial",
+      "standing_water_depth_m_max": 0.3048,
+      "harvestable_part": "Corms",
+      "leaf_arrangement": "Basal",
+      "leaf_shape": "Arrow-shaped, variable dimensions",
+      "leaf_color": "Medium green",
+      "petiole_cross_section": "Five-sided",
+      "flowering_season": "July–September",
+      "flower_color": "White",
+      "flower_petals": 3,
+      "inflorescence": "Raceme with flowers in whorls of three",
+      "fruit_shape": "Rounded fuzzy clusters",
+      "fruit_color_transition": [
+        "green",
+        "light brown"
+      ],
+      "pruning_note": "Deadhead to limit self-seeding",
+      "spread_note": "May dominate aquatic areas through reseeding",
+      "common_pests": [
+        "aphids",
+        "spider mites"
+      ],
+      "landscape_uses": [
+        "pond restoration",
+        "water garden",
+        "lake margins"
+      ]
     },
     {
       "id": "species-hylocereus-undatus",
@@ -3936,17 +4324,17 @@
       "name": "Yellow pitcher plant",
       "category": "aquatic_bog",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Sarracenia%20flava",
         "https://plants.ces.ncsu.edu/plants/sarracenia-flava/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun in growing season",
+        "soil": "Acidic, low-nitrogen medium with sphagnum or peat and coarse mineral components",
         "ph_range": null,
-        "water": null,
+        "water": "Constantly damp, not submerged",
         "hardiness_zones": null
       },
       "growth": {
@@ -3954,10 +4342,207 @@
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "rhizome division",
+        "seed"
+      ],
+      "ecology": "Larval host of epauleted pitcher plant moth (Exyra fax)",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/irrigation_water_quality": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fertilizer_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/first_flowering_years": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/dormancy_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/container_suitability": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/houseplant_suitability": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/container_medium_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/winter_protection": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/nutrition_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/trap_mechanism": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/feeding_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/conservation_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Sarraceniaceae",
+      "life_cycle": "Stemless carnivorous herbaceous perennial",
+      "native_range": "Alabama, Georgia and the Carolinas (source description)",
+      "natural_habitat": "Wet savannas, seepage bogs and pocosins",
+      "irrigation_water_quality": "Rainwater or distilled water for containers; sensitive to dissolved salts",
+      "fertilizer_note": "Avoid fertilizer; may burn plant",
+      "first_flowering_years": [
+        4,
+        5
+      ],
+      "dormancy_note": "Requires cold winter dormancy from autumn to spring",
+      "pruning_note": "Remove dead pitcher tissue before spring flowers; retain living tissue",
+      "container_suitability": "Outdoor containers with constantly moist growing medium",
+      "houseplant_suitability": "Poor without cold dormancy",
+      "container_medium_note": "Equal parts peat and perlite, sand or vermiculite per Extension",
+      "winter_protection": "Protect from freezing winds",
+      "leaf_shape": "Tubular pitcher traps",
+      "nutrition_note": "Obtains supplemental nutrients from captured insects",
+      "trap_mechanism": "Nectar attracts insects; downward hairs impede escape; enzymes digest trapped prey",
+      "feeding_note": "Do not manually feed or offer food scraps",
+      "conservation_note": "Habitat loss threatens wild populations; obtain nursery-propagated plants, never wild harvest",
+      "common_pests": [
+        "aphids",
+        "scale",
+        "mealybugs",
+        "moth larvae"
+      ],
+      "common_diseases": [
+        "leaf spot",
+        "root rot"
+      ],
+      "landscape_uses": [
+        "bog garden",
+        "native garden",
+        "containers"
+      ]
     },
     {
       "id": "species-litchi-chinensis",
@@ -7934,28 +8519,268 @@
       "name": "Bottlebrush grass",
       "category": "ferns_grasses",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Elymus%20hystrix",
         "https://plants.ces.ncsu.edu/plants/elymus-hystrix/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Light to partial shade",
+        "soil": "Clay, sand or loam",
         "ph_range": null,
-        "water": null,
+        "water": "Moist to dry",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.762,
+          0.9144
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "propagation": [
+        "division",
+        "seed"
+      ],
+      "ecology": "Northern pearly-eye butterfly larval host; seeds consumed by birds and white-footed mice",
+      "safety": "Bristly seed heads may injure livestock mouths",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/seed_dispersal_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/erosion_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/urban_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/seed_head_color_transition": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/seed_head_persistence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_texture": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/harvest_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/botanical_varieties": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/elymus-hystrix/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Poaceae",
+      "scientific_synonyms": [
+        "Hystrix patula"
+      ],
+      "life_cycle": "Cool-season perennial grass",
+      "native_range": "Northern, central and eastern USA",
+      "habit": "Erect clumps with unbranched culms",
+      "root_system": "Fibrous",
+      "seed_dispersal_note": "Self-seeds into small colonies under favorable conditions",
+      "drought_tolerance": true,
+      "erosion_tolerance": true,
+      "urban_tolerance": true,
+      "maintenance": "Low",
+      "flowering_season": "From mid-June",
+      "inflorescence": "Bristly bottlebrush-like seed heads",
+      "seed_head_color_transition": [
+        "green",
+        "brown"
+      ],
+      "seed_head_persistence": "Into October",
+      "leaf_shape": "Linear",
+      "leaf_arrangement": "Alternate",
+      "leaf_color": "Gray-green to dark green",
+      "leaf_texture": "Rough",
+      "pruning_season": "Late winter before new growth",
+      "common_pests": [
+        "aphids"
+      ],
+      "common_diseases": [
+        "leaf spot"
+      ],
+      "harvest_note": "Flower stems useful in arrangements",
+      "landscape_uses": [
+        "woodland",
+        "naturalized garden"
+      ],
+      "botanical_varieties": [
+        "Elymus hystrix var. hystrix",
+        "Elymus hystrix var. piedmontanus"
+      ]
     },
     {
       "id": "species-ananas-comosus",
@@ -8803,17 +9628,17 @@
       "name": "Japanese forest grass",
       "category": "ferns_grasses",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Hakonechloa%20macra",
         "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Partial to full shade",
+        "soil": "Fertile, well drained; avoid heavy clay",
         "ph_range": null,
-        "water": null,
+        "water": "Consistent moisture",
         "hardiness_zones": null
       },
       "growth": {
@@ -8821,10 +9646,249 @@
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "division"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/division_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_length_m_approx": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_width_m_approx": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/dormancy_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/heat_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/drought_symptom": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/urban_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/black_walnut_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/winter_protection": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Poaceae",
+      "scientific_synonyms": [
+        "Phragmites macer",
+        "Phragmites oyyamensis"
+      ],
+      "life_cycle": "Deciduous perennial grass",
+      "native_range": "Japan",
+      "natural_habitat": "Moist mountains, wet cliffs and woodland",
+      "habit": "Cascading mounds",
+      "growth_rate": "Slow",
+      "root_system": "Rhizomes and stolons",
+      "division_season": "Spring",
+      "flowering_season": "Mid to late summer",
+      "flower_color": "Greenish yellow",
+      "inflorescence": "Airy sprays often concealed by foliage",
+      "leaf_shape": "Linear to lanceolate",
+      "leaf_length_m_approx": 0.254,
+      "leaf_width_m_approx": 0.009525,
+      "leaf_color": "Bright green in species form",
+      "fall_color": "Pink to red blush",
+      "dormancy_note": "Aboveground foliage dies back in winter",
+      "heat_tolerance": "Limited in hot southern summers",
+      "drought_symptom": "Leaf scorch",
+      "urban_tolerance": true,
+      "deer_resistance": true,
+      "black_walnut_tolerance": true,
+      "pruning_season": "Late winter or early spring",
+      "winter_protection": "Mulch crowns to reduce frost heaving",
+      "health_note": "Generally pest and disease free",
+      "landscape_uses": [
+        "shaded pathways",
+        "slopes",
+        "woodland groundcover"
+      ],
+      "cultivar_examples": [
+        "Alboaurea",
+        "Albostriata",
+        "All Gold",
+        "Aureola",
+        "Benikaze",
+        "Fubuki",
+        "Naomi"
+      ]
     },
     {
       "id": "species-tamarindus-indica",
@@ -9220,28 +10284,234 @@
       "name": "Prairie dropseed",
       "category": "ferns_grasses",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Sporobolus%20heterolepis",
         "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun",
+        "soil": "Well drained; rocky soil preferred; heavy clay tolerated",
         "ph_range": null,
-        "water": null,
+        "water": "Dry to medium",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.6096,
+          0.9144
+        ],
+        "mature_width_m": [
+          0.6096,
+          0.9144
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "division",
+        "seed"
+      ],
+      "ecology": "Seeds feed sparrows and juncos; supports grasshoppers and leafhoppers",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/establishment_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/germination_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/seed_dispersal_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fragrance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/winter_interest": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/historical_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/conservation_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Poaceae",
+      "life_cycle": "Warm-season perennial grass",
+      "native_range": "Canada and USA",
+      "natural_habitat": "Prairie, glades and open ground",
+      "habit": "Dense tuft of fine arching foliage",
+      "growth_rate": "Slow",
+      "establishment_note": "Slow establishment",
+      "root_system": "Fibrous with short rhizomes",
+      "germination_note": "Seed germination difficult; division easier",
+      "seed_dispersal_note": "Mature seeds fall from hulls in autumn; limited self-seeding in gardens",
+      "fragrance": "Flowers described as popcorn-like or wax-like",
+      "leaf_color": "Glossy green",
+      "fall_color": "Deep orange fading to copper",
+      "winter_interest": "Tufts may remain upright in snow",
+      "drought_tolerance": true,
+      "deer_resistance": true,
+      "pruning_season": "Spring",
+      "historical_uses": "Indigenous use of seeds for flour",
+      "conservation_note": "Extension reports endangered in seven eastern states including NC; current official legal status not checked",
+      "health_note": "No serious problems reported",
+      "landscape_uses": [
+        "meadow",
+        "rock garden",
+        "erosion control",
+        "lawn alternative",
+        "upper rain garden"
+      ]
     },
     {
       "id": "species-amelanchier-laevis",
