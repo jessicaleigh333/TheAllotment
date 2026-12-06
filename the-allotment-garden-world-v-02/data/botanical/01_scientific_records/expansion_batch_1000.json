@@ -1,0 +1,4850 @@
+{
+  "schema_version": "1.0.0",
+  "record_count": 167,
+  "purpose": "Research intake candidates; not scientific verification or runtime approval",
+  "records": [
+    {
+      "id": "species-abies-alba",
+      "scientific_name": "Abies alba",
+      "name": "Silver fir",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Abies%20alba",
+        "https://plants.ces.ncsu.edu/plants/abies-alba/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-abeliophyllum-distichum",
+      "scientific_name": "Abeliophyllum distichum",
+      "name": "White forsythia",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Abeliophyllum%20distichum",
+        "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-acanthus-mollis",
+      "scientific_name": "Acanthus mollis",
+      "name": "Bear's breeches",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Acanthus%20mollis",
+        "https://plants.ces.ncsu.edu/plants/acanthus-mollis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-adiantum-pedatum",
+      "scientific_name": "Adiantum pedatum",
+      "name": "Northern maidenhair fern",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Adiantum%20pedatum",
+        "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-acorus-americanus",
+      "scientific_name": "Acorus americanus",
+      "name": "American sweetflag",
+      "category": "aquatic_bog",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Acorus%20americanus",
+        "https://plants.ces.ncsu.edu/plants/acorus-americanus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-annona-cherimola",
+      "scientific_name": "Annona cherimola",
+      "name": "Cherimoya",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Annona%20cherimola",
+        "https://plants.ces.ncsu.edu/plants/annona-cherimola/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-abies-balsamea",
+      "scientific_name": "Abies balsamea",
+      "name": "Balsam fir",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Abies%20balsamea",
+        "https://plants.ces.ncsu.edu/plants/abies-balsamea/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-aronia-melanocarpa",
+      "scientific_name": "Aronia melanocarpa",
+      "name": "Black chokeberry",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Aronia%20melanocarpa",
+        "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-acanthus-spinosus",
+      "scientific_name": "Acanthus spinosus",
+      "name": "Spiny bear's breeches",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Acanthus%20spinosus",
+        "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-athyrium-filix-femina",
+      "scientific_name": "Athyrium filix-femina",
+      "name": "Lady fern",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Athyrium%20filix-femina",
+        "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-alisma-plantago-aquatica",
+      "scientific_name": "Alisma plantago-aquatica",
+      "name": "Water plantain",
+      "category": "aquatic_bog",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Alisma%20plantago-aquatica",
+        "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-annona-muricata",
+      "scientific_name": "Annona muricata",
+      "name": "Soursop",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Annona%20muricata",
+        "https://plants.ces.ncsu.edu/plants/annona-muricata/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-abies-concolor",
+      "scientific_name": "Abies concolor",
+      "name": "White fir",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Abies%20concolor",
+        "https://plants.ces.ncsu.edu/plants/abies-concolor/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-aronia-arbutifolia",
+      "scientific_name": "Aronia arbutifolia",
+      "name": "Red chokeberry",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Aronia%20arbutifolia",
+        "https://plants.ces.ncsu.edu/plants/aronia-arbutifolia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-actaea-racemosa",
+      "scientific_name": "Actaea racemosa",
+      "name": "Black cohosh",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Actaea%20racemosa",
+        "https://plants.ces.ncsu.edu/plants/actaea-racemosa/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-athyrium-niponicum",
+      "scientific_name": "Athyrium niponicum",
+      "name": "Japanese painted fern",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Athyrium%20niponicum",
+        "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-iris-laevigata",
+      "scientific_name": "Iris laevigata",
+      "name": "Japanese water iris",
+      "category": "aquatic_bog",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Iris%20laevigata",
+        "https://plants.ces.ncsu.edu/plants/iris-laevigata/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-carica-papaya",
+      "scientific_name": "Carica papaya",
+      "name": "Papaya",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Carica%20papaya",
+        "https://plants.ces.ncsu.edu/plants/carica-papaya/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-abies-fraseri",
+      "scientific_name": "Abies fraseri",
+      "name": "Fraser fir",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Abies%20fraseri",
+        "https://plants.ces.ncsu.edu/plants/abies-fraseri/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-callicarpa-americana",
+      "scientific_name": "Callicarpa americana",
+      "name": "American beautyberry",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Callicarpa%20americana",
+        "https://plants.ces.ncsu.edu/plants/callicarpa-americana/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-agastache-rugosa",
+      "scientific_name": "Agastache rugosa",
+      "name": "Korean mint",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Agastache%20rugosa",
+        "https://plants.ces.ncsu.edu/plants/agastache-rugosa/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-dennstaedtia-punctilobula",
+      "scientific_name": "Dennstaedtia punctilobula",
+      "name": "Hay-scented fern",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Dennstaedtia%20punctilobula",
+        "https://plants.ces.ncsu.edu/plants/dennstaedtia-punctilobula/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-menyanthes-trifoliata",
+      "scientific_name": "Menyanthes trifoliata",
+      "name": "Bogbean",
+      "category": "aquatic_bog",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Menyanthes%20trifoliata",
+        "https://plants.ces.ncsu.edu/plants/menyanthes-trifoliata/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-coffea-arabica",
+      "scientific_name": "Coffea arabica",
+      "name": "Arabica coffee",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Coffea%20arabica",
+        "https://plants.ces.ncsu.edu/plants/coffea-arabica/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-abies-koreana",
+      "scientific_name": "Abies koreana",
+      "name": "Korean fir",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Abies%20koreana",
+        "https://plants.ces.ncsu.edu/plants/abies-koreana/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-callicarpa-dichotoma",
+      "scientific_name": "Callicarpa dichotoma",
+      "name": "Purple beautyberry",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Callicarpa%20dichotoma",
+        "https://plants.ces.ncsu.edu/plants/callicarpa-dichotoma/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-amsonia-tabernaemontana",
+      "scientific_name": "Amsonia tabernaemontana",
+      "name": "Eastern bluestar",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Amsonia%20tabernaemontana",
+        "https://plants.ces.ncsu.edu/plants/amsonia-tabernaemontana/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-dryopteris-filix-mas",
+      "scientific_name": "Dryopteris filix-mas",
+      "name": "Male fern",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Dryopteris%20filix-mas",
+        "https://plants.ces.ncsu.edu/plants/dryopteris-filix-mas/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-nuphar-advena",
+      "scientific_name": "Nuphar advena",
+      "name": "Spatterdock",
+      "category": "aquatic_bog",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Nuphar%20advena",
+        "https://plants.ces.ncsu.edu/plants/nuphar-advena/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-dioscorea-alata",
+      "scientific_name": "Dioscorea alata",
+      "name": "Winged yam",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Dioscorea%20alata",
+        "https://plants.ces.ncsu.edu/plants/dioscorea-alata/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-abies-nordmanniana",
+      "scientific_name": "Abies nordmanniana",
+      "name": "Nordmann fir",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Abies%20nordmanniana",
+        "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-calycanthus-floridus",
+      "scientific_name": "Calycanthus floridus",
+      "name": "Carolina allspice",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Calycanthus%20floridus",
+        "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-amsonia-hubrichtii",
+      "scientific_name": "Amsonia hubrichtii",
+      "name": "Threadleaf bluestar",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Amsonia%20hubrichtii",
+        "https://plants.ces.ncsu.edu/plants/amsonia-hubrichtii/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-matteuccia-struthiopteris",
+      "scientific_name": "Matteuccia struthiopteris",
+      "name": "Ostrich fern",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Matteuccia%20struthiopteris",
+        "https://plants.ces.ncsu.edu/plants/matteuccia-struthiopteris/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-peltandra-virginica",
+      "scientific_name": "Peltandra virginica",
+      "name": "Arrow arum",
+      "category": "aquatic_bog",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Peltandra%20virginica",
+        "https://plants.ces.ncsu.edu/plants/peltandra-virginica/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-garcinia-mangostana",
+      "scientific_name": "Garcinia mangostana",
+      "name": "Mangosteen",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Garcinia%20mangostana",
+        "https://plants.ces.ncsu.edu/plants/garcinia-mangostana/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-acer-buergerianum",
+      "scientific_name": "Acer buergerianum",
+      "name": "Trident maple",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Acer%20buergerianum",
+        "https://plants.ces.ncsu.edu/plants/acer-buergerianum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-ceanothus-americanus",
+      "scientific_name": "Ceanothus americanus",
+      "name": "New Jersey tea",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Ceanothus%20americanus",
+        "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-anemone-virginiana",
+      "scientific_name": "Anemone virginiana",
+      "name": "Tall thimbleweed",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Anemone%20virginiana",
+        "https://plants.ces.ncsu.edu/plants/anemone-virginiana/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-osmunda-regalis",
+      "scientific_name": "Osmunda regalis",
+      "name": "Royal fern",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Osmunda%20regalis",
+        "https://plants.ces.ncsu.edu/plants/osmunda-regalis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-sagittaria-latifolia",
+      "scientific_name": "Sagittaria latifolia",
+      "name": "Broadleaf arrowhead",
+      "category": "aquatic_bog",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Sagittaria%20latifolia",
+        "https://plants.ces.ncsu.edu/plants/sagittaria-latifolia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-hylocereus-undatus",
+      "scientific_name": "Hylocereus undatus",
+      "name": "White dragon fruit",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Hylocereus%20undatus",
+        "https://plants.ces.ncsu.edu/plants/hylocereus-undatus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-acer-campestre",
+      "scientific_name": "Acer campestre",
+      "name": "Field maple",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Acer%20campestre",
+        "https://plants.ces.ncsu.edu/plants/acer-campestre/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-clethra-alnifolia",
+      "scientific_name": "Clethra alnifolia",
+      "name": "Summersweet",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Clethra%20alnifolia",
+        "https://plants.ces.ncsu.edu/plants/clethra-alnifolia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-aquilegia-vulgaris",
+      "scientific_name": "Aquilegia vulgaris",
+      "name": "Common columbine",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Aquilegia%20vulgaris",
+        "https://plants.ces.ncsu.edu/plants/aquilegia-vulgaris/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-osmundastrum-cinnamomeum",
+      "scientific_name": "Osmundastrum cinnamomeum",
+      "name": "Cinnamon fern",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Osmundastrum%20cinnamomeum",
+        "https://plants.ces.ncsu.edu/plants/osmundastrum-cinnamomeum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-sarracenia-flava",
+      "scientific_name": "Sarracenia flava",
+      "name": "Yellow pitcher plant",
+      "category": "aquatic_bog",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Sarracenia%20flava",
+        "https://plants.ces.ncsu.edu/plants/sarracenia-flava/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-litchi-chinensis",
+      "scientific_name": "Litchi chinensis",
+      "name": "Lychee",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Litchi%20chinensis",
+        "https://plants.ces.ncsu.edu/plants/litchi-chinensis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-acer-circinatum",
+      "scientific_name": "Acer circinatum",
+      "name": "Vine maple",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Acer%20circinatum",
+        "https://plants.ces.ncsu.edu/plants/acer-circinatum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-cornus-sericea",
+      "scientific_name": "Cornus sericea",
+      "name": "Red osier dogwood",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Cornus%20sericea",
+        "https://plants.ces.ncsu.edu/plants/cornus-sericea/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-aruncus-dioicus",
+      "scientific_name": "Aruncus dioicus",
+      "name": "Goat's beard",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Aruncus%20dioicus",
+        "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-polystichum-acrostichoides",
+      "scientific_name": "Polystichum acrostichoides",
+      "name": "Christmas fern",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Polystichum%20acrostichoides",
+        "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-sarracenia-purpurea",
+      "scientific_name": "Sarracenia purpurea",
+      "name": "Purple pitcher plant",
+      "category": "aquatic_bog",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Sarracenia%20purpurea",
+        "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-macadamia-integrifolia",
+      "scientific_name": "Macadamia integrifolia",
+      "name": "Macadamia",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Macadamia%20integrifolia",
+        "https://plants.ces.ncsu.edu/plants/macadamia-integrifolia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-acer-griseum",
+      "scientific_name": "Acer griseum",
+      "name": "Paperbark maple",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Acer%20griseum",
+        "https://plants.ces.ncsu.edu/plants/acer-griseum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-cotinus-coggygria",
+      "scientific_name": "Cotinus coggygria",
+      "name": "Smoketree",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Cotinus%20coggygria",
+        "https://plants.ces.ncsu.edu/plants/cotinus-coggygria/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-asarum-canadense",
+      "scientific_name": "Asarum canadense",
+      "name": "Canadian wild ginger",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Asarum%20canadense",
+        "https://plants.ces.ncsu.edu/plants/asarum-canadense/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-thelypteris-palustris",
+      "scientific_name": "Thelypteris palustris",
+      "name": "Marsh fern",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Thelypteris%20palustris",
+        "https://plants.ces.ncsu.edu/plants/thelypteris-palustris/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-dionaea-muscipula",
+      "scientific_name": "Dionaea muscipula",
+      "name": "Venus flytrap",
+      "category": "aquatic_bog",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Dionaea%20muscipula",
+        "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-nephelium-lappaceum",
+      "scientific_name": "Nephelium lappaceum",
+      "name": "Rambutan",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Nephelium%20lappaceum",
+        "https://plants.ces.ncsu.edu/plants/nephelium-lappaceum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-acer-pensylvanicum",
+      "scientific_name": "Acer pensylvanicum",
+      "name": "Striped maple",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Acer%20pensylvanicum",
+        "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-daphne-odora",
+      "scientific_name": "Daphne odora",
+      "name": "Winter daphne",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Daphne%20odora",
+        "https://plants.ces.ncsu.edu/plants/daphne-odora/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-baptisia-australis",
+      "scientific_name": "Baptisia australis",
+      "name": "Blue false indigo",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Baptisia%20australis",
+        "https://plants.ces.ncsu.edu/plants/baptisia-australis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-andropogon-gerardii",
+      "scientific_name": "Andropogon gerardii",
+      "name": "Big bluestem",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Andropogon%20gerardii",
+        "https://plants.ces.ncsu.edu/plants/andropogon-gerardii/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-drosera-rotundifolia",
+      "scientific_name": "Drosera rotundifolia",
+      "name": "Roundleaf sundew",
+      "category": "aquatic_bog",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Drosera%20rotundifolia",
+        "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-plinia-cauliflora",
+      "scientific_name": "Plinia cauliflora",
+      "name": "Jaboticaba",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Plinia%20cauliflora",
+        "https://plants.ces.ncsu.edu/plants/plinia-cauliflora/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-acer-pseudoplatanus",
+      "scientific_name": "Acer pseudoplatanus",
+      "name": "Sycamore maple",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Acer%20pseudoplatanus",
+        "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-deutzia-gracilis",
+      "scientific_name": "Deutzia gracilis",
+      "name": "Slender deutzia",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Deutzia%20gracilis",
+        "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-baptisia-alba",
+      "scientific_name": "Baptisia alba",
+      "name": "White wild indigo",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Baptisia%20alba",
+        "https://plants.ces.ncsu.edu/plants/baptisia-alba/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-bouteloua-gracilis",
+      "scientific_name": "Bouteloua gracilis",
+      "name": "Blue grama",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Bouteloua%20gracilis",
+        "https://plants.ces.ncsu.edu/plants/bouteloua-gracilis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-utricularia-vulgaris",
+      "scientific_name": "Utricularia vulgaris",
+      "name": "Common bladderwort",
+      "category": "aquatic_bog",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Utricularia%20vulgaris",
+        "https://plants.ces.ncsu.edu/plants/utricularia-vulgaris/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-theobroma-cacao",
+      "scientific_name": "Theobroma cacao",
+      "name": "Cacao",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Theobroma%20cacao",
+        "https://plants.ces.ncsu.edu/plants/theobroma-cacao/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-aesculus-flava",
+      "scientific_name": "Aesculus flava",
+      "name": "Yellow buckeye",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Aesculus%20flava",
+        "https://plants.ces.ncsu.edu/plants/aesculus-flava/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-diervilla-lonicera",
+      "scientific_name": "Diervilla lonicera",
+      "name": "Northern bush honeysuckle",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Diervilla%20lonicera",
+        "https://plants.ces.ncsu.edu/plants/diervilla-lonicera/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-bergenia-crassifolia",
+      "scientific_name": "Bergenia crassifolia",
+      "name": "Heartleaf bergenia",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Bergenia%20crassifolia",
+        "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-chasmanthium-latifolium",
+      "scientific_name": "Chasmanthium latifolium",
+      "name": "River oats",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Chasmanthium%20latifolium",
+        "https://plants.ces.ncsu.edu/plants/chasmanthium-latifolium/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-vanilla-planifolia",
+      "scientific_name": "Vanilla planifolia",
+      "name": "Vanilla orchid",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Vanilla%20planifolia",
+        "https://plants.ces.ncsu.edu/plants/vanilla-planifolia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-aesculus-glabra",
+      "scientific_name": "Aesculus glabra",
+      "name": "Ohio buckeye",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Aesculus%20glabra",
+        "https://plants.ces.ncsu.edu/plants/aesculus-glabra/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-fothergilla-gardenii",
+      "scientific_name": "Fothergilla gardenii",
+      "name": "Dwarf fothergilla",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Fothergilla%20gardenii",
+        "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-boltonia-asteroides",
+      "scientific_name": "Boltonia asteroides",
+      "name": "False aster",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Boltonia%20asteroides",
+        "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-deschampsia-cespitosa",
+      "scientific_name": "Deschampsia cespitosa",
+      "name": "Tufted hairgrass",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Deschampsia%20cespitosa",
+        "https://plants.ces.ncsu.edu/plants/deschampsia-cespitosa/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-ziziphus-jujuba",
+      "scientific_name": "Ziziphus jujuba",
+      "name": "Jujube",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Ziziphus%20jujuba",
+        "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-aesculus-hippocastanum",
+      "scientific_name": "Aesculus hippocastanum",
+      "name": "Horse chestnut",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Aesculus%20hippocastanum",
+        "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-fothergilla-major",
+      "scientific_name": "Fothergilla major",
+      "name": "Large fothergilla",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Fothergilla%20major",
+        "https://plants.ces.ncsu.edu/plants/fothergilla-major/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-caltha-palustris",
+      "scientific_name": "Caltha palustris",
+      "name": "Marsh marigold",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Caltha%20palustris",
+        "https://plants.ces.ncsu.edu/plants/caltha-palustris/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-elymus-hystrix",
+      "scientific_name": "Elymus hystrix",
+      "name": "Bottlebrush grass",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Elymus%20hystrix",
+        "https://plants.ces.ncsu.edu/plants/elymus-hystrix/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-ananas-comosus",
+      "scientific_name": "Ananas comosus",
+      "name": "Pineapple",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Ananas%20comosus",
+        "https://plants.ces.ncsu.edu/plants/ananas-comosus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-aesculus-pavia",
+      "scientific_name": "Aesculus pavia",
+      "name": "Red buckeye",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Aesculus%20pavia",
+        "https://plants.ces.ncsu.edu/plants/aesculus-pavia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-hamamelis-vernalis",
+      "scientific_name": "Hamamelis vernalis",
+      "name": "Ozark witch hazel",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Hamamelis%20vernalis",
+        "https://plants.ces.ncsu.edu/plants/hamamelis-vernalis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-campanula-carpatica",
+      "scientific_name": "Campanula carpatica",
+      "name": "Carpathian bellflower",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Campanula%20carpatica",
+        "https://plants.ces.ncsu.edu/plants/campanula-carpatica/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-eragrostis-spectabilis",
+      "scientific_name": "Eragrostis spectabilis",
+      "name": "Purple lovegrass",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Eragrostis%20spectabilis",
+        "https://plants.ces.ncsu.edu/plants/eragrostis-spectabilis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-musa-acuminata",
+      "scientific_name": "Musa acuminata",
+      "name": "Banana",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Musa%20acuminata",
+        "https://plants.ces.ncsu.edu/plants/musa-acuminata/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-albizia-julibrissin",
+      "scientific_name": "Albizia julibrissin",
+      "name": "Silk tree",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Albizia%20julibrissin",
+        "https://plants.ces.ncsu.edu/plants/albizia-julibrissin/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-ilex-glabra",
+      "scientific_name": "Ilex glabra",
+      "name": "Inkberry",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Ilex%20glabra",
+        "https://plants.ces.ncsu.edu/plants/ilex-glabra/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-campanula-persicifolia",
+      "scientific_name": "Campanula persicifolia",
+      "name": "Peachleaf bellflower",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Campanula%20persicifolia",
+        "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-hakonechloa-macra",
+      "scientific_name": "Hakonechloa macra",
+      "name": "Japanese forest grass",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Hakonechloa%20macra",
+        "https://plants.ces.ncsu.edu/plants/hakonechloa-macra/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-tamarindus-indica",
+      "scientific_name": "Tamarindus indica",
+      "name": "Tamarind",
+      "category": "fruit_tropical",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Tamarindus%20indica",
+        "https://plants.ces.ncsu.edu/plants/tamarindus-indica/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-amelanchier-arborea",
+      "scientific_name": "Amelanchier arborea",
+      "name": "Downy serviceberry",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Amelanchier%20arborea",
+        "https://plants.ces.ncsu.edu/plants/amelanchier-arborea/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-itea-virginica",
+      "scientific_name": "Itea virginica",
+      "name": "Virginia sweetspire",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Itea%20virginica",
+        "https://plants.ces.ncsu.edu/plants/itea-virginica/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-chelone-glabra",
+      "scientific_name": "Chelone glabra",
+      "name": "White turtlehead",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Chelone%20glabra",
+        "https://plants.ces.ncsu.edu/plants/chelone-glabra/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-sporobolus-heterolepis",
+      "scientific_name": "Sporobolus heterolepis",
+      "name": "Prairie dropseed",
+      "category": "ferns_grasses",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Sporobolus%20heterolepis",
+        "https://plants.ces.ncsu.edu/plants/sporobolus-heterolepis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-amelanchier-laevis",
+      "scientific_name": "Amelanchier laevis",
+      "name": "Allegheny serviceberry",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Amelanchier%20laevis",
+        "https://plants.ces.ncsu.edu/plants/amelanchier-laevis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-kerria-japonica",
+      "scientific_name": "Kerria japonica",
+      "name": "Japanese kerria",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Kerria%20japonica",
+        "https://plants.ces.ncsu.edu/plants/kerria-japonica/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-chelone-lyonii",
+      "scientific_name": "Chelone lyonii",
+      "name": "Pink turtlehead",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Chelone%20lyonii",
+        "https://plants.ces.ncsu.edu/plants/chelone-lyonii/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-carpinus-caroliniana",
+      "scientific_name": "Carpinus caroliniana",
+      "name": "American hornbeam",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Carpinus%20caroliniana",
+        "https://plants.ces.ncsu.edu/plants/carpinus-caroliniana/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-leucothoe-axillaris",
+      "scientific_name": "Leucothoe axillaris",
+      "name": "Coastal doghobble",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Leucothoe%20axillaris",
+        "https://plants.ces.ncsu.edu/plants/leucothoe-axillaris/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-chrysogonum-virginianum",
+      "scientific_name": "Chrysogonum virginianum",
+      "name": "Green and gold",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Chrysogonum%20virginianum",
+        "https://plants.ces.ncsu.edu/plants/chrysogonum-virginianum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-carpinus-betulus",
+      "scientific_name": "Carpinus betulus",
+      "name": "European hornbeam",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Carpinus%20betulus",
+        "https://plants.ces.ncsu.edu/plants/carpinus-betulus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-lindera-benzoin",
+      "scientific_name": "Lindera benzoin",
+      "name": "Spicebush",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Lindera%20benzoin",
+        "https://plants.ces.ncsu.edu/plants/lindera-benzoin/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-coreopsis-verticillata",
+      "scientific_name": "Coreopsis verticillata",
+      "name": "Threadleaf coreopsis",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Coreopsis%20verticillata",
+        "https://plants.ces.ncsu.edu/plants/coreopsis-verticillata/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-celtis-occidentalis",
+      "scientific_name": "Celtis occidentalis",
+      "name": "Common hackberry",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Celtis%20occidentalis",
+        "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-lyonia-lucida",
+      "scientific_name": "Lyonia lucida",
+      "name": "Fetterbush",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Lyonia%20lucida",
+        "https://plants.ces.ncsu.edu/plants/lyonia-lucida/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-dianthus-barbatus",
+      "scientific_name": "Dianthus barbatus",
+      "name": "Sweet William",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Dianthus%20barbatus",
+        "https://plants.ces.ncsu.edu/plants/dianthus-barbatus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-cercidiphyllum-japonicum",
+      "scientific_name": "Cercidiphyllum japonicum",
+      "name": "Katsura",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Cercidiphyllum%20japonicum",
+        "https://plants.ces.ncsu.edu/plants/cercidiphyllum-japonicum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-morella-cerifera",
+      "scientific_name": "Morella cerifera",
+      "name": "Wax myrtle",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Morella%20cerifera",
+        "https://plants.ces.ncsu.edu/plants/morella-cerifera/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-dianthus-deltoides",
+      "scientific_name": "Dianthus deltoides",
+      "name": "Maiden pink",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Dianthus%20deltoides",
+        "https://plants.ces.ncsu.edu/plants/dianthus-deltoides/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-chamaecyparis-obtusa",
+      "scientific_name": "Chamaecyparis obtusa",
+      "name": "Hinoki cypress",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Chamaecyparis%20obtusa",
+        "https://plants.ces.ncsu.edu/plants/chamaecyparis-obtusa/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-osmanthus-heterophyllus",
+      "scientific_name": "Osmanthus heterophyllus",
+      "name": "Holly olive",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Osmanthus%20heterophyllus",
+        "https://plants.ces.ncsu.edu/plants/osmanthus-heterophyllus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-dicentra-eximia",
+      "scientific_name": "Dicentra eximia",
+      "name": "Fringed bleeding heart",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Dicentra%20eximia",
+        "https://plants.ces.ncsu.edu/plants/dicentra-eximia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-chamaecyparis-pisifera",
+      "scientific_name": "Chamaecyparis pisifera",
+      "name": "Sawara cypress",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Chamaecyparis%20pisifera",
+        "https://plants.ces.ncsu.edu/plants/chamaecyparis-pisifera/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-potentilla-fruticosa",
+      "scientific_name": "Potentilla fruticosa",
+      "name": "Shrubby cinquefoil",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Potentilla%20fruticosa",
+        "https://plants.ces.ncsu.edu/plants/potentilla-fruticosa/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-lamprocapnos-spectabilis",
+      "scientific_name": "Lamprocapnos spectabilis",
+      "name": "Bleeding heart",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Lamprocapnos%20spectabilis",
+        "https://plants.ces.ncsu.edu/plants/lamprocapnos-spectabilis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-cladrastis-kentukea",
+      "scientific_name": "Cladrastis kentukea",
+      "name": "Yellowwood",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Cladrastis%20kentukea",
+        "https://plants.ces.ncsu.edu/plants/cladrastis-kentukea/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-rhododendron-maximum",
+      "scientific_name": "Rhododendron maximum",
+      "name": "Rosebay rhododendron",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Rhododendron%20maximum",
+        "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-dodecatheon-meadia",
+      "scientific_name": "Dodecatheon meadia",
+      "name": "Shooting star",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Dodecatheon%20meadia",
+        "https://plants.ces.ncsu.edu/plants/dodecatheon-meadia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-cornus-kousa",
+      "scientific_name": "Cornus kousa",
+      "name": "Kousa dogwood",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Cornus%20kousa",
+        "https://plants.ces.ncsu.edu/plants/cornus-kousa/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-rhododendron-periclymenoides",
+      "scientific_name": "Rhododendron periclymenoides",
+      "name": "Pinxterbloom azalea",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Rhododendron%20periclymenoides",
+        "https://plants.ces.ncsu.edu/plants/rhododendron-periclymenoides/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-echinops-ritro",
+      "scientific_name": "Echinops ritro",
+      "name": "Globe thistle",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Echinops%20ritro",
+        "https://plants.ces.ncsu.edu/plants/echinops-ritro/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-cornus-mas",
+      "scientific_name": "Cornus mas",
+      "name": "Cornelian cherry",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Cornus%20mas",
+        "https://plants.ces.ncsu.edu/plants/cornus-mas/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-rosa-carolina",
+      "scientific_name": "Rosa carolina",
+      "name": "Carolina rose",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Rosa%20carolina",
+        "https://plants.ces.ncsu.edu/plants/rosa-carolina/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-eryngium-yuccifolium",
+      "scientific_name": "Eryngium yuccifolium",
+      "name": "Rattlesnake master",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Eryngium%20yuccifolium",
+        "https://plants.ces.ncsu.edu/plants/eryngium-yuccifolium/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-cryptomeria-japonica",
+      "scientific_name": "Cryptomeria japonica",
+      "name": "Japanese cedar",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Cryptomeria%20japonica",
+        "https://plants.ces.ncsu.edu/plants/cryptomeria-japonica/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-rosa-virginiana",
+      "scientific_name": "Rosa virginiana",
+      "name": "Virginia rose",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Rosa%20virginiana",
+        "https://plants.ces.ncsu.edu/plants/rosa-virginiana/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-eryngium-planum",
+      "scientific_name": "Eryngium planum",
+      "name": "Blue sea holly",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Eryngium%20planum",
+        "https://plants.ces.ncsu.edu/plants/eryngium-planum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-fagus-grandifolia",
+      "scientific_name": "Fagus grandifolia",
+      "name": "American beech",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Fagus%20grandifolia",
+        "https://plants.ces.ncsu.edu/plants/fagus-grandifolia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-sarcococca-confusa",
+      "scientific_name": "Sarcococca confusa",
+      "name": "Sweet box",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Sarcococca%20confusa",
+        "https://plants.ces.ncsu.edu/plants/sarcococca-confusa/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-eupatorium-perfoliatum",
+      "scientific_name": "Eupatorium perfoliatum",
+      "name": "Boneset",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Eupatorium%20perfoliatum",
+        "https://plants.ces.ncsu.edu/plants/eupatorium-perfoliatum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-fagus-sylvatica",
+      "scientific_name": "Fagus sylvatica",
+      "name": "European beech",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Fagus%20sylvatica",
+        "https://plants.ces.ncsu.edu/plants/fagus-sylvatica/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-vaccinium-arboreum",
+      "scientific_name": "Vaccinium arboreum",
+      "name": "Sparkleberry",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Vaccinium%20arboreum",
+        "https://plants.ces.ncsu.edu/plants/vaccinium-arboreum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-eutrochium-purpureum",
+      "scientific_name": "Eutrochium purpureum",
+      "name": "Sweet Joe Pye weed",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Eutrochium%20purpureum",
+        "https://plants.ces.ncsu.edu/plants/eutrochium-purpureum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-ginkgo-biloba",
+      "scientific_name": "Ginkgo biloba",
+      "name": "Ginkgo",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Ginkgo%20biloba",
+        "https://plants.ces.ncsu.edu/plants/ginkgo-biloba/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-viburnum-acerifolium",
+      "scientific_name": "Viburnum acerifolium",
+      "name": "Mapleleaf viburnum",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Viburnum%20acerifolium",
+        "https://plants.ces.ncsu.edu/plants/viburnum-acerifolium/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-eutrochium-fistulosum",
+      "scientific_name": "Eutrochium fistulosum",
+      "name": "Hollow Joe Pye weed",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Eutrochium%20fistulosum",
+        "https://plants.ces.ncsu.edu/plants/eutrochium-fistulosum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-gleditsia-triacanthos",
+      "scientific_name": "Gleditsia triacanthos",
+      "name": "Honey locust",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Gleditsia%20triacanthos",
+        "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-viburnum-nudum",
+      "scientific_name": "Viburnum nudum",
+      "name": "Possumhaw viburnum",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Viburnum%20nudum",
+        "https://plants.ces.ncsu.edu/plants/viburnum-nudum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-gaura-coccinea",
+      "scientific_name": "Gaura coccinea",
+      "name": "Scarlet beeblossom",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Gaura%20coccinea",
+        "https://plants.ces.ncsu.edu/plants/gaura-coccinea/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-gymnocladus-dioicus",
+      "scientific_name": "Gymnocladus dioicus",
+      "name": "Kentucky coffeetree",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Gymnocladus%20dioicus",
+        "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-viburnum-prunifolium",
+      "scientific_name": "Viburnum prunifolium",
+      "name": "Blackhaw",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Viburnum%20prunifolium",
+        "https://plants.ces.ncsu.edu/plants/viburnum-prunifolium/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-geranium-maculatum",
+      "scientific_name": "Geranium maculatum",
+      "name": "Wild geranium",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Geranium%20maculatum",
+        "https://plants.ces.ncsu.edu/plants/geranium-maculatum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-liquidambar-styraciflua",
+      "scientific_name": "Liquidambar styraciflua",
+      "name": "Sweetgum",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Liquidambar%20styraciflua",
+        "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-viburnum-trilobum",
+      "scientific_name": "Viburnum trilobum",
+      "name": "American cranberrybush",
+      "category": "shrubs",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Viburnum%20trilobum",
+        "https://plants.ces.ncsu.edu/plants/viburnum-trilobum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-geranium-sanguineum",
+      "scientific_name": "Geranium sanguineum",
+      "name": "Bloody cranesbill",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Geranium%20sanguineum",
+        "https://plants.ces.ncsu.edu/plants/geranium-sanguineum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-liriodendron-tulipifera",
+      "scientific_name": "Liriodendron tulipifera",
+      "name": "Tulip tree",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Liriodendron%20tulipifera",
+        "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-geum-triflorum",
+      "scientific_name": "Geum triflorum",
+      "name": "Prairie smoke",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Geum%20triflorum",
+        "https://plants.ces.ncsu.edu/plants/geum-triflorum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-metasequoia-glyptostroboides",
+      "scientific_name": "Metasequoia glyptostroboides",
+      "name": "Dawn redwood",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Metasequoia%20glyptostroboides",
+        "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-gillenia-trifoliata",
+      "scientific_name": "Gillenia trifoliata",
+      "name": "Bowman's root",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Gillenia%20trifoliata",
+        "https://plants.ces.ncsu.edu/plants/gillenia-trifoliata/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-nyssa-sylvatica",
+      "scientific_name": "Nyssa sylvatica",
+      "name": "Black gum",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Nyssa%20sylvatica",
+        "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-helenium-autumnale",
+      "scientific_name": "Helenium autumnale",
+      "name": "Common sneezeweed",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Helenium%20autumnale",
+        "https://plants.ces.ncsu.edu/plants/helenium-autumnale/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-oxydendrum-arboreum",
+      "scientific_name": "Oxydendrum arboreum",
+      "name": "Sourwood",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Oxydendrum%20arboreum",
+        "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-heliopsis-helianthoides",
+      "scientific_name": "Heliopsis helianthoides",
+      "name": "False sunflower",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Heliopsis%20helianthoides",
+        "https://plants.ces.ncsu.edu/plants/heliopsis-helianthoides/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-platanus-occidentalis",
+      "scientific_name": "Platanus occidentalis",
+      "name": "American sycamore",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Platanus%20occidentalis",
+        "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-helleborus-foetidus",
+      "scientific_name": "Helleborus foetidus",
+      "name": "Stinking hellebore",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Helleborus%20foetidus",
+        "https://plants.ces.ncsu.edu/plants/helleborus-foetidus/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-pseudotsuga-menziesii",
+      "scientific_name": "Pseudotsuga menziesii",
+      "name": "Douglas fir",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Pseudotsuga%20menziesii",
+        "https://plants.ces.ncsu.edu/plants/pseudotsuga-menziesii/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-heuchera-americana",
+      "scientific_name": "Heuchera americana",
+      "name": "American alumroot",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Heuchera%20americana",
+        "https://plants.ces.ncsu.edu/plants/heuchera-americana/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-sassafras-albidum",
+      "scientific_name": "Sassafras albidum",
+      "name": "Sassafras",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Sassafras%20albidum",
+        "https://plants.ces.ncsu.edu/plants/sassafras-albidum/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-heuchera-villosa",
+      "scientific_name": "Heuchera villosa",
+      "name": "Hairy alumroot",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Heuchera%20villosa",
+        "https://plants.ces.ncsu.edu/plants/heuchera-villosa/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    },
+    {
+      "id": "species-stewartia-pseudocamellia",
+      "scientific_name": "Stewartia pseudocamellia",
+      "name": "Japanese stewartia",
+      "category": "ornamental_trees",
+      "record_type": "species_profile",
+      "research_status": "candidate_identity_unverified",
+      "reference_urls": [
+        "https://powo.science.kew.org/results?q=Stewartia%20pseudocamellia",
+        "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/"
+      ],
+      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only"
+    }
+  ]
+}
