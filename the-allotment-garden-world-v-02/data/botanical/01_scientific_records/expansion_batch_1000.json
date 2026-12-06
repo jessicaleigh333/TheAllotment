@@ -563,7 +563,8 @@
       "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Abies%20balsamea",
-        "https://plants.ces.ncsu.edu/plants/abies-balsamea/"
+        "https://plants.ces.ncsu.edu/plants/abies-balsamea/",
+        "https://research.fs.usda.gov/silvics/balsam-fir"
       ],
       "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
@@ -571,7 +572,32 @@
         "soil": "Acidic, well-drained soil",
         "ph_range": null,
         "water": "Moist",
-        "hardiness_zones": null
+        "hardiness_zones": null,
+        "reported_optimum_site_annual_mean_c": [
+          2,
+          4
+        ],
+        "reported_optimum_site_january_mean_c": [
+          -18,
+          -12
+        ],
+        "reported_optimum_site_july_mean_c": [
+          16,
+          18
+        ],
+        "reported_optimum_site_annual_precipitation_mm": [
+          760,
+          1100
+        ],
+        "reported_lake_states_site_ph": [
+          5.1,
+          6
+        ],
+        "reported_optimum_upper_organic_layer_ph": [
+          6.5,
+          7
+        ],
+        "windthrow_note": "Shallow roots and saturated soil increase vulnerability"
       },
       "growth": {
         "mature_height_m": [
@@ -579,7 +605,34 @@
           21.336
         ],
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_commercial_seed_lot_germination_fraction_mean": 0.26,
+        "reported_commercial_seed_lot_germination_fraction_range": [
+          0.04,
+          0.62
+        ],
+        "reported_commercial_seed_lot_sample_count": 32,
+        "reported_successful_germination_full_sun_fraction": 0.1,
+        "reported_forest_floor_seed_viability_max_years": 1,
+        "reported_unfavorable_duff_depth_above_m": 0.08,
+        "reported_root_penetration_m": [
+          0.6,
+          0.75
+        ],
+        "reported_ontario_sandy_soil_root_depth_m": 1.37,
+        "reported_lateral_root_extent_at_least_m": 1.5,
+        "reported_forest_mature_height_m": [
+          12,
+          18
+        ],
+        "reported_mature_dbh_m": [
+          0.3,
+          0.46
+        ],
+        "reported_maximum_age_years": 200,
+        "reported_maine_high_vigor_dbh_increment_m_per_decade": 0.061,
+        "reported_maine_low_vigor_dbh_increment_m_per_decade": 0.01,
+        "reported_rootlet_mortality_fraction_after_three_years_budworm_defoliation": 0.75
       },
       "propagation": null,
       "ecology": null,
@@ -609,8 +662,170 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/environment/reported_optimum_site_annual_mean_c": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/environment/reported_optimum_site_january_mean_c": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/environment/reported_optimum_site_july_mean_c": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/environment/reported_optimum_site_annual_precipitation_mm": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/environment/reported_lake_states_site_ph": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/environment/reported_optimum_upper_organic_layer_ph": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_commercial_seed_lot_germination_fraction_mean": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_commercial_seed_lot_germination_fraction_range": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_commercial_seed_lot_sample_count": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_successful_germination_full_sun_fraction": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_forest_floor_seed_viability_max_years": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_unfavorable_duff_depth_above_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/root_system_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_root_penetration_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_ontario_sandy_soil_root_depth_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_lateral_root_extent_at_least_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_forest_mature_height_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_mature_dbh_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_maximum_age_years": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_maine_high_vigor_dbh_increment_m_per_decade": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_maine_low_vigor_dbh_increment_m_per_decade": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/environment/windthrow_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_rootlet_mortality_fraction_after_three_years_budworm_defoliation": {
+          "source_url": "https://research.fs.usda.gov/silvics/balsam-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
         }
-      }
+      },
+      "root_system_note": "Concentrated near surface; seedling central root branches into laterals"
     },
     {
       "id": "species-aronia-melanocarpa",
@@ -1205,7 +1420,8 @@
       "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Abies%20concolor",
-        "https://plants.ces.ncsu.edu/plants/abies-concolor/"
+        "https://plants.ces.ncsu.edu/plants/abies-concolor/",
+        "https://research.fs.usda.gov/silvics/white-fir"
       ],
       "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
@@ -1213,7 +1429,10 @@
         "soil": "Fertile well-drained soil",
         "ph_range": null,
         "water": "Moist",
-        "hardiness_zones": null
+        "hardiness_zones": null,
+        "soil_adaptability_note": "Broad tolerance of soil chemistry; temperature and water availability are important",
+        "establishment_light_note": "Partial shade favors establishment; established trees grow best in full light",
+        "spring_frost_note": "New growth vulnerable to spring frost"
       },
       "growth": {
         "mature_height_m": [
@@ -1221,7 +1440,19 @@
           21.336
         ],
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_good_forest_site_height_m": [
+          40,
+          55
+        ],
+        "reported_good_forest_site_dbh_m": [
+          0.99,
+          1.65
+        ],
+        "reported_record_height_m": 58.5,
+        "reported_record_dbh_m": 2.71,
+        "reported_height_growth_flush_days": 42,
+        "early_growth_note": "Prolonged slow growth beyond five years may reflect shade, browsing or frost rather than intrinsic age"
       },
       "propagation": null,
       "ecology": null,
@@ -1251,8 +1482,127 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/growth/reported_good_forest_site_height_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_good_forest_site_dbh_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_record_height_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_record_dbh_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/environment/soil_adaptability_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/seedbed_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/emergence_type": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/environment/establishment_light_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_height_growth_flush_days": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/root_system_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/seedling_root_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/mycorrhizal_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/propagation_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/environment/spring_frost_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/root_grafting_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/early_growth_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/white-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
         }
-      }
+      },
+      "seedbed_note": "Exposed mineral soil favors establishment and early root development",
+      "emergence_type": "Epigeal",
+      "root_system_note": "Deep branching roots on unrestricted soils; shallow spreading roots where substrate or water table limits penetration",
+      "seedling_root_note": "Fast initial taproot extension aids survival during dry summers",
+      "mycorrhizal_note": "Association supports establishment on poor sites; exposed mineral soil promotes colonization",
+      "propagation_note": "Juvenile cuttings can root; natural sprouting and layering uncommon",
+      "root_grafting_note": "Intertree root unions can transmit root disease"
     },
     {
       "id": "species-aronia-arbutifolia",
@@ -2150,7 +2500,8 @@
       "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Abies%20fraseri",
-        "https://plants.ces.ncsu.edu/plants/abies-fraseri/"
+        "https://plants.ces.ncsu.edu/plants/abies-fraseri/",
+        "https://research.fs.usda.gov/silvics/fraser-fir"
       ],
       "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
@@ -2166,7 +2517,55 @@
           16.764
         ],
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_first_seed_production_years": 15,
+        "reported_good_seed_crop_interval_years": 2,
+        "reported_seeds_per_kg": [
+          119000,
+          174000
+        ],
+        "reported_mean_seeds_per_kg": 134500,
+        "reported_seed_dispersal_max_m": 1600,
+        "reported_seed_dispersal_median_approx_m": 274,
+        "reported_sound_seed_germination_fraction": 0.5,
+        "reported_august31_collection_germination_fraction": 0.18,
+        "reported_september23_collection_germination_fraction": 0.66,
+        "reported_stratification_days": 60,
+        "reported_stratification_temperature_c": 3,
+        "reported_dense_canopy_height_at_20_years_m": [
+          0.6,
+          0.9
+        ],
+        "reported_cutover_site_height_at_11_years_m": 2.5,
+        "reported_cutover_site_year11_height_increment_m": 0.6,
+        "reported_managed_christmas_tree_years_to_1_8m": [
+          6,
+          8
+        ],
+        "reported_cutting_rooting_fraction_by_donor_age_years": [
+          {
+            "age": 5,
+            "fraction": 0.92
+          },
+          {
+            "age": 12,
+            "fraction": 0.54
+          },
+          {
+            "age": 22,
+            "fraction": 0.29
+          }
+        ],
+        "reported_root_penetration_exceeds_m": 0.61,
+        "reported_typical_forest_height_m": [
+          15,
+          18
+        ],
+        "reported_natural_death_age_years": 150,
+        "reported_dense_canopy_annual_height_increment_m": [
+          0.025,
+          0.051
+        ]
       },
       "propagation": null,
       "ecology": null,
@@ -2196,8 +2595,234 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/sexual_system": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/flowering_season": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/cone_length_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/cone_width_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_first_seed_production_years": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_good_seed_crop_interval_years": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_seeds_per_kg": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_mean_seeds_per_kg": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_seed_dispersal_max_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_seed_dispersal_median_approx_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/seed_dispersal_season": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/emergence_type": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_sound_seed_germination_fraction": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_august31_collection_germination_fraction": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_september23_collection_germination_fraction": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_stratification_days": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_stratification_temperature_c": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/stratification_effect": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_dense_canopy_height_at_20_years_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_cutover_site_height_at_11_years_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_cutover_site_year11_height_increment_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_managed_christmas_tree_years_to_1_8m": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_cutting_rooting_fraction_by_donor_age_years": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_root_penetration_exceeds_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_typical_forest_height_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_natural_death_age_years": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/growth/reported_dense_canopy_annual_height_increment_m": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/hybridization_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/pest_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
+        },
+        "/seedbed_note": {
+          "source_url": "https://research.fs.usda.gov/silvics/fraser-fir",
+          "source_name": "USDA Forest Service, Silvics of North America",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Historical forestry observations and trials; site and age dependent, not universal garden parameters or runtime coefficients."
         }
-      }
+      },
+      "sexual_system": "Monoecious",
+      "flowering_season": "Mid-May to early June in native range",
+      "cone_length_m": [
+        0.035,
+        0.06
+      ],
+      "cone_width_m": [
+        0.025,
+        0.04
+      ],
+      "seed_dispersal_season": "September to mid-October",
+      "emergence_type": "Epigeal",
+      "stratification_effect": "Accelerated emergence without increasing final germination in reported trial",
+      "hybridization_note": "Successful artificial crossing with Abies balsamea reported",
+      "pest_note": "Balsam woolly adelgid is a major threat",
+      "seedbed_note": "Moist mineral soil, moss, peat or decomposed wood; dry surface litter threatens seedlings"
     },
     {
       "id": "species-callicarpa-americana",
