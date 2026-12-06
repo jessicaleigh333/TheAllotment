@@ -5130,7 +5130,9 @@
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Menyanthes%20trifoliata",
         "https://plants.ces.ncsu.edu/plants/menyanthes-trifoliata/",
-        "https://hgic.clemson.edu/factsheet/aquatic-shoreline-plant-selection/"
+        "https://hgic.clemson.edu/factsheet/aquatic-shoreline-plant-selection/",
+        "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+        "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/"
       ],
       "evidence_note": "Enumerated fields supported by retrieved university source text. Converted dimensions and reported water depths are contextual horticultural values, not irrigation coefficients or growth curves. Stable IDs retained; research only.",
       "environment": {
@@ -5138,14 +5140,19 @@
         "soil": null,
         "ph_range": null,
         "water": "Shallow water or bog conditions",
-        "hardiness_zones": null
+        "hardiness_zones": null,
+        "water_chemistry_note": "Neutral to acidic water",
+        "associated_vegetation": "Often associated with Sphagnum"
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "seed",
+        "creeping rhizomes"
+      ],
       "ecology": null,
       "safety": null,
       "publication_status": "research_only",
@@ -5161,9 +5168,292 @@
           "source_name": "Clemson Extension",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/family": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/native_range": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/environment/water_chemistry_note": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/environment/associated_vegetation": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/flower_color": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/flower_shape": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/flower_petals": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/flower_sepals": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/flowers_per_cluster": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/flower_stalk_length_m": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/fruit_type": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/seed_color": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/seed_dispersal_note": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/root_system_note": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/propagation": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/spread_method": {
+          "source_url": "https://fortress.wa.gov/ecy/gisresources/lakes/AquaticPlantGuide/descriptions/mentri.html",
+          "source_name": "Washington State Department of Ecology",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/life_cycle": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/sexual_system": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/flower_symmetry": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/stamen_count": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/fruit_length_m": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/fruit_width_m": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/fruit_shape": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/fruit_locules": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/fruit_dehiscence": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/seed_surface": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/leaflet_length_m": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/leaf_margin": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/leaf_shape": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/leaf_texture": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/leaf_persistence": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/spines_present": {
+          "source_url": "https://gobotany.nativeplanttrust.org/species/Menyanthes/trifoliata/",
+          "source_name": "Native Plant Trust Go Botany",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
         }
       },
-      "natural_habitat": "Shoreline and bog planting category"
+      "natural_habitat": "Shoreline and bog planting category",
+      "family": "Menyanthaceae",
+      "native_range": "Temperate Northern Hemisphere",
+      "flower_color": "White or pink tinged",
+      "flower_shape": "Funnel-shaped, fringed",
+      "flower_petals": 5,
+      "flower_sepals": 5,
+      "flowers_per_cluster": [
+        10,
+        20
+      ],
+      "flower_stalk_length_m": [
+        0.2,
+        0.4
+      ],
+      "fruit_type": "Capsule",
+      "seed_color": "Yellow-brown",
+      "seed_dispersal_note": "Buoyant seeds",
+      "root_system_note": "Thick spongy roots emerging from rhizomes, sometimes suspended in water",
+      "spread_method": "Creeping rhizomes",
+      "life_cycle": "Perennial herb",
+      "sexual_system": "Bisexual flowers",
+      "flower_symmetry": "Radial",
+      "stamen_count": 5,
+      "fruit_length_m": [
+        0.006,
+        0.009
+      ],
+      "fruit_width_m": [
+        0.006,
+        0.007
+      ],
+      "fruit_shape": "Spherical",
+      "fruit_locules": 1,
+      "fruit_dehiscence": "Two valves",
+      "seed_surface": "Smooth",
+      "leaflet_length_m": [
+        0.03,
+        0.1
+      ],
+      "leaf_margin": "Entire",
+      "leaf_arrangement": [
+        "alternate",
+        "basal"
+      ],
+      "leaf_shape": [
+        "elliptic",
+        "obovate",
+        "ovate"
+      ],
+      "leaf_texture": "Fleshy or spongy",
+      "leaf_persistence": "Deciduous",
+      "spines_present": false
     },
     {
       "id": "species-coffea-arabica",
@@ -9045,7 +9335,9 @@
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Aquilegia%20vulgaris",
         "https://plants.ces.ncsu.edu/plants/aquilegia-vulgaris/",
-        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=snapdragon&isprofile=1&taxonid=286072"
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=snapdragon&isprofile=1&taxonid=286072",
+        "https://plantgenome.uga.edu/genome-by-species/Avul",
+        "https://plants.ces.ncsu.edu/plants/aquilegia-x-hybrida/common-name/hybrid-columbines/"
       ],
       "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from reported horticultural measurements, not growth curves. Taxonomic source name retained without changing stable ID. Research only.",
       "environment": {
@@ -9076,9 +9368,51 @@
           "source_name": "Missouri Botanical Garden Plant Finder",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/family": {
+          "source_url": "https://plantgenome.uga.edu/genome-by-species/Avul",
+          "source_name": "University of Georgia Plant Genome Duplication Database",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/life_cycle": {
+          "source_url": "https://plantgenome.uga.edu/genome-by-species/Avul",
+          "source_name": "University of Georgia Plant Genome Duplication Database",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/genome_assembly_chromosome_count": {
+          "source_url": "https://plantgenome.uga.edu/genome-by-species/Avul",
+          "source_name": "University of Georgia Plant Genome Duplication Database",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/genome_assembly_accession": {
+          "source_url": "https://plantgenome.uga.edu/genome-by-species/Avul",
+          "source_name": "University of Georgia Plant Genome Duplication Database",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/hybridization_partners": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aquilegia-x-hybrida/common-name/hybrid-columbines/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
         }
       },
-      "native_range": "Europe"
+      "native_range": "Europe",
+      "family": "Ranunculaceae",
+      "life_cycle": "Perennial flowering herb",
+      "genome_assembly_chromosome_count": 7,
+      "genome_assembly_accession": "GCA_964291825.1",
+      "hybridization_partners": [
+        "Aquilegia canadensis"
+      ]
     },
     {
       "id": "species-osmundastrum-cinnamomeum",
@@ -32020,23 +32354,50 @@
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Geum%20triflorum",
         "https://plants.ces.ncsu.edu/plants/geum-triflorum/",
-        "https://extension.sdstate.edu/native-plants-know-prairie-smoke-geum-triflorum"
+        "https://extension.sdstate.edu/native-plants-know-prairie-smoke-geum-triflorum",
+        "https://openprairie.sdstate.edu/nativeplant/14/",
+        "https://hort.extension.wisc.edu/articles/prairie-smoke-geum-triflorum/"
       ],
       "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from horticultural measurements, not growth curves. Hardiness endpoints denote inclusive range. Research only; no runtime approval.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun",
+        "soil": "Well-drained sand through clay",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Dry to moderately dry; drought tolerant",
+        "hardiness_zones": [
+          "3a",
+          "7b"
+        ],
+        "seasonal_moisture_note": "Moist spring, drier summer; avoid wet winters",
+        "shade_response": "Reduced flowering in shade"
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_flowering_stem_height_m": [
+          0.2,
+          0.4
+        ],
+        "reported_foliage_height_m": [
+          0.1524,
+          0.254
+        ],
+        "seed_cold_stratification_days": [
+          28,
+          42
+        ],
+        "reported_division_interval_years": [
+          3,
+          4
+        ],
+        "competition_note": "Seedlings easily displaced by aggressive neighbors"
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "seed",
+        "clump division"
+      ],
+      "ecology": "Early spring resource for bumblebee queens",
       "safety": null,
       "publication_status": "research_only",
       "field_evidence": {
@@ -32063,12 +32424,267 @@
           "source_name": "South Dakota State University Extension",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/growth/reported_flowering_stem_height_m": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/spread_method": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/stem_color": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/leaflet_count": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/inflorescence": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/flowers_per_cluster": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/flower_petals": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/flower_sepals": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/flower_color": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/flowering_season": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/fruit_type": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/fruit_length_m": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/fruit_style_length_m": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/ecology": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/seed_collection": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/propagation": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/propagation_season": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/environment/light": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/environment/soil": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/environment/water": {
+          "source_url": "https://openprairie.sdstate.edu/nativeplant/14/",
+          "source_name": "South Dakota State University Open PRAIRIE",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://hort.extension.wisc.edu/articles/prairie-smoke-geum-triflorum/",
+          "source_name": "University of Wisconsin Madison Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/growth/reported_foliage_height_m": {
+          "source_url": "https://hort.extension.wisc.edu/articles/prairie-smoke-geum-triflorum/",
+          "source_name": "University of Wisconsin Madison Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/growth/seed_cold_stratification_days": {
+          "source_url": "https://hort.extension.wisc.edu/articles/prairie-smoke-geum-triflorum/",
+          "source_name": "University of Wisconsin Madison Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/growth/reported_division_interval_years": {
+          "source_url": "https://hort.extension.wisc.edu/articles/prairie-smoke-geum-triflorum/",
+          "source_name": "University of Wisconsin Madison Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/leaf_persistence": {
+          "source_url": "https://hort.extension.wisc.edu/articles/prairie-smoke-geum-triflorum/",
+          "source_name": "University of Wisconsin Madison Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/fall_color": {
+          "source_url": "https://hort.extension.wisc.edu/articles/prairie-smoke-geum-triflorum/",
+          "source_name": "University of Wisconsin Madison Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/seed_dispersal_method": {
+          "source_url": "https://hort.extension.wisc.edu/articles/prairie-smoke-geum-triflorum/",
+          "source_name": "University of Wisconsin Madison Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/environment/seasonal_moisture_note": {
+          "source_url": "https://hort.extension.wisc.edu/articles/prairie-smoke-geum-triflorum/",
+          "source_name": "University of Wisconsin Madison Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/environment/shade_response": {
+          "source_url": "https://hort.extension.wisc.edu/articles/prairie-smoke-geum-triflorum/",
+          "source_name": "University of Wisconsin Madison Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/growth/competition_note": {
+          "source_url": "https://hort.extension.wisc.edu/articles/prairie-smoke-geum-triflorum/",
+          "source_name": "University of Wisconsin Madison Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
+        },
+        "/harvestable_part": {
+          "source_url": "https://hort.extension.wisc.edu/articles/prairie-smoke-geum-triflorum/",
+          "source_name": "University of Wisconsin Madison Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Source-specific botanical observations; SI conversions; regional conditions retained; no runtime approval."
         }
       },
       "family": "Rosaceae",
       "life_cycle": "Herbaceous perennial",
       "natural_habitat": "North American prairie",
-      "native_range": "North America"
+      "native_range": "North America",
+      "spread_method": "Thick rhizomes forming clumps",
+      "stem_color": "Purplish",
+      "leaf_length_m": [
+        0.05,
+        0.2
+      ],
+      "leaflet_count": [
+        7,
+        19
+      ],
+      "inflorescence": "Cyme",
+      "flowers_per_cluster": [
+        3,
+        4
+      ],
+      "flower_petals": 5,
+      "flower_sepals": 5,
+      "flower_color": "Yellow, pink or purple petals",
+      "flowering_season": "April–June in South Dakota",
+      "fruit_type": "Achene",
+      "fruit_length_m": 0.003,
+      "fruit_style_length_m": [
+        0.025,
+        0.05
+      ],
+      "seed_collection": "June–July once fruits darken and plumes stand upright",
+      "propagation_season": "Spring or autumn division",
+      "leaf_persistence": "Semi-evergreen",
+      "fall_color": "Red, purple and orange",
+      "seed_dispersal_method": "Wind",
+      "harvestable_part": "Decorative seedheads for dried arrangements"
     },
     {
       "id": "species-metasequoia-glyptostroboides",
