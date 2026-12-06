@@ -24325,28 +24325,298 @@
       "name": "Black gum",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Nyssa%20sylvatica",
         "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; imperial dimensions converted to SI. Reported age-size observations are not complete growth curves; no water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Full sun preferred",
+        "soil": "Adaptable to multiple soil textures",
+        "ph_range": "Acidic; alkaline conditions poorly tolerated",
+        "water": "Prefers moist soil; tolerates some drought and standing water",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          12.192,
+          21.336
+        ],
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_cultivated_height_m": [
+          6.096,
+          9.144
+        ],
+        "reported_height_at_age_10_years_m": [
+          3.6576,
+          4.572
+        ],
+        "trunk_diameter_m": [
+          0.3048,
+          0.6096
+        ],
+        "reported_exceptional_trunk_diameter_m": [
+          1.2192,
+          1.524
+        ]
       },
       "propagation": null,
-      "ecology": null,
+      "ecology": "Nectar valuable for honey production",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_cultivated_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_height_at_age_10_years_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/trunk_diameter_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_exceptional_trunk_diameter_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/heat_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/salt_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/reproductive_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pollination_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/branch_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_size_examples_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/nyssa-sylvatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Nyssaceae",
+      "life_cycle": "Deciduous tree",
+      "native_range": "Southern Ontario, central and eastern US, Mexico",
+      "natural_habitat": "Upland forests, swamp margins and periodically flooded depressions",
+      "growth_rate": "Slow",
+      "root_system": "Long taproot",
+      "transplant_note": "Choose permanent location; difficult to relocate",
+      "heat_tolerance": true,
+      "drought_tolerance": true,
+      "salt_tolerance": "Moderate",
+      "wind_tolerance": true,
+      "reproductive_system": "Mostly dioecious; occasional bisexual flowers",
+      "pollination_note": "Female trees generally require male pollen to produce fruit",
+      "bark": "Deep furrows",
+      "leaf_shape": "Elliptic to obovate",
+      "leaf_color": "Dark green above, pale below",
+      "fall_color": [
+        "yellow",
+        "orange",
+        "purple",
+        "red"
+      ],
+      "branch_structure": "Branches approximately perpendicular to trunk",
+      "fruit_type": "Drupe",
+      "fruit_color": "Blue-black",
+      "fruiting_season": "September–October",
+      "common_pests": [
+        "leaf miners",
+        "scale"
+      ],
+      "common_diseases": [
+        "leaf spots",
+        "cankers",
+        "rust"
+      ],
+      "cultivar_size_examples_m": {
+        "Afterburner": {
+          "height": 10.668,
+          "width": 6.096
+        },
+        "Fire_Starter": {
+          "height": 10.668,
+          "width": 5.4864
+        }
+      }
     },
     {
       "id": "species-helenium-autumnale",
@@ -24567,28 +24837,206 @@
       "name": "Sourwood",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Oxydendrum%20arboreum",
         "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; imperial dimensions converted to SI. Reported age-size observations are not complete growth curves; no water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Full sun to partial shade",
+        "soil": "Peaty, well drained",
+        "ph_range": "Acidic",
+        "water": "Moist preferred; dry soil tolerated",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
-        "maturity_days": null
+        "mature_height_m": [
+          6.096,
+          9.144
+        ],
+        "mature_width_m": [
+          3.048,
+          4.572
+        ],
+        "maturity_days": null,
+        "reported_first_flowering_years_from_seed": [
+          4,
+          5
+        ]
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_first_flowering_years_from_seed": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/salt_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pollution_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fragrance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/oxydendrum-arboreum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Ericaceae",
+      "life_cycle": "Deciduous tree",
+      "native_range": "Eastern and southern United States",
+      "salt_tolerance": "Moderate",
+      "pollution_tolerance": false,
+      "transplant_note": "Move only young plants",
+      "bark": "Reddish brown, vertically furrowed",
+      "flowering_season": "Midsummer",
+      "flower_color": "White",
+      "flower_shape": "Urn-shaped",
+      "inflorescence": "Panicle",
+      "fragrance": "Fragrant flowers",
+      "fall_color": [
+        "red",
+        "reddish purple"
+      ],
+      "common_pests": [
+        "fall webworm"
+      ],
+      "common_diseases": [
+        "leaf spot",
+        "twig blight"
+      ],
+      "landscape_uses": [
+        "understory",
+        "woodland",
+        "pollinator garden"
+      ]
     },
     {
       "id": "species-heliopsis-helianthoides",
@@ -24827,28 +25275,264 @@
       "name": "American sycamore",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Platanus%20occidentalis",
         "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; imperial dimensions converted to SI. Reported age-size observations are not complete growth curves; no water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Full sun",
+        "soil": "Well drained; adaptable texture",
+        "ph_range": "Broad tolerance",
+        "water": "Moist preferred",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
-        "maturity_days": null
+        "mature_height_m": [
+          22.86,
+          30.48
+        ],
+        "mature_width_m": [
+          22.86,
+          30.48
+        ],
+        "maturity_days": null,
+        "reported_large_trunk_diameter_m_min": 3.048
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "seed"
+      ],
+      "ecology": "Food for songbirds and small mammals",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_large_trunk_diameter_m_min": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/black_walnut_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pollution_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/stem_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/stem_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_lobes": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_margin": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/historical_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/disease_symptom": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/maintenance_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/platanus-occidentalis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Platanaceae",
+      "life_cycle": "Deciduous tree",
+      "native_range": "Southeastern Canada, central and eastern US",
+      "habit": "Broad irregular spreading crown",
+      "growth_rate": "Fast",
+      "deer_resistance": "Moderate",
+      "black_walnut_tolerance": true,
+      "pollution_tolerance": true,
+      "bark": "Scaly reddish brown or gray at base; upper bark flakes to reveal cream-white surface",
+      "stem_shape": "Stout zigzag",
+      "stem_color": "Orange-brown",
+      "leaf_arrangement": "Alternate",
+      "leaf_lobes": [
+        3,
+        5
+      ],
+      "leaf_width_m": [
+        0.1016,
+        0.2286
+      ],
+      "leaf_margin": "Coarsely toothed",
+      "fruit_type": "Round cluster of achenes",
+      "historical_uses": "Wood used for canoes; spring sap used for syrup",
+      "common_pests": [
+        "borers",
+        "scale",
+        "Japanese beetles",
+        "caterpillars",
+        "spider mites"
+      ],
+      "common_diseases": [
+        "anthracnose",
+        "canker",
+        "leaf spots",
+        "powdery mildew"
+      ],
+      "disease_symptom": "Anthracnose can cause early leaf shedding",
+      "wind_tolerance": "Susceptible to wind damage",
+      "maintenance_note": "Requires ample room; sheds fruit and twigs"
     },
     {
       "id": "species-helleborus-foetidus",
@@ -25574,28 +26258,262 @@
       "name": "Japanese stewartia",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Stewartia%20pseudocamellia",
         "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; imperial dimensions converted to SI. Reported age-size observations are not complete growth curves; no water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Sun to partial shade; avoid hot afternoon sun in hot humid climates",
+        "soil": "Organic-rich, drained sandy loam; unsuitable clay or rocky soils",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Moist; drought intolerant",
+        "hardiness_zones": "5a–8b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          3.6576,
+          12.192
+        ],
+        "mature_width_m": [
+          2.4384,
+          7.62
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "seed",
+        "softwood cuttings"
+      ],
+      "ecology": "Flowers attract bees",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_color_transition": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/stewartia-pseudocamellia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Theaceae",
+      "life_cycle": "Deciduous flowering tree",
+      "scientific_synonyms": [
+        "Stewartia grandiflora",
+        "Stewartia koreana"
+      ],
+      "native_range": "Japan and Korea",
+      "natural_habitat": "Mountain forests",
+      "habit": "Multiple stems, low branches, pyramidal to oval crown",
+      "drought_tolerance": false,
+      "wind_tolerance": "Shelter from winter winds",
+      "growth_rate": "Slow",
+      "transplant_note": "Can be difficult",
+      "bark": "Gray, orange and reddish-brown exfoliating strips",
+      "leaf_shape": "Elliptic to obovate",
+      "leaf_color": "Dark green",
+      "fall_color": [
+        "yellow",
+        "orange",
+        "red",
+        "burgundy",
+        "purple"
+      ],
+      "flowering_season": "June–August",
+      "flower_color": "White with golden center",
+      "flower_shape": "Cup-shaped",
+      "fruit_type": "Hard oval capsule",
+      "fruit_color_transition": [
+        "green",
+        "brown"
+      ],
+      "fruiting_season": "Autumn",
+      "health_note": "No serious pest or disease issues reported",
+      "cultivar_examples": [
+        "Ballet",
+        "Cascade",
+        "Harold Hillier",
+        "Julia",
+        "Milk and Honey",
+        "Mint Frills",
+        "Pilar Bella",
+        "Pink Form"
+      ]
     }
   ]
 }
