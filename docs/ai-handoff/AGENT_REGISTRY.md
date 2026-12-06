@@ -110,3 +110,11 @@ No live credentials or saves used. A canonical public-remote/explicit reviewable
 | finish-fencing | primary | Resume interrupted coordinator-safety lane; cloned/restored coordinator and financial consistency | Implemented and locally tested; independent combined review pending | Runtime a675cca, draft #55; 35 combined authority/enrollment/witness tests pass, including 15 new adversarial cases | Integrate inventory and WebAuthn; independently verify real witness trust/restore boundary before production |
 
 The interrupted lane's untracked witness draft was preserved and completed. The alias identifies an actual resumed delegated agent; no unavailable prior activity is inferred. Tests use fictional disposable databases only. The expected cloned-witness fork is an explicit production blocker, not a successful distributed-safety claim.
+
+## 2026-12-06 shared inventory continuation
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence / review | Next |
+| --- | --- | --- | --- | --- | --- |
+| finish-inventory | primary | Resume interrupted shared-inventory prototype, preserve partial source and add atomic peer sales/security tests | Source tested; draft published | Runtime2646f47, compositiona0ff89e, draft#58;19 inventory+5 actual witness-composition cases PASS; combined59/59 authority/enrollment/coordinator/inventory PASS with approved loopback | Primary independent review, production witness and shared growth/harvest source validation remain gated |
+
+This alias represents the actual resumed delegated agent; it does not claim earlier interrupted implementation or physical/native verification. All new fixtures are temporary fictional databases. No main merge, release, payment or public deployment.

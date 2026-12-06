@@ -60,3 +60,10 @@
 - Codex: Preserved the interrupted witness draft, completed failure-closed ordering and operator recovery, tested actual process deaths and published a dependent draft.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- Owner: continue #47/#46 with shared inventory conservation, duplicated-plant/fraud/replay prevention, adversarial tests and reviewable publication.
+- Codex: resumed partial inventory module, preserved existing architecture and verified settlement with actual independent-witness contract.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)

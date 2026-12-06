@@ -156,3 +156,14 @@
 - PASS — git diff --check; generated handoff validation after recording.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- PASS — python -m unittest tools.founding_nine.test_inventory tools.founding_nine.test_inventory_fencing -v:24/24 (19 inventory,5 actual witness-composition).
+- PASS — full service/enrollment/coordinator/inventory/composition regression59/59 with approved loopback HTTP execution.
+- PASS — subprocess deaths before financial commit roll back buyer debit, sale/custody and operation receipt; post-commit death requires exact witness post-state recovery and retry charges once.
+- PASS — concurrent double sale/overspend/reservation/cancel races, replay/payload mismatch, wrong-owner/report-role rejection, expiry, revoked host/credentials, clone/stale incarnation, missing witness and balanced financial tamper.
+- Initial fixture-only KeyError corrected to preserve enrollment recipient original credential; no runtime fix required for that setup error.
+- NOT_RUN — native Windows/removable medium, remote authentication, real shared harvest provenance, production witness/quorum, public deployment or live payments.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
