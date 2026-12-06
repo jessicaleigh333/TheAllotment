@@ -1,4 +1,5 @@
 import json
+from contextlib import contextmanager
 from pathlib import Path
 import tempfile
 import threading
@@ -87,6 +88,19 @@ class StewardTests(unittest.TestCase):
         self.steward.revoke(other, token)
         self.assertEqual(2, self.steward.report(token)['occupied_slots'])
 
+    def test_expiry_is_checked_after_waiting_for_authority_admission(self):
+        token = self.steward.issue(self.owner, ttl=5)
+        original = self.authority.connection
+        @contextmanager
+        def delayed(*, write=False):
+            with original(write=write) as db:
+                if not write:
+                    self.at += 5
+                yield db
+        self.authority.connection = delayed
+        with self.assertRaises(Rejected):
+            self.steward.report(token)
+
     def test_loopback_scoped_http_is_read_only_and_does_not_cache(self):
         token = self.steward.issue(self.owner)
         server = make_steward_server(self.steward)
@@ -106,5 +120,6 @@ class StewardTests(unittest.TestCase):
         for path, method, auth in [('/v1/steward/report?start=1&start=2','GET',token),
                 ('/v1/steward/report?private=1','GET',token), ('/','POST',token), ('/','GET',self.owner)]:
             with self.assertRaises(urllib.error.HTTPError): read(path, method, auth)
+        with self.assertRaises(urllib.error.HTTPError): read('/v1/steward/report?private=')
         self.steward.revoke(self.owner, token)
         with self.assertRaises(urllib.error.HTTPError): read('/')

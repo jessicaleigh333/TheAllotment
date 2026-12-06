@@ -45,22 +45,24 @@ class Steward:
                        (digest(grant), issuer))
 
     def report(self, grant, *, start=None, end=None):
-        now = int(self.clock())
-        end = now + 1 if end is None else end
-        start = end - DAY if start is None else start
-        if (type(start) is not int or type(end) is not int or
-                not 0 <= start < end <= now + 1 or end - start > 31 * DAY):
-            raise Rejected('Use a UTC window of at most 31 days, without future dates')
         if (not isinstance(grant, str) or len(grant) != 64 or
                 any(c not in '0123456789abcdef' for c in grant)):
             raise Rejected('Reporting grant denied')
         with self.authority.connection() as db:
             db.execute('BEGIN')
-            row = db.execute('''SELECT g.scopes FROM report_grants g WHERE g.hash=? AND g.revoked=0
-                AND g.expires>? AND EXISTS (SELECT 1 FROM credentials c
-                    WHERE c.principal=g.issuer AND c.revoked=0)''', (digest(grant), now)).fetchone()
-            if row is None:
+            row = db.execute('''SELECT g.scopes,g.expires FROM report_grants g WHERE g.hash=? AND g.revoked=0
+                AND EXISTS (SELECT 1 FROM credentials c
+                    WHERE c.principal=g.issuer AND c.revoked=0)''', (digest(grant),)).fetchone()
+            # Sample after witness admission AND the first database read, which
+            # may itself wait for an existing writer before acquiring a snapshot.
+            now = int(self.clock())
+            if row is None or row['expires'] <= now:
                 raise Rejected('Reporting grant denied')
+            end = now + 1 if end is None else end
+            start = end - DAY if start is None else start
+            if (type(start) is not int or type(end) is not int or
+                    not 0 <= start < end <= now + 1 or end - start > 31 * DAY):
+                raise Rejected('Use a UTC window of at most 31 days, without future dates')
             scopes = set(json.loads(row['scopes']))
             current = self.authority._report(db)
             result = {'environment': 'fictional-local', 'as_of_utc_seconds': now,
@@ -123,12 +125,12 @@ def make_steward_server(steward, port=0):
             if len(self.path) > 512:
                 self.send_error(414)
                 return
-            route = urlsplit(self.path)
-            if route.path not in ('/', '/v1/steward/report'):
-                self.send_error(404)
-                return
             try:
-                query = parse_qs(route.query, strict_parsing=True, max_num_fields=2)
+                route = urlsplit(self.path)
+                if route.path not in ('/', '/v1/steward/report'):
+                    self.send_error(404)
+                    return
+                query = parse_qs(route.query, strict_parsing=True, max_num_fields=2, keep_blank_values=True)
                 if set(query) - {'start', 'end'} or any(len(v) != 1 for v in query.values()):
                     raise ValueError('Unsupported report query')
                 dates = {k: int(v[0]) for k, v in query.items()}
