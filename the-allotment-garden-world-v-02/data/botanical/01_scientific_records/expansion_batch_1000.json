@@ -12254,28 +12254,145 @@
       "name": "Jujube",
       "category": "fruit_tropical",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Ziziphus%20jujuba",
-        "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/"
+        "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/",
+        "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from horticultural measurements, not growth curves. Hardiness endpoints denote inclusive range. Research only; no runtime approval.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Sun to partial shade",
+        "soil": "Well-drained clay, loam or sand",
         "ph_range": null,
         "water": null,
-        "hardiness_zones": null
+        "hardiness_zones": [
+          "6a",
+          "9b"
+        ]
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          4.572,
+          9.144
+        ],
+        "mature_width_m": [
+          3.048,
+          9.144
+        ],
         "maturity_days": null
       },
       "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "ecology": "Supports bees, butterflies, birds and small mammals",
+      "safety": "Thorn-bearing branches",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/harvest_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/edibility": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/ziziphus-jujuba/common-name/common-jujuba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "life_cycle": "Deciduous tree",
+      "growth_rate": "Medium",
+      "growth_habit": "Spreading upright tree, potentially multiple trunks",
+      "fruit_type": "Drupe",
+      "fruit_shape": "Round to oval",
+      "fruit_color": "Green when immature, brown-purple at maturity",
+      "harvest_season": "Summer and autumn",
+      "edibility": "Fruit eaten raw, dried or cooked",
+      "fruit_note": "Mature fruit wrinkles; stone contains two seeds"
     },
     {
       "id": "species-aesculus-hippocastanum",
@@ -13680,28 +13797,194 @@
       "name": "Carpathian bellflower",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Campanula%20carpatica",
-        "https://plants.ces.ncsu.edu/plants/campanula-carpatica/"
+        "https://plants.ces.ncsu.edu/plants/campanula-carpatica/",
+        "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from horticultural measurements, not growth curves. Hardiness endpoints denote inclusive range. Research only; no runtime approval.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Sun to partial shade",
+        "soil": "Fertile, freely draining soil; loam, sand or chalk",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Moderate moisture; avoid extremes",
+        "hardiness_zones": null,
+        "heat_note": "Persistent nights above approximately 21.1°C in humid climates may shorten lifespan"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.102,
+          0.305
+        ],
+        "mature_width_m": [
+          0.102,
+          0.305
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": "Spring or early summer division preferred; seed unreliable",
+      "ecology": "Attracts bees, butterflies and hummingbirds",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/heat_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spacing_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spread_method": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_margin": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pest_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-carpatica/common-name/carpathian-bellflower/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Campanulaceae",
+      "life_cycle": "Herbaceous perennial",
+      "native_range": "Carpathian Mountains",
+      "spacing_m": [
+        0.305,
+        0.356
+      ],
+      "growth_habit": "Low compact mound",
+      "growth_rate": "Medium",
+      "spread_method": "Slow rhizomatous expansion",
+      "flower_color": "Blue, purple or white",
+      "flower_shape": "Upright bells",
+      "leaf_margin": "Serrated",
+      "leaf_shape": "Heart-shaped to lanceolate or ovate",
+      "maintenance": "Mulch to cool roots; divide every 2–4 years; deadhead",
+      "pest_note": "Monitor slugs and snails",
+      "disease_note": "Potential mildew and rust",
+      "uses": "Rock gardens, edging and containers"
     },
     {
       "id": "species-eragrostis-spectabilis",
@@ -14349,28 +14632,171 @@
       "name": "Peachleaf bellflower",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Campanula%20persicifolia",
         "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from horticultural measurements, not growth curves. Hardiness endpoints denote inclusive range. Research only; no runtime approval.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Sun or partial shade",
+        "soil": "Freely draining average garden soil",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Moderate moisture; extra irrigation and afternoon shade in zone 7",
+        "hardiness_zones": [
+          "3a",
+          "7b"
+        ]
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.457,
+          0.914
+        ],
+        "mature_width_m": [
+          0.305,
+          0.457
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": "Division or self-sown seed",
+      "ecology": "Visited by bees, butterflies and hummingbirds",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/campanula-persicifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Campanulaceae",
+      "life_cycle": "Herbaceous perennial",
+      "native_range": "Europe and western Asia",
+      "natural_habitat": "Mountain grasslands and scrub-covered slopes",
+      "growth_habit": "Upright clumps with basal rosettes",
+      "growth_rate": "Medium",
+      "flower_color": "White to violet-blue",
+      "flower_shape": "Broad outward-facing bells",
+      "flowering_season": "June–July",
+      "inflorescence": "Terminal raceme",
+      "maintenance": "Remove faded blooms to promote repeat flowering; divide every 2–4 years",
+      "uses": "Cut flowers and perennial borders"
     },
     {
       "id": "species-hakonechloa-macra",
@@ -25825,12 +26251,13 @@
       "name": "Prairie smoke",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Geum%20triflorum",
-        "https://plants.ces.ncsu.edu/plants/geum-triflorum/"
+        "https://plants.ces.ncsu.edu/plants/geum-triflorum/",
+        "https://extension.sdstate.edu/native-plants-know-prairie-smoke-geum-triflorum"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from horticultural measurements, not growth curves. Hardiness endpoints denote inclusive range. Research only; no runtime approval.",
       "environment": {
         "light": null,
         "soil": null,
@@ -25846,7 +26273,37 @@
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://extension.sdstate.edu/native-plants-know-prairie-smoke-geum-triflorum",
+          "source_name": "South Dakota State University Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://extension.sdstate.edu/native-plants-know-prairie-smoke-geum-triflorum",
+          "source_name": "South Dakota State University Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://extension.sdstate.edu/native-plants-know-prairie-smoke-geum-triflorum",
+          "source_name": "South Dakota State University Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://extension.sdstate.edu/native-plants-know-prairie-smoke-geum-triflorum",
+          "source_name": "South Dakota State University Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Rosaceae",
+      "life_cycle": "Herbaceous perennial",
+      "natural_habitat": "North American prairie",
+      "native_range": "North America"
     },
     {
       "id": "species-metasequoia-glyptostroboides",
