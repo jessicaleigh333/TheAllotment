@@ -780,28 +780,157 @@
       "name": "Water plantain",
       "category": "aquatic_bog",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Alisma%20plantago-aquatica",
         "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Enumerated fields supported by retrieved university source text. Converted dimensions and reported water depths are contextual horticultural values, not irrigation coefficients or growth curves. Stable IDs retained; research only.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun",
+        "soil": "Poorly drained wet substrate",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Standing water tolerated",
+        "hardiness_zones": null,
+        "reported_tolerated_water_depth_m": [
+          0.305,
+          0.457
+        ]
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.61,
+          0.914
+        ],
+        "mature_width_m": [
+          0.457,
+          0.457
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "propagation": "Seeds or spring rhizome division",
+      "ecology": "Bee and fly visitors; wildlife consumes fruits",
+      "safety": "Foliage can irritate skin; raw plant contains toxic constituents",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/reported_tolerated_water_depth_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_scent": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pest_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/alisma-plantago-aquatica/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Alismataceae",
+      "life_cycle": "Aquatic perennial",
+      "native_range": "Temperate Eurasia and northern and central Africa",
+      "natural_habitat": "Muddy margins of freshwater bodies",
+      "flower_color": "White to light pink",
+      "flowering_season": "Late spring through summer",
+      "flower_scent": "Fragrant",
+      "maintenance": "Remove spent flowers to limit seed dispersal",
+      "pest_note": "Slugs"
     },
     {
       "id": "species-annona-muricata",
@@ -2566,17 +2695,18 @@
       "name": "Bogbean",
       "category": "aquatic_bog",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Menyanthes%20trifoliata",
-        "https://plants.ces.ncsu.edu/plants/menyanthes-trifoliata/"
+        "https://plants.ces.ncsu.edu/plants/menyanthes-trifoliata/",
+        "https://hgic.clemson.edu/factsheet/aquatic-shoreline-plant-selection/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Enumerated fields supported by retrieved university source text. Converted dimensions and reported water depths are contextual horticultural values, not irrigation coefficients or growth curves. Stable IDs retained; research only.",
       "environment": {
         "light": null,
         "soil": null,
         "ph_range": null,
-        "water": null,
+        "water": "Shallow water or bog conditions",
         "hardiness_zones": null
       },
       "growth": {
@@ -2587,7 +2717,22 @@
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/water": {
+          "source_url": "https://hgic.clemson.edu/factsheet/aquatic-shoreline-plant-selection/",
+          "source_name": "Clemson Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://hgic.clemson.edu/factsheet/aquatic-shoreline-plant-selection/",
+          "source_name": "Clemson Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "natural_habitat": "Shoreline and bog planting category"
     },
     {
       "id": "species-coffea-arabica",
@@ -3178,18 +3323,21 @@
       "name": "Spatterdock",
       "category": "aquatic_bog",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Nuphar%20advena",
-        "https://plants.ces.ncsu.edu/plants/nuphar-advena/"
+        "https://plants.ces.ncsu.edu/plants/nuphar-advena/",
+        "https://plant-directory.ifas.ufl.edu/plant-directory/nuphar-advena/",
+        "https://www.unf.edu/botanical-garden/plants/nuphar-advena.html"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Enumerated fields supported by retrieved university source text. Converted dimensions and reported water depths are contextual horticultural values, not irrigation coefficients or growth curves. Stable IDs retained; research only.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Sun to partial shade",
+        "soil": "Adaptable substrate",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Aquatic",
+        "hardiness_zones": null,
+        "reported_garden_water_depth_m": 0.508
       },
       "growth": {
         "mature_height_m": null,
@@ -3199,7 +3347,96 @@
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/natural_habitat": {
+          "source_url": "https://plant-directory.ifas.ufl.edu/plant-directory/nuphar-advena/",
+          "source_name": "University of Florida IFAS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range_note": {
+          "source_url": "https://plant-directory.ifas.ufl.edu/plant-directory/nuphar-advena/",
+          "source_name": "University of Florida IFAS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plant-directory.ifas.ufl.edu/plant-directory/nuphar-advena/",
+          "source_name": "University of Florida IFAS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plant-directory.ifas.ufl.edu/plant-directory/nuphar-advena/",
+          "source_name": "University of Florida IFAS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_position": {
+          "source_url": "https://plant-directory.ifas.ufl.edu/plant-directory/nuphar-advena/",
+          "source_name": "University of Florida IFAS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plant-directory.ifas.ufl.edu/plant-directory/nuphar-advena/",
+          "source_name": "University of Florida IFAS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_shape": {
+          "source_url": "https://plant-directory.ifas.ufl.edu/plant-directory/nuphar-advena/",
+          "source_name": "University of Florida IFAS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plant-directory.ifas.ufl.edu/plant-directory/nuphar-advena/",
+          "source_name": "University of Florida IFAS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spread_method": {
+          "source_url": "https://plant-directory.ifas.ufl.edu/plant-directory/nuphar-advena/",
+          "source_name": "University of Florida IFAS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/taxonomic_note": {
+          "source_url": "https://plant-directory.ifas.ufl.edu/plant-directory/nuphar-advena/",
+          "source_name": "University of Florida IFAS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://www.unf.edu/botanical-garden/plants/nuphar-advena.html",
+          "source_name": "University of North Florida Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/reported_garden_water_depth_m": {
+          "source_url": "https://www.unf.edu/botanical-garden/plants/nuphar-advena.html",
+          "source_name": "University of North Florida Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://www.unf.edu/botanical-garden/plants/nuphar-advena.html",
+          "source_name": "University of North Florida Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "natural_habitat": "Lakes, ponds and slow streams",
+      "native_range_note": "Native in Florida",
+      "leaf_shape": "Cordate, often undulating edges",
+      "leaf_position": "Floating, underwater or emergent",
+      "flower_color": "Yellow",
+      "flower_shape": "Partly open cup",
+      "flowering_season": "Spring to summer",
+      "spread_method": "Large rhizomes",
+      "taxonomic_note": "Do not substitute European Nuphar luteum for North American species"
     },
     {
       "id": "species-dioscorea-alata",
@@ -4966,28 +5203,251 @@
       "name": "White dragon fruit",
       "category": "fruit_tropical",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Hylocereus%20undatus",
-        "https://plants.ces.ncsu.edu/plants/hylocereus-undatus/"
+        "https://plants.ces.ncsu.edu/plants/hylocereus-undatus/",
+        "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Enumerated fields supported by retrieved university source text. Converted dimensions and reported water depths are contextual horticultural values, not irrigation coefficients or growth curves. Stable IDs retained; research only.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Bright direct sunlight",
+        "soil": "Freely draining loam or cactus substrate",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Allow substrate to approach dryness between irrigations; reduce in winter",
+        "hardiness_zones": [
+          "10a",
+          "11b"
+        ],
+        "humidity_note": "Moderate humidity and ventilation",
+        "cold_tolerance_note": "Frost kills plant"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          2.438,
+          6.096
+        ],
+        "mature_width_m": [
+          0.914,
+          3.048
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "propagation": "Seed or stem cutting",
+      "ecology": "Bees, bats and night-active insects in native habitat",
+      "safety": "Sharp stem spines; possible fruit allergy",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/source_taxonomic_name": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/humidity_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/cold_tolerance_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/support": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_duration_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_scent": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/harvest_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pest_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/regional_invasiveness_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/stem_length_max_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/selenicereus-undatus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "source_taxonomic_name": "Selenicereus undatus",
+      "family": "Cactaceae",
+      "life_cycle": "Perennial succulent epiphyte",
+      "native_range": "Mexico to Honduras",
+      "growth_habit": "Climbing and trailing",
+      "growth_rate": "Fast",
+      "support": "Trellis or arbor",
+      "maintenance": "Repot every 2–3 years or when root space is exhausted",
+      "flowering_season": "Spring to summer",
+      "flower_duration_note": "Single-night bloom",
+      "flower_color": "White with green outer parts and yellow stamens",
+      "flower_scent": "Fragrant",
+      "fruit_type": "Berry",
+      "fruit_length_m": [
+        0.102,
+        0.152
+      ],
+      "fruit_width_m": 0.089,
+      "harvest_season": "Summer and fall",
+      "pest_note": "Ants, scale and mealybugs",
+      "disease_note": "Excess moisture may cause stem and root decay; anthracnose risk",
+      "regional_invasiveness_note": "NC State reports UF IFAS does not recommend planting in Florida",
+      "stem_length_max_m": 10.058
     },
     {
       "id": "species-acer-campestre",
@@ -14269,28 +14729,157 @@
       "name": "Banana",
       "category": "fruit_tropical",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Musa%20acuminata",
-        "https://plants.ces.ncsu.edu/plants/musa-acuminata/"
+        "https://plants.ces.ncsu.edu/plants/musa-acuminata/",
+        "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Enumerated fields supported by retrieved university source text. Converted dimensions and reported water depths are contextual horticultural values, not irrigation coefficients or growth curves. Stable IDs retained; research only.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun; filtered shade tolerated",
+        "soil": "Organic-rich, freely draining substrate",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Maintain soil moisture; avoid drying",
+        "hardiness_zones": [
+          "10a",
+          "11b"
+        ],
+        "exposure_note": "Shelter foliage from strong winds"
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          6.096,
+          6.096
+        ],
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_first_flowering_fruiting_years": [
+          2,
+          3
+        ]
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/exposure_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_first_flowering_fruiting_years": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pest_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/musa-acuminata/common-name/edible-banana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Musaceae",
+      "life_cycle": "Herbaceous perennial",
+      "native_range": "Southeast Asia and Australia",
+      "growth_rate": "Fast",
+      "leaf_length_m": [
+        1.829,
+        3.048
+      ],
+      "leaf_shape": "Paddle-like",
+      "maintenance": "Container specimens can overwinter indoors; annual severe cutback may prevent flowering",
+      "fruit_note": "Cultivated fruit continues ripening after picking",
+      "pest_note": "Indoor aphids, mites, mealybugs and scale",
+      "disease_note": "Anthracnose, wilt and mosaic virus susceptibility"
     },
     {
       "id": "species-albizia-julibrissin",
