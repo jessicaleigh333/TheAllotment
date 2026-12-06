@@ -11216,18 +11216,22 @@
       "name": "Common bladderwort",
       "category": "aquatic_bog",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Utricularia%20vulgaris",
-        "https://plants.ces.ncsu.edu/plants/utricularia-vulgaris/"
+        "https://plants.ces.ncsu.edu/plants/utricularia-vulgaris/",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A527199-1",
+        "https://www.sciencedirect.com/science/article/abs/pii/S0304377022000572"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Species-specific Kew and peer-reviewed article excerpts; no North American U. macrorhiza traits substituted. No inferred numeric coefficients or runtime approval.",
       "environment": {
         "light": null,
         "soil": null,
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Standing freshwater",
+        "hardiness_zones": null,
+        "water_chemistry_note": "Neutral to mildly alkaline, calcium and carbonate rich",
+        "nutrient_note": "Moderate to mildly enriched humic water"
       },
       "growth": {
         "mature_height_m": null,
@@ -11235,9 +11239,91 @@
         "maturity_days": null
       },
       "propagation": null,
-      "ecology": null,
+      "ecology": "Aquatic carnivorous plant",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A527199-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A527199-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/biome": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A527199-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/taxonomic_status": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A527199-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0304377022000572",
+          "source_name": "Aquatic Botany: Seed germination ecology of common bladderwort (2022)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0304377022000572",
+          "source_name": "Aquatic Botany: Seed germination ecology of common bladderwort (2022)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water_chemistry_note": {
+          "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0304377022000572",
+          "source_name": "Aquatic Botany: Seed germination ecology of common bladderwort (2022)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/nutrient_note": {
+          "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0304377022000572",
+          "source_name": "Aquatic Botany: Seed germination ecology of common bladderwort (2022)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spread_method": {
+          "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0304377022000572",
+          "source_name": "Aquatic Botany: Seed germination ecology of common bladderwort (2022)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/dormancy": {
+          "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0304377022000572",
+          "source_name": "Aquatic Botany: Seed germination ecology of common bladderwort (2022)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0304377022000572",
+          "source_name": "Aquatic Botany: Seed germination ecology of common bladderwort (2022)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0304377022000572",
+          "source_name": "Aquatic Botany: Seed germination ecology of common bladderwort (2022)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Lentibulariaceae",
+      "native_range": "Europe eastward to Siberia and Tibet; northwestern Africa",
+      "biome": "Temperate",
+      "taxonomic_status": "Accepted species",
+      "natural_habitat": "Shallow standing water in lakes, pools, oxbows, fishponds, reservoirs and fens",
+      "spread_method": "Vegetative branching of shoots",
+      "dormancy": "Overwintering turions",
+      "growth_rate": "Rapid vegetative reproduction during growing season"
     },
     {
       "id": "species-theobroma-cacao",
