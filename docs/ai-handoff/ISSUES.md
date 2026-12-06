@@ -115,3 +115,9 @@
 - Combined inventory/WebAuthn witness composition and independent security review remain separate acceptance checks.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- Independent primary review pending; secure production witness and vetted shared biological events remain separate acceptance gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
