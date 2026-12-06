@@ -1,6 +1,6 @@
 # Authoritative shared inventory contract prototype
 
-Issues #47 / #46, dependent on the scoped enrollment in #52. This is a
+Issues #47 / #46, dependent on scoped enrollment #52 and the coordinator-witness contract in #55. This is a
 library-only extension of the existing authority database and Rune journal. It
 does not modify the Godot game, its saves, catalog, botanical profiles, plant
 identities, prices or local harvest/sale behavior. The 40,000-Rune production
@@ -87,8 +87,8 @@ postings and idempotency record together. An exception or real process death
 before commit leaves no partial custody or paid sale. Reopening preserves IDs
 and receipts. Restoring/copying this database without an independent coordinator
 witness is still unsafe: the unfenced fixture is intentionally not proof of
-distributed split-brain prevention. The inventory/fencing integration must be
-reviewed before connected activation. The server's clock is trusted for offer
+distributed split-brain prevention. The tested inventory/fencing composition must still receive independent
+review before connected activation. The server's clock is trusted for offer
 expiry; client clock values are not accepted. Secure time and witness recovery
 remain operational acceptance gates.
 
@@ -97,10 +97,10 @@ remain operational acceptance gates.
 From the repository root:
 
 ```sh
-python -m unittest tools.founding_nine.test_inventory -v
+python -m unittest tools.founding_nine.test_inventory tools.founding_nine.test_inventory_fencing -v
 ```
 
-All **19** cases pass on Linux/Python 3.12. They cover unique issuance, stable
+All **24** cases pass on Linux/Python 3.12 (19 inventory cases and five actual witness-composition cases). They cover unique issuance, stable
 asset custody, private-offline claim and owner-report role rejection, consented
 peer sales, exact retries/payload mismatch, reservation exclusion, exact expiry,
 invalid prices/limits, insufficient funds, concurrent overspend, simultaneous
@@ -110,7 +110,13 @@ tests roll back every settlement stage; three actual subprocess deaths after
 buyer debit, completed settlement and operation recording prove recovery before
 commit. The initial test run exposed a fixture error (enrollment deliberately
 preserves its original credential); the corrected fixture uses that credential.
-No runtime change was needed for that setup error.
+No runtime change was needed for that setup error. The five composition cases
+run the actual `InventoryMixin, FencedAuthority` class: one atomic asset/Rune
+settlement, old-database copy rejection, stale-incarnation receipt replay denial,
+missing-witness failure without recreation, and actual process death after
+coordinator commit followed by exact-poststate operator recovery. Recovering a
+pre-sale snapshot is rejected; the committed sale is recovered once and its
+retry does not charge again.
 
 The test suite uses temporary fictional databases only and exposes no sockets.
 No native Windows, real removable medium, actual multiplayer game adapter,
