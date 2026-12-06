@@ -1,0 +1,48 @@
+{
+  "title": "Coordinator witness contract tested against cloned authorities and commit crashes",
+  "status": "tested",
+  "summary": "Draft #55 adds opt-in separate-witness fencing and exact post-state recovery around the existing Rune ledger. Thirty-five tests pass. Copying both witness and coordinator remains an explicitly demonstrated production blocker.",
+  "pr": 55,
+  "conversation": [
+    "Owner: Continue issue #47/#46 development, address coordinator split-brain and financial consistency, test adversarial failures and publish reviewable code/reports without automatic merges.",
+    "Codex: Preserved the interrupted witness draft, completed failure-closed ordering and operator recovery, tested actual process deaths and published a dependent draft."
+  ],
+  "changes": [
+    "Source a675cca: tools/founding_nine/coordinator.py, test_coordinator.py and docs/founding-nine/COORDINATOR_WITNESS.md.",
+    "FencedAuthority wraps existing commands through connection(write=True); no service.py or real save migration changes.",
+    "Agent registry records actual resumed finish-fencing contribution and precise remaining gates."
+  ],
+  "tests": [
+    "PASS — python -m unittest tools.founding_nine.test_service tools.founding_nine.test_enrollment tools.founding_nine.test_coordinator -q: 35/35 at a675cca, 3.035 seconds; includes approved loopback-only HTTP execution.",
+    "PASS — 15 new coordinator cases include actual subprocess death after debit, pending reservation, coordinator commit and acknowledgment; stale coordinator, takeover, copy races, missing witness, tamper, query-only reads, rollback and idempotency.",
+    "EXPECTED LIMIT — cloning the witness together with the coordinator still permits divergent commits; this test demonstrates why local SQLite witness storage is not a production quorum.",
+    "PASS — git diff --check; generated handoff validation after recording."
+  ],
+  "decisions": [
+    "Use a separate witness acknowledged logical-state digest and runtime incarnation; do not treat route epochs stored in copied coordinator state as a global authority fence.",
+    "Recover a lost runtime only from the exact reserved reconciled post-state; never clear a pre-commit reservation or adopt a stale backup.",
+    "Deliberately sacrifice availability when commit outcome cannot be proven; there is no automatic election or repair tool."
+  ],
+  "issues": [
+    "BLOCKED production — independently operated nonrollbackable/consensus-backed witness and enforced mediated database access are not implemented by local files.",
+    "NOT_RUN — native Windows, removable-media, real network partitions/quorum, root-host resistance and production-scale fingerprint performance.",
+    "Combined inventory/WebAuthn witness composition and independent security review remain separate acceptance checks."
+  ],
+  "next": [
+    "Review #55 after #52 and verify combined inventory/public-key commands under its connection seam.",
+    "Select and test actual durable witness/control-plane deployment before connected activation; retain payments/deployment/release gates."
+  ],
+  "backlog": {
+    "coordinator-restore-fencing": "P1 · #55 local witness/crash contract 35/35 tested · genuine independent witness and combined security acceptance open",
+    "central-rune-ledger": "P1 · #55 wraps existing ledger with restore fencing/reconciliation · witness clone/root and production consensus gates remain open"
+  },
+  "id": "coordinator-witness-contract-tested",
+  "timestamp": "2026-12-06T03:05:13Z",
+  "branch": "codex/47-coordinator-fencing",
+  "commit": "a675cca8e39b5771db10cf0b1cda1e03b51d8545",
+  "files": [
+    "docs/founding-nine/COORDINATOR_WITNESS.md",
+    "tools/founding_nine/coordinator.py",
+    "tools/founding_nine/test_coordinator.py"
+  ]
+}

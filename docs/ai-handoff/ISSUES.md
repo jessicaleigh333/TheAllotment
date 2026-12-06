@@ -107,3 +107,11 @@
 - Native Windows/media acceptance, active encrypted gameplay, real authentication and independent durable epoch/quorum remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- BLOCKED production — independently operated nonrollbackable/consensus-backed witness and enforced mediated database access are not implemented by local files.
+- NOT_RUN — native Windows, removable-media, real network partitions/quorum, root-host resistance and production-scale fingerprint performance.
+- Combined inventory/WebAuthn witness composition and independent security review remain separate acceptance checks.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)

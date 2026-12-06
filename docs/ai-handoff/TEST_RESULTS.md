@@ -147,3 +147,12 @@
 - PASS — git diff --check and handoff generator check.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- PASS — python -m unittest tools.founding_nine.test_service tools.founding_nine.test_enrollment tools.founding_nine.test_coordinator -q: 35/35 at a675cca, 3.035 seconds; includes approved loopback-only HTTP execution.
+- PASS — 15 new coordinator cases include actual subprocess death after debit, pending reservation, coordinator commit and acknowledgment; stale coordinator, takeover, copy races, missing witness, tamper, query-only reads, rollback and idempotency.
+- EXPECTED LIMIT — cloning the witness together with the coordinator still permits divergent commits; this test demonstrates why local SQLite witness storage is not a production quorum.
+- PASS — git diff --check; generated handoff validation after recording.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
