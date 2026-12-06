@@ -956,22 +956,29 @@
       ],
       "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
+        "light": "Full sun; shade intolerant",
         "soil": "Marshes and quiet water margins",
-        "ph_range": null,
+        "ph_range": "Acidic to neutral",
         "water": "Wet habitat",
-        "hardiness_zones": null
+        "hardiness_zones": [
+          "1a",
+          "6b"
+        ],
+        "reported_max_standing_water_depth_m": 0.2286
       },
       "growth": {
         "mature_height_m": [
           0.914,
           1.219
         ],
-        "mature_width_m": null,
+        "mature_width_m": [
+          0.4572,
+          0.6096
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": "Rhizome or clump division",
+      "ecology": "Host of Plateumaris shoemaker beetle",
       "safety": null,
       "publication_status": "research_only",
       "family": "Acoraceae",
@@ -999,8 +1006,215 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/environment/reported_max_standing_water_depth_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/spread_method": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/flower_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/fruit_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/leaf_width_max_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/leaf_scent": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/leaf_margin": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/conservation_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/growth_rate_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
         }
-      }
+      },
+      "life_cycle": "Evergreen herbaceous perennial",
+      "native_range": "Northern North America and Siberia",
+      "spread_method": "Rhizomes",
+      "growth_habit": "Upright, spreading",
+      "flower_color": "Yellow",
+      "flowering_season": "May–June",
+      "inflorescence": "Spadix",
+      "flower_length_m": [
+        0.0254,
+        0.0762
+      ],
+      "fruit_type": "Berry",
+      "fruit_color": "Green",
+      "leaf_length_m": [
+        0.9144,
+        1.2192
+      ],
+      "leaf_width_max_m": 0.01905,
+      "leaf_scent": "Citrus-like",
+      "leaf_margin": "Entire",
+      "disease_note": "Susceptible to Uromyces sparganii",
+      "resistance": "Deer, erosion and wet soil",
+      "maintenance": "Low",
+      "conservation_note": "Protected in Pennsylvania; reported extirpated from southern portion of native range",
+      "growth_rate_note": "Narrative describes moderate rhizome spread; trait table lists slow growth"
     },
     {
       "id": "species-annona-cherimola",
@@ -5806,19 +6020,33 @@
       "environment": {
         "light": "Full sun to partial shade",
         "soil": "Acidic fertile well-drained soil",
-        "ph_range": null,
+        "ph_range": "Acidic",
         "water": null,
-        "hardiness_zones": null
+        "hardiness_zones": [
+          "4a",
+          "6b"
+        ],
+        "reported_native_elevation_m": [
+          914.4,
+          2194.56
+        ],
+        "reported_native_annual_rainfall_above_mm": 1016,
+        "heat_note": "Dislikes hot dry summers",
+        "soil_limitation_note": "Dislikes clay"
       },
       "growth": {
         "mature_height_m": [
           12.192,
           18.288
         ],
-        "mature_width_m": null,
-        "maturity_days": null
+        "mature_width_m": [
+          4.572,
+          7.62
+        ],
+        "maturity_days": null,
+        "reported_native_max_height_m": 60.96
       },
-      "propagation": null,
+      "propagation": "Seed",
       "ecology": null,
       "safety": null,
       "publication_status": "research_only",
@@ -5840,8 +6068,207 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/environment/reported_native_elevation_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/environment/reported_native_annual_rainfall_above_mm": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/environment/heat_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/environment/soil_limitation_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/growth/reported_native_max_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/leaf_persistence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/cone_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/cone_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/seed_dispersal_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/bark_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/transplant_sensitivity": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/pollution_sensitivity": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/pest_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/resistance_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
         }
-      }
+      },
+      "family": "Pinaceae",
+      "native_range": "Caucasus, northeastern Turkey and northern Iran",
+      "growth_rate": "Medium",
+      "growth_habit": "Dense pyramidal tree",
+      "leaf_persistence": "Evergreen",
+      "leaf_color": "Dark green with pale stomatal bands beneath",
+      "cone_length_m": 0.1524,
+      "cone_color": "Reddish brown",
+      "seed_dispersal_note": "Winged seeds released as upright cone scales fall",
+      "bark_note": "Smooth with resin blisters",
+      "transplant_sensitivity": "Relatively easy to transplant",
+      "pollution_sensitivity": "Urban pollution intolerant",
+      "pest_note": "Adelgids, bark beetles, budworms, aphids, bagworms and scale",
+      "disease_note": "Cankers, heart and root decay, needle rust and twig blight",
+      "maintenance": "Medium",
+      "uses": "Screening, specimen tree, Christmas trees, paper and construction",
+      "resistance_note": "Deer damage reported"
     },
     {
       "id": "species-calycanthus-floridus",
@@ -14754,8 +15181,12 @@
       },
       "growth": {
         "mature_height_m": null,
-        "mature_width_m": null,
-        "maturity_days": null
+        "mature_width_m": [
+          0.6096,
+          0.9144
+        ],
+        "maturity_days": null,
+        "reported_height_max_m": 0.3048
       },
       "propagation": null,
       "ecology": null,
@@ -14797,10 +15228,111 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/leaf_texture": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/leaf_persistence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/stress_symptoms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/leaf_color_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/pest_disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/historical_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Species profile reviewed; SI conversions; habitat and horticultural observations not universal runtime parameters."
+        },
+        "/growth/reported_height_max_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
         }
       },
       "flowering_season": "March–May; sometimes December in southernmost growing areas",
-      "maintenance": "Remove damaged foliage toward end of winter and spent flower stems"
+      "maintenance": "Remove damaged foliage toward end of winter and spent flower stems",
+      "life_cycle": "Herbaceous perennial",
+      "native_range": "China and Siberia",
+      "natural_habitat": "Shaded rocky slopes and streams in forests and alpine environments",
+      "growth_habit": "Low spreading clumps",
+      "growth_rate": "Slow lateral spread",
+      "leaf_texture": "Thick and leathery",
+      "leaf_persistence": "Evergreen in mild climates",
+      "stress_symptoms": "Extended drought dries foliage; cold winters may damage leaves",
+      "leaf_color_note": "Sunny sites with poor soil can enhance leaf coloration",
+      "pest_disease_note": "No known major problems reported in profile",
+      "historical_uses": "Tannin extraction for leather and ink; historical leaf tea substitute"
     },
     {
       "id": "species-chasmanthium-latifolium",
