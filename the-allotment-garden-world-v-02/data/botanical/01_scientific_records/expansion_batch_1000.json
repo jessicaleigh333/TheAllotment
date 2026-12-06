@@ -1098,28 +1098,283 @@
       "name": "Papaya",
       "category": "fruit_tropical",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Carica%20papaya",
-        "https://plants.ces.ncsu.edu/plants/carica-papaya/"
+        "https://plants.ces.ncsu.edu/plants/carica-papaya/",
+        "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+        "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=3",
+        "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=4",
+        "https://edis.ifas.ufl.edu/publication/FP106/pdf#page=3"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Based on retrieved UF/IFAS publication excerpts. Florida home-landscape guidance is context-specific; irrigation intervals are not Kc values. No runtime approval or inferred growth curves.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Full sun",
+        "soil": "Well-drained sand, loam or rocky soils",
+        "ph_range": [
+          4.5,
+          8
+        ],
+        "water": "Uniform root-zone moisture across lifespan",
+        "hardiness_zones": null,
+        "optimal_temperature_c": [
+          21,
+          32
+        ],
+        "root_growth_temperature_preferred_above_c": 15.5,
+        "cold_damage_below_c": -0.6,
+        "flower_drop_above_c": 32,
+        "flowering_inhibited_below_c": 15
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "first_flowering_months_after_planting": 4,
+        "first_fruit_months_after_planting": [
+          7,
+          11
+        ]
       },
-      "propagation": null,
+      "propagation": [
+        "seed",
+        "limited tissue culture",
+        "limited rooted cuttings"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/optimal_temperature_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/root_growth_temperature_preferred_above_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/cold_damage_below_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/flower_drop_above_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/flowering_inhibited_below_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/germination_days": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/reproductive_system": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pollination": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_mass_kg": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_shape": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seed_preparation": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_height_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/first_flowering_months_after_planting": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/first_fruit_months_after_planting": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/yield_kg_per_plant_per_12_months": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/yield_context": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_production_spacing_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pruning_note": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/mulch_depth_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=4",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/mulch_trunk_clearance_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=4",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/irrigation_interval_days_loam_hot_weather": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=4",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/FP106/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/salt_tolerance": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/FP106/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/FP106/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "germination_days": [
+        14,
+        21
+      ],
+      "reproductive_system": "Male, female and bisexual individuals",
+      "pollination": "Bisexual flowers may self-pollinate; insects and wind transfer pollen",
+      "fruit_type": "Berry",
+      "fruit_mass_kg": [
+        0.25,
+        10
+      ],
+      "fruit_shape": [
+        "globose",
+        "ovoid",
+        "obovoid",
+        "pear-shaped"
+      ],
+      "wind_tolerance": "Low; loaded plants may topple",
+      "seed_preparation": "Remove germination-inhibiting outer seed sac",
+      "transplant_height_m": [
+        0.15,
+        0.3
+      ],
+      "yield_kg_per_plant_per_12_months": [
+        27.2,
+        36.3
+      ],
+      "yield_context": "Well-maintained Florida landscape plants; variable with weather and care",
+      "fruit_production_spacing_m": [
+        2.1,
+        3.7
+      ],
+      "pruning_note": "Preserve terminal growing point; remove dead leaves",
+      "mulch_depth_m": [
+        0.05,
+        0.15
+      ],
+      "mulch_trunk_clearance_m": [
+        0.2,
+        0.3
+      ],
+      "irrigation_interval_days_loam_hot_weather": [
+        3,
+        4
+      ],
+      "salt_tolerance": "Poor",
+      "common_pests": [
+        "papaya whitefly"
+      ]
     },
     {
       "id": "species-abies-fraseri",
@@ -9116,28 +9371,280 @@
       "name": "Cacao",
       "category": "fruit_tropical",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Theobroma%20cacao",
-        "https://plants.ces.ncsu.edu/plants/theobroma-cacao/"
+        "https://plants.ces.ncsu.edu/plants/theobroma-cacao/",
+        "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+        "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=5",
+        "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=6"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Based on retrieved UF/IFAS publication excerpts. Florida home-landscape guidance is context-specific; irrigation intervals are not Kc values. No runtime approval or inferred growth curves.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Partial shade; excessive shade reduces productivity",
+        "soil": "Well drained",
+        "ph_range": "Slightly acidic to neutral",
+        "water": "Near year-round moisture access; irrigate in dry periods",
+        "hardiness_zones": null,
+        "optimal_temperature_c": [
+          18,
+          32
+        ],
+        "cold_damage_below_c": 10,
+        "growth_limited_above_c": 32,
+        "minimum_flowering_temperature_c": 20,
+        "recommended_shade_fraction": 0.25
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "seed",
+        "stem cuttings",
+        "air layering",
+        "budding",
+        "grafting"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/optimal_temperature_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/cold_damage_below_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/growth_limited_above_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/minimum_flowering_temperature_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/recommended_shade_fraction": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/root_system": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cutting_rooting_days_approx": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_maturation_months_from_fertilization": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/reported_max_pods_per_plant_year": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_production_spacing_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pollination": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_note": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_symptom": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/irrigation_interval_days_sandy_hot_dry": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=5",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/irrigation_interval_days_loam_hot_weather": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=5",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pruned_height_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=5",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/mulch_depth_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=5",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/mulch_trunk_clearance_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=5",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pollination_note": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=5",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_thinning_pods_per_cushion": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=5",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/waterlogging_symptom": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=5",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=6",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/harvest_note": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=6",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/processing_steps": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=6",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "root_system": "Seedling taproot plus shallow lateral absorbing roots",
+      "wind_tolerance": "Low",
+      "cutting_rooting_days_approx": 28,
+      "fruit_maturation_months_from_fertilization": [
+        5,
+        6
+      ],
+      "reported_max_pods_per_plant_year": 50,
+      "fruit_production_spacing_m": [
+        3.1,
+        4.6
+      ],
+      "pollination": "Insects; compatibility depends on cultivar",
+      "cultivar_note": "Amelonado self-compatible; many other types require compatible pollen",
+      "drought_symptom": "Leaf and flower shedding, low fruit yield",
+      "irrigation_interval_days_sandy_hot_dry": [
+        1,
+        2
+      ],
+      "irrigation_interval_days_loam_hot_weather": [
+        3,
+        4
+      ],
+      "pruned_height_m": [
+        1.8,
+        2.4
+      ],
+      "mulch_depth_m": [
+        0.05,
+        0.15
+      ],
+      "mulch_trunk_clearance_m": [
+        0.2,
+        0.3
+      ],
+      "pollination_note": "Forcipomyia midges; hand pollination can assist where pollinators absent",
+      "fruit_thinning_pods_per_cushion": [
+        1,
+        2
+      ],
+      "waterlogging_symptom": "Root rot",
+      "common_diseases": [
+        "Phytophthora infections",
+        "fungal pod rot"
+      ],
+      "harvest_note": "Clip ripe pods rather than pulling from flowering cushions",
+      "processing_steps": [
+        "fermentation",
+        "drying",
+        "cleaning",
+        "roasting",
+        "pressing"
+      ]
     },
     {
       "id": "species-aesculus-flava",
@@ -9872,28 +10379,97 @@
       "name": "Vanilla orchid",
       "category": "fruit_tropical",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Vanilla%20planifolia",
-        "https://plants.ces.ncsu.edu/plants/vanilla-planifolia/"
+        "https://plants.ces.ncsu.edu/plants/vanilla-planifolia/",
+        "https://edis.ifas.ufl.edu/publication/HS1348/pdf#page=4"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Based on retrieved UF/IFAS publication excerpts. Florida home-landscape guidance is context-specific; irrigation intervals are not Kc values. No runtime approval or inferred growth curves.",
       "environment": {
         "light": null,
         "soil": null,
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Seasonal moisture; excessive wetness during capsule ripening promotes rot",
+        "hardiness_zones": null,
+        "reported_optimal_annual_rainfall_mm": [
+          1700,
+          2800
+        ]
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "stem cuttings"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/reported_optimal_annual_rainfall_mm": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS1348/pdf#page=4",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS1348/pdf#page=4",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_induction_dry_period_months_approx": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS1348/pdf#page=4",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS1348/pdf#page=4",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seed_propagation_note": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS1348/pdf#page=4",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cold_tolerance": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS1348/pdf#page=4",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seasonal_growth_note": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS1348/pdf#page=4",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/tissue_culture_acclimation": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS1348/pdf#page=4",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pollination_work_rate_flowers_per_skilled_person_day_approx": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/HS1348/pdf#page=4",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "flower_induction_dry_period_months_approx": 2,
+      "seed_propagation_note": "Slow and difficult due to lignified seed coat; microbial association likely",
+      "cold_tolerance": "Sensitive to chilling; freezing can kill vines",
+      "seasonal_growth_note": "Warm rainy season promotes rapid growth",
+      "tissue_culture_acclimation": "Initially humid and bright indirect light; gradually acclimate",
+      "pollination_work_rate_flowers_per_skilled_person_day_approx": 200
     },
     {
       "id": "species-aesculus-glabra",
