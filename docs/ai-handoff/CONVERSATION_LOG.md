@@ -53,3 +53,10 @@
 - Resumed preserved partial enrollment after interruption; completed tests and documentation without touching real saves.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- Owner: Prototype hardware-backed Garden Key authentication using established cryptographic standards; preserve permanent Garden IDs independently of replaceable credentials.
+- Codex: Resumed preserved work, implemented maintained python-fido2 verifier tests and documented that virtual attestation-none fixtures cannot prove hardware backing.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)

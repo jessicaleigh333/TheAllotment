@@ -124,3 +124,12 @@
 - Restored prior #51 event byte-exact and registry history at 697a655; generated reports rendered.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- Source4fff92a extends existing Authority with a distinct public-key credential registry and one-use expiring purpose/principal/revision-bound challenges.
+- Successful key login rotates existing software bearer while preserving Garden ID, balance and starter receipt; key replacement/revocation requires a live key assertion. Lost-all-keys fails closed.
+- Root source review identified implicit executescript commit outside witness admission; constructor now uses write=True and individual DDL, protected by guarded transaction regression.
+- Appended actual agent outcome in AGENT_REGISTRY.md without replacing prior history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)

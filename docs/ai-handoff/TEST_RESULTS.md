@@ -147,3 +147,12 @@
 - PASS — git diff --check and handoff generator check.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- PASS — /tmp/allotment-fido2/bin/python -m unittest tools.founding_nine.test_webauthn_keys tools.founding_nine.test_enrollment tools.founding_nine.test_service -q:33/33 at source4fff92a, approved loopback for existing HTTP regression.
+- PASS —13 new virtual ES256 cases cover RP/origin/UV/UP/cross-origin, wrong key/signature/challenge, expiry/replay/concurrency, counters, replacement/revocation, stale generations, management grants, revoked bootstrap authorizer and schema write transaction.
+- PASS — generator and diff checks before publication.
+- NOT_RUN — physical USB/NFC authenticator, trusted attestation, browser/native Windows and real-device recovery.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)

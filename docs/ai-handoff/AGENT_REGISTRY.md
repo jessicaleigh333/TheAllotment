@@ -102,3 +102,11 @@ Aliases identify actual delegated agents in this session. Portable source snapsh
 | resume_enrollment | primary | Resume preserved #47 scoped enrollment after reviewed save boundary | Runtime source095c4da; local20/20 tests PASS; history preservation697a655 | Independent resume_review reviewing; GitHub publication blocked by automatic approval review citing no-cloud-upload instruction |
 
 No live credentials or saves used. A canonical public-remote/explicit reviewable-PR evidence check preceded the same rejected push retry. No workaround upload, release, deployment or main merge was performed. Explicit source/handoff publication approval remains necessary.
+
+## 2026-12-06 Garden Key protocol verification
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| finish-webauthn (actual resumed agent) | primary | Issue47 round3 WebAuthn Garden Key verifier and adversarial tests | Source4fff92a;13 new protocol tests plus20 existing enrollment/authority cases PASS33/33. Primary source review found implicit schema-commit seam; corrected with write admission and guarded transaction test. | Draft #54; docs/founding-nine/GARDEN_KEY_WEBAUTHN.md | Physical device/browser/Windows testing, attestation policy, trusted identity recovery, production witness binding remain open. |
+
+This is a standards-based virtual-authenticator verification prototype, not evidence that physical hardware key storage is secure. No hardware purchase, production activation or private save-key handling occurred.

@@ -107,3 +107,9 @@
 - Native Windows/media acceptance, active encrypted gameplay, real authentication and independent durable epoch/quorum remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- Production bootstrap/recovery identity proof, request/rate limits, challenge retention and external-witness identity rollback binding remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
