@@ -101,3 +101,10 @@
 - See docs/GAMEPLAY_SEED_TO_SALE_47.md and appended actual delegation/review entries in AGENT_REGISTRY.md.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Source9a9ae23 adds daisy/lavender recipes and four seed shortcuts without new species, schemas or geometry; existing basil/cosmos values remain unchanged.
+- Maintained agent registry with actual resumed contributor; all prior event files remain intact.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)

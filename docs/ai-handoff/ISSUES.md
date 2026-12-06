@@ -83,3 +83,10 @@
 - #44/#45 both edit Market screen/store; review integration must preserve both focused changes and rerun combined suites.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Native Windows execution and owner visual approval remain open.
+- No new biology/season simulation or shared item minting is claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
