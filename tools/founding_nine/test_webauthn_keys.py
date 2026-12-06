@@ -1,4 +1,5 @@
 """Virtual ES256 fixtures test the real verifier, not physical hardware storage."""
+from contextlib import contextmanager
 import hashlib
 import os
 from pathlib import Path
@@ -170,6 +171,19 @@ class GardenKeyTests(unittest.TestCase):
         self.register(VirtualKey(), second)
         with self.assertRaises(Rejected):
             self.keys.finish_registration(pending['challenge_id'], VirtualKey().registration(pending['options']))
+
+    def test_schema_creation_preserves_enclosing_write_transaction(self):
+        authority = self.authority
+        class GuardedAuthority:
+            @contextmanager
+            def connection(self, *, write=False):
+                if not write:
+                    raise AssertionError("Schema mutation requires witness write admission")
+                with authority.connection(write=write) as db:
+                    assert db.in_transaction
+                    yield db
+                    assert db.in_transaction, "DDL escaped enclosing witness transaction"
+        GardenKeys(GuardedAuthority(), clock=lambda: self.now)
 
     def test_no_physical_device_attestation_or_private_save_keys_claimed(self):
         with self.assertRaises(ValueError): GardenKeys(self.authority, rp_id='production.example', origin='https://production.example')

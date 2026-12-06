@@ -29,8 +29,10 @@ class GardenKeys:
         self.authority, self.clock = authority, clock
         self.server = Fido2Server(PublicKeyCredentialRpEntity(id=rp_id, name="Allotment fictional lab"),
                                  verify_origin=lambda value: value == origin)
-        with authority.connection() as db:
-            db.executescript("""
+        with authority.connection(write=True) as db:
+            # Individual DDL statements preserve the transaction/witness guard.
+            # sqlite3.executescript would implicitly commit outside that guard.
+            for statement in """
                 CREATE TABLE IF NOT EXISTS key_generations (
                     principal TEXT PRIMARY KEY REFERENCES principals(id), revision INTEGER NOT NULL);
                 CREATE TABLE IF NOT EXISTS webauthn_keys (
@@ -43,7 +45,9 @@ class GardenKeys:
                 CREATE TABLE IF NOT EXISTS key_management_grants (
                     hash TEXT PRIMARY KEY, principal TEXT NOT NULL REFERENCES principals(id),
                     revision INTEGER NOT NULL, expires INTEGER NOT NULL, used INTEGER NOT NULL DEFAULT 0);
-            """)
+            """.split(";"):
+                if statement.strip():
+                    db.execute(statement)
 
     @staticmethod
     def _revision(db, principal):
