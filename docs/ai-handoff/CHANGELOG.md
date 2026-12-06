@@ -124,3 +124,11 @@
 - Restored prior #51 event byte-exact and registry history at 697a655; generated reports rendered.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- Source a675cca: tools/founding_nine/coordinator.py, test_coordinator.py and docs/founding-nine/COORDINATOR_WITNESS.md.
+- FencedAuthority wraps existing commands through connection(write=True); no service.py or real save migration changes.
+- Agent registry records actual resumed finish-fencing contribution and precise remaining gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)

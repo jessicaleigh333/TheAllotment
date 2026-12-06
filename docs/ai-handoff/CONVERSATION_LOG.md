@@ -53,3 +53,10 @@
 - Resumed preserved partial enrollment after interruption; completed tests and documentation without touching real saves.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- Owner: Continue issue #47/#46 development, address coordinator split-brain and financial consistency, test adversarial failures and publish reviewable code/reports without automatic merges.
+- Codex: Preserved the interrupted witness draft, completed failure-closed ordering and operator recovery, tested actual process deaths and published a dependent draft.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)

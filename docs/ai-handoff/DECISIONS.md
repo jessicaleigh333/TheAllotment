@@ -83,3 +83,11 @@
 - No private save/password inputs or file read API; unrelated owner credential fails authenticated private ciphertext unlock. Host-root compromise is outside this guarantee.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- Use a separate witness acknowledged logical-state digest and runtime incarnation; do not treat route epochs stored in copied coordinator state as a global authority fence.
+- Recover a lost runtime only from the exact reserved reconciled post-state; never clear a pre-commit reservation or adopt a stale backup.
+- Deliberately sacrifice availability when commit outcome cannot be proven; there is no automatic election or repair tool.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
