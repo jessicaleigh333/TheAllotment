@@ -8257,28 +8257,193 @@
       "name": "Sycamore maple",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Acer%20pseudoplatanus",
         "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University source inspected; imperial measurements converted to SI. No inferred water coefficients or growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun to partial shade",
+        "soil": "Various textures with good drainage",
         "ph_range": null,
-        "water": null,
+        "water": "Some drought tolerated",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          12.192,
+          18.288
+        ],
+        "mature_width_m": [
+          7.62,
+          12.192
+        ],
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/size_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/heat_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/salt_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/urban_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/winter_bud_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seed_dispersal": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spread_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/invasive_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pseudoplatanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Sapindaceae",
+      "life_cycle": "Deciduous tree",
+      "native_range": "Northwestern and central Europe; western Asia",
+      "habit": "Broad rounded canopy",
+      "size_note": "Can exceed stated typical height",
+      "heat_tolerance": "Cool summers preferred; source reports poor performance above USDA zone 7",
+      "salt_tolerance": true,
+      "urban_tolerance": true,
+      "bark": "Exfoliating",
+      "winter_bud_color": "Green",
+      "flowering_season": "Spring",
+      "fruit_type": "Winged samara",
+      "seed_dispersal": "Wind",
+      "spread_note": "Numerous seedlings can form dense stands",
+      "invasive_note": "Reported invasive in parts of northeastern USA; verify local status",
+      "common_diseases": [
+        "canker"
+      ],
+      "cultivar_examples": [
+        "Atropurpureum",
+        "Brilliantissimum",
+        "Esk Sunset",
+        "Nizetii",
+        "Purpureum"
+      ]
     },
     {
       "id": "species-deutzia-gracilis",
@@ -8980,28 +9145,284 @@
       "name": "Yellow buckeye",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Aesculus%20flava",
         "https://plants.ces.ncsu.edu/plants/aesculus-flava/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University source inspected; imperial measurements converted to SI. No inferred water coefficients or growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Full sun preferred",
+        "soil": "Deep, fertile, freely draining soil",
+        "ph_range": "Slightly acidic preferred",
+        "water": "Moist; brief inundation tolerated",
         "hardiness_zones": null
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_typical_height_m": 18.288,
+        "reported_mountain_height_m": 27.432,
+        "reported_mountain_width_m": 12.192,
+        "reported_trunk_diameter_m": 0.9144
       },
       "propagation": null,
       "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "safety": "High severity ingestion toxicity per Extension",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_typical_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_mountain_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_mountain_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_trunk_diameter_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_symptom": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/urban_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_emergence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/inflorescence_length_m_approx": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seeds_per_fruit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fire_risk": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-flava/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Sapindaceae",
+      "scientific_synonyms": [
+        "Aesculus octandra"
+      ],
+      "life_cycle": "Deciduous tree",
+      "native_range": "Eastern North America",
+      "natural_habitat": "Humid mountain forests and moist coves",
+      "growth_rate_note": "Lowland specimens may remain smaller",
+      "habit": "Oval crown",
+      "root_system": "Taproot",
+      "transplant_note": "Difficult to move once established",
+      "drought_symptom": "Foliage scorch",
+      "urban_tolerance": true,
+      "leaf_structure": "Palmately compound",
+      "leaf_emergence": "Early spring",
+      "bark": "May peel",
+      "flowering_season": "Spring",
+      "flower_color": "Cream-yellow",
+      "inflorescence": "Upright panicle",
+      "inflorescence_length_m_approx": 0.1524,
+      "fruit_length_m": [
+        0.0508,
+        0.0762
+      ],
+      "seeds_per_fruit": [
+        1,
+        3
+      ],
+      "fruiting_season": "Autumn",
+      "fire_risk": "Low",
+      "common_pests": [
+        "buckeye lacebug",
+        "Japanese beetles",
+        "bagworms",
+        "borers"
+      ],
+      "common_diseases": [
+        "leaf spot",
+        "leaf blotch",
+        "powdery mildew"
+      ],
+      "landscape_uses": [
+        "large shade garden",
+        "stream margin",
+        "woodland"
+      ]
     },
     {
       "id": "species-diervilla-lonicera",
@@ -9480,28 +9901,283 @@
       "name": "Ohio buckeye",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Aesculus%20glabra",
         "https://plants.ces.ncsu.edu/plants/aesculus-glabra/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University source inspected; imperial measurements converted to SI. No inferred water coefficients or growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Partial shade preferred; full sun tolerated with scorch risk",
+        "soil": "Deep fertile soil with good drainage",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Avoid drought; dry or windy sites increase leaf scorch",
+        "hardiness_zones": "3a–7b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
-        "maturity_days": null
+        "mature_height_m": [
+          6.096,
+          12.192
+        ],
+        "mature_width_m": [
+          6.096,
+          12.192
+        ],
+        "maturity_days": null,
+        "reported_exceptional_height_m": 22.86
       },
       "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "ecology": "Attracts butterflies",
+      "safety": "Seeds, leaves and bark poisonous",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_exceptional_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaflets_per_leaf": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_margin": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seed_count_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seed_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fragrance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/rabbit_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-glabra/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Sapindaceae",
+      "life_cycle": "Deciduous tree",
+      "native_range_note": "US range includes Ohio River valley, Great Plains and southern Appalachians",
+      "habit": "Low-branched tree with broad oval or rounded crown",
+      "growth_rate": "Medium",
+      "root_system": "Taproot",
+      "transplant_note": "Difficult to transplant",
+      "bark": "Gray and corky",
+      "flower_color": [
+        "cream",
+        "greenish yellow"
+      ],
+      "flowering_season": "Spring",
+      "inflorescence": "Terminal panicle",
+      "leaf_arrangement": "Opposite",
+      "leaf_structure": "Palmately compound",
+      "leaflets_per_leaf": [
+        5,
+        7
+      ],
+      "leaf_margin": "Serrated",
+      "fall_color": [
+        "yellow",
+        "orange",
+        "red"
+      ],
+      "fruit_type": "Leathery prickly capsule",
+      "fruiting_season": "October",
+      "seed_count_note": "Narrative reports 1–2; trait table 1–3",
+      "seed_color": "Glossy brown with pale scar",
+      "fragrance": "Crushed flowers, stems and bark smell unpleasant",
+      "deer_resistance": true,
+      "rabbit_resistance": true,
+      "common_diseases": [
+        "leaf blotch",
+        "powdery mildew",
+        "anthracnose"
+      ],
+      "landscape_uses": [
+        "naturalized woodland",
+        "shade tree"
+      ]
     },
     {
       "id": "species-fothergilla-gardenii",
@@ -10004,28 +10680,219 @@
       "name": "Horse chestnut",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Aesculus%20hippocastanum",
         "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University source inspected; imperial measurements converted to SI. No inferred water coefficients or growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun to partial shade",
+        "soil": "Freely draining",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Moist; dislikes dry conditions",
+        "hardiness_zones": "4a–7b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          15.24,
+          22.86
+        ],
+        "mature_width_m": [
+          12.192,
+          21.336
+        ],
         "maturity_days": null
       },
       "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "ecology": "Flowers attract bees and hummingbirds",
+      "safety": "High ingestion toxicity; not edible chestnuts",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seasonal_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seed_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_symptom": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/historical_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Sapindaceae",
+      "life_cycle": "Deciduous tree",
+      "native_range": "Europe",
+      "habit": "Erect oval to rounded crown",
+      "growth_rate": "Medium",
+      "leaf_arrangement": "Opposite",
+      "leaf_structure": "Palmately compound",
+      "fall_color": "Yellow",
+      "seasonal_note": "Leaves may die in early autumn",
+      "flower_color": "Cream white with yellow and red markings",
+      "inflorescence": "Terminal panicle",
+      "fruit_type": "Spiny leathery capsule",
+      "fruit_length_m": [
+        0.0254,
+        0.0508
+      ],
+      "seed_color": "Shiny brown with pale scar",
+      "common_diseases": [
+        "leaf blotch",
+        "powdery mildew"
+      ],
+      "drought_symptom": "Leaf scorch",
+      "historical_uses": "Fruit husks used as textile dye",
+      "landscape_uses": [
+        "street tree",
+        "ornamental flowering tree"
+      ]
     },
     {
       "id": "species-fothergilla-major",
