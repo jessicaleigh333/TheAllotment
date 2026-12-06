@@ -187,3 +187,9 @@
 - Native Windows runner/build-pair acceptance, removable-media recovery, active encrypted working saves, owner visual approval and independent production security review remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
+
+## [2026-12-06T03:03:18Z · Issue47 round3 resumed across isolated development branches](events/issue47-round3-resumed.json)
+
+- Physical hardware/removable-media/native acceptance will be distinguished from virtual or Linux checks.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0e9bb1fb0310d48815d1efe5faa772fa99c4913)

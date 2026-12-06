@@ -106,3 +106,10 @@
 - Owner: Yes — approved publishing enrollment source as a draft GitHub PR and updating handoff PR #50.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)
+
+## [2026-12-06T03:03:18Z · Issue47 round3 resumed across isolated development branches](events/issue47-round3-resumed.json)
+
+- Owner: Continue issues47/46/34/30; publish reviewable development branches and GitHub reports.
+- Codex: Resumed native verification, coordinator and ledger safety, active encryption/recovery, FIDO2, inventory, plant variety and private reporting work.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0e9bb1fb0310d48815d1efe5faa772fa99c4913)
