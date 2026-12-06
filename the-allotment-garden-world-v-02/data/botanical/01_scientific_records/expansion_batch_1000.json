@@ -4407,28 +4407,141 @@
       "name": "Tall thimbleweed",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Anemone%20virginiana",
         "https://plants.ces.ncsu.edu/plants/anemone-virginiana/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from reported horticultural measurements, not growth curves. Taxonomic source name retained without changing stable ID. Research only.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Partial sun; full shade tolerated",
+        "soil": "Humus-rich sandy soil; avoid saturation",
         "ph_range": null,
-        "water": null,
+        "water": "Moist",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.305,
+          1.219
+        ],
+        "mature_width_m": [
+          0.305,
+          0.61
+        ],
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": "Seed or division",
       "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "safety": "Sap may irritate skin; medium severity poison rating",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spread_method": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/anemone-virginiana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Ranunculaceae",
+      "life_cycle": "Herbaceous perennial",
+      "natural_habitat": "Open woods, forest margins, grasslands and fields in Canada and central/eastern USA",
+      "spread_method": "Rhizomes",
+      "flower_color": "Whitish",
+      "flowering_season": "Late spring to early summer",
+      "fruit_note": "Elongated thimble-shaped fruit heads develop white hairs and persist into winter",
+      "resistance": "Deer and rabbits",
+      "disease_note": "Root rot possible in excessively wet soil"
     },
     {
       "id": "species-osmunda-regalis",
@@ -5331,12 +5444,13 @@
       "name": "Common columbine",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Aquilegia%20vulgaris",
-        "https://plants.ces.ncsu.edu/plants/aquilegia-vulgaris/"
+        "https://plants.ces.ncsu.edu/plants/aquilegia-vulgaris/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=snapdragon&isprofile=1&taxonid=286072"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from reported horticultural measurements, not growth curves. Taxonomic source name retained without changing stable ID. Research only.",
       "environment": {
         "light": null,
         "soil": null,
@@ -5349,10 +5463,25 @@
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": "Seed; self-seeds under suitable garden conditions",
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/native_range": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=snapdragon&isprofile=1&taxonid=286072",
+          "source_name": "Missouri Botanical Garden Plant Finder",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?adv=snapdragon&isprofile=1&taxonid=286072",
+          "source_name": "Missouri Botanical Garden Plant Finder",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "native_range": "Europe"
     },
     {
       "id": "species-osmundastrum-cinnamomeum",
@@ -10881,18 +11010,19 @@
       "name": "Heartleaf bergenia",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Bergenia%20crassifolia",
         "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from reported horticultural measurements, not growth curves. Taxonomic source name retained without changing stable ID. Research only.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun to full shade; shelter from early morning sun",
+        "soil": "Prefers organic soil; tolerates sand, loam and clay",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Moist preferred; drought tolerant",
+        "hardiness_zones": null,
+        "exposure_note": "Shelter from cold desiccating winds"
       },
       "growth": {
         "mature_height_m": null,
@@ -10902,7 +11032,47 @@
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/exposure_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/bergenia-crassifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "flowering_season": "March–May; sometimes December in southernmost growing areas",
+      "maintenance": "Remove damaged foliage toward end of winter and spent flower stems"
     },
     {
       "id": "species-chasmanthium-latifolium",
@@ -11756,12 +11926,13 @@
       "name": "False aster",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Boltonia%20asteroides",
-        "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/"
+        "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/",
+        "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from reported horticultural measurements, not growth curves. Taxonomic source name retained without changing stable ID. Research only.",
       "environment": {
         "light": null,
         "soil": null,
@@ -11770,14 +11941,74 @@
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.914,
+          1.524
+        ],
+        "mature_width_m": [
+          0.61,
+          0.914
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": "Seed",
+      "ecology": "Attracts butterflies",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/boltonia-asteroides/common-name/false-aster/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Asteraceae",
+      "life_cycle": "Perennial",
+      "natural_habitat": "Native to eastern USA",
+      "resistance": "Deer resistant"
     },
     {
       "id": "species-deschampsia-cespitosa",
@@ -12272,28 +12503,170 @@
       "name": "Large fothergilla",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Fothergilla%20major",
-        "https://plants.ces.ncsu.edu/plants/fothergilla-major/"
+        "https://plants.ces.ncsu.edu/plants/fothergilla-major/",
+        "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only enumerated fields supported by reviewed source excerpts; dimensions converted from reported horticultural measurements, not growth curves. Taxonomic source name retained without changing stable ID. Research only.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun or partial shade",
+        "soil": "Acidic, organic-rich and freely draining preferred",
         "ph_range": null,
-        "water": null,
+        "water": "Moderate moisture; drought tolerant",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          3.658,
+          3.658
+        ],
+        "mature_width_m": [
+          3.048,
+          3.048
+        ],
         "maturity_days": null
       },
       "propagation": null,
-      "ecology": null,
+      "ecology": "Attracts bees and butterflies",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/source_taxonomic_name": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_scent": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spread_method": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/fothergilla-latifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "source_taxonomic_name": "Fothergilla latifolia",
+      "life_cycle": "Deciduous shrub",
+      "growth_rate": "Slow",
+      "natural_habitat": "Mountains of southeastern USA",
+      "growth_habit": "Rounded, upright, multistemmed",
+      "leaf_length_m": [
+        0.051,
+        0.102
+      ],
+      "leaf_width_m": [
+        0.051,
+        0.102
+      ],
+      "fall_color": "Yellow, orange or scarlet",
+      "flower_length_m": 0.076,
+      "flower_shape": "Petal-less bottlebrush",
+      "flower_scent": "Light honey fragrance",
+      "spread_method": "Root suckers",
+      "resistance": "Seldom browsed by deer"
     },
     {
       "id": "species-caltha-palustris",
