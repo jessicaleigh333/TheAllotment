@@ -147,3 +147,10 @@
 - PASS — git diff --check and handoff generator check.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-06T03:08:39Z · Independent shared inventory custody and witness review completed](events/inventory-independent-security-reviewed.json)
+
+- PASS — python -m unittest tools.founding_nine.test_inventory -v at2646f47:19/19.
+- PASS — independent temporary witnessed scenarios: issuance retry after gift, rollback after buyer debit, atomic sale, stale coordinator clone denial, historical receipt replay after onward gift without extra payment/ownership rewind.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f50da6db21de2e2ec53885157f468596c7783c4b)
