@@ -5174,22 +5174,55 @@
       "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Coffea%20arabica",
-        "https://plants.ces.ncsu.edu/plants/coffea-arabica/"
+        "https://plants.ces.ncsu.edu/plants/coffea-arabica/",
+        "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee"
       ],
       "evidence_note": "Only fields enumerated in field_evidence are supported by consulted university profile. Dimensions converted from feet to metres; ranges are not growth curves. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Shade trees can protect from tropical sun and drying winds",
+        "soil": "Deep, well-drained soil favors root development",
+        "ph_range": [
+          4.2,
+          6
+        ],
+        "water": "Consistent moisture, with a dry interval preceding flowering",
+        "hardiness_zones": null,
+        "reported_chlorosis_above_ph": 7,
+        "reported_annual_rainfall_preferred_min_mm": 1778,
+        "reported_premium_production_elevation_m": [
+          1066.8,
+          1828.8
+        ],
+        "reported_brief_mature_tree_cold_survival_c": -1.11,
+        "reported_cutting_rooting_humidity_fraction": 0.9
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_california_height_m": 4.2672,
+        "reported_california_taproot_depth_m": 1.2192,
+        "reported_fruit_ripening_months": [
+          6,
+          7
+        ],
+        "reported_economic_harvest_age_years": [
+          4,
+          5
+        ],
+        "reported_seeds_per_fruit_typical": 2,
+        "reported_tree_spacing_m": [
+          0.9144,
+          2.4384
+        ],
+        "reported_cutting_rooting_days": 75
       },
-      "propagation": null,
+      "propagation": [
+        "seed",
+        "grafting",
+        "upright shoot cuttings",
+        "tissue culture"
+      ],
       "ecology": null,
       "safety": null,
       "publication_status": "research_only",
@@ -5235,6 +5268,209 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/family": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/native_range": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/chromosome_count": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/ploidy": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/growth/reported_california_height_m": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/growth/reported_california_taproot_depth_m": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/self_fertility": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/growth/reported_fruit_ripening_months": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/growth/reported_economic_harvest_age_years": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/growth/reported_seeds_per_fruit_typical": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/fruit_width_m": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/environment/soil": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/environment/ph_range": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/environment/reported_chlorosis_above_ph": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/environment/reported_annual_rainfall_preferred_min_mm": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/environment/reported_premium_production_elevation_m": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/environment/reported_brief_mature_tree_cold_survival_c": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/environment/water": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/environment/light": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/growth/reported_tree_spacing_m": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/growth/reported_cutting_rooting_days": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/environment/reported_cutting_rooting_humidity_fraction": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/propagation": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/disease_note": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/harvest_method": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/flower_induction_note": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/coffee",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
         }
       },
       "first_flowering_years": [
@@ -5252,7 +5488,25 @@
         "mites"
       ],
       "cultivation_context": "Tropical; conservatory or houseplant in cold climates",
-      "commercial_pruned_height_m": 1.829
+      "commercial_pruned_height_m": 1.829,
+      "family": "Rubiaceae",
+      "native_range": "Ethiopia, particularly Kaffa region",
+      "chromosome_count": 44,
+      "ploidy": 4,
+      "leaf_arrangement": "Opposite",
+      "leaf_length_m": [
+        0.1016,
+        0.1524
+      ],
+      "leaf_width_m": [
+        0.0508,
+        0.0762
+      ],
+      "self_fertility": "Usually self-fertile in tetraploid cultivars; extreme heat may disrupt flower function",
+      "fruit_width_m": 0.01905,
+      "disease_note": "Coffee leaf rust and coffee berry disease are important risks",
+      "harvest_method": "Selectively pick ripe cherries; process promptly",
+      "flower_induction_note": "Rain following a dry interval initiates flowering"
     },
     {
       "id": "species-abies-koreana",
@@ -6983,7 +7237,9 @@
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Garcinia%20mangostana",
         "https://plants.ces.ncsu.edu/plants/garcinia-mangostana/",
-        "https://www.utep.edu/herbal-safety/herbal-facts/herbal%20facts%20sheet/mangosteen.html"
+        "https://www.utep.edu/herbal-safety/herbal-facts/herbal%20facts%20sheet/mangosteen.html",
+        "https://crees.marianas.edu/news/new-tropical-fruit-varieties-introduced-to-enhance-cnmi-agriculture/",
+        "https://blogs.ifas.ufl.edu/leeco/2026/07/31/the-lustful-epicureans-garcinia/"
       ],
       "evidence_note": "Fields supported by reviewed academic source excerpts; reported dimensions converted to metres, regional conditions retained, no inferred simulation coefficients. Research only.",
       "environment": {
@@ -6991,14 +7247,22 @@
         "soil": null,
         "ph_range": null,
         "water": null,
-        "hardiness_zones": null
+        "hardiness_zones": null,
+        "reported_growing_temperature_range_c": [
+          4.44,
+          37.78
+        ]
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_seedling_first_fruit_years": [
+          8,
+          10
+        ]
       },
-      "propagation": null,
+      "propagation": "Seed",
       "ecology": null,
       "safety": null,
       "publication_status": "research_only",
@@ -7032,13 +7296,58 @@
           "source_name": "University of Texas at El Paso",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/growth/reported_seedling_first_fruit_years": {
+          "source_url": "https://crees.marianas.edu/news/new-tropical-fruit-varieties-introduced-to-enhance-cnmi-agriculture/",
+          "source_name": "Northern Marianas College CREES",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/propagation": {
+          "source_url": "https://crees.marianas.edu/news/new-tropical-fruit-varieties-introduced-to-enhance-cnmi-agriculture/",
+          "source_name": "Northern Marianas College CREES",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/environment/reported_growing_temperature_range_c": {
+          "source_url": "https://blogs.ifas.ufl.edu/leeco/2026/07/31/the-lustful-epicureans-garcinia/",
+          "source_name": "University of Florida IFAS Extension Lee County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/fruit_color": {
+          "source_url": "https://blogs.ifas.ufl.edu/leeco/2026/07/31/the-lustful-epicureans-garcinia/",
+          "source_name": "University of Florida IFAS Extension Lee County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/edibility": {
+          "source_url": "https://blogs.ifas.ufl.edu/leeco/2026/07/31/the-lustful-epicureans-garcinia/",
+          "source_name": "University of Florida IFAS Extension Lee County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/fruit_note": {
+          "source_url": "https://blogs.ifas.ufl.edu/leeco/2026/07/31/the-lustful-epicureans-garcinia/",
+          "source_name": "University of Florida IFAS Extension Lee County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
         }
       },
       "family": "Guttiferae (source terminology)",
       "growth_rate": "Slow",
       "growth_habit": "Tree",
       "native_range": "Asia",
-      "cultivation_region_note": "Also cultivated in tropical America"
+      "cultivation_region_note": "Also cultivated in tropical America",
+      "fruit_color": "Purple rind with white interior segments",
+      "edibility": "White fruit segments edible",
+      "fruit_note": "Thick rind"
     },
     {
       "id": "species-acer-buergerianum",
@@ -15609,11 +15918,12 @@
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Vanilla%20planifolia",
         "https://plants.ces.ncsu.edu/plants/vanilla-planifolia/",
-        "https://edis.ifas.ufl.edu/publication/HS1348/pdf#page=4"
+        "https://edis.ifas.ufl.edu/publication/HS1348/pdf#page=4",
+        "https://ask.ifas.ufl.edu/publication/HS1348"
       ],
       "evidence_note": "Based on retrieved UF/IFAS publication excerpts. Florida home-landscape guidance is context-specific; irrigation intervals are not Kc values. No runtime approval or inferred growth curves.",
       "environment": {
-        "light": null,
+        "light": "Shade from support trees in Florida production systems",
         "soil": null,
         "ph_range": null,
         "water": "Seasonal moisture; excessive wetness during capsule ripening promotes rot",
@@ -15626,7 +15936,15 @@
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_flowering_period_months": 2,
+        "reported_individual_flower_duration_days": 1,
+        "reported_cutting_healing_days": [
+          1,
+          2
+        ],
+        "reported_buried_cutting_node_count": 1,
+        "reported_flower_induction_tip_removal_m": 0.15
       },
       "propagation": [
         "stem cuttings"
@@ -15688,6 +16006,83 @@
           "source_name": "University of Florida IFAS Extension",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/flower_length_m": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1348",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/flower_width_m": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1348",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/growth/reported_flowering_period_months": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1348",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/growth/reported_individual_flower_duration_days": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1348",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/growth/reported_cutting_healing_days": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1348",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/cutting_healing_note": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1348",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/growth/reported_buried_cutting_node_count": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1348",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/support": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1348",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/growth/reported_flower_induction_tip_removal_m": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1348",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/flower_induction_note": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1348",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
+        },
+        "/environment/light": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1348",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional extension observations or guidance; numerical values converted to SI; not universal runtime coefficients. Temperature ranges are reported cultivation bounds, not experimentally established lethal limits."
         }
       },
       "flower_induction_dry_period_months_approx": 2,
@@ -15695,7 +16090,18 @@
       "cold_tolerance": "Sensitive to chilling; freezing can kill vines",
       "seasonal_growth_note": "Warm rainy season promotes rapid growth",
       "tissue_culture_acclimation": "Initially humid and bright indirect light; gradually acclimate",
-      "pollination_work_rate_flowers_per_skilled_person_day_approx": 200
+      "pollination_work_rate_flowers_per_skilled_person_day_approx": 200,
+      "flower_length_m": [
+        0.06,
+        0.08
+      ],
+      "flower_width_m": [
+        0.05,
+        0.1
+      ],
+      "cutting_healing_note": "Keep fresh cuttings at ambient temperature in subdued light before planting",
+      "support": "Living support trees can supply shade and climbing structure",
+      "flower_induction_note": "Tip mature looped vines before dry season"
     },
     {
       "id": "species-aesculus-glabra",
