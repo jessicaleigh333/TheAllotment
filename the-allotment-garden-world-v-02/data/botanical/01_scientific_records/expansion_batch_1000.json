@@ -18,9 +18,13 @@
       "environment": {
         "light": "Partial shade tolerated",
         "soil": "Deep fertile well-drained soil",
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "ph_range": "Broad tolerance including acidic, neutral and alkaline categories",
+        "water": "Moist, drained soil",
+        "hardiness_zones": [
+          "4a",
+          "7b"
+        ],
+        "heat_note": "Cool summers favored"
       },
       "growth": {
         "mature_height_m": null,
@@ -43,8 +47,232 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/root_system_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/environment/heat_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/pollution_sensitivity": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/cone_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/cone_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/cone_scale_count": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/seeds_per_cone_scale": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/seed_dispersal_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/cone_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/flower_presence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/fruit_presence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/bark_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/historical_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/pest_disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
         }
-      }
+      },
+      "family": "Pinaceae",
+      "life_cycle": "Evergreen woody perennial",
+      "native_range": "Europe",
+      "natural_habitat": "High-elevation forest",
+      "root_system_note": "Deep taproot helps stabilize soil",
+      "growth_rate": "Slow",
+      "growth_habit": "Upright tree",
+      "pollution_sensitivity": "Sensitive to air pollution",
+      "cone_length_m": [
+        0.1016,
+        0.1778
+      ],
+      "cone_width_m": [
+        0.0254,
+        0.0508
+      ],
+      "cone_scale_count": [
+        100,
+        200
+      ],
+      "seeds_per_cone_scale": 2,
+      "seed_dispersal_note": "Winged seeds released as upright cones disintegrate",
+      "cone_color": "Bronze-green becoming dark brown",
+      "leaf_length_m": [
+        0.02032,
+        0.0254
+      ],
+      "leaf_shape": "Flattened needles with notched tips",
+      "leaf_color": "Green with pale longitudinal stripes underneath",
+      "flower_presence": false,
+      "fruit_presence": false,
+      "bark_note": "Gray bark with resin blisters and plates on mature trunks",
+      "historical_uses": "Christmas trees, construction timber and furniture",
+      "resistance": "Deer",
+      "pest_disease_note": "Stressed trees vulnerable to insects and fungi"
     },
     {
       "id": "species-abeliophyllum-distichum",
@@ -1642,18 +1870,27 @@
         "light": "Partial shade; protect from hot southern afternoon sun",
         "soil": "Well-drained soil",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Avoid persistently wet soil",
+        "hardiness_zones": [
+          "7a",
+          "10b"
+        ]
       },
       "growth": {
         "mature_height_m": [
           0.914,
           1.219
         ],
-        "mature_width_m": null,
+        "mature_width_m": [
+          0.9144,
+          1.2192
+        ],
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "seed",
+        "root cuttings"
+      ],
       "ecology": null,
       "safety": null,
       "publication_status": "research_only",
@@ -1675,8 +1912,205 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/spread_method": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/inflorescence_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/flower_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/leaf_margin": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/leaf_texture": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/pest_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/historical_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
         }
-      }
+      },
+      "family": "Acanthaceae",
+      "life_cycle": "Herbaceous perennial",
+      "native_range": "Europe and Mediterranean",
+      "growth_rate": "Slow establishment",
+      "growth_habit": "Upright spreading clump",
+      "spread_method": "Seed and regenerating root fragments",
+      "flowering_season": "Late spring to midsummer",
+      "flower_color": "White with pink to burgundy bracts",
+      "flower_shape": "Tubular, irregular and lipped",
+      "inflorescence": "Spike",
+      "inflorescence_height_m": [
+        0.9144,
+        1.2192
+      ],
+      "flower_length_m": [
+        0.0254,
+        0.0762
+      ],
+      "leaf_length_m": [
+        0.6096,
+        0.9144
+      ],
+      "leaf_arrangement": "Basal rosette",
+      "leaf_margin": "Lobed and spiny",
+      "leaf_texture": "Glossy and prickly",
+      "resistance": "Rabbit damage",
+      "pest_note": "Slugs and snails",
+      "maintenance": "Low",
+      "historical_uses": "Leaf form inspired Corinthian column ornament"
     },
     {
       "id": "species-athyrium-filix-femina",
@@ -1692,20 +2126,29 @@
       "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
         "light": "More sun tolerated where soil remains moist",
-        "soil": null,
-        "ph_range": null,
+        "soil": "Organic-rich drained substrate",
+        "ph_range": "Acidic or neutral (source categories)",
         "water": "Keep soil moist",
-        "hardiness_zones": null
+        "hardiness_zones": [
+          "3a",
+          "7b"
+        ]
       },
       "growth": {
         "mature_height_m": [
           0.61,
           0.914
         ],
-        "mature_width_m": null,
+        "mature_width_m": [
+          0.3048,
+          0.9144
+        ],
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "clump division",
+        "spores"
+      ],
       "ecology": null,
       "safety": null,
       "publication_status": "research_only",
@@ -1727,8 +2170,195 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/propagation_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/frond_length_max_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/frond_width_max_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/reproductive_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/flower_presence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/fruit_presence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/leaf_margin": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/pest_disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/environment_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
         }
-      }
+      },
+      "family": "Athyriaceae",
+      "life_cycle": "Deciduous perennial fern",
+      "native_range": "Temperate Europe, Asia and Africa",
+      "natural_habitat": "Moist shaded woodland",
+      "growth_rate": "Medium",
+      "growth_habit": "Arching, gradually expanding clumps",
+      "propagation_note": "Set divided clumps at soil surface",
+      "frond_length_max_m": 0.9144,
+      "frond_width_max_m": 0.3048,
+      "reproductive_note": "Sori beneath fronds; indusia open to release spores",
+      "flower_presence": false,
+      "fruit_presence": false,
+      "leaf_shape": "Elliptical overall outline",
+      "leaf_margin": "Lobed",
+      "leaf_color": "Light green",
+      "resistance": "Deer and rabbits",
+      "maintenance": "Low",
+      "pest_disease_note": "No major problems reported",
+      "environment_note": "Greater sun exposure tolerated with adequate soil moisture"
     },
     {
       "id": "species-alisma-plantago-aquatica",
@@ -2579,7 +3209,10 @@
           0.457,
           0.61
         ],
-        "mature_width_m": null,
+        "mature_width_m": [
+          0.6096,
+          0.6096
+        ],
         "maturity_days": null
       },
       "propagation": null,
@@ -2610,8 +3243,119 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/growth_habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/spread_method": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/frond_emergence_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/cultivar_color_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/stress_symptoms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/pest_disease_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/taxonomic_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
         }
-      }
+      },
+      "life_cycle": "Herbaceous perennial fern",
+      "native_range": "Eastern Asia",
+      "natural_habitat": "Rich woodland",
+      "growth_rate": "Slow",
+      "growth_habit": "Clump forming",
+      "spread_method": "Compact branching creeping rhizomes",
+      "frond_emergence_season": "Late spring",
+      "cultivar_color_note": "Selected cultivars exhibit silver, green, purple or red fronds",
+      "stress_symptoms": "Excess sun reduces foliage coloration",
+      "resistance": "Deep shade; rarely browsed by deer",
+      "pest_disease_note": "No major problems reported",
+      "uses": "Shaded borders, woodland and waterside gardens",
+      "taxonomic_note": "Source narrative gives Aspleniaceae but attribute table gives Athyriaceae; family requires independent reconciliation"
     },
     {
       "id": "species-iris-laevigata",
