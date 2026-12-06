@@ -9,15 +9,15 @@
       "name": "Silver fir",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Abies%20alba",
         "https://plants.ces.ncsu.edu/plants/abies-alba/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Partial shade tolerated",
+        "soil": "Deep fertile well-drained soil",
         "ph_range": null,
         "water": null,
         "hardiness_zones": null
@@ -30,7 +30,21 @@
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-abeliophyllum-distichum",
@@ -38,12 +52,12 @@
       "name": "White forsythia",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Abeliophyllum%20distichum",
         "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
         "light": null,
         "soil": null,
@@ -52,14 +66,25 @@
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.914,
+          1.524
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abeliophyllum-distichum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-acanthus-mollis",
@@ -67,28 +92,45 @@
       "name": "Bear's breeches",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Acanthus%20mollis",
         "https://plants.ces.ncsu.edu/plants/acanthus-mollis/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
         "light": null,
-        "soil": null,
+        "soil": "Fertile, freely draining soil; tolerates varied soil types except wet ground",
         "ph_range": null,
         "water": null,
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.914,
+          1.829
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-mollis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-adiantum-pedatum",
@@ -96,12 +138,12 @@
       "name": "Northern maidenhair fern",
       "category": "ferns_grasses",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Adiantum%20pedatum",
         "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
         "light": null,
         "soil": null,
@@ -110,14 +152,25 @@
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.305,
+          0.914
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/adiantum-pedatum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-acorus-americanus",
@@ -125,28 +178,58 @@
       "name": "American sweetflag",
       "category": "aquatic_bog",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Acorus%20americanus",
         "https://plants.ces.ncsu.edu/plants/acorus-americanus/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
         "light": null,
-        "soil": null,
+        "soil": "Marshes and quiet water margins",
         "ph_range": null,
-        "water": null,
+        "water": "Wet habitat",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.914,
+          1.219
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "family": "Acoraceae",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acorus-americanus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-annona-cherimola",
@@ -183,28 +266,57 @@
       "name": "Balsam fir",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Abies%20balsamea",
         "https://plants.ces.ncsu.edu/plants/abies-balsamea/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun",
+        "soil": "Acidic, well-drained soil",
         "ph_range": null,
-        "water": null,
+        "water": "Moist",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          12.192,
+          21.336
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-balsamea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-balsamea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-balsamea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-balsamea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-aronia-melanocarpa",
@@ -212,28 +324,57 @@
       "name": "Black chokeberry",
       "category": "shrubs",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Aronia%20melanocarpa",
         "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun or partial shade",
+        "soil": "Wide range of soils, including boggy ground",
         "ph_range": null,
-        "water": null,
+        "water": "Tolerates wet soil",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.914,
+          3.048
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-acanthus-spinosus",
@@ -241,28 +382,51 @@
       "name": "Spiny bear's breeches",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Acanthus%20spinosus",
         "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Partial shade; protect from hot southern afternoon sun",
+        "soil": "Well-drained soil",
         "ph_range": null,
         "water": null,
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.914,
+          1.219
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acanthus-spinosus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-athyrium-filix-femina",
@@ -270,28 +434,51 @@
       "name": "Lady fern",
       "category": "ferns_grasses",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Athyrium%20filix-femina",
         "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
+        "light": "More sun tolerated where soil remains moist",
         "soil": null,
         "ph_range": null,
-        "water": null,
+        "water": "Keep soil moist",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.61,
+          0.914
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-filix-femina/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-alisma-plantago-aquatica",
@@ -357,28 +544,57 @@
       "name": "White fir",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Abies%20concolor",
         "https://plants.ces.ncsu.edu/plants/abies-concolor/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun to partial shade",
+        "soil": "Fertile well-drained soil",
         "ph_range": null,
-        "water": null,
+        "water": "Moist",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          9.144,
+          21.336
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-concolor/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-concolor/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-concolor/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-concolor/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-aronia-arbutifolia",
@@ -444,28 +660,57 @@
       "name": "Japanese painted fern",
       "category": "ferns_grasses",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Athyrium%20niponicum",
         "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Partial to full shade",
+        "soil": "Rich organic soil",
         "ph_range": null,
-        "water": null,
+        "water": "Moist",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.457,
+          0.61
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/athyrium-niponicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-iris-laevigata",
@@ -531,28 +776,57 @@
       "name": "Fraser fir",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Abies%20fraseri",
         "https://plants.ces.ncsu.edu/plants/abies-fraseri/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun to light shade",
+        "soil": "Acidic loam with good drainage",
         "ph_range": null,
-        "water": null,
+        "water": "Moist",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          9.144,
+          16.764
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-fraseri/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-fraseri/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-fraseri/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-fraseri/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-callicarpa-americana",
@@ -879,28 +1153,51 @@
       "name": "Nordmann fir",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Abies%20nordmanniana",
         "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun to partial shade",
+        "soil": "Acidic fertile well-drained soil",
         "ph_range": null,
         "water": null,
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          12.192,
+          18.288
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/abies-nordmanniana/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      }
     },
     {
       "id": "species-calycanthus-floridus",
