@@ -220,3 +220,17 @@ Automatic approval review rejected the enrollment push twice, including after pu
 ## 2026-12-05 publication approval follow-up
 
 Owner explicitly approved GitHub enrollment source and updated development handoff publication. Primary published draft #52 (runtime095c4da, dependency reconciliationacd39cd); the earlier automatic publication blocker is resolved. Prior blocked entries remain historical. No player-data upload, main merge, deployment or release.
+
+## 2026-12-06 execution round resumed
+
+Actual delegated agents below resumed preserved partial work after interruption; earlier agent history remains intact.
+
+| Alias | Delegator | Assignment | Status | Verification |
+| --- | --- | --- | --- | --- |
+| primary-round3 | Owner | Scoped Steward/dashboard, cross-review, handoff integration | Active | Completed PR heads checked; new runtime checks ongoing |
+| finish_encryption | primary-round3 | Encrypted active working saves and recovery | Active | Godot runtime boundary and adversarial tests pending |
+| finish_fencing | primary-round3 | Separate witness coordinator/ledger protection | Active | Local contract tests; production witness safety not asserted |
+| finish_inventory | primary-round3 | Authoritative shared inventory/sales conservation | Active | Atomic existing-ledger integration and tests ongoing |
+| finish_webauthn | primary-round3 | Standards-based Garden Key verification | Active | Virtual authenticator; physical hardware untested |
+| finish_plants | primary-round3 | Additional playable harvest varieties | Active | Existing species/IDs, real growth preserved |
+| finish_windows_integration | primary-round3 | Native Windows verification and safe branch reconciliation | Active | Disposable-key CI evidence under review; no release |
