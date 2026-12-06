@@ -22388,28 +22388,264 @@
       "name": "Kentucky coffeetree",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Gymnocladus%20dioicus",
         "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; dimensions converted to SI. Exceptional dimensions kept separate. No numerical water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun",
+        "soil": "Adaptable; good drainage preferred",
         "ph_range": null,
-        "water": null,
+        "water": "Moist preferred; occasional flooding tolerated",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          18.288,
+          24.384
+        ],
+        "mature_width_m": [
+          12.192,
+          16.764
+        ],
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "safety": "Leaves, seeds and pulp toxic to people, pets and livestock",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pollution_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_length_m_max": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_width_m_max": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/spring_leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_emergence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_drop": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/reproductive_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/male_inflorescence_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/female_inflorescence_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_length_m_max": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/winter_interest": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Fabaceae",
+      "life_cycle": "Deciduous tree",
+      "native_range": "Southeastern Canada and central/eastern US",
+      "natural_habitat": "Rich woodland, slopes and floodplains",
+      "habit": "Open oval or irregular crown",
+      "drought_tolerance": true,
+      "pollution_tolerance": true,
+      "growth_rate": "Faster when young; slows with age",
+      "leaf_structure": "Bipinnately compound",
+      "leaf_length_m_max": 0.9144,
+      "leaf_width_m_max": 0.6096,
+      "spring_leaf_color": "Pink-bronze",
+      "leaf_color": "Blue-green",
+      "fall_color": "Yellow",
+      "leaf_emergence": "Late spring",
+      "leaf_drop": "Early autumn",
+      "bark": "Gray-brown with scaly ridges",
+      "reproductive_system": "Dioecious",
+      "flowering_season": "Late spring to early summer",
+      "flower_color": "Greenish white",
+      "male_inflorescence_length_m": 0.1016,
+      "female_inflorescence_length_m": 0.3048,
+      "fruit_type": "Legume pod",
+      "fruit_length_m_max": 0.254,
+      "fruit_width_m": [
+        0.0254,
+        0.0762
+      ],
+      "winter_interest": "Female pods persist",
+      "health_note": "No major pest or disease problems reported"
     },
     {
       "id": "species-viburnum-prunifolium",
@@ -22790,28 +23026,295 @@
       "name": "Sweetgum",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Liquidambar%20styraciflua",
         "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; dimensions converted to SI. Exceptional dimensions kept separate. No numerical water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Sun to partial shade",
+        "soil": "Well drained",
+        "ph_range": "Acidic to neutral",
+        "water": "Moist preferred; drought tolerated",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
-        "maturity_days": null
+        "mature_height_m": [
+          18.288,
+          30.48
+        ],
+        "mature_width_m": [
+          12.192,
+          15.24
+        ],
+        "maturity_days": null,
+        "reported_trunk_diameter_m_min": 1.2192
       },
-      "propagation": null,
+      "propagation": [
+        "seed"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_trunk_diameter_m_min": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_recovery_months": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/heat_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/soil_compaction_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/rabbit_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seeds_per_capsule": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seed_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_drop_months": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_texture": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/branch_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/alkaline_soil_symptom": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liquidambar-styraciflua/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Altingiaceae",
+      "life_cycle": "Deciduous tree",
+      "native_range": "Eastern US and Mexico",
+      "natural_habitat": "Floodplains, swamps and uplands",
+      "root_system": "Shallow",
+      "transplant_season": "Spring",
+      "transplant_recovery_months": [
+        3,
+        4
+      ],
+      "heat_tolerance": true,
+      "drought_tolerance": true,
+      "soil_compaction_tolerance": true,
+      "deer_resistance": true,
+      "rabbit_resistance": true,
+      "flowering_season": "Spring",
+      "flower_color": "Yellow-green with reddish tint",
+      "fruit_type": "Spherical spiny aggregate of capsules",
+      "seeds_per_capsule": [
+        1,
+        2
+      ],
+      "seed_structure": "Winged",
+      "fruit_drop_months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "leaf_shape": "Star-shaped",
+      "leaf_texture": "Glossy",
+      "fall_color": [
+        "red",
+        "purple",
+        "yellow",
+        "orange"
+      ],
+      "branch_structure": "Corky projections possible",
+      "common_pests": [
+        "webworms",
+        "caterpillars",
+        "borers",
+        "scale"
+      ],
+      "common_diseases": [
+        "leaf spot",
+        "wood rot",
+        "bleeding necrosis"
+      ],
+      "alkaline_soil_symptom": "Iron chlorosis",
+      "cultivar_note": "Rotundiloba lacks typical spiny fruit; Gumball and Oconee reach about 4.572 m"
     },
     {
       "id": "species-viburnum-trilobum",
@@ -23054,28 +23557,276 @@
       "name": "Tulip tree",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Liriodendron%20tulipifera",
         "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; dimensions converted to SI. Exceptional dimensions kept separate. No numerical water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Full sun; partial shade tolerated",
+        "soil": "Deep and well drained",
+        "ph_range": "Slightly acidic preferred; adaptable",
+        "water": "Moist preferred",
         "hardiness_zones": null
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_exceptional_height_m": 60.96,
+        "reported_exceptional_trunk_diameter_m": [
+          2.4384,
+          3.048
+        ]
       },
       "propagation": null,
-      "ecology": null,
+      "ecology": "Bird nesting habitat; flowers attract butterflies and hummingbirds",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_exceptional_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_exceptional_trunk_diameter_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/heat_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/soil_compaction_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/coppice_interval_years": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_lobes": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_texture": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/winter_bud_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_color_transition": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/seed_dispersal": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_symptom": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/winter_damage": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fire_risk": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/liriodendron-tulipifera/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Magnoliaceae",
+      "life_cycle": "Deciduous tree",
+      "native_range": "Eastern North America",
+      "natural_habitat": "Mesic forests, coves, bottomlands and swamps",
+      "habit": "Broad pyramidal crown",
+      "heat_tolerance": false,
+      "drought_tolerance": false,
+      "soil_compaction_tolerance": false,
+      "root_system": "Shallow",
+      "coppice_interval_years": [
+        2,
+        3
+      ],
+      "leaf_arrangement": "Alternate",
+      "leaf_lobes": [
+        3,
+        4
+      ],
+      "leaf_shape": "Broad with truncate tip",
+      "leaf_texture": "Smooth waxy upper surface",
+      "fall_color": "Golden yellow",
+      "winter_bud_shape": "Duckbill-like",
+      "flower_shape": "Tulip-like",
+      "flower_color": "Greenish yellow with orange basal marks",
+      "fruit_type": "Cone-like aggregate of samaras",
+      "fruit_color_transition": [
+        "green",
+        "brown"
+      ],
+      "seed_dispersal": "Winged samaras separate in late autumn",
+      "common_pests": [
+        "scale",
+        "aphids"
+      ],
+      "common_diseases": [
+        "Verticillium wilt",
+        "powdery mildew",
+        "leaf spots",
+        "canker"
+      ],
+      "drought_symptom": "Leaf yellowing and premature shedding",
+      "winter_damage": "Limb breakage from wind, snow or ice",
+      "fire_risk": "Low"
     },
     {
       "id": "species-geum-triflorum",
@@ -23112,28 +23863,235 @@
       "name": "Dawn redwood",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Metasequoia%20glyptostroboides",
         "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "University profile inspected; dimensions converted to SI. Exceptional dimensions kept separate. No numerical water coefficients inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Full sun",
+        "soil": "Deep, organic-rich, freely draining; clay tolerated",
+        "ph_range": "Neutral to slightly acidic",
+        "water": "Moist; occasional wetness tolerated",
         "hardiness_zones": null
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_max_height_m": 30.48,
+        "reported_max_width_m": 7.62
       },
-      "propagation": null,
+      "propagation": [
+        "seed",
+        "stem cuttings"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_max_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_max_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pollution_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/frost_damage": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/branch_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_texture": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_drop": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/female_cone_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/historical_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Cupressaceae",
+      "life_cycle": "Deciduous conifer",
+      "native_range": "Central and western China",
+      "habit": "Pyramidal",
+      "growth_rate": "Fast",
+      "transplant_note": "Relatively easy to move",
+      "pollution_tolerance": true,
+      "deer_resistance": true,
+      "frost_damage": "Sensitive to early freezes",
+      "branch_structure": "Spreading limbs droop with age",
+      "bark": "Deeply fissured",
+      "leaf_arrangement": "Opposite",
+      "leaf_texture": "Feathery",
+      "fall_color": "Copper-brown",
+      "leaf_drop": "Autumn",
+      "female_cone_shape": "Ellipsoid, hanging",
+      "common_pests": [
+        "Japanese beetles"
+      ],
+      "health_note": "Few other serious problems reported",
+      "landscape_uses": [
+        "large park",
+        "pond margin",
+        "street tree"
+      ],
+      "historical_note": "Fossil record at least 50 million years old; living specimens discovered in China in the 1940s",
+      "cultivar_examples": [
+        "Hamlet's Broom",
+        "Miss Grace",
+        "Ogon",
+        "Schirrmann's Nordlicht"
+      ]
     },
     {
       "id": "species-gillenia-trifoliata",
