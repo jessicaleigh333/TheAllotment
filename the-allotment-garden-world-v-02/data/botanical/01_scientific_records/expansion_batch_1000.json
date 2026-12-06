@@ -237,18 +237,32 @@
       "name": "Cherimoya",
       "category": "fruit_tropical",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Annona%20cherimola",
-        "https://plants.ces.ncsu.edu/plants/annona-cherimola/"
+        "https://plants.ces.ncsu.edu/plants/annona-cherimola/",
+        "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Retrieved academic or university source; regional/cultivar context retained. Converted units where necessary. No inferred Kc or runtime approval.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
+        "light": "Sunny; protect from extreme heat and dry wind inland",
+        "soil": "Well-drained sandy loam or decomposed granite preferred",
+        "ph_range": [
+          5,
+          8
+        ],
         "water": null,
-        "hardiness_zones": null
+        "hardiness_zones": null,
+        "reported_native_annual_rainfall_mm": 1270,
+        "chilling_hours_reported_beneficial": [
+          50,
+          100
+        ],
+        "chilling_temperature_c": [
+          0,
+          7.22
+        ],
+        "cold_tolerance_note": "Hardy mature cultivars may withstand brief -3.3°C exposure; generally frost tender"
       },
       "growth": {
         "mature_height_m": null,
@@ -257,8 +271,288 @@
       },
       "propagation": null,
       "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "safety": "Seeds, foliage and branches contain toxic alkaloids",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/life_cycle": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/natural_habitat": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_shape": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_width_m": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_texture": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_drop": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_sequence": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_petals": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_length_m": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowers_per_cluster": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/reproductive_note": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pollination": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_shape": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_mass_kg": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_color_transition": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_maturation_months_after_pollination": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/harvest_season": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/reported_native_annual_rainfall_mm": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/chilling_hours_reported_beneficial": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/chilling_temperature_c": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/cold_tolerance_note": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/humidity_tolerance": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_production_spacing_m": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pruning_note": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+          "source_name": "UC Cooperative Extension Ventura County",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Annonaceae",
+      "life_cycle": "Semi-deciduous fruit tree",
+      "natural_habitat": "Tropical highlands with wet and dry seasons",
+      "leaf_arrangement": "Alternate",
+      "leaf_shape": "Ovate to elliptic",
+      "leaf_length_m": [
+        0.0762,
+        0.1524
+      ],
+      "leaf_width_m": [
+        0.0381,
+        0.0889
+      ],
+      "leaf_texture": "Slightly hairy upper surface",
+      "leaf_drop": "Late spring or early summer in California",
+      "flowering_sequence": "After seasonal leaf drop",
+      "flower_petals": 3,
+      "flower_length_m": [
+        0.0254,
+        0.0508
+      ],
+      "flower_color": "Green-brown outside, white inside",
+      "flowers_per_cluster": [
+        1,
+        3
+      ],
+      "reproductive_note": "Female receptivity precedes pollen release",
+      "pollination": "Hand pollination commonly needed in California; insect pollination possible",
+      "fruit_type": "Aggregate",
+      "fruit_shape": "Ovoid",
+      "fruit_length_m": [
+        0.0762,
+        0.2032
+      ],
+      "fruit_mass_kg": [
+        0.227,
+        2.722
+      ],
+      "fruit_color_transition": [
+        "dark green",
+        "light green or tan-green"
+      ],
+      "fruit_maturation_months_after_pollination": [
+        5,
+        8
+      ],
+      "harvest_season": "November–June in California",
+      "humidity_tolerance": "Poor under prolonged high humidity",
+      "fruit_production_spacing_m": [
+        6.096,
+        7.62
+      ],
+      "pruning_note": "California guidance trains two scaffold branches",
+      "common_diseases": [
+        "Armillaria root rot",
+        "Verticillium wilt",
+        "crown rot"
+      ],
+      "common_pests": [
+        "mealybugs",
+        "ants tending mealybugs"
+      ]
     },
     {
       "id": "species-abies-balsamea",
@@ -515,28 +809,263 @@
       "name": "Soursop",
       "category": "fruit_tropical",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Annona%20muricata",
-        "https://plants.ces.ncsu.edu/plants/annona-muricata/"
+        "https://plants.ces.ncsu.edu/plants/annona-muricata/",
+        "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Retrieved academic or university source; regional/cultivar context retained. Converted units where necessary. No inferred Kc or runtime approval.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Full sun to partial shade",
+        "soil": "Rich, freely draining sandy loam",
+        "ph_range": [
+          5.5,
+          6.5
+        ],
+        "water": "Moderate, consistent moisture",
+        "hardiness_zones": "10b–11",
+        "reported_frost_damage_c": -1.11,
+        "reported_lethal_cold_c": -3.33
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_mature_height_m": [
+          7.5,
+          9
+        ],
+        "reported_landscape_height_m": [
+          4.8768,
+          6.096
+        ],
+        "reported_landscape_width_m": [
+          3.3528,
+          4.572
+        ]
       },
-      "propagation": null,
+      "propagation": [
+        "shield budding",
+        "cuttings",
+        "seed"
+      ],
       "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "safety": "Seeds contain toxic compounds; avoid ingestion and eye contact",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/native_range": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/habit": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_mature_height_m": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_landscape_height_m": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_landscape_width_m": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth_rate": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/bark": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/leaf_texture": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_color": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_petals": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_position": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_type": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_shape": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_color_transition": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_surface": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/reported_max_seeds_per_fruit": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/light": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/reported_frost_damage_c": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/reported_lethal_cold_c": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/humidity_preferences": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/drought_symptom": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/germination_note": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/safety": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/size_note": {
+          "source_url": "https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=1172",
+          "source_name": "University of Arizona Campus Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "family": "Annonaceae",
+      "native_range": "American tropics",
+      "habit": "Rounded crown with ascending limbs and straight trunk",
+      "growth_rate": "Moderate",
+      "bark": "Smooth gray when young, fissures with age",
+      "leaf_texture": "Leathery",
+      "flower_color": "Yellow-green",
+      "flowering_season": "June–August as reported",
+      "flower_petals": 6,
+      "flower_position": "Trunk and branches as well as twigs",
+      "fruit_type": "Aggregate accessory fruit",
+      "fruit_shape": [
+        "oval",
+        "heart-shaped"
+      ],
+      "fruit_color_transition": [
+        "dark green",
+        "yellow-green"
+      ],
+      "fruit_surface": "Leathery with flexible spines",
+      "reported_max_seeds_per_fruit": 200,
+      "humidity_preferences": "Humid",
+      "drought_symptom": "Leaf shedding after prolonged dryness",
+      "germination_note": "Maintain moisture and shade",
+      "size_note": "Source narrative and trait table differ; both retained"
     },
     {
       "id": "species-abies-concolor",
@@ -5260,28 +5789,161 @@
       "name": "Lychee",
       "category": "fruit_tropical",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Litchi%20chinensis",
-        "https://plants.ces.ncsu.edu/plants/litchi-chinensis/"
+        "https://plants.ces.ncsu.edu/plants/litchi-chinensis/",
+        "https://edis.ifas.ufl.edu/publication/ST364",
+        "https://edis.ifas.ufl.edu/publication/MG373"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Retrieved academic or university source; regional/cultivar context retained. Converted units where necessary. No inferred Kc or runtime approval.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Full sun",
+        "soil": "Deep fertile soil with good drainage",
         "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "water": "Regular watering",
+        "hardiness_zones": null,
+        "reported_cold_damage_c": [
+          -2.22,
+          0
+        ],
+        "warm_season_water_demand": "Moderate"
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_unpruned_height_m": 12.192
       },
-      "propagation": null,
+      "propagation": [
+        "air layering"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/environment/light": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/ST364",
+          "source_name": "UF IFAS Extension ENH-523",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/soil": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/ST364",
+          "source_name": "UF IFAS Extension ENH-523",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/water": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/ST364",
+          "source_name": "UF IFAS Extension ENH-523",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/wind_tolerance": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/ST364",
+          "source_name": "UF IFAS Extension ENH-523",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/pruning_note": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/ST364",
+          "source_name": "UF IFAS Extension ENH-523",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/propagation": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/ST364",
+          "source_name": "UF IFAS Extension ENH-523",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/alkaline_soil_symptom": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/ST364",
+          "source_name": "UF IFAS Extension ENH-523",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_pests": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/ST364",
+          "source_name": "UF IFAS Extension ENH-523",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/common_diseases": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/ST364",
+          "source_name": "UF IFAS Extension ENH-523",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/cultivar_examples": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/ST364",
+          "source_name": "UF IFAS Extension ENH-523",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/landscape_uses": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/ST364",
+          "source_name": "UF IFAS Extension ENH-523",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_unpruned_height_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG373",
+          "source_name": "UF IFAS Extension HS812 table 1",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_production_spacing_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG373",
+          "source_name": "UF IFAS Extension HS812 table 1",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/reported_cold_damage_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG373",
+          "source_name": "UF IFAS Extension HS812 table 1",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/warm_season_water_demand": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG373",
+          "source_name": "UF IFAS Extension HS812 table 1",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/harvest_season": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG373",
+          "source_name": "UF IFAS Extension HS812 table 1",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "wind_tolerance": "Protect from strong winds; dense canopy may topple",
+      "pruning_note": "Canopy thinning can reduce wind exposure",
+      "alkaline_soil_symptom": "Iron deficiency",
+      "common_pests": [
+        "scale"
+      ],
+      "common_diseases": [
+        "mushroom root rot"
+      ],
+      "cultivar_examples": [
+        "Brewster",
+        "Mauritius",
+        "Sweet Cliff",
+        "Kate Sessions",
+        "Kwai Mi"
+      ],
+      "landscape_uses": [
+        "screen",
+        "specimen tree"
+      ],
+      "fruit_production_spacing_m": [
+        7.0104,
+        9.144
+      ],
+      "harvest_season": "June to early July in Florida"
     },
     {
       "id": "species-acer-circinatum",
@@ -7424,28 +8086,162 @@
       "name": "Rambutan",
       "category": "fruit_tropical",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Nephelium%20lappaceum",
-        "https://plants.ces.ncsu.edu/plants/nephelium-lappaceum/"
+        "https://plants.ces.ncsu.edu/plants/nephelium-lappaceum/",
+        "https://hilo.hawaii.edu/panr/writing.php?id=167"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Retrieved academic or university source; regional/cultivar context retained. Converted units where necessary. No inferred Kc or runtime approval.",
       "environment": {
         "light": null,
         "soil": null,
         "ph_range": null,
         "water": null,
-        "hardiness_zones": null
+        "hardiness_zones": null,
+        "study_mean_monthly_temperature_c": 23.8,
+        "study_monthly_rainfall_mm": [
+          100,
+          500
+        ],
+        "reported_flower_induction_temperature_above_c": 22
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_fruit_maturity_days_after_anthesis": [
+          126,
+          140
+        ]
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/native_range": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_growth_pattern": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/growth/reported_fruit_maturity_days_after_anthesis": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_maturity_context": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_cycles_per_year_hawaii": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_cycles_per_year_native_region": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flowering_season_hawaii": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/vegetative_flushes_per_year_reported_max": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/study_mean_monthly_temperature_c": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/study_monthly_rainfall_mm": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/reported_flower_induction_temperature_above_c": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_induction_water_stress_days": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/flower_induction_note": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/water_stress_symptom": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/reported_post_induction_irrigation_mm": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/excess_rainfall_effect": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/phenology_context": {
+          "source_url": "https://hilo.hawaii.edu/panr/writing.php?id=167",
+          "source_name": "University of Hawaiʻi at Hilo — Kawabata et al. 2007",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "native_range": "Humid tropical Southeast Asia, Malaysian Peninsula",
+      "fruit_growth_pattern": "Sigmoid curve observed in Binjai",
+      "fruit_maturity_context": "Binjai cultivar, two East Hawaiʻi sites, 2002–2005 study",
+      "flowering_cycles_per_year_hawaii": [
+        2,
+        3
+      ],
+      "flowering_cycles_per_year_native_region": 1,
+      "flowering_season_hawaii": "Main peak July–August; additional April and October peaks",
+      "vegetative_flushes_per_year_reported_max": 3,
+      "flower_induction_water_stress_days": [
+        14,
+        28
+      ],
+      "flower_induction_note": "Mature resting terminal buds required; literature cited by study",
+      "water_stress_symptom": "Terminal leaf margins curl upward",
+      "reported_post_induction_irrigation_mm": 10,
+      "excess_rainfall_effect": "Can favor vegetative growth rather than flowering",
+      "phenology_context": "Regional and cultivar-specific measurements, not universal irrigation prescriptions"
     },
     {
       "id": "species-acer-pensylvanicum",
@@ -13477,28 +14273,75 @@
       "name": "Tamarind",
       "category": "fruit_tropical",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Tamarindus%20indica",
-        "https://plants.ces.ncsu.edu/plants/tamarindus-indica/"
+        "https://plants.ces.ncsu.edu/plants/tamarindus-indica/",
+        "https://edis.ifas.ufl.edu/publication/MG373"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Retrieved academic or university source; regional/cultivar context retained. Converted units where necessary. No inferred Kc or runtime approval.",
       "environment": {
         "light": null,
         "soil": null,
         "ph_range": null,
         "water": null,
-        "hardiness_zones": null
+        "hardiness_zones": null,
+        "reported_cold_damage_c": [
+          -2.22,
+          0
+        ],
+        "warm_season_water_demand": "Low"
       },
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_unpruned_height_m": [
+          18.288,
+          24.384
+        ]
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/growth/reported_unpruned_height_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG373",
+          "source_name": "UF IFAS Extension HS812 table 1",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/fruit_production_spacing_m": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG373",
+          "source_name": "UF IFAS Extension HS812 table 1",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/reported_cold_damage_c": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG373",
+          "source_name": "UF IFAS Extension HS812 table 1",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/environment/warm_season_water_demand": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG373",
+          "source_name": "UF IFAS Extension HS812 table 1",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        },
+        "/harvest_season": {
+          "source_url": "https://edis.ifas.ufl.edu/publication/MG373",
+          "source_name": "UF IFAS Extension HS812 table 1",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06"
+        }
+      },
+      "fruit_production_spacing_m": [
+        7.62,
+        9.144
+      ],
+      "harvest_season": "April–June in Florida"
     },
     {
       "id": "species-amelanchier-arborea",
