@@ -1763,7 +1763,12 @@
         "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=2",
         "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=3",
         "https://edis.ifas.ufl.edu/publication/MG054/pdf#page=4",
-        "https://edis.ifas.ufl.edu/publication/FP106/pdf#page=3"
+        "https://edis.ifas.ufl.edu/publication/FP106/pdf#page=3",
+        "https://ask.ifas.ufl.edu/publication/AE540",
+        "https://ask.ifas.ufl.edu/publication/fp106",
+        "https://ask.ifas.ufl.edu/publication/hs1499",
+        "https://ask.ifas.ufl.edu/publication/MG054",
+        "https://ask.ifas.ufl.edu/publication/MG373"
       ],
       "evidence_note": "Based on retrieved UF/IFAS publication excerpts. Florida home-landscape guidance is context-specific; irrigation intervals are not Kc values. No runtime approval or inferred growth curves.",
       "environment": {
@@ -1782,7 +1787,24 @@
         "root_growth_temperature_preferred_above_c": 15.5,
         "cold_damage_below_c": -0.6,
         "flower_drop_above_c": 32,
-        "flowering_inhibited_below_c": 15
+        "flowering_inhibited_below_c": 15,
+        "reported_estimated_kc_age_stages": [
+          {
+            "age_months_label": "0–3",
+            "kc": 1
+          },
+          {
+            "age_months_label": "4–6",
+            "kc": 1.2
+          },
+          {
+            "age_months_label": ">7",
+            "kc": 1.5
+          }
+        ],
+        "reported_tensiometer_depth_m": 0.1651,
+        "reported_tensiometer_distance_from_stem_m": 0.3048,
+        "reported_growth_stop_at_or_below_c": 12.22
       },
       "growth": {
         "mature_height_m": null,
@@ -1792,6 +1814,20 @@
         "first_fruit_months_after_planting": [
           7,
           11
+        ],
+        "reported_average_commercial_yield_kg_ha": 32504.7,
+        "reported_landscape_spacing_m": [
+          0.9144,
+          1.524
+        ],
+        "reported_max_trunk_diameter_m": 0.3048,
+        "reported_ripe_fruit_storage_days": [
+          4,
+          7
+        ],
+        "reported_lifespan_years": [
+          1,
+          3
         ]
       },
       "propagation": [
@@ -1982,6 +2018,76 @@
           "source_name": "University of Florida IFAS Extension",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/environment/reported_estimated_kc_age_stages": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/AE540",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Estimated coefficients in Florida irrigation study; not universal; published age labels retained, boundary at month 7 requires review"
+        },
+        "/environment/reported_tensiometer_depth_m": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/AE540",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Estimated coefficients in Florida irrigation study; not universal; published age labels retained, boundary at month 7 requires review"
+        },
+        "/environment/reported_tensiometer_distance_from_stem_m": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/AE540",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Estimated coefficients in Florida irrigation study; not universal; published age labels retained, boundary at month 7 requires review"
+        },
+        "/growth/reported_average_commercial_yield_kg_ha": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/AE540",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Estimated coefficients in Florida irrigation study; not universal; published age labels retained, boundary at month 7 requires review"
+        },
+        "/growth/reported_landscape_spacing_m": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/fp106",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Landscape planting guidance"
+        },
+        "/growth/reported_max_trunk_diameter_m": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/fp106",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Landscape planting guidance"
+        },
+        "/environment/reported_growth_stop_at_or_below_c": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/hs1499",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Florida extension temperature guide"
+        },
+        "/growth/reported_ripe_fruit_storage_days": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/MG054",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Home landscape guidance; storage conditions not established from excerpt"
+        },
+        "/drought_response": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/MG054",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Home landscape guidance; storage conditions not established from excerpt"
+        },
+        "/growth/reported_lifespan_years": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/MG373",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Regional horticultural description"
         }
       },
       "germination_days": [
@@ -2032,7 +2138,8 @@
       "salt_tolerance": "Poor",
       "common_pests": [
         "papaya whitefly"
-      ]
+      ],
+      "drought_response": "Loss of leaves and reproductive structures; smaller and less sweet fruit"
     },
     {
       "id": "species-abies-fraseri",
@@ -6567,7 +6674,11 @@
         "https://powo.science.kew.org/results?q=Litchi%20chinensis",
         "https://plants.ces.ncsu.edu/plants/litchi-chinensis/",
         "https://edis.ifas.ufl.edu/publication/ST364",
-        "https://edis.ifas.ufl.edu/publication/MG373"
+        "https://edis.ifas.ufl.edu/publication/MG373",
+        "https://ask.ifas.ufl.edu/publication/MG051",
+        "https://ask.ifas.ufl.edu/publication/HS1387",
+        "https://ask.ifas.ufl.edu/publication/hs1499",
+        "https://ask.ifas.ufl.edu/publication/st364"
       ],
       "evidence_note": "Retrieved academic or university source; regional/cultivar context retained. Converted units where necessary. No inferred Kc or runtime approval.",
       "environment": {
@@ -6580,13 +6691,49 @@
           -2.22,
           0
         ],
-        "warm_season_water_demand": "Moderate"
+        "warm_season_water_demand": "Moderate",
+        "reported_bearing_tree_irrigation_period": "Flowering until harvest",
+        "reported_flower_induction_cool_period_months": [
+          2,
+          4
+        ],
+        "reported_flower_induction_temperature_c_exclusive_bounds": [
+          0,
+          15
+        ],
+        "reported_optimum_growing_temperature_c": [
+          12.78,
+          33.33
+        ]
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          9.144,
+          15.24
+        ],
+        "mature_width_m": [
+          9.144,
+          15.24
+        ],
         "maturity_days": null,
-        "reported_unpruned_height_m": 12.192
+        "reported_unpruned_height_m": 12.192,
+        "reported_brewster_good_year_yield_kg": [
+          91,
+          136
+        ],
+        "reported_brewster_reference_height_m": [
+          4.6,
+          6.1
+        ],
+        "reported_first_bearing_years": [
+          3,
+          4
+        ],
+        "reported_maintained_height_m": [
+          3,
+          4.6
+        ],
+        "reported_height_at_30_years_m": 9.144
       },
       "propagation": [
         "air layering"
@@ -6690,6 +6837,83 @@
           "source_name": "UF IFAS Extension HS812 table 1",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/growth/reported_brewster_good_year_yield_kg": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/MG051",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Florida home landscape; yield specific to mature Brewster trees in favorable years"
+        },
+        "/growth/reported_brewster_reference_height_m": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/MG051",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Florida home landscape; yield specific to mature Brewster trees in favorable years"
+        },
+        "/growth/reported_first_bearing_years": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/MG051",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Florida home landscape; yield specific to mature Brewster trees in favorable years"
+        },
+        "/growth/reported_maintained_height_m": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/MG051",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Florida home landscape; yield specific to mature Brewster trees in favorable years"
+        },
+        "/environment/reported_bearing_tree_irrigation_period": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/MG051",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Florida home landscape; yield specific to mature Brewster trees in favorable years"
+        },
+        "/environment/reported_flower_induction_cool_period_months": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1387",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Dormant trees; flowering induction reference"
+        },
+        "/environment/reported_flower_induction_temperature_c_exclusive_bounds": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS1387",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Dormant trees; flowering induction reference"
+        },
+        "/environment/reported_optimum_growing_temperature_c": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/hs1499",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Florida environmental guide"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/st364",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Landscape mature dimensions"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/st364",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Landscape mature dimensions"
+        },
+        "/growth/reported_height_at_30_years_m": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/st364",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Landscape mature dimensions"
         }
       },
       "wind_tolerance": "Protect from strong winds; dense canopy may topple",
@@ -11376,7 +11600,8 @@
         "https://plants.ces.ncsu.edu/plants/theobroma-cacao/",
         "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=3",
         "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=5",
-        "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=6"
+        "https://edis.ifas.ufl.edu/publication/HS307/pdf#page=6",
+        "https://ask.ifas.ufl.edu/publication/HS307"
       ],
       "evidence_note": "Based on retrieved UF/IFAS publication excerpts. Florida home-landscape guidance is context-specific; irrigation intervals are not Kc values. No runtime approval or inferred growth curves.",
       "environment": {
@@ -11397,7 +11622,17 @@
       "growth": {
         "mature_height_m": null,
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_pollination_to_pod_development_months": [
+          5,
+          7
+        ],
+        "reported_pod_development_may_exceed_range": true,
+        "reported_potential_pods_per_plant_year": 50,
+        "reported_recommended_pods_per_flowering_cushion": [
+          1,
+          2
+        ]
       },
       "propagation": [
         "seed",
@@ -11589,6 +11824,41 @@
           "source_name": "University of Florida IFAS Extension",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/growth/reported_pollination_to_pod_development_months": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS307",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Home landscape; duration can exceed upper endpoint; yield conditional"
+        },
+        "/growth/reported_pod_development_may_exceed_range": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS307",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Home landscape; duration can exceed upper endpoint; yield conditional"
+        },
+        "/growth/reported_potential_pods_per_plant_year": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS307",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Home landscape; duration can exceed upper endpoint; yield conditional"
+        },
+        "/growth/reported_recommended_pods_per_flowering_cushion": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS307",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Home landscape; duration can exceed upper endpoint; yield conditional"
+        },
+        "/root_system_note": {
+          "source_url": "https://ask.ifas.ufl.edu/publication/HS307",
+          "source_name": "University of Florida IFAS Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-06",
+          "scope_note": "Home landscape; duration can exceed upper endpoint; yield conditional"
         }
       },
       "root_system": "Seedling taproot plus shallow lateral absorbing roots",
@@ -11643,7 +11913,8 @@
         "cleaning",
         "roasting",
         "pressing"
-      ]
+      ],
+      "root_system_note": "Seed-grown plants can develop a substantial taproot in deep substrates"
     },
     {
       "id": "species-aesculus-flava",
