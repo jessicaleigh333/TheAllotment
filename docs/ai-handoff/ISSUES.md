@@ -83,3 +83,9 @@
 - Existing manual workflow emits one package per invocation; repacking identical game bytes does not prove two-code-build save compatibility.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- NOT_RUN — interactive consumer-Windows install, actual two-distinct-source-build lifecycle/manual rollback, physical removable media/drive-letter/safe-eject/durability, production channel and Authenticode acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)

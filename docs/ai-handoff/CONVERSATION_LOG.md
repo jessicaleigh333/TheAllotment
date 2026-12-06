@@ -39,3 +39,9 @@
 - Codex windows-p0: resumed existing PR #43 at 414a163, prepared a disposable evidence kit and retained explicit native blockers.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- Owner: Continue native Windows verification where environment permits, reconcile completed branches without automatic merges, and publish evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)

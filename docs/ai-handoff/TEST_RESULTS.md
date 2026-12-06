@@ -117,3 +117,13 @@
 - NOT_RUN — native Windows, PowerShell, installer UI, two-code-build update, manual interruption/rollback/save and screenshots; this host has Linux runtime only.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3b85f2689e47f930c7b922a2ea76effd8d86c7e5)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- PASS — native Windows Server2025 signed updater protocol, disposable-key export/USB package, actual game smoke, three exported save suites, checksums/artifact uploads and transient-key cleanup.
+- PASS — two strict transcript validator safety tests.
+- PASS — eight combined Godot4.6.3 suites on separate disposable roots after resource import completed. Initial premature attempt logged missing imported resource and was stopped.
+- PASS coverage —47 Python authority/enrollment/backup/generation cases across runs: initial45PASS+one sandbox-denied loopback+one optional snapshot skip, then both targeted casesPASS using approved loopback and actual Godot ZIP.
+- PASS — generator and diff validation.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)

@@ -58,3 +58,9 @@ Append one entry per material assignment or status transition. Preserve prior en
 | Agent alias | Delegator | Assignment | Status | Evidence | Next |
 | --- | --- | --- | --- | --- | --- |
 | windows-p0 (session-local alias) | primary | Latest #47 assignment 2; continue existing #30/#43 history | Preparation completed; native acceptance blocked | Source `3b85f26`; 3 Python collector safety regressions and existing Linux Godot signed updater protocol suite passed; native Windows/PowerShell/Wine absent | Primary reviews source and handoff. Approved Windows operator supplies two disposable signed native builds, runs clean-account UI/interruption/rollback/save checks and reviews screenshots. No dispatch/publication or native PASS claimed. |
+
+## 2026-12-06 native and completed-branch verification
+
+| Agent | Delegator | Assignment | Actual outcome | Remaining |
+| --- | --- | --- | --- | --- |
+| finish_windows_integration | primary | #30/#47 native CI and completed branch reconciliation | Native Windows verification-only run47601149543 SUCCESS at14e0167 after strict PASS-colon gate fix; completed-source integration75e3cd2 passed8 Godot suites and all47 Python cases across initial+targeted reruns | Interactive two-source-build and physical removable-media acceptance NOT_RUN; no main merge/release |
