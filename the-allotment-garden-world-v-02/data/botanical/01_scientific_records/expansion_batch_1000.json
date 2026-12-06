@@ -2961,28 +2961,199 @@
       "name": "Goat's beard",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Aruncus%20dioicus",
         "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Sun to partial shade; afternoon protection in hot climates",
+        "soil": "Fertile, organic-rich",
         "ph_range": null,
-        "water": null,
+        "water": "Consistently moist",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.9144,
+          1.8288
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "seed",
+        "division"
+      ],
+      "ecology": "Flowers visited by bees and butterflies",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/spacing_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maturity_seasons": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pollination": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/sexual_dimorphism": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/inflorescence_length_m_max": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/division_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/aruncus-dioicus/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Rosaceae",
+      "life_cycle": "Rhizomatous herbaceous perennial",
+      "native_range": "Eurasia and North America",
+      "natural_habitat": "Moist fertile woods and mountains",
+      "spacing_m": [
+        0.6096,
+        0.9144
+      ],
+      "maturity_seasons": [
+        2,
+        3
+      ],
+      "pollination": "Dioecious; separate male and female plants",
+      "sexual_dimorphism": "Male blooms have more stamens and are showier",
+      "inflorescence": "Feathery fingerlike clusters",
+      "inflorescence_length_m_max": 0.3048,
+      "division_season": "Early spring; retain a viable bud per division",
+      "pruning_note": "Cut back after flowering to encourage bushiness",
+      "flowering_season": "Late spring to early summer",
+      "common_pests": [
+        "sawflies"
+      ],
+      "common_diseases": [
+        "leaf spot"
+      ],
+      "landscape_uses": [
+        "rain garden",
+        "cutting garden",
+        "stream bank",
+        "woodland border"
+      ]
     },
     {
       "id": "species-polystichum-acrostichoides",
@@ -3266,17 +3437,17 @@
       "name": "Canadian wild ginger",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Asarum%20canadense",
         "https://plants.ces.ncsu.edu/plants/asarum-canadense/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Light to deep shade",
+        "soil": "Organic-rich; often rocky",
+        "ph_range": "Acidic habitat",
+        "water": "Consistent moisture",
         "hardiness_zones": null
       },
       "growth": {
@@ -3284,10 +3455,157 @@
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "rhizomes",
+        "seed"
+      ],
       "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "safety": "Medium severity poison characteristics per Extension; not culinary ginger",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_position": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fragrance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pollination": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/deer_browsing_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/wet_soil_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/asarum-canadense/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Aristolochiaceae",
+      "life_cycle": "Deciduous herbaceous perennial",
+      "native_range": "Eastern North America",
+      "drought_tolerance": false,
+      "habit": "Slowly spreading groundcover",
+      "flower_color": "Brown-purple",
+      "flower_position": "Beneath foliage",
+      "fragrance": "Sweet floral scent",
+      "pollination": "Pollinator visits and self-pollination possible",
+      "leaf_shape": "Heart-shaped to kidney-shaped",
+      "deer_browsing_tolerance": true,
+      "wet_soil_tolerance": true,
+      "common_pests": [
+        "slugs",
+        "snails"
+      ],
+      "landscape_uses": [
+        "woodland",
+        "shade garden",
+        "rain garden",
+        "edging"
+      ]
     },
     {
       "id": "species-thelypteris-palustris",
@@ -3596,28 +3914,177 @@
       "name": "Blue false indigo",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Baptisia%20australis",
         "https://plants.ces.ncsu.edu/plants/baptisia-australis/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Sun to partial shade; strongest bloom in sun",
+        "soil": "Average, freely draining soil",
         "ph_range": null,
         "water": null,
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.9144,
+          1.2192
+        ],
+        "mature_width_m": [
+          0.6096,
+          1.2192
+        ],
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "seed",
+        "stem cuttings"
+      ],
       "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "safety": "Low severity poison characteristics per Extension",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fire_risk": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/historical_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-australis/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Fabaceae",
+      "life_cycle": "Herbaceous perennial",
+      "native_range": "Central and eastern North America",
+      "natural_habitat": "Woodland margins",
+      "habit": "Clumping",
+      "root_system": "Deep taproot",
+      "drought_tolerance": true,
+      "transplant_note": "Established plants are difficult to relocate",
+      "pruning_note": "Trim after bloom if pods are unwanted",
+      "flower_color": "Indigo blue",
+      "fire_risk": "Medium",
+      "health_note": "No major pest or disease issues reported",
+      "landscape_uses": [
+        "native border",
+        "pollinator garden",
+        "dry garden"
+      ],
+      "historical_note": "North Carolina Wildflower of the Year, 1992"
     },
     {
       "id": "species-andropogon-gerardii",
@@ -3920,28 +4387,221 @@
       "name": "White wild indigo",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Baptisia%20alba",
         "https://plants.ces.ncsu.edu/plants/baptisia-alba/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
+        "light": "Sun to light shade",
+        "soil": "Sandy or rocky; tolerates clay",
+        "ph_range": "Acidic",
         "water": null,
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          0.6096,
+          1.8288
+        ],
         "mature_width_m": null,
-        "maturity_days": null
+        "maturity_days": null,
+        "reported_max_width_m": 1.2192
       },
-      "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "propagation": [
+        "seed",
+        "stem cuttings",
+        "root cuttings"
+      ],
+      "ecology": "Nitrogen-fixing legume",
+      "safety": "Low severity poison characteristics per Extension",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/reported_max_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/first_flowering_years_max": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/inflorescence_length_m_max": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_color_transition": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/seed_dispersal_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/baptisia-alba/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Fabaceae",
+      "life_cycle": "Long-lived herbaceous perennial",
+      "native_range": "Central and eastern USA",
+      "habit": "Large clump",
+      "root_system": "Deep roots; transplanting difficult",
+      "first_flowering_years_max": 3,
+      "flowering_season": "Spring",
+      "flower_color": [
+        "white",
+        "cream"
+      ],
+      "flower_shape": "Pea-like",
+      "inflorescence_length_m_max": 0.4572,
+      "fruit_type": "Inflated pod",
+      "fruit_color_transition": [
+        "green",
+        "black"
+      ],
+      "fruit_length_m": [
+        0.0254,
+        0.0508
+      ],
+      "leaf_structure": "Trifoliate",
+      "leaf_color": "Blue-gray",
+      "fall_color": "Nearly black",
+      "seed_dispersal_note": "Detached winter stems can tumble in wind",
+      "health_note": "No significant problems reported"
     },
     {
       "id": "species-bouteloua-gracilis",
@@ -4673,28 +5333,198 @@
       "name": "Marsh marigold",
       "category": "perennial_flowers",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Caltha%20palustris",
         "https://plants.ces.ncsu.edu/plants/caltha-palustris/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
+        "light": "Full sun for bloom; afternoon shade may reduce summer dormancy",
+        "soil": "Clay, loam or sand",
+        "ph_range": "Acidic, below 6",
+        "water": "Constant moisture; tolerates standing water",
         "hardiness_zones": null
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.3048,
+          0.6096
+        ],
+        "mature_width_m": [
+          0.3048,
+          0.4572
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
-      "safety": null,
-      "publication_status": "research_only"
+      "propagation": [
+        "seed",
+        "rhizome division"
+      ],
+      "ecology": "Attracts bees and hummingbirds",
+      "safety": "Low severity poison characteristics per Extension; do not recommend consumption",
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/stem_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/division_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/dormancy_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/deer_resistance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/conservation_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/safety": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Ranunculaceae",
+      "life_cycle": "Rhizomatous herbaceous perennial",
+      "native_range": "North American range described from Newfoundland to Alaska south to Nebraska, Tennessee and North Carolina; not exhaustive global range",
+      "habit": "Mounding",
+      "flowering_season": "Early spring",
+      "flower_color": "Yellow",
+      "stem_structure": "Hollow and branching",
+      "division_note": "Source describes lifting rhizomes in autumn and replanting in early spring",
+      "dormancy_note": "Summer sun may induce dormancy",
+      "maintenance": "Low",
+      "deer_resistance": true,
+      "common_diseases": [
+        "powdery mildew",
+        "rust"
+      ],
+      "conservation_note": "NC Extension reports endangered status in North Carolina; not global status or independently checked current legal listing",
+      "landscape_uses": [
+        "pond margin",
+        "bog",
+        "rain garden"
+      ]
     },
     {
       "id": "species-elymus-hystrix",
