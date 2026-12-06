@@ -3897,28 +3897,282 @@
       "name": "Field maple",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Acer%20campestre",
         "https://plants.ces.ncsu.edu/plants/acer-campestre/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Full sun; narrative also indicates shade tolerance",
+        "soil": "Rich and well drained",
+        "ph_range": "Acidic",
+        "water": "Moist to occasionally dry",
+        "hardiness_zones": "5a–8b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          7.62,
+          10.668
+        ],
+        "mature_width_m": [
+          7.62,
+          10.668
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "seed"
+      ],
+      "ecology": "Supports pollinators and birds; genus-level Imperial moth host",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/transplant_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/soil_compaction_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pollution_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/drought_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/pruning_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/petiole_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/spread_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-campestre/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Sapindaceae",
+      "life_cycle": "Deciduous woody tree or shrub",
+      "native_range": "Europe and western Asia",
+      "habit": "Rounded crown",
+      "growth_rate": "Slow",
+      "maintenance": "Low unless maintained as hedge",
+      "root_system": "Shallow",
+      "transplant_note": "Relatively easy to transplant",
+      "soil_compaction_tolerance": true,
+      "pollution_tolerance": true,
+      "drought_tolerance": true,
+      "pruning_note": "Tolerates heavy clipping for hedges",
+      "leaf_arrangement": "Opposite",
+      "leaf_shape": "Three to five rounded lobes",
+      "petiole_note": "Milky sap",
+      "fall_color": "Yellow, inconsistently",
+      "flowering_season": "Spring",
+      "flower_color": "Green",
+      "fruit_type": "Paired samaras with horizontal wings",
+      "fruiting_season": "Autumn",
+      "bark": "Shallow ridges and furrows",
+      "spread_note": "Prolific seeding; potential weediness",
+      "common_pests": [
+        "scale",
+        "aphids",
+        "cankerworms",
+        "beetles"
+      ],
+      "common_diseases": [
+        "anthracnose",
+        "bacterial leaf scorch",
+        "verticillium wilt",
+        "canker",
+        "powdery mildew"
+      ],
+      "landscape_uses": [
+        "hedge",
+        "screen",
+        "street tree"
+      ]
     },
     {
       "id": "species-clethra-alnifolia",
@@ -5133,28 +5387,289 @@
       "name": "Purple pitcher plant",
       "category": "aquatic_bog",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Sarracenia%20purpurea",
         "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Full sun",
+        "soil": "Nutrient-poor sand or sandy peat",
+        "ph_range": "Below 6",
+        "water": "Continuously moist to wet",
+        "hardiness_zones": "4a–9b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.2286,
+          0.4572
+        ],
+        "mature_width_m": [
+          0.3048,
+          0.6096
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "division",
+        "seed"
+      ],
+      "ecology": "Floral nectar for insects",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/irrigation_water_quality": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fertilizer_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/feeding_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flood_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/root_system": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/stratification_method": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_diameter_m_approx": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/trap_mechanism": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/conservation_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/sarracenia-purpurea/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Sarraceniaceae",
+      "life_cycle": "Carnivorous perennial",
+      "native_range": "Eastern North America extending into Alaska",
+      "natural_habitat": "Bogs, marshes and wet woodland",
+      "habit": "Low rosette forming colonies",
+      "irrigation_water_quality": "Rainwater or distilled water",
+      "fertilizer_note": "Do not fertilize",
+      "feeding_note": "Allow natural prey capture",
+      "flood_tolerance": "Seasonal flooding",
+      "root_system": "Shallow fibrous roots with short crown and rhizomes",
+      "stratification_method": "Cold treatment before germination",
+      "growth_rate": "Medium",
+      "maintenance": "High",
+      "flowering_season": "Late spring to early summer",
+      "flower_color": "Usually reddish purple",
+      "flower_shape": "Solitary pendulous flower",
+      "flower_diameter_m_approx": 0.0635,
+      "fruit_type": "Five-chambered capsule",
+      "fruiting_season": "Autumn",
+      "leaf_shape": "Reclining tubular traps with upward openings",
+      "leaf_length_m": [
+        0.0762,
+        0.2032
+      ],
+      "trap_mechanism": "Inward-directed hairs hinder escape",
+      "conservation_note": "Use nursery-propagated stock; avoid wild collection",
+      "common_pests": [
+        "aphids",
+        "scale",
+        "mealybugs",
+        "moth larvae"
+      ],
+      "common_diseases": [
+        "leaf spot",
+        "root rot"
+      ],
+      "landscape_uses": [
+        "bog garden",
+        "container"
+      ]
     },
     {
       "id": "species-macadamia-integrifolia",
@@ -5191,28 +5706,257 @@
       "name": "Paperbark maple",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Acer%20griseum",
         "https://plants.ces.ncsu.edu/plants/acer-griseum/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Full sun to partial shade",
+        "soil": "Clay, loam or sand with drainage",
+        "ph_range": "Broad tolerance",
+        "water": "Moist",
+        "hardiness_zones": "4a–8b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          6.096,
+          9.144
+        ],
+        "mature_width_m": [
+          4.572,
+          7.62
+        ],
         "maturity_days": null
       },
-      "propagation": null,
-      "ecology": null,
+      "propagation": [
+        "seed",
+        "stem cuttings"
+      ],
+      "ecology": "Genus-level Imperial moth larval host association",
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/cutting_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/transplant_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_structure": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/seasonal_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_length_m_approx": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/ecology": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-griseum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Sapindaceae",
+      "life_cycle": "Deciduous woody tree",
+      "native_range": "Central China",
+      "habit": "Upright oval to rounded crown",
+      "cutting_note": "Young stems root most readily",
+      "transplant_season": "Spring",
+      "growth_rate": "Slow",
+      "maintenance": "Low",
+      "bark": "Cinnamon to purple-brown peeling curls remain attached",
+      "leaf_structure": "Three leaflets per compound leaf",
+      "leaf_arrangement": "Opposite",
+      "leaf_length_m": [
+        0.0762,
+        0.1524
+      ],
+      "leaf_color": "Green with silvery undersides",
+      "fall_color": [
+        "red",
+        "orange"
+      ],
+      "seasonal_note": "Late autumn coloration; leaves may persist into winter",
+      "flowering_season": "April–May",
+      "flower_color": "Green to yellow",
+      "fruit_type": "Paired samaras",
+      "fruiting_season": "Autumn",
+      "fruit_length_m_approx": 0.0381,
+      "health_note": "No major problems reported",
+      "landscape_uses": [
+        "bonsai",
+        "small garden",
+        "winter garden"
+      ]
     },
     {
       "id": "species-cotinus-coggygria",
@@ -5774,28 +6518,290 @@
       "name": "Venus flytrap",
       "category": "aquatic_bog",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Dionaea%20muscipula",
         "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Full sun to partial shade",
+        "soil": "Wet sandy acidic medium",
+        "ph_range": "Below 6",
+        "water": "Never allow medium to dry",
+        "hardiness_zones": "7–10 per narrative; protected cultivation in 5–6; trait table lists 6a–10b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.1524,
+          0.3048
+        ],
+        "mature_width_m": [
+          0.1524,
+          0.2032
+        ],
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "division",
+        "seed"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/humidity_preferences": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/irrigation_water_quality": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fertilizer_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/trap_mechanism": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/trigger_hair_count": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/rosette_leaf_count_max": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_color_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_diameter_m_approx": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_stalk_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_petals": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/seed_dispersal": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/conservation_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/dionaea-muscipula/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Droseraceae",
+      "life_cycle": "Carnivorous herbaceous perennial",
+      "native_range": "Coastal North Carolina and northeastern South Carolina",
+      "habit": "Low basal rosette",
+      "humidity_preferences": "High",
+      "irrigation_water_quality": "Rainwater or distilled water; hard or chlorinated water harmful",
+      "fertilizer_note": "Do not fertilize",
+      "growth_rate": "Slow",
+      "maintenance": "High",
+      "trap_mechanism": "Mechanical stimulation of sensitive hairs triggers hinged lobes to close; digestive enzymes release nutrients",
+      "trigger_hair_count": 6,
+      "leaf_shape": "Hinged two-lobed trap with bristly margins",
+      "rosette_leaf_count_max": 8,
+      "leaf_length_m": [
+        0.0508,
+        0.127
+      ],
+      "leaf_color_note": "Trap interiors vary from green to dark red with light exposure",
+      "flowering_season": "May–June",
+      "flower_color": "White",
+      "flower_diameter_m_approx": 0.01778,
+      "flower_stalk_height_m": [
+        0.1016,
+        0.3048
+      ],
+      "flower_petals": 5,
+      "fruit_type": "Capsule",
+      "fruiting_season": "June–July",
+      "seed_dispersal": "Rain dislodges seeds from open capsules",
+      "common_pests": [
+        "aphids",
+        "spider mites"
+      ],
+      "common_diseases": [
+        "black spot"
+      ],
+      "conservation_note": "Nursery-propagated stock only; current legal listing not independently checked",
+      "landscape_uses": [
+        "bog garden",
+        "container"
+      ]
     },
     {
       "id": "species-nephelium-lappaceum",
@@ -5832,17 +6838,17 @@
       "name": "Striped maple",
       "category": "ornamental_trees",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Acer%20pensylvanicum",
         "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
+        "light": "Partial to deep shade",
+        "soil": "Well drained",
         "ph_range": null,
-        "water": null,
+        "water": "Moist",
         "hardiness_zones": null
       },
       "growth": {
@@ -5850,10 +6856,161 @@
         "mature_width_m": null,
         "maturity_days": null
       },
-      "propagation": null,
+      "propagation": [
+        "seed",
+        "stem cuttings"
+      ],
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/heat_tolerance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/sunburn_symptom": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/bark": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fall_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/winter_interest": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_pests": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/common_diseases": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/historical_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/acer-pensylvanicum/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Sapindaceae",
+      "life_cycle": "Deciduous woody tree or shrub",
+      "native_range": "Eastern North America",
+      "scientific_synonyms": [
+        "Acer canadense",
+        "Acer tricuspifolium"
+      ],
+      "natural_habitat": "Forest understory",
+      "habit": "Rounded",
+      "heat_tolerance": "Prefers cool summers; struggles in southern heat",
+      "sunburn_symptom": "Leaf scorch in full sun",
+      "bark": "Young stems and trunks have pale longitudinal stripes",
+      "fall_color": "Yellow",
+      "winter_interest": "Striped bark",
+      "common_pests": [
+        "aphids",
+        "scale",
+        "borers",
+        "caterpillars",
+        "mites"
+      ],
+      "common_diseases": [
+        "verticillium wilt",
+        "leaf spot",
+        "tar spot",
+        "canker",
+        "root rot"
+      ],
+      "historical_uses": "Wood used for inlay and whistles",
+      "landscape_uses": [
+        "woodland understory"
+      ]
     },
     {
       "id": "species-daphne-odora",
@@ -6457,28 +7614,253 @@
       "name": "Roundleaf sundew",
       "category": "aquatic_bog",
       "record_type": "species_profile",
-      "research_status": "candidate_identity_unverified",
+      "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Drosera%20rotundifolia",
         "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/"
       ],
-      "evidence_note": "Candidate source lookup links; individual pages and traits have not yet been verified. No inferred growth or care values.",
+      "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
-        "light": null,
-        "soil": null,
-        "ph_range": null,
-        "water": null,
-        "hardiness_zones": null
+        "light": "Full sun to partial shade",
+        "soil": "Nutrient-poor medium",
+        "ph_range": "Below 6",
+        "water": "Keep moist",
+        "hardiness_zones": "3a–8b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.0508,
+          0.254
+        ],
+        "mature_width_m": [
+          0.1016,
+          0.1524
+        ],
         "maturity_days": null
       },
       "propagation": null,
       "ecology": null,
       "safety": null,
-      "publication_status": "research_only"
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/life_cycle": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/native_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/habit": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/irrigation_water_quality": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fertilizer_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/dormancy_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/growth_rate": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/maintenance": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flowering_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_diameter_m_approx": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/flower_petals": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/inflorescence": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/leaf_diameter_m_approx": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/trap_mechanism": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruit_type": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/seed_color": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/health_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/historical_note": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        },
+        "/landscape_uses": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/drosera-rotundifolia/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-05"
+        }
+      },
+      "family": "Droseraceae",
+      "life_cycle": "Carnivorous herbaceous perennial",
+      "native_range": "Temperate and northern parts of Asia, Europe and North America",
+      "natural_habitat": "Bogs",
+      "habit": "Prostrate rosette",
+      "irrigation_water_quality": "Distilled water or rainwater",
+      "fertilizer_note": "Do not fertilize",
+      "dormancy_note": "Allow winter dormancy even indoors",
+      "growth_rate": "Slow",
+      "maintenance": "Low",
+      "flowering_season": "June–September",
+      "flower_color": [
+        "white",
+        "pink"
+      ],
+      "flower_diameter_m_approx": 0.00635,
+      "flower_petals": 5,
+      "inflorescence": "One-sided curling cyme",
+      "leaf_shape": "Round sticky leaves",
+      "leaf_diameter_m_approx": 0.01905,
+      "trap_mechanism": "Glandular hairs produce adhesive droplets",
+      "fruit_type": "Capsule",
+      "fruiting_season": "July–October",
+      "seed_color": "Light brown",
+      "health_note": "No significant issues reported",
+      "historical_note": "Studied by Charles Darwin in Insectivorous Plants (1875)",
+      "landscape_uses": [
+        "bog garden",
+        "trough",
+        "container"
+      ]
     },
     {
       "id": "species-plinia-cauliflora",
