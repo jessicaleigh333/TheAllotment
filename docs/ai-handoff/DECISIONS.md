@@ -83,3 +83,11 @@
 - No private save/password inputs or file read API; unrelated owner credential fails authenticated private ciphertext unlock. Host-root compromise is outside this guarantee.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- Pinned maintained python-fido2==2.2.1 verifies protocol; no custom server signature verifier.
+- Attestation-none and zero-counter passkeys cannot prove hardware storage or absence of cloning.
+- Private save encryption/recovery keys never authenticate financial identity; no owner-report recovery bypass.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
