@@ -280,6 +280,15 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
 
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- PASS — official Godot4.6.3 new verify_harvest_varieties headless and actual Compatibility/llvmpipe render: playable seed/terrain routes, four exact maturity boundaries, per-species cooldown, replay/rollback rejection, stock/Rune conservation, stable IDs, vault/reopen and twelve Diary observations.
+- PASS — nine prior suites: verify_seed_to_sale, verify_plant_care, verify_plant_harvest, verify_garden_guides, verify_market, verify_plant_growth(all16profiles), verify_local_vault, verify_local_profiles, verify_real_scale.
+- Resolved unfinished fixture errors: profile label exceeded existing24-character limit, and Diary assertion used English-lavender alias instead of canonical Lavender catalog label; production rules preserved.
+- PASS — import and diff checks; auxiliary sandbox TCP and initial audio fallback diagnostics are environment limitations, not native platform acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
 ## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
 
 - PASS — python -m unittest tools.founding_nine.test_inventory tools.founding_nine.test_inventory_fencing -v:24/24 (19 inventory,5 actual witness-composition).

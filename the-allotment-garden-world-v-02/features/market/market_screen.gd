@@ -401,11 +401,17 @@ func _retrieve(index: int) -> void:
 func _show_placed() -> void:
 	_clear(details)
 	details.add_child(_text("Plants and harvest", 19, Color("334632")))
-	var journey := _detail_note("Basil grows from seed over 56 real days, including time offline. Place in Garden 01, harvest and sell sprigs here; find care records in the Garden Diary.", 13, Color("425b3c"))
+	var journey := _detail_note("Choose seeds for basil (56 real days), cosmos (90), Shasta daisy (365) or lavender (730). Growth includes time offline. Harvest and sell here; care records stay in the Garden Diary.", 13, Color("425b3c"))
 	details.add_child(journey)
 	var starter := _button("Choose basil seeds", _choose_basil_seeds)
 	starter.name = "ChooseBasilSeeds"
 	details.add_child(starter)
+	for species in ["cosmos", "daisy", "lavender"]:
+		var seed_name: String = "Shasta daisy" if species == "daisy" else Catalog.by_id(species).name.to_lower()
+		var seed_button := _button("Choose %s seeds" % seed_name, _choose_harvest_seeds.bind(species))
+		seed_button.name = "ChooseSeeds_" + species
+		details.add_child(seed_button)
+	details.add_child(_detail_note("Cut stems and flower spikes are decorative harvests. Quantities and waiting intervals are prototype tuning; flowering seasons are not simulated.", 13, Color("425b3c")))
 	var private_purse := _detail_note("Local purse · %d Runes. Sales stay in this offline profile. Shared neighborhood Runes are separate.", 13, Color("425b3c"))
 	private_purse.text = private_purse.text % store.data.runes
 	details.add_child(private_purse)
@@ -459,13 +465,17 @@ func _detail_note(value: String, font_size: int, color: Color) -> Label:
 	return note
 
 func _choose_basil_seeds() -> void:
+	_choose_harvest_seeds("basil")
+
+func _choose_harvest_seeds(species: String) -> void:
+	if not Store.Harvest.CROPS.has(species): return
 	mode = "market"
 	category = "Seeds"
 	shop_stage = 0
 	stage_choice.select(0)
-	selected = "basil@seed"
+	selected = species + "@seed"
 	refresh()
-	status.text = "Choose Place in Garden 01, then select a clear planting spot. Basil grows over 56 real days, including time offline."
+	status.text = "Choose Place in Garden 01, then a clear spot. %s grows over %d real days, including time offline." % [Catalog.by_id(species).name, Growth.PLANTS[species].days[4]]
 
 func _water(index: int) -> void:
 	if store.water(index):

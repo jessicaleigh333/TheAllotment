@@ -198,6 +198,14 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
 
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Existing seed-to-full-size ages remain56/90/365/730real days. No artificial production acceleration or save timestamp rewrite.
+- Daisy/lavender quantities, local prices and intervals are prototype calibration, not biological yield claims or approved shared wholesale pricing; flowering seasons absent and visible limitation disclosed.
+- Private offline harvests and sale Runes do not enter shared authoritative provenance; canonical40000production greenhouse decision unchanged.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
 ## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
 
 - No private local save, caller growth timestamp or offline harvest claim may issue shared assets/Runes. Trusted fictional seed fixture issuance is not production provenance.
