@@ -1,4 +1,5 @@
 extends RefCounted
+const SaveIO := preload("res://features/vault/save_io.gd")
 const PATH := "user://ground_cover/favorites.json"
 var colors: Array[String] = []
 var combinations: Array[Dictionary] = []
@@ -8,8 +9,8 @@ var storage_path := PATH
 func _init(material_catalog, path: String = "") -> void:
 	catalog = material_catalog
 	storage_path = preload("res://features/profiles/local_profiles.gd").save_root()+"ground_cover/favorites.json" if path.is_empty() else path
-	if FileAccess.file_exists(storage_path):
-		var data = JSON.parse_string(FileAccess.get_file_as_string(storage_path))
+	if SaveIO.exists(storage_path):
+		var data = JSON.parse_string(SaveIO.read_text(storage_path))
 		if data is Dictionary and data.get("schema_version", 0) == 1 and data.get("colors", []) is Array and data.get("combinations", []) is Array:
 			for value in data.get("colors", []):
 				if value is String and Color.html_is_valid(value) and colors.size() < 32: colors.append(Color.html(value).to_html())
@@ -35,6 +36,7 @@ func save_combination(style: Dictionary) -> bool:
 	return _save()
 
 func _save() -> bool:
+	if SaveIO.handles(storage_path): return SaveIO.write_json(storage_path,{"schema_version":1,"colors":colors,"combinations":combinations})
 	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(storage_path.get_base_dir()))
 	var file := FileAccess.open(storage_path + ".tmp", FileAccess.WRITE)
 	if file == null: return false

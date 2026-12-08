@@ -1,5 +1,6 @@
 extends RefCounted
 ## Atomic local economy/inventory/placement snapshot. No real-money purchases.
+const SaveIO := preload("res://features/vault/save_io.gd")
 const Stack := preload("res://features/market/stack_rules.gd")
 const Growth := preload("res://features/market/plant_growth.gd")
 const Catalog := preload("res://features/market/catalog.gd")
@@ -14,12 +15,12 @@ var readable := true
 
 func _init(save_path: String = "") -> void:
 	path = Profiles.save_root()+"market.json" if save_path.is_empty() else save_path
-	if not FileAccess.file_exists(path): return
-	var file := FileAccess.open(path,FileAccess.READ)
+	if not SaveIO.exists(path): return
+	var text := SaveIO.read_text(path)
 	var parser := JSON.new()
-	if file == null or file.get_length() > 2000000:
+	if text.is_empty() or text.to_utf8_buffer().size() > 2000000:
 		readable = false
-	elif parser.parse(file.get_as_text()) != OK or not _valid(parser.data):
+	elif parser.parse(text) != OK or not _valid(parser.data):
 		readable = false
 	else:
 		data = parser.data
@@ -210,6 +211,11 @@ func _fail(message: String) -> bool:
 func _commit(next: Dictionary) -> bool:
 	if not readable: return false
 	if not _valid(next): return _fail("The change could not be saved.")
+	if SaveIO.handles(path):
+		if not SaveIO.write_json(path,next): return _fail("Encrypted save could not be committed. Reopen before retrying.")
+		data = next
+		last_error = ""
+		return true
 	if DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(path.get_base_dir())) != OK: return _fail("The save folder could not be created.")
 	var file := FileAccess.open(path+".tmp",FileAccess.WRITE)
 	if file == null: return _fail("Your purchase could not be saved. No Runes were spent.")

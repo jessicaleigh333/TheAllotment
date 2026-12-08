@@ -48,7 +48,7 @@ func configure(target_world: Node3D, target_garden: Node3D, context: String, act
 	clock.phase_changed.connect(func(_amount: float) -> void:
 		if panel != null: panel.refresh_previews()
 	)
-	if FileAccess.file_exists(store.default_save_path()):
+	if preload("res://features/vault/save_io.gd").exists(store.default_save_path()):
 		if not store.load_from():
 			save_loaded_ok = false
 			panel.set_status(store.last_error)

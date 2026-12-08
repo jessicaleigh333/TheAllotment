@@ -1,6 +1,7 @@
 extends Node
 ## Device-local progress checkpoint plus rotating ZIP backups. No account service.
 signal status_changed(message: String)
+const SaveIO := preload("res://features/vault/save_io.gd")
 const Profiles := preload("res://features/profiles/local_profiles.gd")
 const Market := preload("res://features/market/market_store.gd")
 var world: Node3D
@@ -14,7 +15,7 @@ func configure(target: Node3D) -> void:
  world = target
  save_root = Profiles.save_root()
  # Restore landscaping before play, even if the editor is never opened.
- if DirAccess.dir_exists_absolute(save_root+"ground_cover"):
+ if SaveIO.directory_exists(save_root+"ground_cover"):
   world.ensure_ground_editor()
  var session := read_session()
  if not session.is_empty():
@@ -32,13 +33,13 @@ func configure(target: Node3D) -> void:
 
 func read_session() -> Dictionary:
  var path := save_root+"session.json"
- if not FileAccess.file_exists(path): return {}
- var file := FileAccess.open(path,FileAccess.READ)
- if file == null or file.get_length() > 16384:
+ if not SaveIO.exists(path): return {}
+ var text := SaveIO.read_text(path)
+ if text.is_empty() or text.to_utf8_buffer().size() > 16384:
   last_error = "Vault session could not be read. Existing saves were kept."
   return {}
  var parser := JSON.new()
- if parser.parse(file.get_as_text()) != OK or not valid_session(parser.data):
+ if parser.parse(text) != OK or not valid_session(parser.data):
   last_error = "Vault session could not be read. Existing saves were kept."
   return {}
  return parser.data
@@ -58,7 +59,11 @@ static func valid_session(value: Variant) -> bool:
 func save() -> bool:
  if busy or not is_instance_valid(world): return false
  busy = true
+ if SaveIO.active and not SaveIO.begin_checkpoint():
+  busy = false
+  return fail("Encrypted checkpoint cannot start; explicitly recover or reopen.")
  var ok := _save()
+ if SaveIO.active: ok = SaveIO.end_checkpoint(ok) and ok
  busy = false
  status = "Saved to your local vault · "+Time.get_time_string_from_system() if ok else last_error
  status_changed.emit(status)
@@ -68,13 +73,13 @@ func _save() -> bool:
  last_error = ""
  if Profiles.new().read().is_empty() or Profiles.save_root() != save_root: return fail("The active profile changed. Your files were kept.")
  # Never replace a damaged save with an empty/default garden.
- if FileAccess.file_exists(save_root+"session.json"):
+ if SaveIO.exists(save_root+"session.json"):
   read_session()
   if not last_error.is_empty(): return false
  var market := Market.new()
  if not market.readable: return fail(market.last_error)
  if not world.market_garden.save_growth_progress(): return fail("Plant progress could not be saved. Try again.")
- if not FileAccess.file_exists(market.path) and not market._commit(market.data): return fail(market.last_error)
+ if not SaveIO.exists(market.path) and not market._commit(market.data): return fail(market.last_error)
  if world.ground_editor_session != null:
   if not world.ground_editor_session.save_loaded_ok: return fail("Saved landscaping could not be read. Its file was kept unchanged.")
   var ground = world.ground_editor_session.store
@@ -91,6 +96,7 @@ func _save() -> bool:
  return true
 
 static func atomic_json(path: String, value: Dictionary) -> bool:
+ if SaveIO.handles(path): return SaveIO.write_json(path,value)
  if DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(path.get_base_dir())) != OK: return false
  var file := FileAccess.open(path+".tmp",FileAccess.WRITE)
  if file == null: return false
@@ -101,6 +107,7 @@ static func atomic_json(path: String, value: Dictionary) -> bool:
  return error == OK and DirAccess.rename_absolute(ProjectSettings.globalize_path(path+".tmp"),ProjectSettings.globalize_path(path)) == OK
 
 func backup() -> bool:
+ if SaveIO.handles(save_root): return SaveIO.active # Never write plaintext while encrypted mode is locked.
  var folder := save_root+"vault/"
  if DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(folder)) != OK: return false
  var files := _checkpoint_files()
@@ -153,13 +160,14 @@ func _checkpoint_files() -> Array[String]:
  var files: Array[String] = []
  for name in ["market.json","session.json","avatar/appearance.json"]:
   if FileAccess.file_exists(save_root+name): files.append(name)
- if DirAccess.dir_exists_absolute(save_root+"ground_cover"):
+ if SaveIO.directory_exists(save_root+"ground_cover"):
   for name in DirAccess.get_files_at(save_root+"ground_cover"):
    if name.ends_with(".json"): files.append("ground_cover/"+name)
  files.sort()
  return files
 
 func export_portable_snapshot(new_directory: String, garden_id: String) -> bool:
+ if SaveIO.handles(save_root): return fail("Encrypted active state uses the encrypted working-store export; plaintext ZIP export is disabled.")
  # Explicit companion-tool boundary. No Python subprocess, secret command-line
  # argument or automatic at-rest encryption claim. Call synchronously on main.
  if busy or garden_id.length() != 32 or not garden_id.is_valid_hex_number(false) or garden_id != garden_id.to_lower():
