@@ -315,3 +315,31 @@
 - PASS — actualChromium dashboard800x480 capture8cards/noverticaloverflow, reviewed for privatefields.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
+
+## [2026-12-08T05:08:36Z · Round three evidence union published; final save and integration checks pending](events/round3-union-published.json)
+
+- PASS — python -m unittest tools.ai_handoff.test_handoff tools.ai_handoff.test_dispatch -q:4/4.
+- PASS — generated validation, diff check and duplicate event byte comparison.
+- VERIFIED — exact-head AI handoff CI53/54/55/56/58 SUCCESS; #56 Master item catalog CI alsoSUCCESS.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- PASS —15/15 WorkingStore tests at7136d65; b9c9bd4 has unchanged Python module/test blobs.
+- PASS — officialGodot4.6.3 import exit0 atb9c9bd4.
+- PASS — actualverify_active_encryption.gd atb9c9bd4 on fresh disposableXDG/encrypted roots: real writers, no plaintext fallback, legacy sentinel preservation, recovery/profile isolation.
+- PASS — source inspection confirms bounded legacy reads before allocation and live-writer digestCAS after previous-generation recovery.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- PASS — fifteen working-save Python cases at7136d65; finalb9c9bd4 changes only Godot readers, Python blobs unchanged. Cases include process death, concurrent writers, ENOSPC injection, wrong key/tamper, exhausted revisions, stale writer/restorer after recovery, secret rotation and inherited pipes.
+- PASS — twenty-seven existing backup/generation cases atb9c9bd4 with actual disposable Godot portable ZIP, no skips. Duplicate ZIP-member fixture warning expected.
+- PASS — eight Godot4.6.3 suites atb9c9bd4 with fresh disposable XDG roots: actual active encryption, profiles, local vault, market, plant care, ground cover, avatar and portable vault.
+- PASS — independent reviewer reran fifteen Python cases and final actual Godot encrypted fixture; inspected preserved size limits before legacy file reads.
+- FIXED — independent review found inactive reader allocation limits lost during adapter introduction; bounded FileAccess reads restore caller caps. Additional closeout adversarial reproducer found accepted stale writer after same-revision restore; digest CAS regression now passes.
+- NOT_RUN — native Windows helper/pipe/locking, secure unlock/recovery UI, packaged runtime dependency distribution, physical removable-media/eject/power-loss and production security acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)

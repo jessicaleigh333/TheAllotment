@@ -238,3 +238,21 @@
 - RemoteOAuth, realfinancialUSDrecords, trusted devicehealth and externalconnectorpublication remain gated.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
+
+## [2026-12-08T05:08:36Z · Round three evidence union published; final save and integration checks pending](events/round3-union-published.json)
+
+- Active runtime encrypted saves and independent review still pending; physical hardware/removable media and production trust boundaries remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Native Windows/helper packaging, secure UI, physical removable-media, responsiveness, zeroization and whole-container rollback remain open delivery/security gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Opt-in development API only: trusted helper/interpreter/dependencies, secure UI and process lifecycle, synchronous responsiveness, native media guarantees and explicit legacy adoption remain delivery gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)

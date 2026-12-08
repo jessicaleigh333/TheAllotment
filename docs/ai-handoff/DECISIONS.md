@@ -227,3 +227,25 @@
 - UTC windows are bounded31days startinclusive/endexclusive; cumulative balances and windowflows are distinguished.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
+
+## [2026-12-08T05:08:36Z · Round three evidence union published; final save and integration checks pending](events/round3-union-published.json)
+
+- Keep differently sourced lane suites distinct; no single full-round combined result is asserted before final integration.
+- Publish code and reviewed development summaries only; no production merge, release, payment, hardware purchase or public deployment.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Accept documented opt-in local prototype for development review only, not native portable or production approval.
+- No source edits were made in author worktree; all findings relayed to author before final freeze.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Once encrypted intent is attempted, failed unlock, explicit lock and uncertain helper responses never fall back to plaintext user JSON; retry requires explicit reopen.
+- Global title_settings.cfg and engine caches/logs are outside the enumerated private profile JSON boundary. Host-memory/code control and already copied old backups cannot be revoked.
+- Private recovered Rune/plant state cannot mint or restore shared authoritative value. No custom cryptographic primitive, network listener, secret CLI argument or secret environment variable.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)

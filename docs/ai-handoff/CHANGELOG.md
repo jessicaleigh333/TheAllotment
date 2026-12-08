@@ -284,3 +284,26 @@
 - Appended actual primary/reviewer contribution history without replacing prior registry.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
+
+## [2026-12-08T05:08:36Z · Round three evidence union published; final save and integration checks pending](events/round3-union-published.json)
+
+- Sourcef4c3c9f preserves byte-exact event duplicates and append-only lane registry deltas; independent inventory review sourcef50da6d/reportb00e974 is included.
+- Published draft PRs53/54/55/56/58 remain open and mergeable at their verified heads; #57 corrected Steward sourcebeadce9 is recorded in its milestone.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Independent review documented in docs/founding-nine/ACTIVE_ENCRYPTION_REVIEW_2026-12-08.md.
+- Actual reviewer identity/status appended to agent registry; earlier history preserved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Runtime7136d65 and final bounded-reader correctionb9c9bd4 on codex/47-active-encryption; stacked on #51.
+- Existing profile/market/session/avatar/landscaping/favorites JSON schemas now read/write one encrypted current/previous workspace after explicit unlock; inactive legacy paths remain compatible, no implicit save adoption.
+- Revision plus exact-ciphertext CAS rejects live stale writers after fallback/restore reuses a numeric revision; independent recovery rotates secrets/master without changing Garden/profile/plant IDs.
+- Preserved prior event bytes and appended actual closeout/review agent history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)
