@@ -25,6 +25,22 @@ for the atrium and the explicit editor-only450 test acquisition; no old save is
 repriced or charged. Existing private offline inventory/Rune history does not
 become verified shared assets through a local restore or harvest import.
 
+## Original assignment coverage
+
+| Assignment | Reviewable development evidence | Acceptance still open |
+| --- | --- | --- |
+| 1. Reconcile completed branches | Dependency order above; completed-source75e3cd2 and final new-round integration evidence recorded in the final milestone | Owner review before any main merge; repeat native job on selected candidate |
+| 2. Native Windows/updater/media | #53: native signed protocol, disposable export, actual game smoke and exported save continuity passed at14e0167 | Interactive two-distinct-source-build installation/update/rollback, real media/drive-letter/safe-eject drill |
+| 3. Cloned coordinator/ledger | #55: stale logical snapshot and old incarnation fail closed against the separately held witness; financial reconciliation checked before/after mutations | Real nonrollbackable witness/quorum, restricted raw DB access and operational recovery |
+| 4. Active encrypted saves/recovery | #63: actual Godot writers, encrypted current/previous generations, independent recovery secret, no plaintext fallback or implicit adoption | Secure unlock UI/helper delivery, native Windows pipes/media, responsiveness, zeroization and whole-container rollback |
+| 5. Garden Key authentication | #54: maintained python-fido2 WebAuthn verification, challenge/RP/origin/UV, credential replacement and revocation; Garden IDs retained | Physical authenticator/browser interoperability, attestation trust and lost-all-keys policy |
+| 6. Shared inventory conservation | #58 on #55: stable custody, atomic dual-party sales/Rune postings, source uniqueness, replay/revoked-consent/crash tests | Vetted real issuance/harvest provenance; no offline-save minting; production witness acceptance |
+| 7. More plant varieties | #56: existing basil/cosmos plus Shasta daisy/lavender harvest cycles and seed shortcuts; real elapsed growth, three actual screenshots | Flowering/season model, approved production price/yield calibration, owner visual approval |
+| 8. Dashboard/Steward | #57: short-lived scoped aggregate grants, revocation, bounded UTC windows, read-only dashboard and actual800×480 capture | Remote owner authentication/OAuth, device-health inputs, real USD data, connector publication/security review |
+
+These are tested development prototypes with explicit delivery/security gates,
+not a claim that all eight product acceptance areas are complete.
+
 ## Reconciliation procedure
 
 1. Fetch current main and all reviewed PR heads. Record exact revisions, current
