@@ -83,3 +83,10 @@
 - No private save/password inputs or file read API; unrelated owner credential fails authenticated private ciphertext unlock. Host-root compromise is outside this guarantee.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
+
+- Read-only grants cannot read individualwallets, mutatefinancialstate, approvepayments or issue grants overHTTP.
+- UTC windows are bounded31days startinclusive/endexclusive; cumulative balances and windowflows are distinguished.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
