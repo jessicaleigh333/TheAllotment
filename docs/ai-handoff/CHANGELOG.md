@@ -239,3 +239,20 @@
 - Appended actual agent outcome in AGENT_REGISTRY.md without replacing prior history.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- Source a675cca: tools/founding_nine/coordinator.py, test_coordinator.py and docs/founding-nine/COORDINATOR_WITNESS.md.
+- FencedAuthority wraps existing commands through connection(write=True); no service.py or real save migration changes.
+- Agent registry records actual resumed finish-fencing contribution and precise remaining gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- Runtime2646f47 adds inventory custody, unique source events, owner gifts, buyer-bound sales, idempotent operations and aggregate reconciliation.
+- Sourcea0ff89e composes coordinator#55 and adds five actual witness integration cases; inventory draft#58 is stacked on #55, itself dependent on #52.
+- Seller host/epoch and active credential set bind consent; migration, host revocation, credential rotation and self-revocation invalidate old offers.
+- Appended actual finish-inventory contribution to AGENT_REGISTRY.md; prior events preserved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)

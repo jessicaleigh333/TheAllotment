@@ -119,3 +119,17 @@
 - Codex: Resumed preserved work, implemented maintained python-fido2 verifier tests and documented that virtual attestation-none fixtures cannot prove hardware backing.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- Owner: Continue issue #47/#46 development, address coordinator split-brain and financial consistency, test adversarial failures and publish reviewable code/reports without automatic merges.
+- Codex: Preserved the interrupted witness draft, completed failure-closed ordering and operator recovery, tested actual process deaths and published a dependent draft.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- Owner: continue #47/#46 with shared inventory conservation, duplicated-plant/fraud/replay prevention, adversarial tests and reviewable publication.
+- Codex: resumed partial inventory module, preserved existing architecture and verified settlement with actual independent-witness contract.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)

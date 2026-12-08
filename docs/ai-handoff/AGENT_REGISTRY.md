@@ -232,3 +232,18 @@ Owner explicitly approved GitHub enrollment source and updated development hando
 | finish-webauthn (actual resumed agent) | primary | Issue47 round3 WebAuthn Garden Key verifier and adversarial tests | Source4fff92a;13 new protocol tests plus20 existing enrollment/authority cases PASS33/33. Primary source review found implicit schema-commit seam; corrected with write admission and guarded transaction test. | Draft #54; docs/founding-nine/GARDEN_KEY_WEBAUTHN.md | Physical device/browser/Windows testing, attestation policy, trusted identity recovery, production witness binding remain open. |
 
 This is a standards-based virtual-authenticator verification prototype, not evidence that physical hardware key storage is secure. No hardware purchase, production activation or private save-key handling occurred.
+## 2026-12-06 coordinator witness continuation
+
+| Project-local agent alias | Delegator | Assignment | Observed outcome | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| finish-fencing | primary | Resume interrupted coordinator-safety lane; cloned/restored coordinator and financial consistency | Implemented and locally tested; independent combined review pending | Runtime a675cca, draft #55; 35 combined authority/enrollment/witness tests pass, including 15 new adversarial cases | Integrate inventory and WebAuthn; independently verify real witness trust/restore boundary before production |
+
+The interrupted lane's untracked witness draft was preserved and completed. The alias identifies an actual resumed delegated agent; no unavailable prior activity is inferred. Tests use fictional disposable databases only. The expected cloned-witness fork is an explicit production blocker, not a successful distributed-safety claim.
+
+## 2026-12-06 shared inventory continuation
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence / review | Next |
+| --- | --- | --- | --- | --- | --- |
+| finish-inventory | primary | Resume interrupted shared-inventory prototype, preserve partial source and add atomic peer sales/security tests | Source tested; draft published | Runtime2646f47, compositiona0ff89e, draft#58;19 inventory+5 actual witness-composition cases PASS; combined59/59 authority/enrollment/coordinator/inventory PASS with approved loopback | Primary independent review, production witness and shared growth/harvest source validation remain gated |
+
+This alias represents the actual resumed delegated agent; it does not claim earlier interrupted implementation or physical/native verification. All new fixtures are temporary fictional databases. No main merge, release, payment or public deployment.

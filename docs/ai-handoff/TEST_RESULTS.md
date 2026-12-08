@@ -270,3 +270,23 @@
 - NOT_RUN — physical USB/NFC authenticator, trusted attestation, browser/native Windows and real-device recovery.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- PASS — python -m unittest tools.founding_nine.test_service tools.founding_nine.test_enrollment tools.founding_nine.test_coordinator -q: 35/35 at a675cca, 3.035 seconds; includes approved loopback-only HTTP execution.
+- PASS — 15 new coordinator cases include actual subprocess death after debit, pending reservation, coordinator commit and acknowledgment; stale coordinator, takeover, copy races, missing witness, tamper, query-only reads, rollback and idempotency.
+- EXPECTED LIMIT — cloning the witness together with the coordinator still permits divergent commits; this test demonstrates why local SQLite witness storage is not a production quorum.
+- PASS — git diff --check; generated handoff validation after recording.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- PASS — python -m unittest tools.founding_nine.test_inventory tools.founding_nine.test_inventory_fencing -v:24/24 (19 inventory,5 actual witness-composition).
+- PASS — full service/enrollment/coordinator/inventory/composition regression59/59 with approved loopback HTTP execution.
+- PASS — subprocess deaths before financial commit roll back buyer debit, sale/custody and operation receipt; post-commit death requires exact witness post-state recovery and retry charges once.
+- PASS — concurrent double sale/overspend/reservation/cancel races, replay/payload mismatch, wrong-owner/report-role rejection, expiry, revoked host/credentials, clone/stale incarnation, missing witness and balanced financial tamper.
+- Initial fixture-only KeyError corrected to preserve enrollment recipient original credential; no runtime fix required for that setup error.
+- NOT_RUN — native Windows/removable medium, remote authentication, real shared harvest provenance, production witness/quorum, public deployment or live payments.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)

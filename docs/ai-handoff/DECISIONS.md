@@ -189,3 +189,19 @@
 - Private save encryption/recovery keys never authenticate financial identity; no owner-report recovery bypass.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- Use a separate witness acknowledged logical-state digest and runtime incarnation; do not treat route epochs stored in copied coordinator state as a global authority fence.
+- Recover a lost runtime only from the exact reserved reconciled post-state; never clear a pre-commit reservation or adopt a stale backup.
+- Deliberately sacrifice availability when commit outcome cannot be proven; there is no automatic election or repair tool.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- No private local save, caller growth timestamp or offline harvest claim may issue shared assets/Runes. Trusted fictional seed fixture issuance is not production provenance.
+- Reservations hold assets, not funds; expired or invalidated offers require seller cancellation. No production price/catalog/save changes.
+- Local independent witness contract does not protect a host that can roll back coordinator and witness/code together; connected activation remains gated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
