@@ -234,3 +234,10 @@
 - Publish code and reviewed development summaries only; no production merge, release, payment, hardware purchase or public deployment.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Accept documented opt-in local prototype for development review only, not native portable or production approval.
+- No source edits were made in author worktree; all findings relayed to author before final freeze.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)

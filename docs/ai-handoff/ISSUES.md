@@ -244,3 +244,9 @@
 - Active runtime encrypted saves and independent review still pending; physical hardware/removable media and production trust boundaries remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Native Windows/helper packaging, secure UI, physical removable-media, responsiveness, zeroization and whole-container rollback remain open delivery/security gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)

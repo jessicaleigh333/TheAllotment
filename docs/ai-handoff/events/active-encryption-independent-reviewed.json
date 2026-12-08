@@ -1,0 +1,36 @@
+{
+  "title": "Independent active encrypted runtime boundary reviewed",
+  "status": "tested",
+  "summary": "Reviewed frozen opt-in encrypted active-save runtime b9c9bd4 and independently verified actual Godot persistence plus15 encrypted-store cases. Findings addressed; native delivery and production gates remain open.",
+  "conversation": [
+    "Owner: Continue encrypted active working saves, crash recovery and safe credential recovery using isolated fictional data.",
+    "Codex: Independently reviewed persistence and recovery, relayed legacy bounded-read regression and verified author corrections."
+  ],
+  "changes": [
+    "Independent review documented in docs/founding-nine/ACTIVE_ENCRYPTION_REVIEW_2026-12-08.md.",
+    "Actual reviewer identity/status appended to agent registry; earlier history preserved."
+  ],
+  "tests": [
+    "PASS —15/15 WorkingStore tests at7136d65; b9c9bd4 has unchanged Python module/test blobs.",
+    "PASS — officialGodot4.6.3 import exit0 atb9c9bd4.",
+    "PASS — actualverify_active_encryption.gd atb9c9bd4 on fresh disposableXDG/encrypted roots: real writers, no plaintext fallback, legacy sentinel preservation, recovery/profile isolation.",
+    "PASS — source inspection confirms bounded legacy reads before allocation and live-writer digestCAS after previous-generation recovery."
+  ],
+  "decisions": [
+    "Accept documented opt-in local prototype for development review only, not native portable or production approval.",
+    "No source edits were made in author worktree; all findings relayed to author before final freeze."
+  ],
+  "issues": [
+    "Native Windows/helper packaging, secure UI, physical removable-media, responsiveness, zeroization and whole-container rollback remain open delivery/security gates."
+  ],
+  "next": [
+    "Integrate reviewed runtime in isolated combined source; preserve event union and rerun relevant compatibility checks."
+  ],
+  "id": "active-encryption-independent-reviewed",
+  "timestamp": "2026-12-08T05:12:52Z",
+  "branch": "codex/47-active-encryption-review",
+  "commit": "ab57d2453c6446f41e58b0a4216831a28907bbf0",
+  "files": [
+    "docs/founding-nine/ACTIVE_ENCRYPTION_REVIEW_2026-12-08.md"
+  ]
+}
