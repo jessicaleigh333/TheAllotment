@@ -1,0 +1,45 @@
+{
+  "title": "Garden Key WebAuthn protocol and replacement boundaries tested",
+  "status": "tested",
+  "summary": "Draft #54 adds opt-in maintained-library WebAuthn verification and key-management recovery preserving permanent Garden IDs. Virtual fixtures pass; physical device acceptance and production activation remain open.",
+  "pr": 54,
+  "conversation": [
+    "Owner: Prototype hardware-backed Garden Key authentication using established cryptographic standards; preserve permanent Garden IDs independently of replaceable credentials.",
+    "Codex: Resumed preserved work, implemented maintained python-fido2 verifier tests and documented that virtual attestation-none fixtures cannot prove hardware backing."
+  ],
+  "changes": [
+    "Source4fff92a extends existing Authority with a distinct public-key credential registry and one-use expiring purpose/principal/revision-bound challenges.",
+    "Successful key login rotates existing software bearer while preserving Garden ID, balance and starter receipt; key replacement/revocation requires a live key assertion. Lost-all-keys fails closed.",
+    "Root source review identified implicit executescript commit outside witness admission; constructor now uses write=True and individual DDL, protected by guarded transaction regression.",
+    "Appended actual agent outcome in AGENT_REGISTRY.md without replacing prior history."
+  ],
+  "tests": [
+    "PASS — /tmp/allotment-fido2/bin/python -m unittest tools.founding_nine.test_webauthn_keys tools.founding_nine.test_enrollment tools.founding_nine.test_service -q:33/33 at source4fff92a, approved loopback for existing HTTP regression.",
+    "PASS —13 new virtual ES256 cases cover RP/origin/UV/UP/cross-origin, wrong key/signature/challenge, expiry/replay/concurrency, counters, replacement/revocation, stale generations, management grants, revoked bootstrap authorizer and schema write transaction.",
+    "PASS — generator and diff checks before publication.",
+    "NOT_RUN — physical USB/NFC authenticator, trusted attestation, browser/native Windows and real-device recovery."
+  ],
+  "decisions": [
+    "Pinned maintained python-fido2==2.2.1 verifies protocol; no custom server signature verifier.",
+    "Attestation-none and zero-counter passkeys cannot prove hardware storage or absence of cloning.",
+    "Private save encryption/recovery keys never authenticate financial identity; no owner-report recovery bypass."
+  ],
+  "issues": [
+    "Production bootstrap/recovery identity proof, request/rate limits, challenge retention and external-witness identity rollback binding remain open."
+  ],
+  "next": [
+    "Independently review exact source and compose with coordinator witness before trusted lab activation.",
+    "Test actual browser and physical authenticator with reviewed RP/origin and attestation policy; no purchases or deployment in this round."
+  ],
+  "backlog": {
+    "garden-key-auth": "P1 · #54 virtual WebAuthn33/33 tested · physical hardware/attestation/native acceptance NOT_RUN"
+  },
+  "id": "garden-key-webauthn-virtual-tested",
+  "timestamp": "2026-12-06T03:05:01Z",
+  "branch": "codex/47-garden-key-webauthn",
+  "commit": "4fff92ad5c1e73523b535592326fe96dc716add6",
+  "files": [
+    "tools/founding_nine/test_webauthn_keys.py",
+    "tools/founding_nine/webauthn_keys.py"
+  ]
+}

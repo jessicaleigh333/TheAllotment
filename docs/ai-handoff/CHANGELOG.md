@@ -230,3 +230,12 @@
 - Isolated integration75e3cd2 composes completed #43–45/#48–52 and #50 event union without changing main; registry records actual finish_windows_integration contribution.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- Source4fff92a extends existing Authority with a distinct public-key credential registry and one-use expiring purpose/principal/revision-bound challenges.
+- Successful key login rotates existing software bearer while preserving Garden ID, balance and starter receipt; key replacement/revocation requires a live key assertion. Lost-all-keys fails closed.
+- Root source review identified implicit executescript commit outside witness admission; constructor now uses write=True and individual DDL, protected by guarded transaction regression.
+- Appended actual agent outcome in AGENT_REGISTRY.md without replacing prior history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)

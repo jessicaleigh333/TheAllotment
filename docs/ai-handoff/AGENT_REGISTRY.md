@@ -225,3 +225,10 @@ Owner explicitly approved GitHub enrollment source and updated development hando
 | Agent | Delegator | Assignment | Actual outcome | Remaining |
 | --- | --- | --- | --- | --- |
 | finish_windows_integration | primary | #30/#47 native CI and completed branch reconciliation | Native Windows verification-only run47601149543 SUCCESS at14e0167 after strict PASS-colon gate fix; completed-source integration75e3cd2 passed8 Godot suites and all47 Python cases across initial+targeted reruns | Interactive two-source-build and physical removable-media acceptance NOT_RUN; no main merge/release |
+## 2026-12-06 Garden Key protocol verification
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| finish-webauthn (actual resumed agent) | primary | Issue47 round3 WebAuthn Garden Key verifier and adversarial tests | Source4fff92a;13 new protocol tests plus20 existing enrollment/authority cases PASS33/33. Primary source review found implicit schema-commit seam; corrected with write admission and guarded transaction test. | Draft #54; docs/founding-nine/GARDEN_KEY_WEBAUTHN.md | Physical device/browser/Windows testing, attestation policy, trusted identity recovery, production witness binding remain open. |
+
+This is a standards-based virtual-authenticator verification prototype, not evidence that physical hardware key storage is secure. No hardware purchase, production activation or private save-key handling occurred.

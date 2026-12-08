@@ -181,3 +181,11 @@
 - No production key, release, main merge or public deployment; verification-only disposable artifacts are not distribution candidates.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- Pinned maintained python-fido2==2.2.1 verifies protocol; no custom server signature verifier.
+- Attestation-none and zero-counter passkeys cannot prove hardware storage or absence of cloning.
+- Private save encryption/recovery keys never authenticate financial identity; no owner-report recovery bypass.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
