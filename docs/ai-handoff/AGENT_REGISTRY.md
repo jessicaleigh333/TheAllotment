@@ -102,3 +102,12 @@ Aliases identify actual delegated agents in this session. Portable source snapsh
 | resume_enrollment | primary | Resume preserved #47 scoped enrollment after reviewed save boundary | Runtime source095c4da; local20/20 tests PASS; history preservation697a655 | Independent resume_review reviewing; GitHub publication blocked by automatic approval review citing no-cloud-upload instruction |
 
 No live credentials or saves used. A canonical public-remote/explicit reviewable-PR evidence check preceded the same rejected push retry. No workaround upload, release, deployment or main merge was performed. Explicit source/handoff publication approval remains necessary.
+
+## 2026-12-08 scoped Steward delivery
+
+| Alias | Delegator | Scope | Outcome | Evidence / remaining gate |
+| --- | --- | --- | --- | --- |
+| primary-round3 | Owner | Scoped aggregate grants and private dashboard | Tested and reviewed | PR57 runtimebeadce9; corrected7testsPASS, initial26authority/enrollment/reportchecksPASS; actual800x480capture |
+| finish_fencing | primary-round3 | Independent grant expiry/snapshot and witness review | Completed by agent report | Reproduced expired-after-wait grant acceptance atce7c584, correctionbeadce9denies; actualFencedAuthority grant/report/revoke and stale-clone denialPASS |
+
+RemoteOAuth/connectorpublication, realUSDrecords, physicalhealth and productionsecurity remain open. No private-save access or payment approvals are exposed.

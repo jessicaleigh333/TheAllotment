@@ -107,3 +107,9 @@
 - Native Windows/media acceptance, active encrypted gameplay, real authentication and independent durable epoch/quorum remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/095c4dab59683a9ed5336c9c979e2ef745bc93db)
+
+## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
+
+- RemoteOAuth, realfinancialUSDrecords, trusted devicehealth and externalconnectorpublication remain gated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)

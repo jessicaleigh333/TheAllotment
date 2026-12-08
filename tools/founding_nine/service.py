@@ -242,22 +242,26 @@ class Authority:
             # One read transaction gives a coherent projection while transfers run.
             db.execute("BEGIN")
             self._authenticate(db, token, 'owner_reports')
-            occupied = db.execute("SELECT count(*) FROM gardens").fetchone()[0]
-            circulation = db.execute("SELECT coalesce(sum(balance),0) FROM accounts WHERE garden IS NOT NULL").fetchone()[0]
-            issued = -db.execute("SELECT balance FROM accounts WHERE id='starter-issuance'").fetchone()[0]
-            transfers = db.execute("SELECT count(*) FROM receipts WHERE kind='transfer'").fetchone()[0]
-            total = db.execute("SELECT sum(balance) FROM accounts").fetchone()[0]
-            mismatch = db.execute("""SELECT count(*) FROM
-                (SELECT r.id FROM receipts r LEFT JOIN postings p ON p.receipt=r.id
-                 GROUP BY r.id HAVING count(p.account)!=2 OR sum(p.delta)!=0)""").fetchone()[0]
-            drift = db.execute("""SELECT count(*) FROM accounts a WHERE a.balance !=
-                coalesce((SELECT sum(delta) FROM postings p WHERE p.account=a.id),0)""").fetchone()[0]
-            return {'environment': 'fictional-local', 'as_of_utc_seconds': int(time.time()),
-                    'occupied_slots': occupied, 'capacity': 9, 'rune_circulation': circulation,
-                    'runes_issued': issued, 'transfer_count': transfers,
-                    'reconciled': total == 0 and mismatch == 0 and drift == 0,
-                    'usd_records': 'unavailable; no payments implemented',
-                    'definitions': 'Current fictional fixture state, cumulative since database creation; no player PII.'}
+            return self._report(db)
+
+    @staticmethod
+    def _report(db):
+        occupied = db.execute("SELECT count(*) FROM gardens").fetchone()[0]
+        circulation = db.execute("SELECT coalesce(sum(balance),0) FROM accounts WHERE garden IS NOT NULL").fetchone()[0]
+        issued = -db.execute("SELECT balance FROM accounts WHERE id='starter-issuance'").fetchone()[0]
+        transfers = db.execute("SELECT count(*) FROM receipts WHERE kind='transfer'").fetchone()[0]
+        total = db.execute("SELECT sum(balance) FROM accounts").fetchone()[0]
+        mismatch = db.execute("""SELECT count(*) FROM
+            (SELECT r.id FROM receipts r LEFT JOIN postings p ON p.receipt=r.id
+             GROUP BY r.id HAVING count(p.account)!=2 OR sum(p.delta)!=0)""").fetchone()[0]
+        drift = db.execute("""SELECT count(*) FROM accounts a WHERE a.balance !=
+            coalesce((SELECT sum(delta) FROM postings p WHERE p.account=a.id),0)""").fetchone()[0]
+        return {'environment': 'fictional-local', 'as_of_utc_seconds': int(time.time()),
+                'occupied_slots': occupied, 'capacity': 9, 'rune_circulation': circulation,
+                'runes_issued': issued, 'transfer_count': transfers,
+                'reconciled': total == 0 and mismatch == 0 and drift == 0,
+                'usd_records': 'unavailable; no payments implemented',
+                'definitions': 'Current fictional fixture state, cumulative since database creation; no player PII.'}
 
 
 def make_server(authority: Authority, port=0):

@@ -47,3 +47,9 @@
 - [Fictional local dashboard,800×480](https://github.com/jessicaleigh333/TheAllotment/blob/codex/founding-nine-software/docs/ai-handoff/evidence/founding-nine/dashboard.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ebf33a9d5dd1c4d357f7f036414a6eeef5c30a3c)
+
+## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
+
+- [Scoped dashboard](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-steward-scopes/docs/ai-handoff/evidence/steward-round3/dashboard.png)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
