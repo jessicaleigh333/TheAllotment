@@ -117,3 +117,10 @@
 - CLI prompts for save secret; authenticated COMPLETE receipt, INCOMPLETE marker, exact restored inventory and symlink rejection prevent accepting partial or modified restore copies.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Independent review documented in docs/founding-nine/ACTIVE_ENCRYPTION_REVIEW_2026-12-08.md.
+- Actual reviewer identity/status appended to agent registry; earlier history preserved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)

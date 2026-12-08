@@ -46,3 +46,10 @@
 - Codex portable_saves implemented a new dependent review branch on #49; architecture_review independently reviewed exact e243aaa and cleared fictional enrollment contract testing only.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Owner: Continue encrypted active working saves, crash recovery and safe credential recovery using isolated fictional data.
+- Codex: Independently reviewed persistence and recovery, relayed legacy bounded-read regression and verified author corrections.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)

@@ -139,3 +139,12 @@
 - PASS — git diff --check. NOT RUN — native Windows/NTFS/exFAT, actual disk exhaustion, pulled USB, power loss or safe eject. ENOSPC/ENODEV tests inject faults rather than assert hardware evidence.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- PASS —15/15 WorkingStore tests at7136d65; b9c9bd4 has unchanged Python module/test blobs.
+- PASS — officialGodot4.6.3 import exit0 atb9c9bd4.
+- PASS — actualverify_active_encryption.gd atb9c9bd4 on fresh disposableXDG/encrypted roots: real writers, no plaintext fallback, legacy sentinel preservation, recovery/profile isolation.
+- PASS — source inspection confirms bounded legacy reads before allocation and live-writer digestCAS after previous-generation recovery.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)

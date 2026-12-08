@@ -100,3 +100,9 @@
 - Native capture produces a plaintext ZIP in explicit disposable/private storage. It is not committed or uploaded.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Native Windows/helper packaging, secure UI, physical removable-media, responsiveness, zeroization and whole-container rollback remain open delivery/security gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)

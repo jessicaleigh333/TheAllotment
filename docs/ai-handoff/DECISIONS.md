@@ -75,3 +75,10 @@
 - Recovered damaged stores are read-only; recover_into creates a new encrypted root, preserving originals. Initial pre-HEAD interruption requires recommit original snapshot into a new root; orphan ciphertext is never auto-adopted.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Accept documented opt-in local prototype for development review only, not native portable or production approval.
+- No source edits were made in author worktree; all findings relayed to author before final freeze.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)
