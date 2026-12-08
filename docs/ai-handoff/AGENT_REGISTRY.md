@@ -327,3 +327,21 @@ Reviewer found the unbounded legacy-reader regression and relayed it for the aut
 | encryption_review_closeout | primary | Independent cryptographic/persistence review | No remaining blocker for opt-in prototype scope | Independently15Python cases and finalGodotfixture passed; found boundedlegacyread regression and verified correction. Production gates retained. |
 
 Closeout preserved prior encrypted-export/generation events and registry history. Additional CAS testing found a same-revision stale-writer restore defect; exact-ciphertext CAS now rejects it. Failed-unlock tests use valid profile labels, and uncertainty latches writes closed until reopen. No main merge, player-data upload or destructive adoption.
+
+## 2026-12-08 final round three observed outcomes
+
+| Actual agent / role | Observed bounded outcome | Source and verification | Remaining gate |
+| --- | --- | --- | --- |
+| primary-closeout | Corrected scoped Steward boundary and coordinated review/integration | #57 runtimebeadce9/report2854ce4; grant expiry sampled after admission/read; independent witnessed scope/revoke/stale-clone checks passed | Remote OAuth/owner auth, device health and connector publication |
+| encryption_closeout | Published opt-in encrypted active working saves | #63 runtimeb9c9bd4/report9de70a1; 15 working and27 backup/generation cases covered passing plus8 actual Godot suites; all included as applicable in final combined verification | Secure native packaging/UI, physical media and whole-container rollback |
+| encryption_review_closeout | Independent source review complete; no scoped-prototype blocker | Reviewdocab57d24/report6a6b160;15 cases and actual final Godot fixture passed; bounded-reader, fail-closed intent and recovery findings corrected | Independent production security acceptance remains open |
+| integration_closeout | Composed reviewed branches without runtime conflicts and verified final exact runtime | Source0327dbf:128/128 Python in99.894s no skips/errors,11/11 actual Godot suites, separately5 distribution cases | Native repeat on chosen candidate, owner-directed review before main integration |
+| handoff_closeout | Preserved prior events and actual history, mapped all eight assignments to evidence/gates | #62 canonical union/checks; four reporting/dispatch tests passed; prior32 #50 events retained byte-exact | Review dependent PRs; do not merge automatically |
+
+Earlier active/pending statuses remain historical. This closeout means tested development prototypes and evidence, not completed production, physical-key, consumer-Windows or distributed authority acceptance. No real player data, production payment, hardware purchase, public deployment, destructive migration or automatic main merge was used.
+
+## 2026-12-08 combined integration closeout
+
+| Agent alias | Delegator | Assignment | Outcome | Evidence | Remaining gates |
+| --- | --- | --- | --- | --- | --- |
+| integration_closeout | primary | Isolated combined-source composition and adversarial/runtime regressions | Completed; no main merge | Runtime0327dbf;11Godot suites,128combinedPython cases and5distribution cases PASS; exact event union checked against9 source heads | Native helper packaging/physicalmedia, physical FIDO hardware and real witness/quorum remain open |
