@@ -339,3 +339,10 @@ Closeout preserved prior encrypted-export/generation events and registry history
 | handoff_closeout | Preserved prior events and actual history, mapped all eight assignments to evidence/gates | #62 canonical union/checks; four reporting/dispatch tests passed; prior32 #50 events retained byte-exact | Review dependent PRs; do not merge automatically |
 
 Earlier active/pending statuses remain historical. This closeout means tested development prototypes and evidence, not completed production, physical-key, consumer-Windows or distributed authority acceptance. No real player data, production payment, hardware purchase, public deployment, destructive migration or automatic main merge was used.
+
+
+## 2026-12-08 combined integration closeout
+
+| Agent alias | Delegator | Assignment | Outcome | Evidence | Remaining gates |
+| --- | --- | --- | --- | --- | --- |
+| integration_closeout | primary | Isolated combined-source composition and adversarial/runtime regressions | Completed; no main merge | Runtime0327dbf;11Godot suites,128combinedPython cases and5distribution cases PASS; exact event union checked against9 source heads | Native helper packaging/physicalmedia, physical FIDO hardware and real witness/quorum remain open |

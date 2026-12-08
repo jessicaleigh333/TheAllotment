@@ -249,3 +249,10 @@
 - Private recovered Rune/plant state cannot mint or restore shared authoritative value. No custom cryptographic primitive, network listener, secret CLI argument or secret environment variable.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)
+
+## [2026-12-08T05:16:16Z · Round three combined-source regressions verified](events/issue47-round3-combined-verified.json)
+
+- Integration is a supporting development branch, not a main merge, release artifact or production approval.
+- Preserve private offline state, Garden/plantIDs, growth clocks, existing economics and append-only handoff history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/0072f401fe5bb5f5ca1b251a88439d2ce9fa8f2d)

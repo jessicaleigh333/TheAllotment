@@ -256,3 +256,10 @@
 - Opt-in development API only: trusted helper/interpreter/dependencies, secure UI and process lifecycle, synchronous responsiveness, native media guarantees and explicit legacy adoption remain delivery gates.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)
+
+## [2026-12-08T05:16:16Z · Round three combined-source regressions verified](events/issue47-round3-combined-verified.json)
+
+- NativeWindows helper/pipe packaging and interactive two-source-build install/update/rollback remain open.
+- Physical removablemedia and GardenKey tests, nonrollbackable independent witness/quorum and production security remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/0072f401fe5bb5f5ca1b251a88439d2ce9fa8f2d)
