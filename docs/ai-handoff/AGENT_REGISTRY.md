@@ -234,3 +234,67 @@ Actual delegated agents below resumed preserved partial work after interruption;
 | finish_webauthn | primary-round3 | Standards-based Garden Key verification | Active | Virtual authenticator; physical hardware untested |
 | finish_plants | primary-round3 | Additional playable harvest varieties | Active | Existing species/IDs, real growth preserved |
 | finish_windows_integration | primary-round3 | Native Windows verification and safe branch reconciliation | Active | Disposable-key CI evidence under review; no release |
+
+
+## 2026-12-06 native and completed-branch verification
+
+| Agent | Delegator | Assignment | Actual outcome | Remaining |
+| --- | --- | --- | --- | --- |
+| finish_windows_integration | primary | #30/#47 native CI and completed branch reconciliation | Native Windows verification-only run47601149543 SUCCESS at14e0167 after strict PASS-colon gate fix; completed-source integration75e3cd2 passed8 Godot suites and all47 Python cases across initial+targeted reruns | Interactive two-source-build and physical removable-media acceptance NOT_RUN; no main merge/release |
+
+
+## 2026-12-06 Garden Key protocol verification
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| finish-webauthn (actual resumed agent) | primary | Issue47 round3 WebAuthn Garden Key verifier and adversarial tests | Source4fff92a;13 new protocol tests plus20 existing enrollment/authority cases PASS33/33. Primary source review found implicit schema-commit seam; corrected with write admission and guarded transaction test. | Draft #54; docs/founding-nine/GARDEN_KEY_WEBAUTHN.md | Physical device/browser/Windows testing, attestation policy, trusted identity recovery, production witness binding remain open. |
+
+This is a standards-based virtual-authenticator verification prototype, not evidence that physical hardware key storage is secure. No hardware purchase, production activation or private save-key handling occurred.
+
+
+## 2026-12-06 coordinator witness continuation
+
+| Project-local agent alias | Delegator | Assignment | Observed outcome | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| finish-fencing | primary | Resume interrupted coordinator-safety lane; cloned/restored coordinator and financial consistency | Implemented and locally tested; independent combined review pending | Runtime a675cca, draft #55; 35 combined authority/enrollment/witness tests pass, including 15 new adversarial cases | Integrate inventory and WebAuthn; independently verify real witness trust/restore boundary before production |
+
+The interrupted lane's untracked witness draft was preserved and completed. The alias identifies an actual resumed delegated agent; no unavailable prior activity is inferred. Tests use fictional disposable databases only. The expected cloned-witness fork is an explicit production blocker, not a successful distributed-safety claim.
+
+
+## 2026-12-06 four-variety harvest continuation
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| finish-plants (project-local alias) | primary | Resume interrupted plant-varieties lane; extend existing private seed-to-sale loop | Source9a9ae23 tested: new four-variety headless/render flow + nine prior Godot suites pass; three actual captures reviewed | [Draft #56](https://github.com/jessicaleigh333/TheAllotment/pull/56), [source report](../HARVEST_VARIETIES_47.md) | Primary independent verification and owner visual review; retain private/shared separation |
+
+Preserved the interrupted agent’s partial edits; no earlier incomplete work was represented as tested. Current agent corrected two unfinished fixture assertions and completed runtime verification. No main merge, deployment or release.
+
+
+## 2026-12-06 shared inventory continuation
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence / review | Next |
+| --- | --- | --- | --- | --- | --- |
+| finish-inventory | primary | Resume interrupted shared-inventory prototype, preserve partial source and add atomic peer sales/security tests | Source tested; draft published | Runtime2646f47, compositiona0ff89e, draft#58;19 inventory+5 actual witness-composition cases PASS; combined59/59 authority/enrollment/coordinator/inventory PASS with approved loopback | Primary independent review, production witness and shared growth/harvest source validation remain gated |
+
+This alias represents the actual resumed delegated agent; it does not claim earlier interrupted implementation or physical/native verification. All new fixtures are temporary fictional databases. No main merge, release, payment or public deployment.
+
+
+## 2026-12-06 independent inventory security review
+
+| Agent alias | Delegator | Assignment | Outcome | Evidence / remaining work |
+| --- | --- | --- | --- | --- |
+| finish-webauthn (follow-up independent review) | primary | Read-only inventory2646f47 custody, financial consent, revocation and witness composition review | No blocking finding within fictional single-authority scope; independently19/19 PASS and five additional witnessed adverse scenarios PASS. No author source edits. | docs/founding-nine/INVENTORY_SECURITY_REVIEW_2026-12-06.md; production witness durability and trusted shared issuance still gated. |
+
+## 2026-12-08 round three closeout resumption
+
+The following are actual resumed delegates observed in this session. Earlier failed or completed agent contributions remain historical; these entries do not imply that the earlier workers are still active.
+
+| Alias | Delegator | Assignment | Observed status | Evidence / next |
+| --- | --- | --- | --- | --- |
+| primary-closeout | Owner | Steward correction, independent verification and coordination | Active | Local Steward source beadce9 corrects grant expiry after admission; publication and combined verification pending |
+| encryption_closeout | primary-closeout | Finish preserved encrypted runtime saves | Active | Prior working source/tests preserved; final revision-exhaustion and legacy-sentinel review pending |
+| encryption_review_closeout | primary-closeout | Independently review active encrypted-save boundary | Active | Reviewing fail-closed intent, recovery and native-delivery limits |
+| integration_closeout | primary-closeout | Compose reviewed development sources and run regressions | Active | Exact final source/test evidence pending |
+| handoff_closeout | primary-closeout | Union source events and actual registry history | Active | Six unique lane/review events imported with byte-exact duplicate checks; final save/integration evidence pending |
+
+Published development lanes so far: Windows #53 source14e0167/report97230a3; WebAuthn #54 source4fff92a/reportd2a1492; coordinator witness #55 sourcea675cca/report2c1f4b1; harvest varieties #56 source9a9ae23/report77b0691; inventory #58 source2646f47/compositiona0ff89e/reportef5733c. These remain draft review work, not main merges or production activation.

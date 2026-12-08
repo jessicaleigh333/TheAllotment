@@ -251,3 +251,58 @@
 - PASS — generator and diff validation after report-history merge; runtime source unchanged from reviewed20-case suite.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- PASS — native Windows Server2025 signed updater protocol, disposable-key export/USB package, actual game smoke, three exported save suites, checksums/artifact uploads and transient-key cleanup.
+- PASS — two strict transcript validator safety tests.
+- PASS — eight combined Godot4.6.3 suites on separate disposable roots after resource import completed. Initial premature attempt logged missing imported resource and was stopped.
+- PASS coverage —47 Python authority/enrollment/backup/generation cases across runs: initial45PASS+one sandbox-denied loopback+one optional snapshot skip, then both targeted casesPASS using approved loopback and actual Godot ZIP.
+- PASS — generator and diff validation.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- PASS — /tmp/allotment-fido2/bin/python -m unittest tools.founding_nine.test_webauthn_keys tools.founding_nine.test_enrollment tools.founding_nine.test_service -q:33/33 at source4fff92a, approved loopback for existing HTTP regression.
+- PASS —13 new virtual ES256 cases cover RP/origin/UV/UP/cross-origin, wrong key/signature/challenge, expiry/replay/concurrency, counters, replacement/revocation, stale generations, management grants, revoked bootstrap authorizer and schema write transaction.
+- PASS — generator and diff checks before publication.
+- NOT_RUN — physical USB/NFC authenticator, trusted attestation, browser/native Windows and real-device recovery.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- PASS — python -m unittest tools.founding_nine.test_service tools.founding_nine.test_enrollment tools.founding_nine.test_coordinator -q: 35/35 at a675cca, 3.035 seconds; includes approved loopback-only HTTP execution.
+- PASS — 15 new coordinator cases include actual subprocess death after debit, pending reservation, coordinator commit and acknowledgment; stale coordinator, takeover, copy races, missing witness, tamper, query-only reads, rollback and idempotency.
+- EXPECTED LIMIT — cloning the witness together with the coordinator still permits divergent commits; this test demonstrates why local SQLite witness storage is not a production quorum.
+- PASS — git diff --check; generated handoff validation after recording.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- PASS — official Godot4.6.3 new verify_harvest_varieties headless and actual Compatibility/llvmpipe render: playable seed/terrain routes, four exact maturity boundaries, per-species cooldown, replay/rollback rejection, stock/Rune conservation, stable IDs, vault/reopen and twelve Diary observations.
+- PASS — nine prior suites: verify_seed_to_sale, verify_plant_care, verify_plant_harvest, verify_garden_guides, verify_market, verify_plant_growth(all16profiles), verify_local_vault, verify_local_profiles, verify_real_scale.
+- Resolved unfinished fixture errors: profile label exceeded existing24-character limit, and Diary assertion used English-lavender alias instead of canonical Lavender catalog label; production rules preserved.
+- PASS — import and diff checks; auxiliary sandbox TCP and initial audio fallback diagnostics are environment limitations, not native platform acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- PASS — python -m unittest tools.founding_nine.test_inventory tools.founding_nine.test_inventory_fencing -v:24/24 (19 inventory,5 actual witness-composition).
+- PASS — full service/enrollment/coordinator/inventory/composition regression59/59 with approved loopback HTTP execution.
+- PASS — subprocess deaths before financial commit roll back buyer debit, sale/custody and operation receipt; post-commit death requires exact witness post-state recovery and retry charges once.
+- PASS — concurrent double sale/overspend/reservation/cancel races, replay/payload mismatch, wrong-owner/report-role rejection, expiry, revoked host/credentials, clone/stale incarnation, missing witness and balanced financial tamper.
+- Initial fixture-only KeyError corrected to preserve enrollment recipient original credential; no runtime fix required for that setup error.
+- NOT_RUN — native Windows/removable medium, remote authentication, real shared harvest provenance, production witness/quorum, public deployment or live payments.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
+
+## [2026-12-06T03:08:39Z · Independent shared inventory custody and witness review completed](events/inventory-independent-security-reviewed.json)
+
+- PASS — python -m unittest tools.founding_nine.test_inventory -v at2646f47:19/19.
+- PASS — independent temporary witnessed scenarios: issuance retry after gift, rollback after buyer debit, atomic sale, stale coordinator clone denial, historical receipt replay after onward gift without extra payment/ownership rewind.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f50da6db21de2e2ec53885157f468596c7783c4b)

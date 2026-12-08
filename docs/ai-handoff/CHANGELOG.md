@@ -228,3 +228,51 @@
 - Registered actual resumed agent assignments while preserving history.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0e9bb1fb0310d48815d1efe5faa772fa99c4913)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- Source14e0167 strict Godot transcript validator; source9049933 native report and safe integration plan.
+- Native run47601149543 SUCCESS at14e0167; previous run47508531808 failed the transcript gate after an actual PASS colon output.
+- Isolated integration75e3cd2 composes completed #43–45/#48–52 and #50 event union without changing main; registry records actual finish_windows_integration contribution.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- Source4fff92a extends existing Authority with a distinct public-key credential registry and one-use expiring purpose/principal/revision-bound challenges.
+- Successful key login rotates existing software bearer while preserving Garden ID, balance and starter receipt; key replacement/revocation requires a live key assertion. Lost-all-keys fails closed.
+- Root source review identified implicit executescript commit outside witness admission; constructor now uses write=True and individual DDL, protected by guarded transaction regression.
+- Appended actual agent outcome in AGENT_REGISTRY.md without replacing prior history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- Source a675cca: tools/founding_nine/coordinator.py, test_coordinator.py and docs/founding-nine/COORDINATOR_WITNESS.md.
+- FencedAuthority wraps existing commands through connection(write=True); no service.py or real save migration changes.
+- Agent registry records actual resumed finish-fencing contribution and precise remaining gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Source9a9ae23 adds daisy/lavender recipes and four seed shortcuts without new species, schemas or geometry; existing basil/cosmos values remain unchanged.
+- Maintained agent registry with actual resumed contributor; all prior event files remain intact.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- Runtime2646f47 adds inventory custody, unique source events, owner gifts, buyer-bound sales, idempotent operations and aggregate reconciliation.
+- Sourcea0ff89e composes coordinator#55 and adds five actual witness integration cases; inventory draft#58 is stacked on #55, itself dependent on #52.
+- Seller host/epoch and active credential set bind consent; migration, host revocation, credential rotation and self-revocation invalidate old offers.
+- Appended actual finish-inventory contribution to AGENT_REGISTRY.md; prior events preserved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
+
+## [2026-12-06T03:08:39Z · Independent shared inventory custody and witness review completed](events/inventory-independent-security-reviewed.json)
+
+- Added docs/founding-nine/INVENTORY_SECURITY_REVIEW_2026-12-06.md and actual follow-up agent registry entry.
+- Reviewed inventory2646f47 and coordinatora675cca composition without editing either author source.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f50da6db21de2e2ec53885157f468596c7783c4b)

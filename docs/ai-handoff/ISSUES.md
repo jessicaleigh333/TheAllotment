@@ -193,3 +193,42 @@
 - Physical hardware/removable-media/native acceptance will be distinguished from virtual or Linux checks.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0e9bb1fb0310d48815d1efe5faa772fa99c4913)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- NOT_RUN — interactive consumer-Windows install, actual two-distinct-source-build lifecycle/manual rollback, physical removable media/drive-letter/safe-eject/durability, production channel and Authenticode acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- Production bootstrap/recovery identity proof, request/rate limits, challenge retention and external-witness identity rollback binding remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- BLOCKED production — independently operated nonrollbackable/consensus-backed witness and enforced mediated database access are not implemented by local files.
+- NOT_RUN — native Windows, removable-media, real network partitions/quorum, root-host resistance and production-scale fingerprint performance.
+- Combined inventory/WebAuthn witness composition and independent security review remain separate acceptance checks.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Native Windows execution and owner visual approval remain open.
+- No new biology/season simulation or shared item minting is claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- Independent primary review pending; secure production witness and vetted shared biological events remain separate acceptance gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
+
+## [2026-12-06T03:08:39Z · Independent shared inventory custody and witness review completed](events/inventory-independent-security-reviewed.json)
+
+- Production trusted issuance, durable external witness/consensus, server time/recovery, multiplayer adapter and deployment acceptance remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f50da6db21de2e2ec53885157f468596c7783c4b)
