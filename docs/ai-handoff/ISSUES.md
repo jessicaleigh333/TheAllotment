@@ -263,3 +263,11 @@
 - Physical removablemedia and GardenKey tests, nonrollbackable independent witness/quorum and production security remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/0072f401fe5bb5f5ca1b251a88439d2ce9fa8f2d)
+
+## [2026-12-08T05:17:19Z · Round three prototypes integrated and verified for owner review](events/issue47-round3-final-reviewed.json)
+
+- NOT_RUN — interactive two-distinct-source-build consumer-Windows install/update/rollback, physical USB/SSD drive-letter/safe-eject/unplug and new encrypted helper native packaging/pipe tests.
+- OPEN — physical FIDO2 compatibility/trusted attestation and lost-all-keys policy; secure unlock/recovery UI, responsiveness, zeroization and whole-container rollback; nonrollbackable independent witness/quorum and raw DB enforcement.
+- OPEN — vetted authoritative shared harvest/issuance provenance, production owner OAuth/TLS/security review and Steward connector publication. Real USD/payment records and physical appliance health remain unavailable.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a03cbedcf17b45189ce67db6e427ffd3c3efdf91)

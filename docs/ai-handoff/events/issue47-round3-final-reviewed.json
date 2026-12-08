@@ -1,0 +1,74 @@
+{
+  "title": "Round three prototypes integrated and verified for owner review",
+  "status": "tested",
+  "summary": "Published focused development PRs53–58 and63 plus consolidated report62. Exact combined runtime0327dbf passed128 Python cases without skips/errors and11 actual Godot suites;5 distribution checks passed separately. Native Windows verification-only CI passed at14e0167. All eight assignments have bounded development evidence and explicit remaining acceptance gates; no production/main integration occurred.",
+  "pr": 62,
+  "conversation": [
+    "Owner: Continue development under issues47/46/34/30, use parallel work, preserve saves and economic decisions, test adversarially and publish reviewable branches/reports.",
+    "Codex: Resumed partial work, addressed independent review findings, preserved event/agent history and verified the composed runtime with fictional isolated data."
+  ],
+  "changes": [
+    "Dependency and assignment mapping: docs/founding-nine/ROUND3_RECONCILIATION.md; each of the eight original assignments links to concrete PR evidence and remaining gates.",
+    "#53 Windows source14e0167/report97230a3; #54 WebAuthn source4fff92a/reportd2a1492; #55 witness sourcea675cca/report2c1f4b1; #56 plants source9a9ae23/report77b0691; #57 corrected scoped reporting runtimebeadce9/report2854ce4; #58 inventory runtime2646f47/compositiona0ff89e/reportef5733c; #63 encrypted runtimeb9c9bd4/report9de70a1.",
+    "Independent inventory review sourcef50da6d/reportb00e974 and active-save review sourceab57d24/report6a6b160 preserved with exact event bytes and actual registry histories.",
+    "Final combined runtime0327dbf and supporting document source53452d6 are durable on codex/47-round3-combined head1df67176c8ecd0c7946d686bf1a67d8501f8b5d4; later report/registry merges changed no runtime code.",
+    "Private offline Runes/plants remain outside authoritative shared provenance; permanent Garden/profile/plant IDs and production40000/editor450 atrium decisions are preserved."
+  ],
+  "tests": [
+    "PASS — exact combined0327dbf one Python run128/128 in99.894s, no skips/failures/errors:82 authority/security/composition,27 encrypted export/generation with actual Godot ZIP,15 active encrypted working-store and4 handoff cases.",
+    "PASS — exact combined0327dbf actualGodot4.6.3 import exit0 and11 suites on fresh disposable XDG roots: active encryption, four harvest varieties, prior seed-to-sale, vault, profiles, market, production40000 greenhouse, guides, portable snapshot, all16 growth profiles and ground cover.",
+    "PASS — separately5 distribution Python transcript/evidence tests; reporting closeout reran4/4 handoff/dispatch tests with generated validation and diff checks.",
+    "PASS — native Windows verification-only run47601149543 exact14e0167: signed protocol, disposable-key Windows export, actual exported game smoke and3 exported-save checks; release-key access and release creation skipped.",
+    "VERIFIED — published lane exact-head handoff CI53/54/55/56/58 successful; #56 catalog successful; #57 handoff successful at2854ce4; #63 at9de70a1 has successful handoff47992588573 and catalog47992588568. Report62 exact-head workflow must be rechecked after this final push.",
+    "REVIEW — expiry-after-admission, schema transaction guards, seller consent revocation, fail-closed unlock/lock, bounded legacy reads and recovery CAS findings were corrected before final composition; earlier setup/rerun evidence remains historical, not hidden."
+  ],
+  "decisions": [
+    "Treat all results as development prototype evidence. Native consumer installation/media, physical authentication and production distributed trust are separate acceptance gates.",
+    "Witness adapters must guard the same authority transaction for identity, inventory, ledger and scoped reports. Cloning both local witness and coordinator can still fork; production quorum/nonrollbackability is not claimed.",
+    "WebAuthn uses the maintained FIDO2 verifier with virtual standards fixtures; no physical-device or attestation-trust proof. Active saves use maintained crypto through private pipes; secure UI/native helper packaging remains unapproved.",
+    "Preserve immutable source events and append actual agent histories; regenerate reports after union. No automatic main merge, release, deployment, production payments, hardware purchase or destructive real-save migration."
+  ],
+  "issues": [
+    "NOT_RUN — interactive two-distinct-source-build consumer-Windows install/update/rollback, physical USB/SSD drive-letter/safe-eject/unplug and new encrypted helper native packaging/pipe tests.",
+    "OPEN — physical FIDO2 compatibility/trusted attestation and lost-all-keys policy; secure unlock/recovery UI, responsiveness, zeroization and whole-container rollback; nonrollbackable independent witness/quorum and raw DB enforcement.",
+    "OPEN — vetted authoritative shared harvest/issuance provenance, production owner OAuth/TLS/security review and Steward connector publication. Real USD/payment records and physical appliance health remain unavailable."
+  ],
+  "screenshots": [
+    "[Four-variety seed shortcuts](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-plant-varieties/docs/ai-handoff/evidence/harvest-varieties-47/variety-seeds.png) — actual rendered fictional fixture; owner visual approval open.",
+    "[Lavender sale](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-plant-varieties/docs/ai-handoff/evidence/harvest-varieties-47/lavender-sale.png) — actual rendered fixture, local prototype values.",
+    "[Private scoped Steward](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-steward-scopes/docs/ai-handoff/evidence/steward-round3/dashboard.png) — actual authorized800x480 aggregate capture, no player identifiers."
+  ],
+  "next": [
+    "Review #48 -> #49 -> #51 -> #52; review #53 on #43, #56 on #44 and unchanged #45 economics. Then review #54/#57 on #52, #55 -> #58, and #63 on #51; #62 is the consolidated event/registry evidence.",
+    "Choose a reviewed candidate and repeat native verification there; perform the approved physical Windows/media/two-build drill using disposable profiles before release claims.",
+    "Complete real witness/quorum and operational recovery, physical Garden Key tests, secure active-save helper/UI delivery and trusted shared issuance before connected economy activation.",
+    "Recheck exact-head CI and composed regressions when runtime changes; preserve event unions and obtain explicit owner direction before any main merge or release."
+  ],
+  "backlog": {
+    "execution-handoff": "P1 · #62 consolidated tested development evidence published; owner review and production/native gates remain open",
+    "founding-nine": "P1 · #53–58/#63 bounded prototypes tested in combined0327dbf; no main merge or production activation",
+    "founding-nine-enrollment": "P1 · #52 published; #54 authentication/#55 witness/#58 inventory development follow-ups tested; real distributed/hardware gates open",
+    "central-rune-ledger": "P1 · #55 witness and #58 atomic custody/Rune sales tested together; real nonrollbackable production authority open",
+    "encrypted-local-backup": "P1 · #51 exports plus #63 opt-in active encrypted saves/recovery tested; secure native packaging/UI/media acceptance open",
+    "garden-key-authentication": "P1 · #54 standards-based virtual WebAuthn verified; physical hardware/attestation acceptance NOT_RUN",
+    "shared-inventory": "P1 · #58 authoritative fictional custody/sales/replay and witness composition tested; shared harvest issuance provenance gated",
+    "harvesting": "P1 · #56 four existing varieties seed/maturity/harvest/sale/reopen/Diary tested; real growth and existing IDs retained",
+    "steward-reporting": "P2 · #57 scoped read-only UTC aggregates/dashboard tested; remote auth/device health/connector publication gated",
+    "windows-release": "P0 · #53 native CI signed protocol/export/game/save checks pass; interactive two-build and physical removable media acceptance NOT_RUN"
+  },
+  "id": "issue47-round3-final-reviewed",
+  "timestamp": "2026-12-08T05:17:19Z",
+  "branch": "codex/47-round3-handoff",
+  "commit": "a03cbedcf17b45189ce67db6e427ffd3c3efdf91",
+  "files": [
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/BACKLOG.md",
+    "docs/ai-handoff/CHANGELOG.md",
+    "docs/ai-handoff/DECISIONS.md",
+    "docs/ai-handoff/ISSUES.md",
+    "docs/ai-handoff/LATEST.md",
+    "docs/ai-handoff/TEST_RESULTS.md",
+    "docs/ai-handoff/events/issue47-round3-combined-verified.json",
+    "docs/founding-nine/ROUND3_COMBINED_VERIFICATION.md"
+  ]
+}

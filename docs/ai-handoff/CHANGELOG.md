@@ -315,3 +315,13 @@
 - Documented source/dependency/test details in docs/founding-nine/ROUND3_COMBINED_VERIFICATION.md; preserved event bytes across9source heads and restored canonical maintained registry.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/0072f401fe5bb5f5ca1b251a88439d2ce9fa8f2d)
+
+## [2026-12-08T05:17:19Z · Round three prototypes integrated and verified for owner review](events/issue47-round3-final-reviewed.json)
+
+- Dependency and assignment mapping: docs/founding-nine/ROUND3_RECONCILIATION.md; each of the eight original assignments links to concrete PR evidence and remaining gates.
+- #53 Windows source14e0167/report97230a3; #54 WebAuthn source4fff92a/reportd2a1492; #55 witness sourcea675cca/report2c1f4b1; #56 plants source9a9ae23/report77b0691; #57 corrected scoped reporting runtimebeadce9/report2854ce4; #58 inventory runtime2646f47/compositiona0ff89e/reportef5733c; #63 encrypted runtimeb9c9bd4/report9de70a1.
+- Independent inventory review sourcef50da6d/reportb00e974 and active-save review sourceab57d24/report6a6b160 preserved with exact event bytes and actual registry histories.
+- Final combined runtime0327dbf and supporting document source53452d6 are durable on codex/47-round3-combined head1df67176c8ecd0c7946d686bf1a67d8501f8b5d4; later report/registry merges changed no runtime code.
+- Private offline Runes/plants remain outside authoritative shared provenance; permanent Garden/profile/plant IDs and production40000/editor450 atrium decisions are preserved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a03cbedcf17b45189ce67db6e427ffd3c3efdf91)

@@ -70,3 +70,11 @@
 - [Scoped dashboard](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-steward-scopes/docs/ai-handoff/evidence/steward-round3/dashboard.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
+
+## [2026-12-08T05:17:19Z · Round three prototypes integrated and verified for owner review](events/issue47-round3-final-reviewed.json)
+
+- [Four-variety seed shortcuts](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-plant-varieties/docs/ai-handoff/evidence/harvest-varieties-47/variety-seeds.png) — actual rendered fictional fixture; owner visual approval open.
+- [Lavender sale](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-plant-varieties/docs/ai-handoff/evidence/harvest-varieties-47/lavender-sale.png) — actual rendered fixture, local prototype values.
+- [Private scoped Steward](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-steward-scopes/docs/ai-handoff/evidence/steward-round3/dashboard.png) — actual authorized800x480 aggregate capture, no player identifiers.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a03cbedcf17b45189ce67db6e427ffd3c3efdf91)

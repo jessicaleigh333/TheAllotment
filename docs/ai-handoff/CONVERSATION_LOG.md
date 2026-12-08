@@ -175,3 +175,10 @@
 - Codex: Resumed preserved partial work, fixed recovery CAS and failed-unlock/read-boundary findings, verified native Godot and adversarial Python cases, and published a focused dependent draft.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)
+
+## [2026-12-08T05:17:19Z · Round three prototypes integrated and verified for owner review](events/issue47-round3-final-reviewed.json)
+
+- Owner: Continue development under issues47/46/34/30, use parallel work, preserve saves and economic decisions, test adversarially and publish reviewable branches/reports.
+- Codex: Resumed partial work, addressed independent review findings, preserved event/agent history and verified the composed runtime with fictional isolated data.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a03cbedcf17b45189ce67db6e427ffd3c3efdf91)

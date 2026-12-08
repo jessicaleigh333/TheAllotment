@@ -353,3 +353,14 @@
 - PASS — sourceeventbyte union against9heads, generatorcheck,diffcheck and no runtime changes after0327dbf; intentional duplicateZIPmember warning only.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/0072f401fe5bb5f5ca1b251a88439d2ce9fa8f2d)
+
+## [2026-12-08T05:17:19Z · Round three prototypes integrated and verified for owner review](events/issue47-round3-final-reviewed.json)
+
+- PASS — exact combined0327dbf one Python run128/128 in99.894s, no skips/failures/errors:82 authority/security/composition,27 encrypted export/generation with actual Godot ZIP,15 active encrypted working-store and4 handoff cases.
+- PASS — exact combined0327dbf actualGodot4.6.3 import exit0 and11 suites on fresh disposable XDG roots: active encryption, four harvest varieties, prior seed-to-sale, vault, profiles, market, production40000 greenhouse, guides, portable snapshot, all16 growth profiles and ground cover.
+- PASS — separately5 distribution Python transcript/evidence tests; reporting closeout reran4/4 handoff/dispatch tests with generated validation and diff checks.
+- PASS — native Windows verification-only run47601149543 exact14e0167: signed protocol, disposable-key Windows export, actual exported game smoke and3 exported-save checks; release-key access and release creation skipped.
+- VERIFIED — published lane exact-head handoff CI53/54/55/56/58 successful; #56 catalog successful; #57 handoff successful at2854ce4; #63 at9de70a1 has successful handoff47992588573 and catalog47992588568. Report62 exact-head workflow must be rechecked after this final push.
+- REVIEW — expiry-after-admission, schema transaction guards, seller consent revocation, fail-closed unlock/lock, bounded legacy reads and recovery CAS findings were corrected before final composition; earlier setup/rerun evidence remains historical, not hidden.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a03cbedcf17b45189ce67db6e427ffd3c3efdf91)

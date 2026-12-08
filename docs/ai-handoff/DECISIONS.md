@@ -256,3 +256,12 @@
 - Preserve private offline state, Garden/plantIDs, growth clocks, existing economics and append-only handoff history.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/0072f401fe5bb5f5ca1b251a88439d2ce9fa8f2d)
+
+## [2026-12-08T05:17:19Z · Round three prototypes integrated and verified for owner review](events/issue47-round3-final-reviewed.json)
+
+- Treat all results as development prototype evidence. Native consumer installation/media, physical authentication and production distributed trust are separate acceptance gates.
+- Witness adapters must guard the same authority transaction for identity, inventory, ledger and scoped reports. Cloning both local witness and coordinator can still fork; production quorum/nonrollbackability is not claimed.
+- WebAuthn uses the maintained FIDO2 verifier with virtual standards fixtures; no physical-device or attestation-trust proof. Active saves use maintained crypto through private pipes; secure UI/native helper packaging remains unapproved.
+- Preserve immutable source events and append actual agent histories; regenerate reports after union. No automatic main merge, release, deployment, production payments, hardware purchase or destructive real-save migration.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a03cbedcf17b45189ce67db6e427ffd3c3efdf91)
