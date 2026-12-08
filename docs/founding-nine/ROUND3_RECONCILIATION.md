@@ -69,6 +69,22 @@ not a claim that all eight product acceptance areas are complete.
    two-build update/rollback, drive-letter changes and safe-eject/unplug remain
    separate operator acceptance. Nothing in this plan authorizes a main merge.
 
+## Final combined development verification
+
+Exact runtime source0327dbf passed all128 Python cases in one run with no skips
+or errors:82 authority/security cases (including three actual cross-module
+witness checks),27 backup/generation cases using an actual Godot snapshot,
+15 encrypted working-store cases and four handoff cases. The run completed in
+99.894seconds. Five distribution Python checks passed separately. All11 actual
+Godot suites passed on fresh disposable XDG roots: active encryption, four
+harvest varieties, previous seed-to-sale, vault, profiles, market, production
+40,000 atrium, guides, portable snapshot, all16 growth profiles and ground cover.
+Godot import exited0. Later report/registry merges changed no runtime code.
+
+This combined Linux development run does not replace native Windows or physical
+hardware acceptance of the new modules. Exact source and durable integration
+branch are indexed in the final generated milestone.
+
 ## Evidence and limits
 
 The previous completed-source integration75e3cd2 passed eight Godot suites and
