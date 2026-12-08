@@ -188,6 +188,12 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
 
+## [2026-12-06T03:03:18Z · Issue47 round3 resumed across isolated development branches](events/issue47-round3-resumed.json)
+
+- Physical hardware/removable-media/native acceptance will be distinguished from virtual or Linux checks.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0e9bb1fb0310d48815d1efe5faa772fa99c4913)
+
 ## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
 
 - NOT_RUN — interactive consumer-Windows install, actual two-distinct-source-build lifecycle/manual rollback, physical removable media/drive-letter/safe-eject/durability, production channel and Authenticode acceptance.
@@ -220,6 +226,12 @@
 - Independent primary review pending; secure production witness and vetted shared biological events remain separate acceptance gates.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
+
+## [2026-12-06T03:08:39Z · Independent shared inventory custody and witness review completed](events/inventory-independent-security-reviewed.json)
+
+- Production trusted issuance, durable external witness/consensus, server time/recovery, multiplayer adapter and deployment acceptance remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f50da6db21de2e2ec53885157f468596c7783c4b)
 
 ## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
 

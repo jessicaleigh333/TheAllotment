@@ -1,0 +1,25 @@
+{
+  "title": "Issue47 round3 resumed across isolated development branches",
+  "status": "in progress",
+  "summary": "Preserved interrupted partial implementations and resumed six actual delegated lanes plus primary scoped Steward reporting. Published PRs43-45/48-52 remain open drafts; no main merge.",
+  "conversation": [
+    "Owner: Continue issues47/46/34/30; publish reviewable development branches and GitHub reports.",
+    "Codex: Resumed native verification, coordinator and ledger safety, active encryption/recovery, FIDO2, inventory, plant variety and private reporting work."
+  ],
+  "changes": [
+    "Registered actual resumed agent assignments while preserving history."
+  ],
+  "issues": [
+    "Physical hardware/removable-media/native acceptance will be distinguished from virtual or Linux checks."
+  ],
+  "next": [
+    "Review frozen security boundaries and publish focused dependent PRs; run combined regressions and union milestone history."
+  ],
+  "id": "issue47-round3-resumed",
+  "timestamp": "2026-12-06T03:03:18Z",
+  "branch": "codex/47-round3-handoff",
+  "commit": "a0e9bb1fb0310d48815d1efe5faa772fa99c4913",
+  "files": [
+    "docs/ai-handoff/AGENT_REGISTRY.md"
+  ]
+}

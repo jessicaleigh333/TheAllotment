@@ -223,6 +223,12 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)
 
+## [2026-12-06T03:03:18Z · Issue47 round3 resumed across isolated development branches](events/issue47-round3-resumed.json)
+
+- Registered actual resumed agent assignments while preserving history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0e9bb1fb0310d48815d1efe5faa772fa99c4913)
+
 ## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
 
 - Source14e0167 strict Godot transcript validator; source9049933 native report and safe integration plan.
@@ -263,6 +269,13 @@
 - Appended actual finish-inventory contribution to AGENT_REGISTRY.md; prior events preserved.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
+
+## [2026-12-06T03:08:39Z · Independent shared inventory custody and witness review completed](events/inventory-independent-security-reviewed.json)
+
+- Added docs/founding-nine/INVENTORY_SECURITY_REVIEW_2026-12-06.md and actual follow-up agent registry entry.
+- Reviewed inventory2646f47 and coordinatora675cca composition without editing either author source.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f50da6db21de2e2ec53885157f468596c7783c4b)
 
 ## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
 
