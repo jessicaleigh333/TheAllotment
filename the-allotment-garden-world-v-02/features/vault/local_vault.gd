@@ -34,7 +34,7 @@ func configure(target: Node3D) -> void:
 func read_session() -> Dictionary:
  var path := save_root+"session.json"
  if not SaveIO.exists(path): return {}
- var text := SaveIO.read_text(path)
+ var text := SaveIO.read_text(path,16384)
  if text.is_empty() or text.to_utf8_buffer().size() > 16384:
   last_error = "Vault session could not be read. Existing saves were kept."
   return {}

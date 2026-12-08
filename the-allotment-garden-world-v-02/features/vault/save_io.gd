@@ -79,10 +79,21 @@ static func exists(path: String) -> bool:
 	var key := path.trim_prefix("user://")
 	return _pending.has(key) or _files.has(key)
 
-static func read_text(path: String) -> String:
-	if not handles(path): return FileAccess.get_file_as_string(path)
+static func read_text(path: String, max_bytes: int = 32000000) -> String:
+	if max_bytes < 0: return ""
+	if not handles(path):
+		var file := FileAccess.open(path,FileAccess.READ)
+		if file == null: return ""
+		var length := file.get_length()
+		if length > max_bytes: return ""
+		# Read at most the checked length plus one. A concurrently appended or
+		# truncated legacy file is rejected without reading unbounded contents.
+		var bytes := file.get_buffer(length+1)
+		if bytes.size() != length: return ""
+		return bytes.get_string_from_utf8()
 	var key := path.trim_prefix("user://")
-	return str(_pending.get(key,_files.get(key,"")))
+	var text := str(_pending.get(key,_files.get(key,"")))
+	return text if text.to_utf8_buffer().size() <= max_bytes else ""
 
 static func directory_exists(path: String) -> bool:
 	if not handles(path): return DirAccess.dir_exists_absolute(path)

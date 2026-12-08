@@ -381,7 +381,7 @@ func load_from(path: String = "") -> bool:
 	if not SaveIO.exists(path):
 		last_error = "No saved landscaping exists for this garden yet."
 		return false
-	var text := SaveIO.read_text(path)
+	var text := SaveIO.read_text(path,32000000)
 	if text.is_empty() or text.to_utf8_buffer().size() > 32000000:
 		last_error = "The landscaping save cannot be read."
 		return false

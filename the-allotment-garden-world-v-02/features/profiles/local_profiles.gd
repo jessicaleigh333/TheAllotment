@@ -11,7 +11,7 @@ func _init(index_path: String = INDEX) -> void:
 func read() -> Dictionary:
 	if not SaveIO.exists(path):
 		return {"version":1,"active":"","profiles":[]}
-	var text := SaveIO.read_text(path)
+	var text := SaveIO.read_text(path,262144)
 	if text.is_empty() or text.to_utf8_buffer().size() > 262144:
 		return {}
 	var parser := JSON.new()

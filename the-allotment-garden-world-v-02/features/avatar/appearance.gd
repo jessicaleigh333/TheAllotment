@@ -30,7 +30,7 @@ static func validate(data: Variant) -> Dictionary:
 static func load_saved(path: String = "") -> Dictionary:
 	if path.is_empty(): path = preload("res://features/profiles/local_profiles.gd").save_root()+"avatar/appearance.json"
 	if not SaveIO.exists(path): return defaults()
-	var text := SaveIO.read_text(path)
+	var text := SaveIO.read_text(path,65536)
 	if text.to_utf8_buffer().size() > 65536: return defaults()
 	var data = JSON.parse_string(text)
 	if not data is Dictionary or data.get("schema_version",0) != 1: return defaults()
