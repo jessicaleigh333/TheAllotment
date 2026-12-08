@@ -168,3 +168,10 @@
 - Codex: Independently reviewed persistence and recovery, relayed legacy bounded-read regression and verified author corrections.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Owner: Continue issue47/46 development, implement encrypted active working saves, crash recovery and safe credential recovery; publish reviewable development branches with evidence.
+- Codex: Resumed preserved partial work, fixed recovery CAS and failed-unlock/read-boundary findings, verified native Godot and adversarial Python cases, and published a focused dependent draft.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)

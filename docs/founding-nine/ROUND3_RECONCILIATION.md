@@ -17,7 +17,7 @@ or release instruction. Current PR state supersedes a historical milestone.
 | #56 additional harvest varieties | #44 | Source9a9ae23; existing species/IDs and real elapsed-day growth retained |
 | #57 scoped Steward | #52 | Corrected runtimebeadce9; expiry after read admission, aggregate-only scopes |
 | #58 authoritative shared inventory | #55 | Runtime2646f47/compositiona0ff89e; custody and Rune settlement in one guarded transaction |
-| Active encrypted runtime saves | #51, separate closeout | Still being finalized/reviewed at this checkpoint; record exact source and PR before integration acceptance |
+| #63 active encrypted runtime saves | #51 | Runtimeb9c9bd4; actual opt-in Godot writers and recovery independently reviewed; native helper/UI delivery remains gated |
 | #62 consolidated handoff | #50 | Event/registry union and cross-review evidence only |
 
 #43/#44/#45 remain separate focused reviews. #45 retains 40,000 production Runes

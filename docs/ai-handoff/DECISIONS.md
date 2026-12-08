@@ -241,3 +241,11 @@
 - No source edits were made in author worktree; all findings relayed to author before final freeze.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Once encrypted intent is attempted, failed unlock, explicit lock and uncertain helper responses never fall back to plaintext user JSON; retry requires explicit reopen.
+- Global title_settings.cfg and engine caches/logs are outside the enumerated private profile JSON boundary. Host-memory/code control and already copied old backups cannot be revoked.
+- Private recovered Rune/plant state cannot mint or restore shared authoritative value. No custom cryptographic primitive, network listener, secret CLI argument or secret environment variable.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)

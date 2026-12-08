@@ -298,3 +298,12 @@
 - Actual reviewer identity/status appended to agent registry; earlier history preserved.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Runtime7136d65 and final bounded-reader correctionb9c9bd4 on codex/47-active-encryption; stacked on #51.
+- Existing profile/market/session/avatar/landscaping/favorites JSON schemas now read/write one encrypted current/previous workspace after explicit unlock; inactive legacy paths remain compatible, no implicit save adoption.
+- Revision plus exact-ciphertext CAS rejects live stale writers after fallback/restore reuses a numeric revision; independent recovery rotates secrets/master without changing Garden/profile/plant IDs.
+- Preserved prior event bytes and appended actual closeout/review agent history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)
