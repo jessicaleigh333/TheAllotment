@@ -154,3 +154,10 @@
 - Reviewer: Reviewed frozen source and ran existing plus independently constructed adverse scenarios.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f50da6db21de2e2ec53885157f468596c7783c4b)
+
+## [2026-12-08T05:08:36Z · Round three evidence union published; final save and integration checks pending](events/round3-union-published.json)
+
+- Owner: Resume the authorized development round under issues47/46/34/30; publish reviewable branches and evidence.
+- Codex: Resumed preserved work, imported seven unique lane/review events and appended actual resumed agent assignments.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)

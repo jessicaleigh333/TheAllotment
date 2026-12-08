@@ -227,3 +227,10 @@
 - UTC windows are bounded31days startinclusive/endexclusive; cumulative balances and windowflows are distinguished.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
+
+## [2026-12-08T05:08:36Z · Round three evidence union published; final save and integration checks pending](events/round3-union-published.json)
+
+- Keep differently sourced lane suites distinct; no single full-round combined result is asserted before final integration.
+- Publish code and reviewed development summaries only; no production merge, release, payment, hardware purchase or public deployment.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)

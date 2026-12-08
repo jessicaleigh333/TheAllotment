@@ -284,3 +284,10 @@
 - Appended actual primary/reviewer contribution history without replacing prior registry.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
+
+## [2026-12-08T05:08:36Z · Round three evidence union published; final save and integration checks pending](events/round3-union-published.json)
+
+- Sourcef4c3c9f preserves byte-exact event duplicates and append-only lane registry deltas; independent inventory review sourcef50da6d/reportb00e974 is included.
+- Published draft PRs53/54/55/56/58 remain open and mergeable at their verified heads; #57 corrected Steward sourcebeadce9 is recorded in its milestone.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)

@@ -315,3 +315,11 @@
 - PASS — actualChromium dashboard800x480 capture8cards/noverticaloverflow, reviewed for privatefields.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
+
+## [2026-12-08T05:08:36Z · Round three evidence union published; final save and integration checks pending](events/round3-union-published.json)
+
+- PASS — python -m unittest tools.ai_handoff.test_handoff tools.ai_handoff.test_dispatch -q:4/4.
+- PASS — generated validation, diff check and duplicate event byte comparison.
+- VERIFIED — exact-head AI handoff CI53/54/55/56/58 SUCCESS; #56 Master item catalog CI alsoSUCCESS.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)
