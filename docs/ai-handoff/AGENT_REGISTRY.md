@@ -94,3 +94,12 @@ All delegated deliverables above are complete for this session's bounded scopes.
 | architecture_review | primary | Independently review save boundary before fictional enrollment | Exact e243aaa source review and independent27/27 test run PASS; extra-file/restore/recovery findings corrected before freeze | Gate supports fictional scoped-enrollment contract tests only; production/F2 acceptance remains open |
 
 Aliases identify actual delegated agents in this session. Portable source snapshot stays in disposable test data and is not committed. A first push auto-review rejection was resolved by verifying the exact public canonical remote, authenticated push permission, reviewed source-only payload and the owner's explicit reviewable-PR instruction; the same push then succeeded. No release, deployment, automatic merge or game save upload occurred.
+
+## 2026-12-08 encrypted working-save closeout
+
+| Agent alias | Delegator | Assignment | Outcome | Evidence / limits |
+| --- | --- | --- | --- | --- |
+| encryption_closeout | primary | Resume preserved active-save adapter, address review findings, test and publish | Tested and published draft #63 | Runtime7136d65 plus bounded-reader correctionb9c9bd4; Python15working+27existingbackup cases passed across separate runs;8 actualGodot suites passed. No nativeWindows/helperpackaging or physicalmedia claim. |
+| encryption_review_closeout | primary | Independent cryptographic/persistence review | No remaining blocker for opt-in prototype scope | Independently15Python cases and finalGodotfixture passed; found boundedlegacyread regression and verified correction. Production gates retained. |
+
+Closeout preserved prior encrypted-export/generation events and registry history. Additional CAS testing found a same-revision stale-writer restore defect; exact-ciphertext CAS now rejects it. Failed-unlock tests use valid profile labels, and uncertainty latches writes closed until reopen. No main merge, player-data upload or destructive adoption.

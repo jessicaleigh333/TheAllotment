@@ -75,3 +75,11 @@
 - Recovered damaged stores are read-only; recover_into creates a new encrypted root, preserving originals. Initial pre-HEAD interruption requires recommit original snapshot into a new root; orphan ciphertext is never auto-adopted.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Once encrypted intent is attempted, failed unlock, explicit lock and uncertain helper responses never fall back to plaintext user JSON; retry requires explicit reopen.
+- Global title_settings.cfg and engine caches/logs are outside the enumerated private profile JSON boundary. Host-memory/code control and already copied old backups cannot be revoked.
+- Private recovered Rune/plant state cannot mint or restore shared authoritative value. No custom cryptographic primitive, network listener, secret CLI argument or secret environment variable.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)

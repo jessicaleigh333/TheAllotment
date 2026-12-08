@@ -1,0 +1,53 @@
+{
+  "title": "Encrypted active working saves and independent recovery verified",
+  "status": "tested",
+  "summary": "Draft #63 adds an opt-in actual Godot encrypted runtime persistence boundary using established AES-GCM/scrypt via an inherited private pipe, preserving inactive legacy saves and permanent Garden IDs. Independent review findings addressed; native delivery gates remain open.",
+  "pr": 63,
+  "conversation": [
+    "Owner: Continue issue47/46 development, implement encrypted active working saves, crash recovery and safe credential recovery; publish reviewable development branches with evidence.",
+    "Codex: Resumed preserved partial work, fixed recovery CAS and failed-unlock/read-boundary findings, verified native Godot and adversarial Python cases, and published a focused dependent draft."
+  ],
+  "changes": [
+    "Runtime7136d65 and final bounded-reader correctionb9c9bd4 on codex/47-active-encryption; stacked on #51.",
+    "Existing profile/market/session/avatar/landscaping/favorites JSON schemas now read/write one encrypted current/previous workspace after explicit unlock; inactive legacy paths remain compatible, no implicit save adoption.",
+    "Revision plus exact-ciphertext CAS rejects live stale writers after fallback/restore reuses a numeric revision; independent recovery rotates secrets/master without changing Garden/profile/plant IDs.",
+    "Preserved prior event bytes and appended actual closeout/review agent history."
+  ],
+  "tests": [
+    "PASS — fifteen working-save Python cases at7136d65; finalb9c9bd4 changes only Godot readers, Python blobs unchanged. Cases include process death, concurrent writers, ENOSPC injection, wrong key/tamper, exhausted revisions, stale writer/restorer after recovery, secret rotation and inherited pipes.",
+    "PASS — twenty-seven existing backup/generation cases atb9c9bd4 with actual disposable Godot portable ZIP, no skips. Duplicate ZIP-member fixture warning expected.",
+    "PASS — eight Godot4.6.3 suites atb9c9bd4 with fresh disposable XDG roots: actual active encryption, profiles, local vault, market, plant care, ground cover, avatar and portable vault.",
+    "PASS — independent reviewer reran fifteen Python cases and final actual Godot encrypted fixture; inspected preserved size limits before legacy file reads.",
+    "FIXED — independent review found inactive reader allocation limits lost during adapter introduction; bounded FileAccess reads restore caller caps. Additional closeout adversarial reproducer found accepted stale writer after same-revision restore; digest CAS regression now passes.",
+    "NOT_RUN — native Windows helper/pipe/locking, secure unlock/recovery UI, packaged runtime dependency distribution, physical removable-media/eject/power-loss and production security acceptance."
+  ],
+  "decisions": [
+    "Once encrypted intent is attempted, failed unlock, explicit lock and uncertain helper responses never fall back to plaintext user JSON; retry requires explicit reopen.",
+    "Global title_settings.cfg and engine caches/logs are outside the enumerated private profile JSON boundary. Host-memory/code control and already copied old backups cannot be revoked.",
+    "Private recovered Rune/plant state cannot mint or restore shared authoritative value. No custom cryptographic primitive, network listener, secret CLI argument or secret environment variable."
+  ],
+  "issues": [
+    "Opt-in development API only: trusted helper/interpreter/dependencies, secure UI and process lifecycle, synchronous responsiveness, native media guarantees and explicit legacy adoption remain delivery gates."
+  ],
+  "next": [
+    "Review #63 after #51; compose with gameplay #56 in isolated integration and preserve source events.",
+    "Complete secure unlock/recovery UI and helper packaging plus native Windows/removable-media acceptance before enabling automatic startup or release."
+  ],
+  "backlog": {
+    "encrypted-active-saves": "P1 · #63 opt-in actual Godot encrypted runtime boundary tested/reviewed · packaging/UI/native media acceptance open",
+    "encrypted-local-backup": "P1 · encrypted active recovery/free local copy plus existing export/generation tests passed · physical media acceptance open"
+  },
+  "id": "active-working-saves-runtime-tested",
+  "timestamp": "2026-12-08T05:13:29Z",
+  "branch": "codex/47-active-encryption",
+  "commit": "b9c9bd4b901c2b19625a0f061378882e4d1d7446",
+  "files": [
+    "the-allotment-garden-world-v-02/features/avatar/appearance.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/ground_cover/surface_store.gd",
+    "the-allotment-garden-world-v-02/features/market/market_store.gd",
+    "the-allotment-garden-world-v-02/features/profiles/local_profiles.gd",
+    "the-allotment-garden-world-v-02/features/vault/local_vault.gd",
+    "the-allotment-garden-world-v-02/features/vault/save_io.gd",
+    "the-allotment-garden-world-v-02/tests/verify_active_encryption.gd"
+  ]
+}

@@ -100,3 +100,9 @@
 - Native capture produces a plaintext ZIP in explicit disposable/private storage. It is not committed or uploaded.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Opt-in development API only: trusted helper/interpreter/dependencies, secure UI and process lifecycle, synchronous responsiveness, native media guarantees and explicit legacy adoption remain delivery gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)

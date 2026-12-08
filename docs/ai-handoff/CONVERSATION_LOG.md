@@ -46,3 +46,10 @@
 - Codex portable_saves implemented a new dependent review branch on #49; architecture_review independently reviewed exact e243aaa and cleared fictional enrollment contract testing only.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Owner: Continue issue47/46 development, implement encrypted active working saves, crash recovery and safe credential recovery; publish reviewable development branches with evidence.
+- Codex: Resumed preserved partial work, fixed recovery CAS and failed-unlock/read-boundary findings, verified native Godot and adversarial Python cases, and published a focused dependent draft.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)

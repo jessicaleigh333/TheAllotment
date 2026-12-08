@@ -139,3 +139,14 @@
 - PASS — git diff --check. NOT RUN — native Windows/NTFS/exFAT, actual disk exhaustion, pulled USB, power loss or safe eject. ENOSPC/ENODEV tests inject faults rather than assert hardware evidence.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e243aaa5d696d8a5983786ee3cc1358542efbbc0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- PASS — fifteen working-save Python cases at7136d65; finalb9c9bd4 changes only Godot readers, Python blobs unchanged. Cases include process death, concurrent writers, ENOSPC injection, wrong key/tamper, exhausted revisions, stale writer/restorer after recovery, secret rotation and inherited pipes.
+- PASS — twenty-seven existing backup/generation cases atb9c9bd4 with actual disposable Godot portable ZIP, no skips. Duplicate ZIP-member fixture warning expected.
+- PASS — eight Godot4.6.3 suites atb9c9bd4 with fresh disposable XDG roots: actual active encryption, profiles, local vault, market, plant care, ground cover, avatar and portable vault.
+- PASS — independent reviewer reran fifteen Python cases and final actual Godot encrypted fixture; inspected preserved size limits before legacy file reads.
+- FIXED — independent review found inactive reader allocation limits lost during adapter introduction; bounded FileAccess reads restore caller caps. Additional closeout adversarial reproducer found accepted stale writer after same-revision restore; digest CAS regression now passes.
+- NOT_RUN — native Windows helper/pipe/locking, secure unlock/recovery UI, packaged runtime dependency distribution, physical removable-media/eject/power-loss and production security acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)
