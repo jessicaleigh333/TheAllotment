@@ -19,7 +19,7 @@ func _init(save_path: String = "", clock: Callable = Callable()) -> void:
 	_clock = clock
 	path = Profiles.save_root()+"market.json" if save_path.is_empty() else save_path
 	if not SaveIO.exists(path): return
-	var text := SaveIO.read_text(path)
+	var text := SaveIO.read_text(path,2000000)
 	var parser := JSON.new()
 	if text.is_empty() or text.to_utf8_buffer().size() > 2000000:
 		readable = false

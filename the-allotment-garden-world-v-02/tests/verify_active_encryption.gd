@@ -23,6 +23,10 @@ func verify() -> void:
 	legacy.store_string('{"legacy_fixture":"preserve original bytes"}')
 	legacy.close()
 	var legacy_bytes := FileAccess.get_file_as_bytes("user://market.json")
+	# The inactive adapter retains pre-read size guards instead of loading a
+	# whole corrupt legacy file before each reader notices its size.
+	assert(SaveIO.read_text("user://market.json",4).is_empty())
+	assert(SaveIO.read_text("user://market.json",legacy_bytes.size()) == legacy_bytes.get_string_from_utf8())
 	assert(not SaveIO.unlock("relative",GARDEN,PASSWORD,RECOVERY,true,python,helper))
 	assert(Profiles.new().create("No plaintext fallback").is_empty())
 	assert(not FileAccess.file_exists(Profiles.INDEX))
