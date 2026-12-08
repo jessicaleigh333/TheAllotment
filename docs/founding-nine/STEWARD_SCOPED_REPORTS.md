@@ -38,11 +38,11 @@ explicitly marks distributed coordinator freshness unavailable.
 
 ## Actual evidence and remaining gates
 
-Six tests cover scopes/roles, exact expiry, per-owner revocation, issuer
+Seven tests cover scopes/roles, exact expiry, per-owner revocation, issuer
 revocation, half-open flows, tamper detection, bounded inputs, private-field
 absence, actual loopback read-only methods and no-store responses. The default
 sandbox denied socket creation on the HTTP case; the identical case passed with
-approved loopback execution. Existing enrollment tests passed11/11. The actual
+approved loopback execution. Independent review reproduced an expiry-after-admission-wait bug; sourcebeadce9 fixes it by sampling time after the first authenticated snapshot read. A regression now rejects grants expiring during witness admission or database lock waits. Empty unknown queries are rejected. Independent actual witness composition checked guarded grant/report/revoke and stale-clone projection denial. Existing enrollment tests passed11/11. The actual
 authorized800×480 Chromium capture has eight cards and no vertical overflow:
 [dashboard](../ai-handoff/evidence/steward-round3/dashboard.png).
 
