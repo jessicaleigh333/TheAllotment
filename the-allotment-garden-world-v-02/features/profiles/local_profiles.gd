@@ -1,5 +1,6 @@
 extends RefCounted
 ## Local device profiles only. No passwords, remote accounts or ownership claims.
+const SaveIO := preload("res://features/vault/save_io.gd")
 const INDEX := "user://profiles/index.json"
 var path := INDEX
 var last_error := ""
@@ -8,13 +9,13 @@ func _init(index_path: String = INDEX) -> void:
 	path = index_path
 
 func read() -> Dictionary:
-	if not FileAccess.file_exists(path):
+	if not SaveIO.exists(path):
 		return {"version":1,"active":"","profiles":[]}
-	var file := FileAccess.open(path,FileAccess.READ)
-	if file == null or file.get_length() > 262144:
+	var text := SaveIO.read_text(path)
+	if text.is_empty() or text.to_utf8_buffer().size() > 262144:
 		return {}
 	var parser := JSON.new()
-	if parser.parse(file.get_as_text()) != OK: return {}
+	if parser.parse(text) != OK: return {}
 	var data = parser.data
 	if not data is Dictionary or data.get("version") != 1 or not data.get("profiles") is Array:
 		return {}
@@ -56,6 +57,7 @@ func create(display_name: String) -> String:
 	return id if _write(data) else ""
 
 func _copy_legacy(id: String) -> bool:
+	if SaveIO.handles(INDEX): return true # Explicit encrypted creation never imports plaintext legacy state.
 	var files: Array[String] = []
 	if FileAccess.file_exists("user://avatar/appearance.json"):
 		files.append("avatar/appearance.json")
@@ -81,6 +83,10 @@ func activate(id: String) -> bool:
 	return false
 
 func _write(data: Dictionary) -> bool:
+	if SaveIO.handles(path):
+		if SaveIO.write_json(path,data): return true
+		last_error = "Encrypted profiles could not be committed. Existing state was kept."
+		return false
 	if DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(path.get_base_dir())) != OK:
 		last_error = "Profiles could not be saved on this device."
 		return false
