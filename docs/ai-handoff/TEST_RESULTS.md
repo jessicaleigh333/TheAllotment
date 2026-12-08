@@ -343,3 +343,13 @@
 - NOT_RUN — native Windows helper/pipe/locking, secure unlock/recovery UI, packaged runtime dependency distribution, physical removable-media/eject/power-loss and production security acceptance.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)
+
+## [2026-12-08T05:16:16Z · Round three combined-source regressions verified](events/issue47-round3-combined-verified.json)
+
+- PASS — exact runtime0327dbf11Godot suites in fresh isolatedXDG roots: active encryption,4variety loop,seed-to-sale,vault,profiles,market,greenhouse40000,guides,portable,all16growth,groundcover.
+- PASS — one128-case combinedPython run in99.894seconds:82authority/security/composition +27backup/generation +15activeworking +4handoff; no skips/errors.
+- PASS — actual Godot-produced ZIP supplied to optional snapshot test; no skipped fixture represented as nativeWindows.
+- PASS —5separate distribution transcript/evidence safety tests; no native acceptance inferred.
+- PASS — sourceeventbyte union against9heads, generatorcheck,diffcheck and no runtime changes after0327dbf; intentional duplicateZIPmember warning only.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/0072f401fe5bb5f5ca1b251a88439d2ce9fa8f2d)

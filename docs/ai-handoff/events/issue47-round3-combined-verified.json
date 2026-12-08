@@ -1,0 +1,40 @@
+{
+  "title": "Round three combined-source regressions verified",
+  "status": "tested",
+  "summary": "Exact composed runtime0327dbf passed11 actualGodot suites,128combinedPython tests and5separate distribution tests with no skips. The supporting integration branch retains the reviewed source stack and byte-exact source-event union; no main merge or release.",
+  "pr": 62,
+  "changes": [
+    "Composed #53/#54/#55/#56/#57/#58 and active save #63 over completed-source75e3cd2; only report/registry conflicts, no runtime conflicts.",
+    "Added three actual cross-module tests for WebAuthn/Steward/inventory on the witness-guarded authority.",
+    "Documented source/dependency/test details in docs/founding-nine/ROUND3_COMBINED_VERIFICATION.md; preserved event bytes across9source heads and restored canonical maintained registry."
+  ],
+  "tests": [
+    "PASS — exact runtime0327dbf11Godot suites in fresh isolatedXDG roots: active encryption,4variety loop,seed-to-sale,vault,profiles,market,greenhouse40000,guides,portable,all16growth,groundcover.",
+    "PASS — one128-case combinedPython run in99.894seconds:82authority/security/composition +27backup/generation +15activeworking +4handoff; no skips/errors.",
+    "PASS — actual Godot-produced ZIP supplied to optional snapshot test; no skipped fixture represented as nativeWindows.",
+    "PASS —5separate distribution transcript/evidence safety tests; no native acceptance inferred.",
+    "PASS — sourceeventbyte union against9heads, generatorcheck,diffcheck and no runtime changes after0327dbf; intentional duplicateZIPmember warning only."
+  ],
+  "decisions": [
+    "Integration is a supporting development branch, not a main merge, release artifact or production approval.",
+    "Preserve private offline state, Garden/plantIDs, growth clocks, existing economics and append-only handoff history."
+  ],
+  "issues": [
+    "NativeWindows helper/pipe packaging and interactive two-source-build install/update/rollback remain open.",
+    "Physical removablemedia and GardenKey tests, nonrollbackable independent witness/quorum and production security remain open."
+  ],
+  "next": [
+    "Review focused PR dependencies and exact-head CI; retain source-event union when eventually integrating.",
+    "Complete native/physical and production security acceptance before connected activation."
+  ],
+  "backlog": {
+    "round3-integration": "P1 ·11Godot +128combinedPython +5distribution tests PASS at0327dbf · review only, no main merge"
+  },
+  "id": "issue47-round3-combined-verified",
+  "timestamp": "2026-12-08T05:16:16Z",
+  "branch": "codex/47-round3-combined",
+  "commit": "0072f401fe5bb5f5ca1b251a88439d2ce9fa8f2d",
+  "files": [
+    "docs/ai-handoff/AGENT_REGISTRY.md"
+  ]
+}

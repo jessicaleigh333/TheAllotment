@@ -307,3 +307,11 @@
 - Preserved prior event bytes and appended actual closeout/review agent history.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)
+
+## [2026-12-08T05:16:16Z · Round three combined-source regressions verified](events/issue47-round3-combined-verified.json)
+
+- Composed #53/#54/#55/#56/#57/#58 and active save #63 over completed-source75e3cd2; only report/registry conflicts, no runtime conflicts.
+- Added three actual cross-module tests for WebAuthn/Steward/inventory on the witness-guarded authority.
+- Documented source/dependency/test details in docs/founding-nine/ROUND3_COMBINED_VERIFICATION.md; preserved event bytes across9source heads and restored canonical maintained registry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/0072f401fe5bb5f5ca1b251a88439d2ce9fa8f2d)
