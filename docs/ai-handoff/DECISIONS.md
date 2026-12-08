@@ -175,3 +175,93 @@
 - Publish code and development reports only; no player-data/cloud-save upload, release, deployment or main merge.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- No production key, release, main merge or public deployment; verification-only disposable artifacts are not distribution candidates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- Pinned maintained python-fido2==2.2.1 verifies protocol; no custom server signature verifier.
+- Attestation-none and zero-counter passkeys cannot prove hardware storage or absence of cloning.
+- Private save encryption/recovery keys never authenticate financial identity; no owner-report recovery bypass.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- Use a separate witness acknowledged logical-state digest and runtime incarnation; do not treat route epochs stored in copied coordinator state as a global authority fence.
+- Recover a lost runtime only from the exact reserved reconciled post-state; never clear a pre-commit reservation or adopt a stale backup.
+- Deliberately sacrifice availability when commit outcome cannot be proven; there is no automatic election or repair tool.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Existing seed-to-full-size ages remain56/90/365/730real days. No artificial production acceleration or save timestamp rewrite.
+- Daisy/lavender quantities, local prices and intervals are prototype calibration, not biological yield claims or approved shared wholesale pricing; flowering seasons absent and visible limitation disclosed.
+- Private offline harvests and sale Runes do not enter shared authoritative provenance; canonical40000production greenhouse decision unchanged.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- No private local save, caller growth timestamp or offline harvest claim may issue shared assets/Runes. Trusted fictional seed fixture issuance is not production provenance.
+- Reservations hold assets, not funds; expired or invalidated offers require seller cancellation. No production price/catalog/save changes.
+- Local independent witness contract does not protect a host that can roll back coordinator and witness/code together; connected activation remains gated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
+
+## [2026-12-06T03:08:39Z · Independent shared inventory custody and witness review completed](events/inventory-independent-security-reviewed.json)
+
+- No blocking findings for the documented fictional library/single-authority scope; not production security certification.
+- Copied/restored witness remains an explicit unsolved operational threat; private offline claims remain excluded from shared issuance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f50da6db21de2e2ec53885157f468596c7783c4b)
+
+## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
+
+- Read-only grants cannot read individualwallets, mutatefinancialstate, approvepayments or issue grants overHTTP.
+- UTC windows are bounded31days startinclusive/endexclusive; cumulative balances and windowflows are distinguished.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
+
+## [2026-12-08T05:08:36Z · Round three evidence union published; final save and integration checks pending](events/round3-union-published.json)
+
+- Keep differently sourced lane suites distinct; no single full-round combined result is asserted before final integration.
+- Publish code and reviewed development summaries only; no production merge, release, payment, hardware purchase or public deployment.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Accept documented opt-in local prototype for development review only, not native portable or production approval.
+- No source edits were made in author worktree; all findings relayed to author before final freeze.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Once encrypted intent is attempted, failed unlock, explicit lock and uncertain helper responses never fall back to plaintext user JSON; retry requires explicit reopen.
+- Global title_settings.cfg and engine caches/logs are outside the enumerated private profile JSON boundary. Host-memory/code control and already copied old backups cannot be revoked.
+- Private recovered Rune/plant state cannot mint or restore shared authoritative value. No custom cryptographic primitive, network listener, secret CLI argument or secret environment variable.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)
+
+## [2026-12-08T05:16:16Z · Round three combined-source regressions verified](events/issue47-round3-combined-verified.json)
+
+- Integration is a supporting development branch, not a main merge, release artifact or production approval.
+- Preserve private offline state, Garden/plantIDs, growth clocks, existing economics and append-only handoff history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/0072f401fe5bb5f5ca1b251a88439d2ce9fa8f2d)
+
+## [2026-12-08T05:17:19Z · Round three prototypes integrated and verified for owner review](events/issue47-round3-final-reviewed.json)
+
+- Treat all results as development prototype evidence. Native consumer installation/media, physical authentication and production distributed trust are separate acceptance gates.
+- Witness adapters must guard the same authority transaction for identity, inventory, ledger and scoped reports. Cloning both local witness and coordinator can still fork; production quorum/nonrollbackability is not claimed.
+- WebAuthn uses the maintained FIDO2 verifier with virtual standards fixtures; no physical-device or attestation-trust proof. Active saves use maintained crypto through private pipes; secure UI/native helper packaging remains unapproved.
+- Preserve immutable source events and append actual agent histories; regenerate reports after union. No automatic main merge, release, deployment, production payments, hardware purchase or destructive real-save migration.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a03cbedcf17b45189ce67db6e427ffd3c3efdf91)

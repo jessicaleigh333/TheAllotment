@@ -187,3 +187,87 @@
 - Native Windows runner/build-pair acceptance, removable-media recovery, active encrypted working saves, owner visual approval and independent production security review remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
+
+## [2026-12-06T03:03:18Z · Issue47 round3 resumed across isolated development branches](events/issue47-round3-resumed.json)
+
+- Physical hardware/removable-media/native acceptance will be distinguished from virtual or Linux checks.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0e9bb1fb0310d48815d1efe5faa772fa99c4913)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- NOT_RUN — interactive consumer-Windows install, actual two-distinct-source-build lifecycle/manual rollback, physical removable media/drive-letter/safe-eject/durability, production channel and Authenticode acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- Production bootstrap/recovery identity proof, request/rate limits, challenge retention and external-witness identity rollback binding remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- BLOCKED production — independently operated nonrollbackable/consensus-backed witness and enforced mediated database access are not implemented by local files.
+- NOT_RUN — native Windows, removable-media, real network partitions/quorum, root-host resistance and production-scale fingerprint performance.
+- Combined inventory/WebAuthn witness composition and independent security review remain separate acceptance checks.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Native Windows execution and owner visual approval remain open.
+- No new biology/season simulation or shared item minting is claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- Independent primary review pending; secure production witness and vetted shared biological events remain separate acceptance gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
+
+## [2026-12-06T03:08:39Z · Independent shared inventory custody and witness review completed](events/inventory-independent-security-reviewed.json)
+
+- Production trusted issuance, durable external witness/consensus, server time/recovery, multiplayer adapter and deployment acceptance remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f50da6db21de2e2ec53885157f468596c7783c4b)
+
+## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
+
+- RemoteOAuth, realfinancialUSDrecords, trusted devicehealth and externalconnectorpublication remain gated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
+
+## [2026-12-08T05:08:36Z · Round three evidence union published; final save and integration checks pending](events/round3-union-published.json)
+
+- Active runtime encrypted saves and independent review still pending; physical hardware/removable media and production trust boundaries remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Native Windows/helper packaging, secure UI, physical removable-media, responsiveness, zeroization and whole-container rollback remain open delivery/security gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Opt-in development API only: trusted helper/interpreter/dependencies, secure UI and process lifecycle, synchronous responsiveness, native media guarantees and explicit legacy adoption remain delivery gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)
+
+## [2026-12-08T05:16:16Z · Round three combined-source regressions verified](events/issue47-round3-combined-verified.json)
+
+- NativeWindows helper/pipe packaging and interactive two-source-build install/update/rollback remain open.
+- Physical removablemedia and GardenKey tests, nonrollbackable independent witness/quorum and production security remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/0072f401fe5bb5f5ca1b251a88439d2ce9fa8f2d)
+
+## [2026-12-08T05:17:19Z · Round three prototypes integrated and verified for owner review](events/issue47-round3-final-reviewed.json)
+
+- NOT_RUN — interactive two-distinct-source-build consumer-Windows install/update/rollback, physical USB/SSD drive-letter/safe-eject/unplug and new encrypted helper native packaging/pipe tests.
+- OPEN — physical FIDO2 compatibility/trusted attestation and lost-all-keys policy; secure unlock/recovery UI, responsiveness, zeroization and whole-container rollback; nonrollbackable independent witness/quorum and raw DB enforcement.
+- OPEN — vetted authoritative shared harvest/issuance provenance, production owner OAuth/TLS/security review and Steward connector publication. Real USD/payment records and physical appliance health remain unavailable.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a03cbedcf17b45189ce67db6e427ffd3c3efdf91)

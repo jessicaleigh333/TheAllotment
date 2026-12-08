@@ -222,3 +222,106 @@
 - Preserved prior events; appended publication correction without changing historical blocked milestones.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)
+
+## [2026-12-06T03:03:18Z · Issue47 round3 resumed across isolated development branches](events/issue47-round3-resumed.json)
+
+- Registered actual resumed agent assignments while preserving history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0e9bb1fb0310d48815d1efe5faa772fa99c4913)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- Source14e0167 strict Godot transcript validator; source9049933 native report and safe integration plan.
+- Native run47601149543 SUCCESS at14e0167; previous run47508531808 failed the transcript gate after an actual PASS colon output.
+- Isolated integration75e3cd2 composes completed #43–45/#48–52 and #50 event union without changing main; registry records actual finish_windows_integration contribution.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- Source4fff92a extends existing Authority with a distinct public-key credential registry and one-use expiring purpose/principal/revision-bound challenges.
+- Successful key login rotates existing software bearer while preserving Garden ID, balance and starter receipt; key replacement/revocation requires a live key assertion. Lost-all-keys fails closed.
+- Root source review identified implicit executescript commit outside witness admission; constructor now uses write=True and individual DDL, protected by guarded transaction regression.
+- Appended actual agent outcome in AGENT_REGISTRY.md without replacing prior history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- Source a675cca: tools/founding_nine/coordinator.py, test_coordinator.py and docs/founding-nine/COORDINATOR_WITNESS.md.
+- FencedAuthority wraps existing commands through connection(write=True); no service.py or real save migration changes.
+- Agent registry records actual resumed finish-fencing contribution and precise remaining gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Source9a9ae23 adds daisy/lavender recipes and four seed shortcuts without new species, schemas or geometry; existing basil/cosmos values remain unchanged.
+- Maintained agent registry with actual resumed contributor; all prior event files remain intact.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- Runtime2646f47 adds inventory custody, unique source events, owner gifts, buyer-bound sales, idempotent operations and aggregate reconciliation.
+- Sourcea0ff89e composes coordinator#55 and adds five actual witness integration cases; inventory draft#58 is stacked on #55, itself dependent on #52.
+- Seller host/epoch and active credential set bind consent; migration, host revocation, credential rotation and self-revocation invalidate old offers.
+- Appended actual finish-inventory contribution to AGENT_REGISTRY.md; prior events preserved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
+
+## [2026-12-06T03:08:39Z · Independent shared inventory custody and witness review completed](events/inventory-independent-security-reviewed.json)
+
+- Added docs/founding-nine/INVENTORY_SECURITY_REVIEW_2026-12-06.md and actual follow-up agent registry entry.
+- Reviewed inventory2646f47 and coordinatora675cca composition without editing either author source.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f50da6db21de2e2ec53885157f468596c7783c4b)
+
+## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
+
+- Runtime sourcebeadce9, dashboard/sourcece7c584, reviewed report3ab5242; uses one authorization/read snapshot and existing ledger projection.
+- Added actual fictional800x480dashboard screenshot with8cards and no verticaloverflow.
+- Appended actual primary/reviewer contribution history without replacing prior registry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
+
+## [2026-12-08T05:08:36Z · Round three evidence union published; final save and integration checks pending](events/round3-union-published.json)
+
+- Sourcef4c3c9f preserves byte-exact event duplicates and append-only lane registry deltas; independent inventory review sourcef50da6d/reportb00e974 is included.
+- Published draft PRs53/54/55/56/58 remain open and mergeable at their verified heads; #57 corrected Steward sourcebeadce9 is recorded in its milestone.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Independent review documented in docs/founding-nine/ACTIVE_ENCRYPTION_REVIEW_2026-12-08.md.
+- Actual reviewer identity/status appended to agent registry; earlier history preserved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Runtime7136d65 and final bounded-reader correctionb9c9bd4 on codex/47-active-encryption; stacked on #51.
+- Existing profile/market/session/avatar/landscaping/favorites JSON schemas now read/write one encrypted current/previous workspace after explicit unlock; inactive legacy paths remain compatible, no implicit save adoption.
+- Revision plus exact-ciphertext CAS rejects live stale writers after fallback/restore reuses a numeric revision; independent recovery rotates secrets/master without changing Garden/profile/plant IDs.
+- Preserved prior event bytes and appended actual closeout/review agent history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)
+
+## [2026-12-08T05:16:16Z · Round three combined-source regressions verified](events/issue47-round3-combined-verified.json)
+
+- Composed #53/#54/#55/#56/#57/#58 and active save #63 over completed-source75e3cd2; only report/registry conflicts, no runtime conflicts.
+- Added three actual cross-module tests for WebAuthn/Steward/inventory on the witness-guarded authority.
+- Documented source/dependency/test details in docs/founding-nine/ROUND3_COMBINED_VERIFICATION.md; preserved event bytes across9source heads and restored canonical maintained registry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/0072f401fe5bb5f5ca1b251a88439d2ce9fa8f2d)
+
+## [2026-12-08T05:17:19Z · Round three prototypes integrated and verified for owner review](events/issue47-round3-final-reviewed.json)
+
+- Dependency and assignment mapping: docs/founding-nine/ROUND3_RECONCILIATION.md; each of the eight original assignments links to concrete PR evidence and remaining gates.
+- #53 Windows source14e0167/report97230a3; #54 WebAuthn source4fff92a/reportd2a1492; #55 witness sourcea675cca/report2c1f4b1; #56 plants source9a9ae23/report77b0691; #57 corrected scoped reporting runtimebeadce9/report2854ce4; #58 inventory runtime2646f47/compositiona0ff89e/reportef5733c; #63 encrypted runtimeb9c9bd4/report9de70a1.
+- Independent inventory review sourcef50da6d/reportb00e974 and active-save review sourceab57d24/report6a6b160 preserved with exact event bytes and actual registry histories.
+- Final combined runtime0327dbf and supporting document source53452d6 are durable on codex/47-round3-combined head1df67176c8ecd0c7946d686bf1a67d8501f8b5d4; later report/registry merges changed no runtime code.
+- Private offline Runes/plants remain outside authoritative shared provenance; permanent Garden/profile/plant IDs and production40000/editor450 atrium decisions are preserved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a03cbedcf17b45189ce67db6e427ffd3c3efdf91)

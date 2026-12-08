@@ -220,3 +220,129 @@ Automatic approval review rejected the enrollment push twice, including after pu
 ## 2026-12-05 publication approval follow-up
 
 Owner explicitly approved GitHub enrollment source and updated development handoff publication. Primary published draft #52 (runtime095c4da, dependency reconciliationacd39cd); the earlier automatic publication blocker is resolved. Prior blocked entries remain historical. No player-data upload, main merge, deployment or release.
+
+## 2026-12-06 execution round resumed
+
+Actual delegated agents below resumed preserved partial work after interruption; earlier agent history remains intact.
+
+| Alias | Delegator | Assignment | Status | Verification |
+| --- | --- | --- | --- | --- |
+| primary-round3 | Owner | Scoped Steward/dashboard, cross-review, handoff integration | Active | Completed PR heads checked; new runtime checks ongoing |
+| finish_encryption | primary-round3 | Encrypted active working saves and recovery | Active | Godot runtime boundary and adversarial tests pending |
+| finish_fencing | primary-round3 | Separate witness coordinator/ledger protection | Active | Local contract tests; production witness safety not asserted |
+| finish_inventory | primary-round3 | Authoritative shared inventory/sales conservation | Active | Atomic existing-ledger integration and tests ongoing |
+| finish_webauthn | primary-round3 | Standards-based Garden Key verification | Active | Virtual authenticator; physical hardware untested |
+| finish_plants | primary-round3 | Additional playable harvest varieties | Active | Existing species/IDs, real growth preserved |
+| finish_windows_integration | primary-round3 | Native Windows verification and safe branch reconciliation | Active | Disposable-key CI evidence under review; no release |
+
+
+## 2026-12-06 native and completed-branch verification
+
+| Agent | Delegator | Assignment | Actual outcome | Remaining |
+| --- | --- | --- | --- | --- |
+| finish_windows_integration | primary | #30/#47 native CI and completed branch reconciliation | Native Windows verification-only run47601149543 SUCCESS at14e0167 after strict PASS-colon gate fix; completed-source integration75e3cd2 passed8 Godot suites and all47 Python cases across initial+targeted reruns | Interactive two-source-build and physical removable-media acceptance NOT_RUN; no main merge/release |
+
+
+## 2026-12-06 Garden Key protocol verification
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| finish-webauthn (actual resumed agent) | primary | Issue47 round3 WebAuthn Garden Key verifier and adversarial tests | Source4fff92a;13 new protocol tests plus20 existing enrollment/authority cases PASS33/33. Primary source review found implicit schema-commit seam; corrected with write admission and guarded transaction test. | Draft #54; docs/founding-nine/GARDEN_KEY_WEBAUTHN.md | Physical device/browser/Windows testing, attestation policy, trusted identity recovery, production witness binding remain open. |
+
+This is a standards-based virtual-authenticator verification prototype, not evidence that physical hardware key storage is secure. No hardware purchase, production activation or private save-key handling occurred.
+
+
+## 2026-12-06 coordinator witness continuation
+
+| Project-local agent alias | Delegator | Assignment | Observed outcome | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| finish-fencing | primary | Resume interrupted coordinator-safety lane; cloned/restored coordinator and financial consistency | Implemented and locally tested; independent combined review pending | Runtime a675cca, draft #55; 35 combined authority/enrollment/witness tests pass, including 15 new adversarial cases | Integrate inventory and WebAuthn; independently verify real witness trust/restore boundary before production |
+
+The interrupted lane's untracked witness draft was preserved and completed. The alias identifies an actual resumed delegated agent; no unavailable prior activity is inferred. Tests use fictional disposable databases only. The expected cloned-witness fork is an explicit production blocker, not a successful distributed-safety claim.
+
+
+## 2026-12-06 four-variety harvest continuation
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence | Next |
+| --- | --- | --- | --- | --- | --- |
+| finish-plants (project-local alias) | primary | Resume interrupted plant-varieties lane; extend existing private seed-to-sale loop | Source9a9ae23 tested: new four-variety headless/render flow + nine prior Godot suites pass; three actual captures reviewed | [Draft #56](https://github.com/jessicaleigh333/TheAllotment/pull/56), [source report](../HARVEST_VARIETIES_47.md) | Primary independent verification and owner visual review; retain private/shared separation |
+
+Preserved the interrupted agent’s partial edits; no earlier incomplete work was represented as tested. Current agent corrected two unfinished fixture assertions and completed runtime verification. No main merge, deployment or release.
+
+
+## 2026-12-06 shared inventory continuation
+
+| Agent alias | Delegator | Assignment | Observed outcome | Evidence / review | Next |
+| --- | --- | --- | --- | --- | --- |
+| finish-inventory | primary | Resume interrupted shared-inventory prototype, preserve partial source and add atomic peer sales/security tests | Source tested; draft published | Runtime2646f47, compositiona0ff89e, draft#58;19 inventory+5 actual witness-composition cases PASS; combined59/59 authority/enrollment/coordinator/inventory PASS with approved loopback | Primary independent review, production witness and shared growth/harvest source validation remain gated |
+
+This alias represents the actual resumed delegated agent; it does not claim earlier interrupted implementation or physical/native verification. All new fixtures are temporary fictional databases. No main merge, release, payment or public deployment.
+
+
+## 2026-12-06 independent inventory security review
+
+| Agent alias | Delegator | Assignment | Outcome | Evidence / remaining work |
+| --- | --- | --- | --- | --- |
+| finish-webauthn (follow-up independent review) | primary | Read-only inventory2646f47 custody, financial consent, revocation and witness composition review | No blocking finding within fictional single-authority scope; independently19/19 PASS and five additional witnessed adverse scenarios PASS. No author source edits. | docs/founding-nine/INVENTORY_SECURITY_REVIEW_2026-12-06.md; production witness durability and trusted shared issuance still gated. |
+
+## 2026-12-08 round three closeout resumption
+
+The following are actual resumed delegates observed in this session. Earlier failed or completed agent contributions remain historical; these entries do not imply that the earlier workers are still active.
+
+| Alias | Delegator | Assignment | Observed status | Evidence / next |
+| --- | --- | --- | --- | --- |
+| primary-closeout | Owner | Steward correction, independent verification and coordination | Active | Local Steward source beadce9 corrects grant expiry after admission; publication and combined verification pending |
+| encryption_closeout | primary-closeout | Finish preserved encrypted runtime saves | Active | Prior working source/tests preserved; final revision-exhaustion and legacy-sentinel review pending |
+| encryption_review_closeout | primary-closeout | Independently review active encrypted-save boundary | Active | Reviewing fail-closed intent, recovery and native-delivery limits |
+| integration_closeout | primary-closeout | Compose reviewed development sources and run regressions | Active | Exact final source/test evidence pending |
+| handoff_closeout | primary-closeout | Union source events and actual registry history | Active | Six unique lane/review events imported with byte-exact duplicate checks; final save/integration evidence pending |
+
+Published development lanes so far: Windows #53 source14e0167/report97230a3; WebAuthn #54 source4fff92a/reportd2a1492; coordinator witness #55 sourcea675cca/report2c1f4b1; harvest varieties #56 source9a9ae23/report77b0691; inventory #58 source2646f47/compositiona0ff89e/reportef5733c. These remain draft review work, not main merges or production activation.
+
+
+## 2026-12-08 scoped Steward delivery
+
+| Alias | Delegator | Scope | Outcome | Evidence / remaining gate |
+| --- | --- | --- | --- | --- |
+| primary-round3 | Owner | Scoped aggregate grants and private dashboard | Tested and reviewed | PR57 runtimebeadce9; corrected7testsPASS, initial26authority/enrollment/reportchecksPASS; actual800x480capture |
+| finish_fencing | primary-round3 | Independent grant expiry/snapshot and witness review | Completed by agent report | Reproduced expired-after-wait grant acceptance atce7c584, correctionbeadce9denies; actualFencedAuthority grant/report/revoke and stale-clone denialPASS |
+
+RemoteOAuth/connectorpublication, realUSDrecords, physicalhealth and productionsecurity remain open. No private-save access or payment approvals are exposed.
+
+
+## 2026-12-08 independent active-encryption review
+
+| Actual agent alias | Parent | Assignment | Outcome | Evidence | Remaining |
+| --- | --- | --- | --- | --- | --- |
+| encryption_review_closeout | primary | Independent read-only active-save source review, actual Godot fixture and encrypted-store adversarial checks | Reviewed prototype boundary; no remaining blocker in scope | Runtimeb9c9bd4;15 Python tests at7136d65 with unchanged Python blobs; actualGodot4.6.3 import+fixturePASS | Secure UI/helper packaging, native Windows/media, responsiveness and production acceptance |
+
+Reviewer found the unbounded legacy-reader regression and relayed it for the author's bounded-reader fix. Author also fixed stale-container CAS, exhausted revision and failed-save latch issues before final review. No reviewer source edits, main merge, deployment or release.
+
+
+## 2026-12-08 encrypted working-save closeout
+
+| Agent alias | Delegator | Assignment | Outcome | Evidence / limits |
+| --- | --- | --- | --- | --- |
+| encryption_closeout | primary | Resume preserved active-save adapter, address review findings, test and publish | Tested and published draft #63 | Runtime7136d65 plus bounded-reader correctionb9c9bd4; Python15working+27existingbackup cases passed across separate runs;8 actualGodot suites passed. No nativeWindows/helperpackaging or physicalmedia claim. |
+| encryption_review_closeout | primary | Independent cryptographic/persistence review | No remaining blocker for opt-in prototype scope | Independently15Python cases and finalGodotfixture passed; found boundedlegacyread regression and verified correction. Production gates retained. |
+
+Closeout preserved prior encrypted-export/generation events and registry history. Additional CAS testing found a same-revision stale-writer restore defect; exact-ciphertext CAS now rejects it. Failed-unlock tests use valid profile labels, and uncertainty latches writes closed until reopen. No main merge, player-data upload or destructive adoption.
+
+## 2026-12-08 final round three observed outcomes
+
+| Actual agent / role | Observed bounded outcome | Source and verification | Remaining gate |
+| --- | --- | --- | --- |
+| primary-closeout | Corrected scoped Steward boundary and coordinated review/integration | #57 runtimebeadce9/report2854ce4; grant expiry sampled after admission/read; independent witnessed scope/revoke/stale-clone checks passed | Remote OAuth/owner auth, device health and connector publication |
+| encryption_closeout | Published opt-in encrypted active working saves | #63 runtimeb9c9bd4/report9de70a1; 15 working and27 backup/generation cases covered passing plus8 actual Godot suites; all included as applicable in final combined verification | Secure native packaging/UI, physical media and whole-container rollback |
+| encryption_review_closeout | Independent source review complete; no scoped-prototype blocker | Reviewdocab57d24/report6a6b160;15 cases and actual final Godot fixture passed; bounded-reader, fail-closed intent and recovery findings corrected | Independent production security acceptance remains open |
+| integration_closeout | Composed reviewed branches without runtime conflicts and verified final exact runtime | Source0327dbf:128/128 Python in99.894s no skips/errors,11/11 actual Godot suites, separately5 distribution cases | Native repeat on chosen candidate, owner-directed review before main integration |
+| handoff_closeout | Preserved prior events and actual history, mapped all eight assignments to evidence/gates | #62 canonical union/checks; four reporting/dispatch tests passed; prior32 #50 events retained byte-exact | Review dependent PRs; do not merge automatically |
+
+Earlier active/pending statuses remain historical. This closeout means tested development prototypes and evidence, not completed production, physical-key, consumer-Windows or distributed authority acceptance. No real player data, production payment, hardware purchase, public deployment, destructive migration or automatic main merge was used.
+
+
+## 2026-12-08 combined integration closeout
+
+| Agent alias | Delegator | Assignment | Outcome | Evidence | Remaining gates |
+| --- | --- | --- | --- | --- | --- |
+| integration_closeout | primary | Isolated combined-source composition and adversarial/runtime regressions | Completed; no main merge | Runtime0327dbf;11Godot suites,128combinedPython cases and5distribution cases PASS; exact event union checked against9 source heads | Native helper packaging/physicalmedia, physical FIDO hardware and real witness/quorum remain open |

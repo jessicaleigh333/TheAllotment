@@ -56,3 +56,25 @@
 - [Diary after reopen](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/garden-diary.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- [Four seed shortcuts](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-plant-varieties/docs/ai-handoff/evidence/harvest-varieties-47/variety-seeds.png)
+- [Lavender sale result/cooldown](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-plant-varieties/docs/ai-handoff/evidence/harvest-varieties-47/lavender-sale.png)
+- [Persisted Diary](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-plant-varieties/docs/ai-handoff/evidence/harvest-varieties-47/varieties-diary.png)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
+
+- [Scoped dashboard](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-steward-scopes/docs/ai-handoff/evidence/steward-round3/dashboard.png)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
+
+## [2026-12-08T05:17:19Z · Round three prototypes integrated and verified for owner review](events/issue47-round3-final-reviewed.json)
+
+- [Four-variety seed shortcuts](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-plant-varieties/docs/ai-handoff/evidence/harvest-varieties-47/variety-seeds.png) — actual rendered fictional fixture; owner visual approval open.
+- [Lavender sale](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-plant-varieties/docs/ai-handoff/evidence/harvest-varieties-47/lavender-sale.png) — actual rendered fixture, local prototype values.
+- [Private scoped Steward](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-steward-scopes/docs/ai-handoff/evidence/steward-round3/dashboard.png) — actual authorized800x480 aggregate capture, no player identifiers.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a03cbedcf17b45189ce67db6e427ffd3c3efdf91)

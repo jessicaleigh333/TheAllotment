@@ -1,0 +1,40 @@
+{
+  "title": "Scoped private Steward grants and dashboard reviewed",
+  "status": "tested",
+  "summary": "Draft57 extends existing Authority with scoped expiring revocable private aggregate reporting and a compact dashboard. Independent review findings corrected; production connector and remote authentication remain gated.",
+  "pr": 57,
+  "changes": [
+    "Runtime sourcebeadce9, dashboard/sourcece7c584, reviewed report3ab5242; uses one authorization/read snapshot and existing ledger projection.",
+    "Added actual fictional800x480dashboard screenshot with8cards and no verticaloverflow.",
+    "Appended actual primary/reviewer contribution history without replacing prior registry."
+  ],
+  "tests": [
+    "PASS — initial combined authority/enrollment/Steward26/26 with approvedloopback; initial sandbox5/6 passed and HTTPsocket denied before approvedrerun.",
+    "PASS — corrected Steward7/7 after expiry-after-wait and unknown-empty-query review fixes.",
+    "PASS — independent actual witness composition grant/report/revoke, revokedgrant denial and staleclonedauthorityprojection denial (agent review).",
+    "PASS — actualChromium dashboard800x480 capture8cards/noverticaloverflow, reviewed for privatefields."
+  ],
+  "decisions": [
+    "Read-only grants cannot read individualwallets, mutatefinancialstate, approvepayments or issue grants overHTTP.",
+    "UTC windows are bounded31days startinclusive/endexclusive; cumulative balances and windowflows are distinguished."
+  ],
+  "issues": [
+    "RemoteOAuth, realfinancialUSDrecords, trusted devicehealth and externalconnectorpublication remain gated."
+  ],
+  "screenshots": [
+    "[Scoped dashboard](https://github.com/jessicaleigh333/TheAllotment/blob/codex/47-steward-scopes/docs/ai-handoff/evidence/steward-round3/dashboard.png)"
+  ],
+  "next": [
+    "Compose guardedAuthority modules and run combinedregressions before reviewed integration; noautomaticmainmerge."
+  ],
+  "backlog": {
+    "steward-reporting": "P2 · #57 scoped private read-only aggregate grants/dashboard tested · OAuth/connector/productionsecurity pending"
+  },
+  "id": "steward-scoped-round3-tested",
+  "timestamp": "2026-12-08T05:07:15Z",
+  "branch": "codex/47-steward-scopes",
+  "commit": "3ab52420eec558bc1e80dde9e5327a788d744100",
+  "files": [
+    "docs/founding-nine/STEWARD_SCOPED_REPORTS.md"
+  ]
+}

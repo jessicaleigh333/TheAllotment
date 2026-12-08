@@ -106,3 +106,79 @@
 - Owner: Yes — approved publishing enrollment source as a draft GitHub PR and updating handoff PR #50.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)
+
+## [2026-12-06T03:03:18Z · Issue47 round3 resumed across isolated development branches](events/issue47-round3-resumed.json)
+
+- Owner: Continue issues47/46/34/30; publish reviewable development branches and GitHub reports.
+- Codex: Resumed native verification, coordinator and ledger safety, active encryption/recovery, FIDO2, inventory, plant variety and private reporting work.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0e9bb1fb0310d48815d1efe5faa772fa99c4913)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- Owner: Continue native Windows verification where environment permits, reconcile completed branches without automatic merges, and publish evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)
+
+## [2026-12-06T03:05:01Z · Garden Key WebAuthn protocol and replacement boundaries tested](events/garden-key-webauthn-virtual-tested.json)
+
+- Owner: Prototype hardware-backed Garden Key authentication using established cryptographic standards; preserve permanent Garden IDs independently of replaceable credentials.
+- Codex: Resumed preserved work, implemented maintained python-fido2 verifier tests and documented that virtual attestation-none fixtures cannot prove hardware backing.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/4fff92ad5c1e73523b535592326fe96dc716add6)
+
+## [2026-12-06T03:05:13Z · Coordinator witness contract tested against cloned authorities and commit crashes](events/coordinator-witness-contract-tested.json)
+
+- Owner: Continue issue #47/#46 development, address coordinator split-brain and financial consistency, test adversarial failures and publish reviewable code/reports without automatic merges.
+- Codex: Preserved the interrupted witness draft, completed failure-closed ordering and operator recovery, tested actual process deaths and published a dependent draft.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a675cca8e39b5771db10cf0b1cda1e03b51d8545)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Owner: Expand playable seed-to-harvest-to-sale across additional plant varieties and publish reviewable development evidence.
+- Codex: Resumed preserved partial work, completed four-variety tests, documented source-backed harvest types versus calibrated local tuning, and published draft #56 stacked on #44.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-06T03:08:07Z · Shared inventory custody and witnessed settlement tested](events/shared-inventory-fenced-tested.json)
+
+- Owner: continue #47/#46 with shared inventory conservation, duplicated-plant/fraud/replay prevention, adversarial tests and reviewable publication.
+- Codex: resumed partial inventory module, preserved existing architecture and verified settlement with actual independent-witness contract.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
+
+## [2026-12-06T03:08:39Z · Independent shared inventory custody and witness review completed](events/inventory-independent-security-reviewed.json)
+
+- Primary: Independently review authoritative custody, financial atomicity, seller consent revocation and replay; do not edit author paths.
+- Reviewer: Reviewed frozen source and ran existing plus independently constructed adverse scenarios.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f50da6db21de2e2ec53885157f468596c7783c4b)
+
+## [2026-12-08T05:08:36Z · Round three evidence union published; final save and integration checks pending](events/round3-union-published.json)
+
+- Owner: Resume the authorized development round under issues47/46/34/30; publish reviewable branches and evidence.
+- Codex: Resumed preserved work, imported seven unique lane/review events and appended actual resumed agent assignments.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0)
+
+## [2026-12-08T05:12:52Z · Independent active encrypted runtime boundary reviewed](events/active-encryption-independent-reviewed.json)
+
+- Owner: Continue encrypted active working saves, crash recovery and safe credential recovery using isolated fictional data.
+- Codex: Independently reviewed persistence and recovery, relayed legacy bounded-read regression and verified author corrections.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ab57d2453c6446f41e58b0a4216831a28907bbf0)
+
+## [2026-12-08T05:13:29Z · Encrypted active working saves and independent recovery verified](events/active-working-saves-runtime-tested.json)
+
+- Owner: Continue issue47/46 development, implement encrypted active working saves, crash recovery and safe credential recovery; publish reviewable development branches with evidence.
+- Codex: Resumed preserved partial work, fixed recovery CAS and failed-unlock/read-boundary findings, verified native Godot and adversarial Python cases, and published a focused dependent draft.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b9c9bd4b901c2b19625a0f061378882e4d1d7446)
+
+## [2026-12-08T05:17:19Z · Round three prototypes integrated and verified for owner review](events/issue47-round3-final-reviewed.json)
+
+- Owner: Continue development under issues47/46/34/30, use parallel work, preserve saves and economic decisions, test adversarially and publish reviewable branches/reports.
+- Codex: Resumed partial work, addressed independent review findings, preserved event/agent history and verified the composed runtime with fictional isolated data.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a03cbedcf17b45189ce67db6e427ffd3c3efdf91)

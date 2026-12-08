@@ -1,0 +1,49 @@
+{
+  "title": "Round three evidence union published; final save and integration checks pending",
+  "status": "in progress",
+  "summary": "Draft #62 consolidates published Windows, WebAuthn, witness, inventory, plant and corrected Steward evidence while preserving every prior event. Active encrypted-save closeout and final combined verification remain in progress.",
+  "pr": 62,
+  "conversation": [
+    "Owner: Resume the authorized development round under issues47/46/34/30; publish reviewable branches and evidence.",
+    "Codex: Resumed preserved work, imported seven unique lane/review events and appended actual resumed agent assignments."
+  ],
+  "changes": [
+    "Sourcef4c3c9f preserves byte-exact event duplicates and append-only lane registry deltas; independent inventory review sourcef50da6d/reportb00e974 is included.",
+    "Published draft PRs53/54/55/56/58 remain open and mergeable at their verified heads; #57 corrected Steward sourcebeadce9 is recorded in its milestone."
+  ],
+  "tests": [
+    "PASS — python -m unittest tools.ai_handoff.test_handoff tools.ai_handoff.test_dispatch -q:4/4.",
+    "PASS — generated validation, diff check and duplicate event byte comparison.",
+    "VERIFIED — exact-head AI handoff CI53/54/55/56/58 SUCCESS; #56 Master item catalog CI alsoSUCCESS."
+  ],
+  "decisions": [
+    "Keep differently sourced lane suites distinct; no single full-round combined result is asserted before final integration.",
+    "Publish code and reviewed development summaries only; no production merge, release, payment, hardware purchase or public deployment."
+  ],
+  "issues": [
+    "Active runtime encrypted saves and independent review still pending; physical hardware/removable media and production trust boundaries remain open."
+  ],
+  "next": [
+    "Append frozen encrypted-save source/review evidence and final combined regression results.",
+    "Review dependency plan and acceptance gates before any owner-directed integration."
+  ],
+  "backlog": {
+    "execution-handoff": "P1 · round3 report draft #62 published; final save and combined verification pending",
+    "founding-nine-enrollment": "P1 · #52 published/reviewed fictional enrollment; coordinator and inventory follow-ups #55/#58 remain production-gated"
+  },
+  "id": "round3-union-published",
+  "timestamp": "2026-12-08T05:08:36Z",
+  "branch": "codex/47-round3-handoff",
+  "commit": "f4c3c9fb7f2c4d6c16262fe3ceb399d36a6b05e0",
+  "files": [
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/BACKLOG.md",
+    "docs/ai-handoff/CHANGELOG.md",
+    "docs/ai-handoff/DECISIONS.md",
+    "docs/ai-handoff/ISSUES.md",
+    "docs/ai-handoff/LATEST.md",
+    "docs/ai-handoff/SCREENSHOTS.md",
+    "docs/ai-handoff/TEST_RESULTS.md",
+    "docs/ai-handoff/events/steward-scoped-round3-tested.json"
+  ]
+}
