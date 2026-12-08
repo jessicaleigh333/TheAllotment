@@ -1,4 +1,5 @@
 extends Node3D
+const SaveIO := preload("res://features/vault/save_io.gd")
 ## Editable half-metre terrain cells, batched by chunk and normalized appearance.
 ## All mutating entry points require an explicit owner/actor match.
 signal changed
@@ -350,6 +351,12 @@ func default_save_path() -> String:
 func save_to(path: String = "") -> bool:
 	if not _authorize() or transaction: return false
 	if path.is_empty(): path = default_save_path()
+	if SaveIO.handles(path):
+		if SaveIO.write_json(path,snapshot()):
+			last_error = ""
+			return true
+		last_error = "Encrypted landscaping could not be committed."
+		return false
 	var directory := ProjectSettings.globalize_path(path.get_base_dir())
 	if DirAccess.make_dir_recursive_absolute(directory) != OK:
 		last_error = "Could not create the save folder."
@@ -371,15 +378,15 @@ func save_to(path: String = "") -> bool:
 func load_from(path: String = "") -> bool:
 	if not _authorize(): return false
 	if path.is_empty(): path = default_save_path()
-	if not FileAccess.file_exists(path):
+	if not SaveIO.exists(path):
 		last_error = "No saved landscaping exists for this garden yet."
 		return false
-	var file := FileAccess.open(path, FileAccess.READ)
-	if file == null or file.get_length() > 32000000:
+	var text := SaveIO.read_text(path,32000000)
+	if text.is_empty() or text.to_utf8_buffer().size() > 32000000:
 		last_error = "The landscaping save cannot be read."
 		return false
 	var parser := JSON.new()
-	if parser.parse(file.get_as_text()) != OK:
+	if parser.parse(text) != OK:
 		last_error = "The landscaping save cannot be read."
 		return false
 	return restore_snapshot(parser.data)
