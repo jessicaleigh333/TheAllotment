@@ -222,3 +222,11 @@
 - Preserved prior events; appended publication correction without changing historical blocked milestones.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- Source14e0167 strict Godot transcript validator; source9049933 native report and safe integration plan.
+- Native run47601149543 SUCCESS at14e0167; previous run47508531808 failed the transcript gate after an actual PASS colon output.
+- Isolated integration75e3cd2 composes completed #43–45/#48–52 and #50 event union without changing main; registry records actual finish_windows_integration contribution.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)

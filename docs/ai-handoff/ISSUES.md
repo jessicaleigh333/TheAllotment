@@ -187,3 +187,9 @@
 - Native Windows runner/build-pair acceptance, removable-media recovery, active encrypted working saves, owner visual approval and independent production security review remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36cb6318e448c774b88a6abffe5246b04af8e982)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- NOT_RUN — interactive consumer-Windows install, actual two-distinct-source-build lifecycle/manual rollback, physical removable media/drive-letter/safe-eject/durability, production channel and Authenticode acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)

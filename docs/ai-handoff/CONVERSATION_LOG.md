@@ -106,3 +106,9 @@
 - Owner: Yes — approved publishing enrollment source as a draft GitHub PR and updating handoff PR #50.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7304d3ad9cb06c64529eb6adf54cf52bf3dfa952)
+
+## [2026-12-06T03:04:49Z · Native Windows verification and completed-branch integration checked](events/windows-round3-native-and-integration-tested.json)
+
+- Owner: Continue native Windows verification where environment permits, reconcile completed branches without automatic merges, and publish evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9049933122385c321a85a06b8e81082b54e44161)

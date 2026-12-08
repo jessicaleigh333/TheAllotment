@@ -220,3 +220,8 @@ Automatic approval review rejected the enrollment push twice, including after pu
 ## 2026-12-05 publication approval follow-up
 
 Owner explicitly approved GitHub enrollment source and updated development handoff publication. Primary published draft #52 (runtime095c4da, dependency reconciliationacd39cd); the earlier automatic publication blocker is resolved. Prior blocked entries remain historical. No player-data upload, main merge, deployment or release.
+## 2026-12-06 native and completed-branch verification
+
+| Agent | Delegator | Assignment | Actual outcome | Remaining |
+| --- | --- | --- | --- | --- |
+| finish_windows_integration | primary | #30/#47 native CI and completed branch reconciliation | Native Windows verification-only run47601149543 SUCCESS at14e0167 after strict PASS-colon gate fix; completed-source integration75e3cd2 passed8 Godot suites and all47 Python cases across initial+targeted reruns | Interactive two-source-build and physical removable-media acceptance NOT_RUN; no main merge/release |
