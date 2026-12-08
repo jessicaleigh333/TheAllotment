@@ -213,3 +213,10 @@
 - Local independent witness contract does not protect a host that can roll back coordinator and witness/code together; connected activation remains gated.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
+
+## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
+
+- Read-only grants cannot read individualwallets, mutatefinancialstate, approvepayments or issue grants overHTTP.
+- UTC windows are bounded31days startinclusive/endexclusive; cumulative balances and windowflows are distinguished.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)

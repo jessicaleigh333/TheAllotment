@@ -263,3 +263,11 @@
 - Appended actual finish-inventory contribution to AGENT_REGISTRY.md; prior events preserved.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
+
+## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
+
+- Runtime sourcebeadce9, dashboard/sourcece7c584, reviewed report3ab5242; uses one authorization/read snapshot and existing ledger projection.
+- Added actual fictional800x480dashboard screenshot with8cards and no verticaloverflow.
+- Appended actual primary/reviewer contribution history without replacing prior registry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)

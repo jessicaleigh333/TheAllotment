@@ -220,3 +220,9 @@
 - Independent primary review pending; secure production witness and vetted shared biological events remain separate acceptance gates.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a0ff89e8498d006113d27f04de85ce189dd229ae)
+
+## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
+
+- RemoteOAuth, realfinancialUSDrecords, trusted devicehealth and externalconnectorpublication remain gated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
