@@ -298,3 +298,13 @@ The following are actual resumed delegates observed in this session. Earlier fai
 | handoff_closeout | primary-closeout | Union source events and actual registry history | Active | Six unique lane/review events imported with byte-exact duplicate checks; final save/integration evidence pending |
 
 Published development lanes so far: Windows #53 source14e0167/report97230a3; WebAuthn #54 source4fff92a/reportd2a1492; coordinator witness #55 sourcea675cca/report2c1f4b1; harvest varieties #56 source9a9ae23/report77b0691; inventory #58 source2646f47/compositiona0ff89e/reportef5733c. These remain draft review work, not main merges or production activation.
+
+
+## 2026-12-08 scoped Steward delivery
+
+| Alias | Delegator | Scope | Outcome | Evidence / remaining gate |
+| --- | --- | --- | --- | --- |
+| primary-round3 | Owner | Scoped aggregate grants and private dashboard | Tested and reviewed | PR57 runtimebeadce9; corrected7testsPASS, initial26authority/enrollment/reportchecksPASS; actual800x480capture |
+| finish_fencing | primary-round3 | Independent grant expiry/snapshot and witness review | Completed by agent report | Reproduced expired-after-wait grant acceptance atce7c584, correctionbeadce9denies; actualFencedAuthority grant/report/revoke and stale-clone denialPASS |
+
+RemoteOAuth/connectorpublication, realUSDrecords, physicalhealth and productionsecurity remain open. No private-save access or payment approvals are exposed.

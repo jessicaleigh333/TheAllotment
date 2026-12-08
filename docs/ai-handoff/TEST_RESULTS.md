@@ -306,3 +306,12 @@
 - PASS — independent temporary witnessed scenarios: issuance retry after gift, rollback after buyer debit, atomic sale, stale coordinator clone denial, historical receipt replay after onward gift without extra payment/ownership rewind.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f50da6db21de2e2ec53885157f468596c7783c4b)
+
+## [2026-12-08T05:07:15Z · Scoped private Steward grants and dashboard reviewed](events/steward-scoped-round3-tested.json)
+
+- PASS — initial combined authority/enrollment/Steward26/26 with approvedloopback; initial sandbox5/6 passed and HTTPsocket denied before approvedrerun.
+- PASS — corrected Steward7/7 after expiry-after-wait and unknown-empty-query review fixes.
+- PASS — independent actual witness composition grant/report/revoke, revokedgrant denial and staleclonedauthorityprojection denial (agent review).
+- PASS — actualChromium dashboard800x480 capture8cards/noverticaloverflow, reviewed for privatefields.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3ab52420eec558bc1e80dde9e5327a788d744100)
