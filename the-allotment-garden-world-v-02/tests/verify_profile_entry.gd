@@ -19,6 +19,10 @@ func verify() -> void:
  var profiles = load("res://features/profiles/local_profiles.gd").new()
  var data: Dictionary = profiles.read()
  assert(data.profiles.size() == 1 and data.profiles[0].name == "Garden Visitor")
+ assert(current_scene.estate.owned_parcels().is_empty())
+ assert(current_scene.estate.select_starting("Garden_05"))
+ current_scene.selected_estate_garden = 5
+ current_scene.estate_panel.close()
  current_scene.open_ground_editor()
  assert(current_scene.ground_editor_session.store.default_save_path().begins_with("user://profiles/"+data.active+"/"))
  current_scene.ground_editor_session.close()

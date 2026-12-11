@@ -46,3 +46,17 @@ Append one entry per material assignment or status transition. Preserve prior en
 | UTC date | Agent | Assignment and contribution | Status | Evidence |
 | --- | --- | --- | --- | --- |
 | 2026-11-27 | Codex (primary session) | Rechecked Windows release gates, fixed and tested the HUD Settings regression, reconciled the three reporting branches and exercised the dispatch claim race. This session had no delegated assignments. | Locally tested and awaiting review. Native Windows evidence remains open. | [#34](https://github.com/jessicaleigh333/TheAllotment/issues/34), [HUD PR #35](https://github.com/jessicaleigh333/TheAllotment/pull/35) |
+
+## Personal estate migration — 2026-12-11
+
+Actual agents delegated by the primary Codex session, using public project-local aliases. Historical agent/platform identities outside this session were unavailable.
+
+| Agent ID | Parent | Assignment | Status | Deliverables and verification |
+| --- | --- | --- | --- | --- |
+| estate-security-review | Primary Codex | Independent security/migration criteria and read-only code review | Completed | Reviewed local/global authority, command guards, checkpoint semantics; identified land-only recovery limitation now documented. Primary reviewed findings. |
+| estate-model | Primary Codex | Estate registry, test wallet, safe migration/recovery and fixtures | Completed | `features/estate/estate_store.gd`, store and real legacy migration tests. Godot PASS; primary inspected model and test evidence. |
+| estate-landscaping | Primary Codex | Parcel-scoped landscaping authorization and full scene integration test | Completed | Garden-editor callbacks, focused and integrated tests, physical boundary traversal and matching-vault recovery evidence. Primary inspected callbacks and runtime report. |
+| estate-audit | Primary Codex | Dependency audit/design update and independent regression runs | Completed | Estate audit, design changes, 13 Godot regression scripts and 28 botanical tests passed. Primary reviewed summary and logs. |
+| estate-placement | Primary Codex | Multi-wedge Market, planting/building/harvest command guards and UI | Completed | Three Market files and estate placement fixture; new integration and legacy Market/harvest checks passed. Primary reviewed diff. |
+
+Primary Codex implemented the inherited estate world/controller and panel, title route, all-session vault/profile integration, boundary restore guard, preview captures and review handoff. Original neighborhood generation and botanical work remain separate. Approval and merging remain with the owner.

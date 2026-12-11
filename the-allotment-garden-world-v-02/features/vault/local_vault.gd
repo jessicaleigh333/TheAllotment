@@ -15,7 +15,8 @@ func configure(target: Node3D) -> void:
  save_root = Profiles.save_root()
  # Restore landscaping before play, even if the editor is never opened.
  if DirAccess.dir_exists_absolute(save_root+"ground_cover"):
-  world.ensure_ground_editor()
+  if world.has_method("restore_estate_landscaping"): world.restore_estate_landscaping()
+  else: world.ensure_ground_editor()
  var session := read_session()
  if not session.is_empty():
   world.player.position = Vector3(session.position[0],session.position[1]+.06,session.position[2])
@@ -73,6 +74,7 @@ func _save() -> bool:
   if not last_error.is_empty(): return false
  var market := Market.new()
  if not market.readable: return fail(market.last_error)
+ if world.has_method("save_estate_progress") and not world.save_estate_progress(): return fail("Estate or landscaping could not be saved. Existing files were kept.")
  if not world.market_garden.save_growth_progress(): return fail("Plant progress could not be saved. Try again.")
  if not FileAccess.file_exists(market.path) and not market._commit(market.data): return fail(market.last_error)
  if world.ground_editor_session != null:
@@ -104,11 +106,13 @@ func backup() -> bool:
  var folder := save_root+"vault/"
  if DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(folder)) != OK: return false
  var files: Array[String] = []
- for name in ["market.json","session.json","avatar/appearance.json"]:
+ for name in ["market.json","session.json","estate.json","estate.previous.json","avatar/appearance.json"]:
   if FileAccess.file_exists(save_root+name): files.append(name)
  if DirAccess.dir_exists_absolute(save_root+"ground_cover"):
   for name in DirAccess.get_files_at(save_root+"ground_cover"):
    if name.ends_with(".json"): files.append("ground_cover/"+name)
+ if DirAccess.dir_exists_absolute(save_root+"estate-migration-original"):
+  _collect_recovery_files("estate-migration-original", files)
  var zip := ZIPPacker.new()
  if zip.open(folder+"latest.tmp") != OK: return false
  for name in files:
@@ -128,6 +132,10 @@ func backup() -> bool:
  if FileAccess.file_exists(folder+"latest.zip"):
   if DirAccess.rename_absolute(ProjectSettings.globalize_path(folder+"latest.zip"),ProjectSettings.globalize_path(folder+"previous.zip")) != OK: return false
  return DirAccess.rename_absolute(ProjectSettings.globalize_path(folder+"latest.tmp"),ProjectSettings.globalize_path(folder+"latest.zip")) == OK
+
+func _collect_recovery_files(folder: String, files: Array[String]) -> void:
+ for name in DirAccess.get_files_at(save_root+folder): files.append(folder+"/"+name)
+ for name in DirAccess.get_directories_at(save_root+folder): _collect_recovery_files(folder+"/"+name, files)
 
 func fail(message: String) -> bool:
  last_error = message

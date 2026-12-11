@@ -59,16 +59,22 @@ func _copy_legacy(id: String) -> bool:
 	var files: Array[String] = []
 	if FileAccess.file_exists("user://avatar/appearance.json"):
 		files.append("avatar/appearance.json")
-	for name in ["market.json","session.json","vault/latest.zip","vault/previous.zip"]:
+	for name in ["market.json","session.json","estate.json","estate.previous.json","vault/latest.zip","vault/previous.zip"]:
 		if FileAccess.file_exists("user://"+name): files.append(name)
 	if DirAccess.dir_exists_absolute("user://ground_cover"):
 		for file in DirAccess.get_files_at("user://ground_cover"):
 			if file.ends_with(".json"): files.append("ground_cover/"+file)
+	if DirAccess.dir_exists_absolute("user://estate-migration-original"):
+		_legacy_recovery_files("estate-migration-original", files)
 	for file in files:
 		var target := "user://profiles/"+id+"/"+file
 		if DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(target.get_base_dir())) != OK: return false
 		if DirAccess.copy_absolute(ProjectSettings.globalize_path("user://"+file),ProjectSettings.globalize_path(target)) != OK: return false
 	return true
+
+func _legacy_recovery_files(folder: String, files: Array[String]) -> void:
+	for name in DirAccess.get_files_at("user://"+folder): files.append(folder+"/"+name)
+	for name in DirAccess.get_directories_at("user://"+folder): _legacy_recovery_files(folder+"/"+name, files)
 
 func activate(id: String) -> bool:
 	var data := read()

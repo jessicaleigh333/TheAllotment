@@ -17,6 +17,9 @@ var world_seed := 0
 var scope_bounds := Rect2()
 var height_at: Callable
 var point_allowed: Callable
+## Optional live parcel permission, in addition to the existing actor/owner match.
+## Keep this unset in the original neighborhood and standalone workshops.
+var edit_authorized: Callable
 var protected_regions: Array[Rect2] = []
 var undo_stack: Array[Dictionary] = []
 var redo_stack: Array[Dictionary] = []
@@ -40,7 +43,7 @@ func configure(context: String, owner: String, actor: String, seed: int, bounds:
 	protected_regions = obstacles
 
 func can_edit() -> bool:
-	return not owner_id.is_empty() and owner_id == actor_id and not context_id.is_empty() and point_allowed.is_valid() and height_at.is_valid()
+	return not owner_id.is_empty() and owner_id == actor_id and not context_id.is_empty() and point_allowed.is_valid() and height_at.is_valid() and (not edit_authorized.is_valid() or bool(edit_authorized.call()))
 
 func _authorize() -> bool:
 	if can_edit(): return true

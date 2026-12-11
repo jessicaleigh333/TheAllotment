@@ -27,9 +27,12 @@ var card_buttons: Dictionary = {}
 var shop_stage := 4
 var stage_choice: OptionButton
 var planted_items_button: Button
+var garden_destination := "garden"
 
 func _ready() -> void:
 	store = Store.new()
+	if world != null and world.has_method("can_edit_estate_area"):
+		store.authorize_area = world.can_edit_estate_area
 	mode = initial_mode
 	_build()
 	refresh()
@@ -347,12 +350,29 @@ func _refresh_details() -> void:
 		buy.disabled = not store.readable or not item.get("available",true)
 		details.add_child(buy)
 	if Catalog.placeable(item):
-		for scope in ["courtyard","garden"]:
-			var place := _button("Decorate inner circle" if scope == "courtyard" else "Place in Garden 01",func() -> void: placement_requested.emit(item.id,scope),true)
-			place.name = "Place" if scope == "courtyard" else "PlaceGarden"
-			place.disabled = not store.readable or world == null
-			details.add_child(place)
-			if scope == "courtyard": details.move_child(place,2 if item.has("latin") else 1)
+		var courtyard := _button("Decorate inner circle",func() -> void: placement_requested.emit(item.id,"courtyard"),true)
+		courtyard.name = "Place"
+		courtyard.disabled = not store.readable or world == null or not store.can_edit_area("courtyard")
+		details.add_child(courtyard)
+		details.move_child(courtyard,2 if item.has("latin") else 1)
+		var destinations := _garden_destinations()
+		if garden_destination not in destinations:
+			garden_destination = destinations[0] if not destinations.is_empty() else "garden"
+		if world != null and world.has_method("owns_estate_garden"):
+			var choice := OptionButton.new()
+			choice.name = "OwnedGardenChoice"
+			for scope in destinations: choice.add_item(Store.area_label(scope))
+			choice.disabled = destinations.is_empty()
+			if not destinations.is_empty(): choice.select(destinations.find(garden_destination))
+			choice.item_selected.connect(func(index: int) -> void:
+				garden_destination = destinations[index]
+				_refresh_details())
+			details.add_child(choice)
+		var place := _button("Place in "+Store.area_label(garden_destination),func() -> void: placement_requested.emit(item.id,garden_destination),true)
+		place.name = "PlaceGarden"
+		place.disabled = not store.readable or world == null or destinations.is_empty() or not store.can_edit_area(garden_destination)
+		details.add_child(place)
+		if destinations.is_empty(): details.add_child(_text("Explore the estate and choose your free starting garden first.",13,Color("657058")))
 	elif item.id == "straw_hat":
 		var equip := _button("Equip hat",_equip_hat,true)
 		equip.disabled = not store.readable or store.count(item.id) <= 0
@@ -378,6 +398,14 @@ func _buy(id: String) -> void:
 	var success: bool = store.buy(id)
 	refresh()
 	status.text = "%s added to your backpack." % Catalog.by_id(id).name if success else store.last_error
+
+func _garden_destinations() -> Array[String]:
+	var destinations: Array[String] = []
+	if world == null or not world.has_method("owns_estate_garden"): return ["garden"]
+	for index in range(1, 10):
+		if world.owns_estate_garden(index):
+			destinations.append("garden" if index == 1 else "garden_%02d" % index)
+	return destinations
 
 func _pin(id: String) -> void:
 	var success: bool = store.favorite(id)
@@ -406,9 +434,11 @@ func _show_placed() -> void:
 	ordered.sort_custom(func(a: int, b: int) -> bool: return Store.Stack.elevation(store.data.placed[a]) > Store.Stack.elevation(store.data.placed[b]))
 	for index in ordered:
 		var placement: Dictionary = store.data.placed[index]
+		if not store.can_edit_area(str(placement.get("area", "garden"))): continue
 		var item := Catalog.by_id(placement.id)
 		var plant := Growth.species(item.id)
 		var display_name: String = item.name
+		details.add_child(_text(Store.area_label(str(placement.get("area", "garden"))), 12, Color("657058")))
 		if not plant.is_empty():
 			display_name = Catalog.by_id(plant).name
 			var state := Growth.state(plant,Growth.age_days(placement,Time.get_unix_time_from_system()))
