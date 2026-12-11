@@ -275,7 +275,7 @@ func _open_profiles(create_new: bool) -> void:
 	column.add_child(back)
 
 func _enter_garden() -> void:
-	get_tree().change_scene_to_file("res://main.tscn")
+	get_tree().change_scene_to_file("res://estate.tscn")
 
 func _process(delta: float) -> void:
 	calendar_timer += delta

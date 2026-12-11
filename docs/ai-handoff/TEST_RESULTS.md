@@ -99,3 +99,14 @@
 - PASS — visual review of OpenGL staging captures.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
+
+- PASS — 20 Godot verification scripts on Godot4.6.3, including 88 estate model assertions and all nine possible free starters.
+- PASS — real legacy main-scene migration retains exact original/recovery bytes, growth and care timestamps, construction, ground covers/favorites, inventory, appearance, position and deterministic weather.
+- PASS — two-wedge planting/building/harvest/landscaping, actual avatar boundary passage and collision restore guard, full manual matching-vault recovery while preserving newer profile bytes.
+- PASS — final headless editor import/parse; existing layout, avatar, landscaping, weather, real-time/offline growth, Market, vault, profile, help and HUD regressions.
+- PASS — 28 independent botanical foundation Python tests.
+- PASS — actual Compatibility renders captured and opened for inspection.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)

@@ -45,3 +45,12 @@
 - Watering is recorded as care for the current planting. No weather, moisture or pest inference modifies growth or yield.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/557dede47225180eab0b75d1eb8e5416bceb19aa)
+
+## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
+
+- Retain main.tscn and courtyard_world.gd unchanged; title/profile flow uses estate.tscn and an inherited controller.
+- Local test grants are unverified and never redeemable; future verified Runes, land purchases and tradable provenance require central-server authorization.
+- Initial acquisition remains limited to the original nine parcels. Individual objects/cells stay within one parcel, with walking allowed across removed shared hedges.
+- Estate previous-checkpoint recovery rolls back land metadata only. Consistent player recovery uses the matching complete vault archive, restored manually into a clean working set.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)

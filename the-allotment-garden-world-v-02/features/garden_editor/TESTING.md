@@ -5,6 +5,7 @@ Run these commands from the Godot project directory (where `project.godot` lives
 ```sh
 godot --headless --editor --import --quit
 godot --headless --script res://tests/verify_ground_cover.gd
+godot --headless --script res://features/garden_editor/tests/verify_estate_landscaping.gd
 godot --headless --script res://tests/verify_editor_interaction.gd
 godot --headless --script res://tests/verify_layouts.gd
 godot --headless --script res://ui/verify_hud.gd
@@ -29,6 +30,7 @@ Use a writable Godot user-data/cache directory in restricted environments. Tests
 - Actual sloped terrain height/UV consistency and real-wedge confinement.
 - One operation for a drag stroke, cancel/undo/redo, loading as an undoable operation and restoration after revoking permission mid-stroke.
 - Save roundtrip, invalid colors/cells, different plot/owner/seed rejection, and atomic rejection without partial scene changes.
+- Estate per-parcel grants, second-wedge acquisition, live command authorization, permission loss during a stroke, legacy scope preservation and one-sided shared-hedge opening.
 - Actual viewport-dispatched mouse gestures, release over the sidebar, curve completion with Enter and editing-state cleanup.
 - Day/night uniform updates and lighting controls without changing daytime color.
 - Original nine 1.84-acre wedges, hedges, staging slots, camera reset and all HUD destinations.

@@ -11,6 +11,22 @@ var path: String
 var data := {"version":1,"runes":STARTING_RUNES,"owned":{},"favorites":[],"placed":[]}
 var last_error := ""
 var readable := true
+# A live estate supplies its ownership policy here. Legacy tools remain usable
+# without a world; verified/global authority never comes from this local store.
+var authorize_area: Callable
+
+static func valid_area(area: String) -> bool:
+	return area in ["garden", "courtyard", "garden_02", "garden_03", "garden_04", "garden_05", "garden_06", "garden_07", "garden_08", "garden_09"]
+
+static func garden_index(area: String) -> int:
+	if area == "garden": return 1
+	return int(area.trim_prefix("garden_")) if valid_area(area) and area != "courtyard" else 0
+
+static func area_label(area: String) -> String:
+	return "Inner circle" if area == "courtyard" else "Garden %02d" % garden_index(area)
+
+func can_edit_area(area: String) -> bool:
+	return valid_area(area) and (not authorize_area.is_valid() or bool(authorize_area.call(area)))
 
 func _init(save_path: String = "") -> void:
 	path = Profiles.save_root()+"market.json" if save_path.is_empty() else save_path
@@ -54,7 +70,7 @@ func _valid(value: Variant) -> bool:
 		seen[id] = true
 	for placement in value.placed:
 		if not placement is Dictionary or not Catalog.placeable(Catalog.by_id(str(placement.get("id","")))): return false
-		if placement.get("area","garden") not in ["garden","courtyard"]: return false
+		if not valid_area(str(placement.get("area","garden"))): return false
 		if placement.has("growth") and (Growth.species(placement.id).is_empty() or not Growth.valid_record(placement.growth)): return false
 		if placement.has("last_watered_at"):
 			if Growth.species(placement.id).is_empty() or not _whole(placement.last_watered_at, 1, 253402300799): return false
@@ -99,6 +115,7 @@ func favorite(id: String) -> bool:
 	return _commit(next)
 
 func place(id: String, point: Vector2, angle: float, area: String = "garden", elevation: float = 0.0, supports: Array = [], ground_y: float = 0.0) -> bool:
+	if not can_edit_area(area): return _fail("Choose an owned area of your estate.")
 	if not Catalog.placeable(Catalog.by_id(id)): return _fail("Choose a plant or decoration.")
 	if data.placed.size() >= 500: return _fail("This local garden has reached its item limit.")
 	var next := data.duplicate(true)
@@ -133,6 +150,7 @@ func water(index: int) -> bool:
 	if not readable: return false
 	if index < 0 or index >= data.placed.size() or Growth.species(data.placed[index].id).is_empty():
 		return _fail("Choose a living plant in your garden.")
+	if not can_edit_area(str(data.placed[index].get("area", "garden"))): return _fail("This garden is not owned by your estate.")
 	var now := int(Time.get_unix_time_from_system())
 	if now <= int(data.placed[index].get("last_watered_at", 0)):
 		return _fail("Watering is already recorded at a later or equal time.")
@@ -146,6 +164,7 @@ func harvest(index: int) -> bool:
 	if index < 0 or index >= data.placed.size():
 		return _fail("Choose a living plant in your garden.")
 	var placement: Dictionary = data.placed[index]
+	if not can_edit_area(str(placement.get("area", "garden"))): return _fail("This garden is not owned by your estate.")
 	var now := int(Time.get_unix_time_from_system())
 	var reason := Harvest.status(placement, now)
 	if not reason.is_empty(): return _fail(reason)
@@ -181,6 +200,7 @@ func sell_harvest(species: String) -> bool:
 
 func retrieve(index: int) -> bool:
 	if index < 0 or index >= data.placed.size(): return false
+	if not can_edit_area(str(data.placed[index].get("area", "garden"))): return _fail("This garden is not owned by your estate.")
 	var uid: String = data.placed[index].get("uid","")
 	for record in data.placed:
 		if not uid.is_empty() and record.get("supports",[]).has(uid):

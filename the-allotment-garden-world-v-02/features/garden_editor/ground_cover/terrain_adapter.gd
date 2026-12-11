@@ -7,9 +7,14 @@ var bounds := Rect2()
 var outline := PackedVector2Array()
 var flat_height := NAN
 var shared_boundaries: Array[PackedVector2Array] = []
+## Optional estate boundary policy. Receives -1 / +1 for the local wedge sides.
+## Geometry containment remains independent of whether a hedge is open.
+var boundary_open: Callable
 
 func from_garden(garden: Node3D) -> void:
 	target = garden
+	obstacles.clear()
+	shared_boundaries.clear()
 	var lawn := garden.get_node("WedgeGround") as MeshInstance3D
 	var raw_vertices: PackedVector3Array = lawn.mesh.surface_get_arrays(0)[Mesh.ARRAY_VERTEX]
 	var vertices := PackedVector3Array()
@@ -87,7 +92,10 @@ func sample_height(point: Vector2) -> float:
 
 func contains(point: Vector2) -> bool:
 	if not bounds.has_point(point) or not is_finite(sample_height(point)): return false
-	for edge in shared_boundaries:
+	for index in range(shared_boundaries.size()):
+		var edge := shared_boundaries[index]
+		var side := -1 if index == 0 else 1
+		if boundary_open.is_valid() and bool(boundary_open.call(side)): continue
 		if point.distance_to(Geometry2D.get_closest_point_to_segment(point, edge[0], edge[1])) < 0.75: return false
 	for obstacle in obstacles:
 		if obstacle.has_point(point): return false

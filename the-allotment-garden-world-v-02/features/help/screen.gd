@@ -13,7 +13,7 @@ func _ready() -> void:
 		pages.append(page)
 		tab.pressed.connect(_show_page.bind(pages, page))
 
-	_line(pages[0], "Welcome to the garden. Choose a seed in the Market and plant it in Garden 01. Plants grow in real time while you are away.")
+	_line(pages[0], "Welcome to the garden. Choose your free garden in Your estate, then choose an owned garden in the Market to plant a seed. Plants grow in real time while you are away.")
 	_line(pages[0], "Open Backpack → Plants and harvest to water a planting, check harvest readiness or sell what you picked. Your Garden Diary records watering and harvests.")
 	_line(pages[0], "If leaves look damaged in a real garden, check both sides for insects, note the pattern of damage and check soil moisture before deciding what caused it.")
 

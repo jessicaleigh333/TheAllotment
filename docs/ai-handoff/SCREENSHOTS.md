@@ -41,3 +41,11 @@
 - [Stairs](https://github.com/jessicaleigh333/TheAllotment/blob/codex/34-greenhouse-atrium/docs/ai-handoff/evidence/greenhouse-34/stairs.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
+
+- [Preserved circular world](https://github.com/jessicaleigh333/TheAllotment/blob/d841a5674e355fcf4d75d0145d530014dbcee628/docs/screenshots/personal-estate/estate-preserved-world.png)
+- [Estate land controls](https://github.com/jessicaleigh333/TheAllotment/blob/d841a5674e355fcf4d75d0145d530014dbcee628/docs/screenshots/personal-estate/estate-land-and-boundaries.png)
+- [Two acquired gardens](https://github.com/jessicaleigh333/TheAllotment/blob/d841a5674e355fcf4d75d0145d530014dbcee628/docs/screenshots/personal-estate/estate-two-owned-gardens.png)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)
