@@ -1,0 +1,97 @@
+{
+  "title": "Private nine-wedge estate migration tested and ready for review",
+  "status": "tested",
+  "summary": "PR #64 adds a profile-scoped estate over the preserved circular world, with free starting-wedge selection, local test land purchases, multi-parcel gardening and byte-backed legacy migration. Owner review remains required.",
+  "pr": 64,
+  "conversation": [
+    "Owner requested private expandable estates while preserving all nine wedges, visual quality, existing saves, offline growth and independent botanical work.",
+    "Codex fetched current main, audited dependencies, retained the original neighborhood, implemented a separate inherited estate scene and published a draft review PR without merging."
+  ],
+  "changes": [
+    "Added stable estate/player/parcel records, a separate local-test Rune wallet and both-owned shared-boundary overrides.",
+    "Added command authorization and owned-wedge destinations for planting, construction, retrieval, watering, harvesting and landscaping; retained Garden01 save scopes, seed and biological records.",
+    "Extended profile copying and all-parcel vault checkpoints with estate metadata and exact migration originals; documented manual matching-vault recovery.",
+    "Updated design specification, dependency audit, test evidence and actual delegated-agent registry at docs/ai-handoff/AGENT_REGISTRY.md."
+  ],
+  "tests": [
+    "PASS — 20 Godot verification scripts on Godot4.6.3, including 88 estate model assertions and all nine possible free starters.",
+    "PASS — real legacy main-scene migration retains exact original/recovery bytes, growth and care timestamps, construction, ground covers/favorites, inventory, appearance, position and deterministic weather.",
+    "PASS — two-wedge planting/building/harvest/landscaping, actual avatar boundary passage and collision restore guard, full manual matching-vault recovery while preserving newer profile bytes.",
+    "PASS — final headless editor import/parse; existing layout, avatar, landscaping, weather, real-time/offline growth, Market, vault, profile, help and HUD regressions.",
+    "PASS — 28 independent botanical foundation Python tests.",
+    "PASS — actual Compatibility renders captured and opened for inspection."
+  ],
+  "decisions": [
+    "Retain main.tscn and courtyard_world.gd unchanged; title/profile flow uses estate.tscn and an inherited controller.",
+    "Local test grants are unverified and never redeemable; future verified Runes, land purchases and tradable provenance require central-server authorization.",
+    "Initial acquisition remains limited to the original nine parcels. Individual objects/cells stay within one parcel, with walking allowed across removed shared hedges.",
+    "Estate previous-checkpoint recovery rolls back land metadata only. Consistent player recovery uses the matching complete vault archive, restored manually into a clean working set."
+  ],
+  "issues": [
+    "Rare-feature discovery has no implemented baseline ledger; seeded world behavior is preserved without claiming a discovery migration.",
+    "Recovery UI, native Windows acceptance and server-economic authority remain outstanding. No peer-to-peer service or home-network port is required."
+  ],
+  "screenshots": [
+    "[Preserved circular world](https://github.com/jessicaleigh333/TheAllotment/blob/d841a5674e355fcf4d75d0145d530014dbcee628/docs/screenshots/personal-estate/estate-preserved-world.png)",
+    "[Estate land controls](https://github.com/jessicaleigh333/TheAllotment/blob/d841a5674e355fcf4d75d0145d530014dbcee628/docs/screenshots/personal-estate/estate-land-and-boundaries.png)",
+    "[Two acquired gardens](https://github.com/jessicaleigh333/TheAllotment/blob/d841a5674e355fcf4d75d0145d530014dbcee628/docs/screenshots/personal-estate/estate-two-owned-gardens.png)"
+  ],
+  "next": [
+    "Review PR #64 and exercise F5/profile → explore/free selection → local-test purchase → cross-wedge gardening. Do not merge without owner approval.",
+    "Keep botanical ingestion and procedural plant generation on independent work streams.",
+    "Scope a tested non-destructive recovery UI and authenticated central economic contracts separately."
+  ],
+  "backlog": {
+    "personal-estate": "P0 · implemented and tested in [#64](https://github.com/jessicaleigh333/TheAllotment/pull/64) · owner review required; original neighborhood retained",
+    "estate-recovery-ui": "P1 · planned · manual matching-vault and migration-original recovery tested; non-destructive player recovery UI remains open",
+    "central-economy-authority": "P1 · planned · verified Rune spending, worldwide land grants and tradable asset provenance must be authorized centrally; local test balances cannot be imported as verified rights",
+    "estate-parcel-expansion": "P2 · planned · stable parcel registry foundation tested; only original nine wedges available, additional geometry requires separately approved scope"
+  },
+  "id": "personal-estate-migration-tested",
+  "timestamp": "2026-12-11T16:00:37Z",
+  "branch": "codex/personal-expandable-estate",
+  "commit": "d841a5674e355fcf4d75d0145d530014dbcee628",
+  "files": [
+    "README.md",
+    "THE_ALLOTMENT_GAME_DESIGN.md",
+    "docs/PERSONAL_ESTATE_AUDIT.md",
+    "docs/PERSONAL_ESTATE_TEST_EVIDENCE.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/screenshots/personal-estate/estate-land-and-boundaries.png",
+    "docs/screenshots/personal-estate/estate-preserved-world.png",
+    "docs/screenshots/personal-estate/estate-two-owned-gardens.png",
+    "the-allotment-garden-world-v-02/estate.tscn",
+    "the-allotment-garden-world-v-02/features/estate/README.md",
+    "the-allotment-garden-world-v-02/features/estate/estate_panel.gd",
+    "the-allotment-garden-world-v-02/features/estate/estate_panel.gd.uid",
+    "the-allotment-garden-world-v-02/features/estate/estate_store.gd",
+    "the-allotment-garden-world-v-02/features/estate/estate_store.gd.uid",
+    "the-allotment-garden-world-v-02/features/garden_editor/README.md",
+    "the-allotment-garden-world-v-02/features/garden_editor/TESTING.md",
+    "the-allotment-garden-world-v-02/features/garden_editor/editor_session.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/ground_cover/surface_store.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/ground_cover/terrain_adapter.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/tests/verify_estate_landscaping.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/tests/verify_estate_landscaping.gd.uid",
+    "the-allotment-garden-world-v-02/features/help/screen.gd",
+    "the-allotment-garden-world-v-02/features/market/garden_placement.gd",
+    "the-allotment-garden-world-v-02/features/market/market_screen.gd",
+    "the-allotment-garden-world-v-02/features/market/market_store.gd",
+    "the-allotment-garden-world-v-02/features/profiles/local_profiles.gd",
+    "the-allotment-garden-world-v-02/features/title/title_screen.gd",
+    "the-allotment-garden-world-v-02/features/vault/local_vault.gd",
+    "the-allotment-garden-world-v-02/scripts/personal_estate_world.gd",
+    "the-allotment-garden-world-v-02/scripts/personal_estate_world.gd.uid",
+    "the-allotment-garden-world-v-02/tests/capture_personal_estate.gd",
+    "the-allotment-garden-world-v-02/tests/capture_personal_estate.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_estate_migration.gd",
+    "the-allotment-garden-world-v-02/tests/verify_estate_migration.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_estate_placement.gd",
+    "the-allotment-garden-world-v-02/tests/verify_estate_placement.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_estate_store.gd",
+    "the-allotment-garden-world-v-02/tests/verify_estate_store.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_personal_estate.gd",
+    "the-allotment-garden-world-v-02/tests/verify_personal_estate.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_profile_entry.gd"
+  ]
+}

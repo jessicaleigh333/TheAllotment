@@ -86,3 +86,12 @@
 - Built a staging shell, modular framing, stair visuals, continuous collision transitions and guardrails.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
+
+- Added stable estate/player/parcel records, a separate local-test Rune wallet and both-owned shared-boundary overrides.
+- Added command authorization and owned-wedge destinations for planting, construction, retrieval, watering, harvesting and landscaping; retained Garden01 save scopes, seed and biological records.
+- Extended profile copying and all-parcel vault checkpoints with estate metadata and exact migration originals; documented manual matching-vault recovery.
+- Updated design specification, dependency audit, test evidence and actual delegated-agent registry at docs/ai-handoff/AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)

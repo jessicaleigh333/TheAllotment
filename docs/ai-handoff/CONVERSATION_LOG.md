@@ -32,3 +32,10 @@
 - Codex verified the existing launcher with fixtures and recorded what still needs native evidence.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/53d77101e0b2170c75a71464f2fdc0029774384b)
+
+## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
+
+- Owner requested private expandable estates while preserving all nine wedges, visual quality, existing saves, offline growth and independent botanical work.
+- Codex fetched current main, audited dependencies, retained the original neighborhood, implemented a separate inherited estate scene and published a draft review PR without merging.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)
