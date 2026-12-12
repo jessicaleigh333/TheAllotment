@@ -62,7 +62,14 @@ func verify() -> void:
 		assert(store.place(first,Vector2(4,55),0))
 		world.market_garden.reload_items()
 		before = FileAccess.get_file_as_bytes(Official.PATH)
+		var oversized: Dictionary = Store.Designs.active[first].duplicate(true)
+		oversized.height = 50
+		var protected := Store.new()
+		assert(protected.save_design(oversized,first).is_empty() and protected.last_error.contains("placed items"))
+		assert(FileAccess.get_file_as_bytes(Official.PATH)==before)
 		# Invalid records, cycles, other writer, corrupt file and missing checkout never replace data.
+		assert(Store.new().save_design({"template":"candle"},first).is_empty())
+		assert(FileAccess.get_file_as_bytes(Official.PATH)==before)
 		var bad: Dictionary = Catalog.by_id(first).duplicate(true)
 		bad.width = -1
 		assert(Store.new().save_design(bad).is_empty())

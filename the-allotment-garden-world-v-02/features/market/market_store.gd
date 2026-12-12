@@ -30,11 +30,12 @@ func _init(save_path: String = "") -> void:
 		Catalog.refresh_designs(data.get("designs",{}))
 	if not readable: last_error = "Your market save could not be read. It has been kept unchanged."
 
-func _valid(value: Variant) -> bool:
+func _valid(value: Variant, pending_id: String = "", pending_recipe: Dictionary = {}) -> bool:
 	var previous := Designs.active
 	if value is Dictionary and value.get("designs",{}) is Dictionary:
 		Designs.active = value.get("designs",{}).duplicate(true)
 		Designs.active.merge(Catalog.official,true)
+		if not pending_id.is_empty(): Designs.active[pending_id] = pending_recipe
 	var result := _validate_snapshot(value)
 	Designs.active = previous
 	return result
@@ -143,6 +144,17 @@ func save_design(recipe: Dictionary, id: String = "", expected_revision: Variant
 	if not id.is_empty() and (Catalog.by_id(id).is_empty() or Designs.source(id)!=recipe.get("template")):
 		last_error = "The source template cannot be changed when editing an existing item."
 		return ""
+	var next := data.duplicate(true)
+	if not id.is_empty():
+		var known := Catalog.source_ids()
+		for key in Designs.active: known[key] = true
+		if not Designs.valid(id,recipe,known):
+			last_error = "Check name, category, dimensions, template and ingredients."
+			return ""
+		# A catalog edit must not make this garden's support graph unreadable.
+		if not _valid(next,id,recipe):
+			last_error = "This edit would invalidate placed items or their supports. Move attached items or reduce the dimensions before saving."
+			return ""
 	var authored := Catalog.Authoring.new()
 	var expected: String = Catalog.Authoring.revision(official_snapshot.get(id,{})) if expected_revision==null else str(expected_revision)
 	var saved := authored.save(recipe,id,expected,Catalog.source_ids())
@@ -151,7 +163,6 @@ func save_design(recipe: Dictionary, id: String = "", expected_revision: Variant
 		return ""
 	Catalog.refresh_designs(data.get("designs",{}))
 	official_snapshot = Catalog.official.duplicate(true)
-	var next := data.duplicate(true)
 	# Catalog persistence succeeds independently of the optional inventory copy.
 	if id.is_empty(): next.owned[saved] = 1
 	if recipe.get("template")=="planter" and recipe.has("height") and (recipe.height is int or recipe.height is float):
