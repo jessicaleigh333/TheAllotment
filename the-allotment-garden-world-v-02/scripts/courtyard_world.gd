@@ -16,6 +16,7 @@ var outer_radius := sqrt(INNER_RADIUS * INNER_RADIUS + 2.0 * STANDARD_ACRES * AC
 var player
 var local_vault
 var vault_status: Label
+var plant_actions := preload("res://features/market/plant_actions.gd").new()
 var market_garden
 var lighting_button: Button
 var garden_lighting
@@ -41,6 +42,8 @@ func _ready() -> void:
 	market_garden.name = "MarketGarden"
 	add_child(market_garden)
 	market_garden.configure(self)
+	plant_actions.world = self
+	$ExplorationControls.add_child(plant_actions)
 	garden_lighting = get_node_or_null("DayNightCycle")
 	if garden_lighting == null:
 		garden_lighting = preload("res://features/garden_editor/day_night.gd").new()
@@ -157,6 +160,7 @@ func _process(delta: float) -> void:
 		return
 	var editing: bool = ground_editor_session != null and ground_editor_session.active
 	$ExplorationControls.visible = not editing and not ui_panel_open
+	if editing or ui_panel_open: plant_actions.hide()
 	if editing or not walking_mode:
 		super._process(delta)
 		return
@@ -178,6 +182,10 @@ func _unhandled_input(event: InputEvent) -> void:
 	if ground_editor_session != null and ground_editor_session.active:
 		super._unhandled_input(event)
 		return
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		if plant_actions.pick(event.position):
+			get_viewport().set_input_as_handled()
+			return
 	if walking_mode:
 		if event is InputEventMouseButton and event.pressed and event.button_index in [MOUSE_BUTTON_WHEEL_UP,MOUSE_BUTTON_WHEEL_DOWN]:
 			distance = clampf(distance+(-.4 if event.button_index == MOUSE_BUTTON_WHEEL_UP else .4),2.8,10)
