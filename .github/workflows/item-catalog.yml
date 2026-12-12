@@ -8,6 +8,7 @@ on:
       - 'the-allotment-garden-world-v-02/assets/**'
       - 'the-allotment-garden-world-v-02/data/items/**'
       - 'the-allotment-garden-world-v-02/tests/verify_item_catalog.gd'
+      - 'the-allotment-garden-world-v-02/tests/verify_procedural_growth_stage.gd'
       - '.github/workflows/item-catalog.yml'
   workflow_dispatch:
 permissions:

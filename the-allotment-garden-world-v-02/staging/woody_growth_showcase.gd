@@ -1,7 +1,23 @@
 extends "res://staging/garden_art_gallery.gd"
 var reference: Node3D
+var dormant_choice: CheckButton
+var leaf_retention: HSlider
 func _ready() -> void:
  super._ready()
+ dormant_choice = CheckButton.new()
+ dormant_choice.text = "Preview dormancy"
+ asset_choice.get_parent().add_child(dormant_choice)
+ var foliage_label := Label.new()
+ foliage_label.text = "Preview leaf retention"
+ asset_choice.get_parent().add_child(foliage_label)
+ leaf_retention = HSlider.new()
+ leaf_retention.min_value = 0.0
+ leaf_retention.max_value = 1.0
+ leaf_retention.step = .05
+ leaf_retention.value = 1.0
+ asset_choice.get_parent().add_child(leaf_retention)
+ dormant_choice.toggled.connect(func(_value): show_asset(selected))
+ leaf_retention.value_changed.connect(func(_value): show_asset(selected))
  asset_choice.clear()
  for id in Growth.Woody.PROFILES:
   asset_choice.add_item(Growth.Woody.PROFILES[id].name)
@@ -12,6 +28,13 @@ func _ready() -> void:
 func show_asset(id: String) -> void:
  super.show_asset(id)
  if not Growth.Woody.PROFILES.has(id): return
+ specimen.foliage_context = {"dormant":dormant_choice.button_pressed if dormant_choice else false,"leaf_retention":leaf_retention.value if leaf_retention else 1.0}
+ specimen.rebuild(specimen.growth_age_days)
+ var rendered := _bounds(specimen)
+ var triangle_count := 0
+ for node in specimen.find_children("NearDetail","MeshInstance3D",true,false):
+  for surface in node.mesh.get_surface_count(): triangle_count += node.mesh.surface_get_array_index_len(surface)/3
+ stats.text = "%.2f m wide · %.2f m tall\n%d triangles near · 3 detail levels" % [rendered.size.x,rendered.size.y,triangle_count]
  if reference != null: reference.free()
  var profile: Dictionary = Growth.Woody.PROFILES[id]
  heading.text = profile.name
