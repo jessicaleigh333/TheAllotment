@@ -66,3 +66,11 @@
 - Exported builds lacking writable repository access must explicitly report official-save unavailability. Never claim a profile-local save is an official catalog save.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/8f35d6651673f0e8505613a2121956efb9aaa86d)
+
+## [2026-12-12T13:50:52Z · Item Creator official catalog saving implemented and runtime verified](events/item-creator-official-catalog-implemented.json)
+
+- Official authoring is a tracked JSON layer merged over the existing audited catalog, preserving its generated base snapshot and hashes. The game saves files but does not commit, push or merge them.
+- Keep authoring unrestricted in development and extensible beyond lighting. Old personal design data remains intact; new saves go to the official catalog, with explicit promotion on saving old designs.
+- Official catalog persistence and the optional inventory copy are separate writes. If inventory updating fails after catalog success, report that distinction and direct acquisition through Market rather than duplicate the saved item.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)

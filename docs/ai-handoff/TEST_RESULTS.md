@@ -120,3 +120,12 @@
 - PASS — Godot 4.6.3 headless import and verify_item_editor.gd, verify_workshop.gd and verify_water_light.gd on implementation 0e24a4a, each suite in an isolated temporary HOME. All exited 0 with PASS messages. These do not prove official catalog writes or native visual acceptance.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/8f35d6651673f0e8505613a2121956efb9aaa86d)
+
+## [2026-12-12T13:50:52Z · Item Creator official catalog saving implemented and runtime verified](events/item-creator-official-catalog-implemented.json)
+
+- PASS — python -m tools.item_catalog.check_creator --out /tmp/official-creator-acceptance: Godot import; UI create, description edit, duplicate; second-process reload; dimensions/light/recipes/placement; second-profile acquisition; legacy promotion; stale-edit/cycle/lock/corruption/missing-checkout guards; actual PCK export and explicit save refusal; four existing creator/workshop/light-water/living-site suites. Unrelated authored records and original catalog bytes preserved.
+- PASS — existing 14-suite Godot catalog regression set, with targeted verify_market.gd rerun after updating its fixed pre-authoring item-count assertion. Master metadata test now includes authored items and normalizes JSON numeric types on both sides. No gameplay behavior failure remained.
+- PASS — 48 Python catalog/botanical tests using the repository requirements in a temporary virtual environment. Initial missing CairoSVG dependency was installed; complete suite then passed.
+- PASS — git diff --check. Runtime logs and actual tracked-catalog diff are retained under docs/ai-handoff/evidence/item-creator. Import/export reported the environment's socket-listener warnings; runtime assertions and export completed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)

@@ -91,3 +91,10 @@
 - Initial available checkout was clean work at a204d93. Owner-machine uncommitted changes and other session work were unavailable. Recheck them before implementation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/8f35d6651673f0e8505613a2121956efb9aaa86d)
+
+## [2026-12-12T13:50:52Z · Item Creator official catalog saving implemented and runtime verified](events/item-creator-official-catalog-implemented.json)
+
+- #69 implementation and automated acceptance are ready for review in #70; no merge or automatic issue closure. Native Windows/Godot 4.7 and fresh graphical acceptance remain unverified.
+- #68's modular candle/lighting families, fuller greenhouse parity, native bees, professions and broader commerce remain incomplete and were not rebuilt in this task.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)

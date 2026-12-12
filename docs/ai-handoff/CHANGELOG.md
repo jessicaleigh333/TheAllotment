@@ -105,3 +105,11 @@
 - Added docs/ITEM_CREATOR_AUDIT.md with access instructions, source revisions, implementation boundaries, verification and unfinished acceptance; linked it from AGENTS.md and updated the primary-session registry. No gameplay implementation changed.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/8f35d6651673f0e8505613a2121956efb9aaa86d)
+
+## [2026-12-12T13:50:52Z · Item Creator official catalog saving implemented and runtime verified](events/item-creator-official-catalog-implemented.json)
+
+- Added data/items/catalog.authored.v1.json to the official catalog and connected it to existing Market lookups and master metadata; included stable honey/rose pillar candles created through the editor. The base catalog file remains unchanged.
+- Added atomic locked writing, per-item stale-edit protection, whole-catalog recipe validation, cycle rejection, immediate model/catalog refresh, cross-profile visibility, explicit exported-pack save limitations and preservation/promotion of legacy profile designs.
+- Added isolated authoring/restart/export verification and CI integration, retained tracked catalog diff/runtime logs, updated AGENTS.md and the persistent implementation guide. No agents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)
