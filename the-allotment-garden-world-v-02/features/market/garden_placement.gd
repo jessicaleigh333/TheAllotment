@@ -16,6 +16,7 @@ var placed_root: Node3D
 var ghost: Node3D
 var active := false
 var item_id := ""
+var grid_snap := false
 var angle := 0.0
 var candidate: Variant = null
 var overlay: CanvasLayer
@@ -140,6 +141,7 @@ func _build_overlay() -> void:
 	overlay.layer = 10
 	add_child(overlay)
 	var panel := PanelContainer.new()
+	panel.theme = preload("res://features/garden_theme.gd").build()
 	overlay.add_child(panel)
 	panel.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
 	panel.offset_top = -100
@@ -157,10 +159,16 @@ func _build_overlay() -> void:
 		stack_button.text = "Stack: on · T" if stack_mode else "Stack: off · T"
 		stack_button.pressed.connect(_toggle_stack)
 		row.add_child(stack_button)
-	for action in [["Rotate · R",func() -> void: angle += PI/4],["View ↑",func() -> void: _raise_view(.75)],["View ↓",func() -> void: _raise_view(-.75)],["Done · Esc",finish]]:
+	var grid := Button.new()
+	grid.text = "Grid 10 cm"
+	grid.toggle_mode = true
+	grid.button_pressed = grid_snap
+	grid.toggled.connect(func(on: bool) -> void: grid_snap = on)
+	row.add_child(grid)
+	for action in [["−5°",func() -> void: angle -= PI/36],["+5°",func() -> void: angle += PI/36],["Rotate · R",func() -> void: angle += PI/4],["View ↑",func() -> void: _raise_view(.75)],["View ↓",func() -> void: _raise_view(-.75)],["Done · Esc",finish]]:
 		var button := Button.new()
 		button.text = action[0]
-		button.custom_minimum_size = Vector2(100,44)
+		button.custom_minimum_size = Vector2(66,40)
 		button.pressed.connect(action[1])
 		row.add_child(button)
 
@@ -177,6 +185,17 @@ func _terrain_allowed(item: Dictionary, point: Vector2, scope: String = "") -> b
 		if not surface.contains(edge): return false
 		if absf(surface.sample_height(edge)-height) > .06: return false
 	return true
+
+# Only soft borders may interleave. Keep full clearance against woody plants,
+# paths, masonry, support structures and all other solid objects.
+const BASE_RADII := {"sunflower":.09, "cosmos":.07, "daisy":.08, "basil":.09}
+
+static func separation(a: Dictionary, b: Dictionary) -> float:
+	var first: String = a.get("plant","")
+	var second: String = b.get("plant","")
+	if BASE_RADII.has(first) and BASE_RADII.has(second):
+		return BASE_RADII[first] + BASE_RADII[second]
+	return float(a.radius) + float(b.radius) + .15
 
 func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array = []) -> bool:
 	var item := Catalog.by_id(id)
@@ -203,7 +222,7 @@ func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array
 			if Stack.volume_overlap(id,point,angle,placement.id,Vector2(placement.x,placement.z),placement.angle): return false
 		elif id in Boundary.IDS and placement.id in Boundary.IDS:
 			if Boundary.overlap(id,point,angle,placement.id,Vector2(placement.x,placement.z),placement.angle): return false
-		elif point.distance_to(Vector2(placement.x,placement.z)) < float(item.radius)+float(other.radius)+.15: return false
+		elif point.distance_to(Vector2(placement.x,placement.z)) < separation(item,other): return false
 	return true
 
 func place_at(point: Vector2, elevation: float = 0.0, supports: Array = []) -> bool:
@@ -260,6 +279,8 @@ func _process(delta: float) -> void:
 		angle = picked.angle
 	else: candidate = terrain.pick(world.camera,get_viewport().get_mouse_position())
 	if candidate != null and candidate_elevation == 0 and item_id in Boundary.IDS: candidate = Boundary.snap(item_id,candidate,angle,store.data.placed,area)
+	if grid_snap and candidate != null and candidate_elevation == 0 and item_id not in Boundary.IDS:
+		candidate = candidate.snapped(Vector2(.1,.1))
 	ghost.visible = candidate != null
 	var valid := candidate != null and allowed(item_id,candidate,candidate_elevation,candidate_supports)
 	if valid != ghost_valid: _tint_ghost(valid)

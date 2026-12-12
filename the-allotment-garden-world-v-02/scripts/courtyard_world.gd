@@ -61,6 +61,7 @@ func _build_exploration_controls() -> void:
 	layer.name = "ExplorationControls"
 	add_child(layer)
 	var box := VBoxContainer.new()
+	box.theme = preload("res://features/garden_theme.gd").build()
 	layer.add_child(box)
 	box.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_RIGHT)
 	box.offset_left = -440
@@ -105,6 +106,7 @@ func _build_exploration_controls() -> void:
 	save_layer.offset_top = 16
 	var save_box := VBoxContainer.new()
 	save_box.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	save_box.theme = box.theme
 	save_layer.add_child(save_box)
 	var save_button := Button.new()
 	save_button.name = "SaveGarden"
