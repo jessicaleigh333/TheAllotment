@@ -106,3 +106,12 @@
 - PASS — extracted Windows pack booted in Linux Godot and preserved a watered seed across separate launches under the preview save directory.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-12T23:59:11Z · Growth appearance resolver reviewed and tested on current main](events/procedural-growth-main-integration.json)
+
+- PASS — python -m tools.item_catalog.check_godot --out /tmp/growth-main-final-godot: all 15 Godot suites, including resolver input/geometry/cache/preview checks, existing plant/woody growth, real scale, saves, placement and collection tests.
+- PASS — 48 Python catalog/botanical tests rerun on the final main-based source using /tmp/allotment-verify-venv/bin/python.
+- PASS — git diff --check. The focused code patches applied unchanged from reviewed implementation f6e8a61 except for item_model context. Main data/catalog, market economy and world scripts remain unchanged.
+- A baseline run started before the focused patch was applied and was stopped; the subsequent complete 15-suite run is the integration evidence. Runtime assertions are headless Godot 4.6.3, not native graphical acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6f491c65214f7fc444ff83af3ec7f4f82b731e27)
