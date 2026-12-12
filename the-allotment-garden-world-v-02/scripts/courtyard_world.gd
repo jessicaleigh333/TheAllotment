@@ -212,7 +212,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			return
 	if walking_mode:
 		if event is InputEventMouseButton and event.pressed and event.button_index in [MOUSE_BUTTON_WHEEL_UP,MOUSE_BUTTON_WHEEL_DOWN]:
-			distance = clampf(distance+(-.4 if event.button_index == MOUSE_BUTTON_WHEEL_UP else .4),1.25,10)
+			distance = clampf(distance+(-.4 if event.button_index == MOUSE_BUTTON_WHEEL_UP else .4),2.0,10)
 			return
 		if event is InputEventKey and event.pressed and event.keycode == KEY_R:
 			distance = 4.6

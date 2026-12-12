@@ -59,9 +59,17 @@ func display() -> void:
 		var reason := Store.Harvest.status(selected,now)
 		if reason.is_empty(): button("Harvest",apply_care.bind(true))
 		else: message.text += "\n" + reason
+	if selected.has("uid"):
+		button("Transplant",transplant)
 	button("Close",hide)
 	reset_size()
 	show()
+
+func transplant() -> void:
+	if world.market_garden.begin_transplant(selected):
+		hide()
+	else:
+		message.text = "Unable to move this plant. Select it again."
 
 func apply_care(harvesting: bool) -> void:
 	# Market and vault can both write while the world exists. Never commit

@@ -16,6 +16,11 @@ var placed_root: Node3D
 var ghost: Node3D
 var active := false
 var item_id := ""
+var moving_uid := ""
+var move_history: Array[Dictionary] = []
+var move_cursor := 0
+var undo_button: Button
+var redo_button: Button
 var grid_snap := false
 var angle := 0.0
 var candidate: Variant = null
@@ -86,7 +91,7 @@ func _model(id: String) -> Node3D:
 	model.item_id = id
 	return model
 
-func begin(id: String, scope: String = "courtyard") -> bool:
+func begin(id: String, scope: String = "courtyard", preview_age: float = -1.0) -> bool:
 	if active: finish()
 	if not areas.has(scope): return false
 	_select_area(scope)
@@ -115,6 +120,7 @@ func begin(id: String, scope: String = "courtyard") -> bool:
 	world._update_camera()
 	world.get_node("GameHUD").hide()
 	ghost = _model(id)
+	ghost.growth_age_days = preview_age
 	ghost.set_meta("placement_preview",true)
 	garden.add_child(ghost)
 	ghost.hide()
@@ -135,6 +141,56 @@ func begin(id: String, scope: String = "courtyard") -> bool:
 	active = true
 	_build_overlay()
 	return true
+
+func begin_transplant(record: Dictionary) -> bool:
+	if not record.has("uid") or Growth.species(record.id).is_empty(): return false
+	if not begin(record.id,record.get("area","garden"),Growth.age_days(record,Time.get_unix_time_from_system())): return false
+	for current in store.data.placed:
+		if current.get("uid","") != record.uid or current.id != record.id: continue
+		if Stack.elevation(current) != 0: break
+		moving_uid = record.uid
+		move_history = [current.duplicate(true)]
+		move_cursor = 0
+		angle = current.angle
+		world.focus = garden.to_global(Vector3(current.x,current.ground_y,current.z))
+		world.distance = 10
+		world._update_camera()
+		undo_button.show()
+		redo_button.show()
+		return true
+	finish()
+	return false
+
+func _step_move(delta: int) -> void:
+	var target := move_cursor + delta
+	if target < 0 or target >= move_history.size(): return
+	var record := move_history[target]
+	if _move_plant(Vector2(record.x,record.z),record.angle,target):
+		angle = record.angle
+
+func _move_plant(point: Vector2, rotation: float, target: int = -1) -> bool:
+	# Revalidate against disk, including any newer care or vault checkpoints.
+	store = Store.new()
+	if not store.readable or not allowed(item_id,point): return false
+	var next: Dictionary = store.data.duplicate(true)
+	for record in next.placed:
+		if record.get("uid","") != moving_uid: continue
+		if record.id != item_id or record.get("area","garden") != area or Stack.elevation(record) != 0: return false
+		record.x = point.x
+		record.z = point.y
+		record.ground_y = terrain.sample_height(point)
+		record.angle = rotation
+		if not store._commit(next): return false
+		if target < 0:
+			move_history.resize(move_cursor+1)
+			move_history.append(record.duplicate(true))
+			target = move_cursor+1
+		move_cursor = target
+		undo_button.disabled = move_cursor == 0
+		redo_button.disabled = move_cursor == move_history.size()-1
+		reload_items()
+		return true
+	return false
 
 func _build_overlay() -> void:
 	overlay = CanvasLayer.new()
@@ -159,6 +215,14 @@ func _build_overlay() -> void:
 		stack_button.text = "Stack: on · T" if stack_mode else "Stack: off · T"
 		stack_button.pressed.connect(_toggle_stack)
 		row.add_child(stack_button)
+	undo_button = Button.new()
+	redo_button = Button.new()
+	for button in [undo_button,redo_button]:
+		button.text = "Undo" if button == undo_button else "Redo"
+		button.disabled = true
+		button.hide()
+		button.pressed.connect(_step_move.bind(-1 if button == undo_button else 1))
+		row.add_child(button)
 	var grid := Button.new()
 	grid.text = "Grid 10 cm"
 	grid.toggle_mode = true
@@ -211,6 +275,7 @@ func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array
 	var training := Vines.nearby_support(id,point,bottom,store.data.placed,area) if elevation == 0 else {}
 	for placement in store.data.placed:
 		if placement.get("area","garden") != area: continue
+		if moving_uid != "" and placement.get("uid","") == moving_uid: continue
 		if not training.is_empty() and training.uid == placement.get("uid",""): continue
 		if Vines.is_vine(placement.id) and elevation == 0:
 			var prospective := {"id":id,"x":point.x,"z":point.y,"angle":angle,"ground_y":bottom,"area":area,"uid":"candidate"}
@@ -227,6 +292,7 @@ func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array
 
 func place_at(point: Vector2, elevation: float = 0.0, supports: Array = []) -> bool:
 	if not active or not allowed(item_id,point,elevation,supports): return false
+	if moving_uid != "": return _move_plant(point,angle)
 	var ground: float = terrain.sample_height(point)
 	if not store.place(item_id,point,angle,area,elevation,supports,ground): return false
 	var model := _model(item_id)
@@ -289,6 +355,7 @@ func _process(delta: float) -> void:
 		ghost.rotation.y = angle
 	var destination := "the inner circle" if area == "courtyard" else "Garden 01"
 	hint.text = "%s · %s · %.2f m above ground\n%s · WASD: pan · Wheel: zoom" % [Catalog.by_id(item_id).name,"Stack" if stack_mode else "Ground",candidate_elevation,"Click to place in "+destination if valid else "Choose a supported top or open ground; keep routes clear"]
+	if moving_uid != "": hint.text = "Transplant · Click to move · Done keeps changes" if valid else "Transplant · Choose open ground away from routes"
 	if Vines.is_vine(item_id):
 		var training := Vines.nearby_support(item_id,candidate,terrain.sample_height(candidate),store.data.placed,area) if candidate != null else {}
 		hint.text += "\nWill climb "+str(Catalog.by_id(training.id).name)+" · real days and weeks" if not training.is_empty() else "\nPlant within 85 cm of a suitable post or trellis to climb"
@@ -310,6 +377,8 @@ func _unhandled_input(event: InputEvent) -> void:
 func finish() -> void:
 	if not active: return
 	active = false
+	moving_uid = ""
+	move_history.clear()
 	ghost.queue_free()
 	overlay.queue_free()
 	world.ui_panel_open = false
