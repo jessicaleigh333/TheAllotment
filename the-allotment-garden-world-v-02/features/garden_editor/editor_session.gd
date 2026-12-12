@@ -25,11 +25,12 @@ var restore_camera := true
 var save_loaded_ok := true
 var status_prefix := "Local demo garden • "
 
-func configure(target_world: Node3D, target_garden: Node3D, context: String, actor: String, owner: String, seed: int = 0) -> void:
+func configure(target_world: Node3D, target_garden: Node3D, context: String, actor: String, owner: String, seed: int = 0, authorize: Callable = Callable(), boundary_open: Callable = Callable()) -> void:
 	world = target_world
 	garden = target_garden
 	terrain = Adapter.new()
 	terrain.from_garden(garden)
+	terrain.boundary_open = boundary_open
 	if garden.has_node("GroundCovers"):
 		store = garden.get_node("GroundCovers")
 	else:
@@ -37,6 +38,8 @@ func configure(target_world: Node3D, target_garden: Node3D, context: String, act
 		store.name = "GroundCovers"
 		garden.add_child(store)
 	store.configure(context, owner, actor, seed, terrain.bounds, terrain.contains, terrain.sample_height, terrain.obstacles)
+	store.edit_authorized = authorize
+	if authorize.is_valid(): status_prefix = "Estate %s • " % garden.name.replace("_", " ")
 	_setup_interface()
 	clock = world.get_node_or_null("DayNightCycle")
 	if clock == null:

@@ -27,9 +27,12 @@ var card_buttons: Dictionary = {}
 var shop_stage := 4
 var stage_choice: OptionButton
 var planted_items_button: Button
+var garden_destination := "garden"
 
 func _ready() -> void:
 	store = Store.new()
+	if world != null and world.has_method("can_edit_estate_area"):
+		store.authorize_area = world.can_edit_estate_area
 	mode = initial_mode
 	_build()
 	refresh()
@@ -98,6 +101,7 @@ func _build() -> void:
 	serif.font_names = PackedStringArray(["Georgia","DejaVu Serif"])
 	heading.add_theme_font_override("font",serif)
 	heading.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	heading.clip_text = true
 	top.add_child(heading)
 	balance = _text("",21)
 	top.add_child(balance)
@@ -208,11 +212,12 @@ func _set_mode(value: String) -> void:
 	refresh()
 
 func refresh() -> void:
-	balance.text = "Free decorating"
+	balance.text = "%d Runes" % store.data.runes
+	if Catalog.test_prices_enabled(): balance.text += " · TEST PRICES"
 	stage_choice.disabled = mode == "backpack"
 	planted_items_button.visible = mode == "backpack"
 	heading.text = "The Allotment · "+{"market":"MARKET","backpack":"BACKPACK","catalog":"BOTANICAL CATALOG"}[mode]
-	status.text = store.last_error if not store.readable else ("Everything is free to use. Choose an item and Decorate inner circle." if mode == "market" else "Choose an owned item to place, equip or pin." if mode == "backpack" else "Discover · Grow · Learn — browse the starter plant collection.")
+	status.text = store.last_error if not store.readable else ("Choose an item to decorate your garden." if mode == "market" else "Choose an owned item to place, equip or pin." if mode == "backpack" else "Discover · Grow · Learn — browse the starter plant collection.")
 	_refresh_grid()
 	_refresh_details()
 	_clear(quickbar)
@@ -288,6 +293,8 @@ func _refresh_grid() -> void:
 		name.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		contents.add_child(name)
 		var tag_text: String = "Free · "+(Growth.Woody.PROFILES[item.plant].names[int(item.growth_stage)] if Growth.Woody.PROFILES.has(item.plant) else Growth.STAGES[int(item.growth_stage)]) if item.has("plant") else "Free · ×%d in bag" % store.count(item.id)
+		var cost := Catalog.rune_cost(item)
+		if cost > 0: tag_text = "%d Runes · ×%d in bag" % [cost,store.count(item.id)]
 		var tag := _text(tag_text,12)
 		tag.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		contents.add_child(tag)
@@ -341,18 +348,39 @@ func _refresh_details() -> void:
 	if item.has("season"):
 		details.add_child(_text("%s · %s\nWater: %s" % [item.season,item.sun,item.water],14,Color("5a664a")))
 	details.add_child(_text("In backpack: %d" % store.count(item.id),16,Color("334632")))
+	var cost := Catalog.rune_cost(item)
+	if Catalog.test_prices_enabled() and item.has("test_price"):
+		details.add_child(_text("Test acquisition only · Production target: %d Runes" % int(item.price),12,Color("657058")))
 	if mode != "backpack":
-		var buy := _button("Add to backpack · Free",_buy.bind(item.id),true)
+		var buy_label := "Add to backpack · Free" if cost == 0 else "Buy · %d Runes" % cost
+		var buy := _button(buy_label,_buy.bind(item.id),true)
 		buy.name = "Buy"
-		buy.disabled = not store.readable or not item.get("available",true)
+		buy.disabled = not store.readable or not item.get("available",true) or int(store.data.runes) < cost
 		details.add_child(buy)
 	if Catalog.placeable(item):
-		for scope in ["courtyard","garden"]:
-			var place := _button("Decorate inner circle" if scope == "courtyard" else "Place in Garden 01",func() -> void: placement_requested.emit(item.id,scope),true)
-			place.name = "Place" if scope == "courtyard" else "PlaceGarden"
-			place.disabled = not store.readable or world == null
-			details.add_child(place)
-			if scope == "courtyard": details.move_child(place,2 if item.has("latin") else 1)
+		var courtyard := _button("Decorate inner circle",func() -> void: placement_requested.emit(item.id,"courtyard"),true)
+		courtyard.name = "Place"
+		courtyard.disabled = not store.readable or world == null or not store.can_edit_area("courtyard") or item.id == Catalog.ATRIUM.ID or (cost > 0 and store.count(item.id) == 0)
+		details.add_child(courtyard)
+		details.move_child(courtyard,2 if item.has("latin") else 1)
+		var destinations := _garden_destinations()
+		if garden_destination not in destinations:
+			garden_destination = destinations[0] if not destinations.is_empty() else "garden"
+		if world != null and world.has_method("owns_estate_garden"):
+			var choice := OptionButton.new()
+			choice.name = "OwnedGardenChoice"
+			for scope in destinations: choice.add_item(Store.area_label(scope))
+			choice.disabled = destinations.is_empty()
+			if not destinations.is_empty(): choice.select(destinations.find(garden_destination))
+			choice.item_selected.connect(func(index: int) -> void:
+				garden_destination = destinations[index]
+				_refresh_details())
+			details.add_child(choice)
+		var place := _button("Place in "+Store.area_label(garden_destination),func() -> void: placement_requested.emit(item.id,garden_destination),true)
+		place.name = "PlaceGarden"
+		place.disabled = not store.readable or world == null or destinations.is_empty() or not store.can_edit_area(garden_destination) or (cost > 0 and store.count(item.id) == 0)
+		details.add_child(place)
+		if destinations.is_empty(): details.add_child(_text("Explore the estate and choose your free starting garden first.",13,Color("657058")))
 	elif item.id == "straw_hat":
 		var equip := _button("Equip hat",_equip_hat,true)
 		equip.disabled = not store.readable or store.count(item.id) <= 0
@@ -379,6 +407,14 @@ func _buy(id: String) -> void:
 	refresh()
 	status.text = "%s added to your backpack." % Catalog.by_id(id).name if success else store.last_error
 
+func _garden_destinations() -> Array[String]:
+	var destinations: Array[String] = []
+	if world == null or not world.has_method("owns_estate_garden"): return ["garden"]
+	for index in range(1, 10):
+		if world.owns_estate_garden(index):
+			destinations.append("garden" if index == 1 else "garden_%02d" % index)
+	return destinations
+
 func _pin(id: String) -> void:
 	var success: bool = store.favorite(id)
 	refresh()
@@ -393,6 +429,27 @@ func _retrieve(index: int) -> void:
 func _show_placed() -> void:
 	_clear(details)
 	details.add_child(_text("Plants and harvest", 19, Color("334632")))
+	var journey := _detail_note("Choose seeds for basil (56 real days), cosmos (90), Shasta daisy (365) or lavender (730). Growth includes time offline. Harvest and sell here; care records stay in the Garden Diary.", 13, Color("425b3c"))
+	details.add_child(journey)
+	var starter := _button("Choose basil seeds", _choose_basil_seeds)
+	starter.name = "ChooseBasilSeeds"
+	details.add_child(starter)
+	for species in ["cosmos", "daisy", "lavender"]:
+		var seed_name: String = "Shasta daisy" if species == "daisy" else Catalog.by_id(species).name.to_lower()
+		var seed_button := _button("Choose %s seeds" % seed_name, _choose_harvest_seeds.bind(species))
+		seed_button.name = "ChooseSeeds_" + species
+		details.add_child(seed_button)
+	details.add_child(_detail_note("Cut stems and flower spikes are decorative harvests. Quantities and waiting intervals are prototype tuning; flowering seasons are not simulated.", 13, Color("425b3c")))
+	var private_purse := _detail_note("Local purse · %d Runes. Sales stay in this offline profile. Shared neighborhood Runes are separate.", 13, Color("425b3c"))
+	private_purse.text = private_purse.text % store.data.runes
+	details.add_child(private_purse)
+	if world != null:
+		var weather = world.get_node_or_null("GardenWeather")
+		if weather != null:
+			var today: Dictionary = weather.current_weather()
+			var forecast_note := "%s today · %d%% chance of rain. Check the soil before watering." % [today.condition, today.rain_chance]
+			details.add_child(_detail_note(forecast_note, 13, Color("425b3c")))
+			details.add_child(_detail_note("A neighborhood forecast is not a soil-moisture reading. A watering date records care, not whether a plant needs water now.", 13, Color("425b3c")))
 	var stock: Dictionary = store.data.get("harvest_stock", {})
 	for species in Store.Harvest.CROPS:
 		if int(stock.get(species, 0)) == 0: continue
@@ -406,12 +463,14 @@ func _show_placed() -> void:
 	ordered.sort_custom(func(a: int, b: int) -> bool: return Store.Stack.elevation(store.data.placed[a]) > Store.Stack.elevation(store.data.placed[b]))
 	for index in ordered:
 		var placement: Dictionary = store.data.placed[index]
+		if not store.can_edit_area(str(placement.get("area", "garden"))): continue
 		var item := Catalog.by_id(placement.id)
 		var plant := Growth.species(item.id)
 		var display_name: String = item.name
+		details.add_child(_text(Store.area_label(str(placement.get("area", "garden"))), 12, Color("657058")))
 		if not plant.is_empty():
 			display_name = Catalog.by_id(plant).name
-			var state := Growth.state(plant,Growth.age_days(placement,Time.get_unix_time_from_system()))
+			var state := Growth.state(plant,Growth.age_days(placement,store.now()))
 			details.add_child(_text("%s · %s · %.2f m" % [display_name,state.name,state.height],14,Color("425b3c")))
 			var watered_at := int(placement.get("last_watered_at", 0))
 			if watered_at > 0:
@@ -421,13 +480,32 @@ func _show_placed() -> void:
 			water.disabled = not store.readable
 			details.add_child(water)
 			if Store.Harvest.CROPS.has(plant):
-				var reason: String = Store.Harvest.status(placement, int(Time.get_unix_time_from_system()))
+				var reason: String = Store.Harvest.status(placement, int(store.now()))
 				if reason.is_empty():
 					var crop: Dictionary = Store.Harvest.CROPS[plant]
 					details.add_child(_button("Harvest %d · %s" % [crop.quantity, display_name], _harvest.bind(index), true))
 				else:
 					details.add_child(_text(reason, 13, Color("425b3c")))
 		details.add_child(_button("Return %s · %.2f m up" % [display_name,Store.Stack.elevation(placement)],_retrieve.bind(index)))
+
+func _detail_note(value: String, font_size: int, color: Color) -> Label:
+	var note := _text(value, font_size, color)
+	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	note.custom_minimum_size.x = 260
+	return note
+
+func _choose_basil_seeds() -> void:
+	_choose_harvest_seeds("basil")
+
+func _choose_harvest_seeds(species: String) -> void:
+	if not Store.Harvest.CROPS.has(species): return
+	mode = "market"
+	category = "Seeds"
+	shop_stage = 0
+	stage_choice.select(0)
+	selected = species + "@seed"
+	refresh()
+	status.text = "Choose Place in Garden 01, then a clear spot. %s grows over %d real days, including time offline." % [Catalog.by_id(species).name, Growth.PLANTS[species].days[4]]
 
 func _water(index: int) -> void:
 	if store.water(index):

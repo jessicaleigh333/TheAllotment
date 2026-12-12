@@ -99,3 +99,71 @@
 - PASS — visual review of OpenGL staging captures.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- PASS — delegated seven isolated Godot4.6.3 suites: garden guides, plant care, Market, weather, HUD, all16 growth profiles and local vault.
+- PASS — primary independently imported review worktree and reran guide navigation/source links/Diary save-reopen/Escape, exit0.
+- SETUP RECOVERED — primary initial rerun before resource import failed PNG preloads; importing resources resolved it. Import exits0 with sandbox auxiliary TCP-listen diagnostics.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- PASS — delegated normal40,000 and test450 gameplay checks: exact deduction, insufficient funds, existing ownership/load preservation, placement/footprint, entrance/stairs/rail collision, save/reopen and retrieval.
+- PASS — primary independently imported review worktree and reran normal40,000 greenhouse gameplay suite, exit0.
+- PASS — Godot catalog/Market/vault/profile suites; extraction160 shop definitions and14 recipes;48 Python catalog/botanical tests after installing declared dependencies in temporary location.
+- SETUP RECOVERED — primary initial rerun before import failed PNG preloads; resource import resolved. Initial delegated Python suite lacked CairoSVG; declared dependency installation resolved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- PASS Godot4.6.3 verify_seed_to_sale: UI seed route, Garden01 placement, exact56-real-day maturity/offline reopen, harvest3/sale1/stock2/+2Runes, wrong-species/repeat/clock-rollback rejection, vault and Diary retention.
+- PASS existing verify_plant_care, verify_plant_harvest, verify_garden_guides, verify_market, verify_plant_growth(all16profiles), verify_local_vault and verify_local_profiles with separate disposable XDG roots.
+- PASS import (sandbox auxiliary TCP listener diagnostics) and actual Xorg/Compatibility/llvmpipe render test with reviewed1364x767captures.
+- Independent windows-p0-round2 source review: no blocking gameplay findings; primary rerun remains separate.
+- #45 b4cf162 source/test review only: 40000 canonical;450 requires editor feature plus explicit flag; #45 runtime/export tests not newly rerun by this agent.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- PASS — official Godot4.6.3 new verify_harvest_varieties headless and actual Compatibility/llvmpipe render: playable seed/terrain routes, four exact maturity boundaries, per-species cooldown, replay/rollback rejection, stock/Rune conservation, stable IDs, vault/reopen and twelve Diary observations.
+- PASS — nine prior suites: verify_seed_to_sale, verify_plant_care, verify_plant_harvest, verify_garden_guides, verify_market, verify_plant_growth(all16profiles), verify_local_vault, verify_local_profiles, verify_real_scale.
+- Resolved unfinished fixture errors: profile label exceeded existing24-character limit, and Diary assertion used English-lavender alias instead of canonical Lavender catalog label; production rules preserved.
+- PASS — import and diff checks; auxiliary sandbox TCP and initial audio fallback diagnostics are environment limitations, not native platform acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
+
+- PASS — 20 Godot verification scripts on Godot4.6.3, including 88 estate model assertions and all nine possible free starters.
+- PASS — real legacy main-scene migration retains exact original/recovery bytes, growth and care timestamps, construction, ground covers/favorites, inventory, appearance, position and deterministic weather.
+- PASS — two-wedge planting/building/harvest/landscaping, actual avatar boundary passage and collision restore guard, full manual matching-vault recovery while preserving newer profile bytes.
+- PASS — final headless editor import/parse; existing layout, avatar, landscaping, weather, real-time/offline growth, Market, vault, profile, help and HUD regressions.
+- PASS — 28 independent botanical foundation Python tests.
+- PASS — actual Compatibility renders captured and opened for inspection.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)
+
+## [2026-12-12T03:50:40Z · Botanical Exchange provenance, local portal and signed offline updates tested](events/botanical-exchange-local-tested.json)
+
+- PASS — python -m unittest discover -s tools/botanical -t . -p test_*.py -q: 74 tests, 53.924 seconds (28 foundation, 31 core, 8 HTTP, 7 update/cache). Real HTTP sockets required sandbox escalation.
+- PASS — final portal revision: eight HTTP tests rerun in 9.027 seconds; Chromium observation submit/publication, correction queue, original inspection and human publication through edition 2, no page errors.
+- PASS — existing foundation build: 833 stable IDs, 851 source rows, 18,553 fields; complete signed snapshot/cache round-trip 22,079,369 bytes.
+- PASS — isolated PR #59 source fixture: 1,000 stable IDs, 1,018 source rows, 43,229 fields; complete signed snapshot/cache round-trip 52,471,257 bytes. Initial incomplete fixture lacked growth files; corrected fixture included exact PR growth source files and passed.
+- PASS — independent reproductions closed identity-family confusion, unrelated DB mutation, private IP URL handling, duplicate poisoning, snapshot mutation, corrupted cache and delta-chain activation/recovery findings.
+- PASS — python -m unittest tools.ai_handoff.test_handoff tools.ai_handoff.test_dispatch -q: four tests; git diff --check and handoff check passed before recording.
+- NOT RUN — new Godot/native Windows runtime checks: no gameplay, source research or save path changed. Prior PR evidence is distinguished in the architecture audit; it is not claimed rerun.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)
+
+## [2026-12-12T04:23:20Z · Unified tonight playable development branch verified and pushed](events/tonight-unified-playtest.json)
+
+- PASS: final Godot 4.6.3 import/parse; 38 existing suites with focused rechecks plus new isolated-profile startup check.
+- PASS: 74 botanical and 20 item-tooling Python tests; 1,000-ID botanical build.
+- PASS: Compatibility ground-cover rendering, estate captures and greenhouse physical traversal/save/reopen; renderer shutdown texture diagnostics documented in docs/TONIGHT_TEST_RESULTS.md.
+- PASS: local generated handoff and whitespace checks. GitHub Actions not yet asserted.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6b8a60b51cd69971d4bd86f63a8de34a9f7b5fc7)

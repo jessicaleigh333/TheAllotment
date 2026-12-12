@@ -70,3 +70,51 @@
 - Acquisition rule awaits owner decision. Final arched bays, camera clearance in the real garden, catalog extraction, thumbnail, placement permissions and save/reopen still need implementation or acceptance.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- No fresh screenshot: no graphical display/control tools exposed in this session. Soil moisture/health/wildlife remain unmodeled; approved botanical runtime export remains empty.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- No new screenshot: graphical display unavailable; existing PR45 garden.png depicts unchanged artwork. Owner final material/door and manual camera/art review remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Owner art/visual approval remains open. Native exported-template rejection of the test-price flag is not newly verified here.
+- #44/#45 both edit Market screen/store; review integration must preserve both focused changes and rerun combined suites.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Native Windows execution and owner visual approval remain open.
+- No new biology/season simulation or shared item minting is claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
+
+- Rare-feature discovery has no implemented baseline ledger; seeded world behavior is preserved without claiming a discovery migration.
+- Recovery UI, native Windows acceptance and server-economic authority remain outstanding. No peer-to-peer service or home-network port is required.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)
+
+## [2026-12-12T03:50:40Z · Botanical Exchange provenance, local portal and signed offline updates tested](events/botanical-exchange-local-tested.json)
+
+- Production central website/authentication, authoritative name/synonym resolution, independent citation/claim-support verification and expert proofing remain open.
+- Binary photographs, typed source-field/new-identity/rebase adapters, scalable pagination, Field Guide integration and contributor reputation remain open.
+- Full research registry, owner-controlled gameplay AI commands and RootSpeak remain later phases. Economically valuable rewards remain inactive.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)
+
+## [2026-12-12T04:23:20Z · Unified tonight playable development branch verified and pushed](events/tonight-unified-playtest.json)
+
+- Native Windows and Godot 4.7 acceptance remain unrun.
+- Godot 4.6.3 reports two GL texture allocations at shutdown of rendered greenhouse reopen test; gameplay assertions pass.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6b8a60b51cd69971d4bd86f63a8de34a9f7b5fc7)

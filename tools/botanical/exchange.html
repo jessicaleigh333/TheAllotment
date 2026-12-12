@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Allotment · Botanical Exchange</title>
+<style>
+:root{color-scheme:light;background:#e4ddc7;color:#283b2a;font:18px Georgia,serif}*{box-sizing:border-box}body{max-width:1100px;margin:25px auto;padding:32px;background:#faf3df;border:1px solid #ac9972;box-shadow:0 4px 25px #4c44252b}h1{font-size:2.2rem;font-weight:normal;margin:.2em 0}h2{font-weight:normal;border-bottom:1px solid #b4a179;padding-bottom:8px}p{line-height:1.5}.kicker{letter-spacing:.13em;text-transform:uppercase;font-size:.75rem}.note{background:#eae8d2;padding:15px;border-left:3px solid #607c52;font-size:.92rem}label{display:block;margin:16px 0 6px}input,select,textarea,button{font:inherit;border:1px solid #a89b77;border-radius:3px;padding:9px;width:100%;background:#fffdf5;color:#223e29}textarea{min-height:80px}button{background:#335940;color:#fffdf5;cursor:pointer;margin-top:18px;width:auto}button:disabled{opacity:.5}input:focus,select:focus,textarea:focus,button:focus{outline:3px solid #c2a24a;outline-offset:2px}.columns{display:grid;grid-template-columns:1fr 1fr;gap:35px}.entry{padding:12px 0;border-bottom:1px solid #cec1a3;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px monospace;background:#ede7d6;padding:12px}small{line-height:1.4;display:block}#status{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#335940}@media(max-width:760px){body{margin:0;padding:20px}.columns{grid-template-columns:1fr;gap:10px}h1{font-size:1.9rem}}
+</style>
+<header><p class="kicker">The Allotment · A living book of botanical knowledge</p><h1>Botanical Exchange</h1>
+<p>Share a field observation, a reference or a correction. Every contribution keeps its sources and history. A game or garden is not required.</p></header>
+<p class="note">This local research edition does not change growing plants. Published observations are labelled by evidence class. A reference link is a lead, not scientific verification. Safety claims and biological changes require authorized human review.</p>
+<label for="credential">Contributor or reviewer credential</label><input id="credential" type="password" autocomplete="off" spellcheck="false" placeholder="Locally issued bearer credential">
+<small>Your credential stays in this page's memory and is sent only to this local Exchange. The host controls contributor identity and review permissions.</small>
+<div class="columns"><section><h2>Contribute a botanical record</h2>
+<form id="submission">
+<label for="plant">Permanent plant ID</label><input id="plant" required placeholder="apple" maxlength="200">
+<label for="name">Scientific name (optional)</label><input id="name" maxlength="300" placeholder="As recorded in the botanical library">
+<label for="kind">Contribution type</label><select id="kind"><option value="observation">Real-world observation</option><option value="reference">Scientific reference</option><option value="correction">Correction</option><option value="missing_data">Missing data</option><option value="practitioner_guidance">Practitioner guidance</option><option value="new_species">New species proposal</option><option value="new_cultivar">New cultivar proposal</option><option value="photograph">Photograph / life-stage documentation</option><option value="experiment">Experimental result</option><option value="procedural_parameters">Procedural plant parameters</option><option value="simulation_improvement">Simulation improvement</option></select>
+<label for="field">Field</label><select id="field"><option value="observation">Observation</option><option value="observed_height_m">Observed height</option><option value="reference">Reference lead</option><option value="practitioner_guidance">Practitioner guidance</option><option value="growth_height_m">Growth height parameter</option><option value="toxicity">Toxicity</option><option value="edibility">Edibility</option><option value="procedural_parameters">Procedural parameters</option><option value="simulation_improvement">Simulation improvement</option><option value="missing_field">Missing field proposal</option></select>
+<label for="value">Proposed value</label><textarea id="value" required maxlength="6000" placeholder="Describe your observation. For heights, enter a number."></textarea>
+<label for="units">Measurement units (if applicable)</label><select id="units"><option value="">Not applicable</option><option value="m">Metres</option><option value="cm">Centimetres</option><option value="mm">Millimetres</option><option value="days">Days</option></select>
+<label for="domain">Evidence domain</label><select id="domain"><option value="real_world">Real-world observation</option><option value="simulation">Virtual simulation</option></select>
+<label for="simulationVersion">Simulation version (required for virtual results)</label><input id="simulationVersion" maxlength="100">
+<label for="botanicalVersion">Botanical database version (required for virtual results)</label><input id="botanicalVersion" maxlength="100">
+<label for="geography">Geographic context</label><input id="geography" required maxlength="500" placeholder="Region or field site, without private location details">
+<label for="environment">Environmental conditions</label><textarea id="environment" required maxlength="2000" placeholder="Light, soil, watering, temperature or other relevant conditions"></textarea>
+<label for="observed">Observation date</label><input id="observed" type="date" required>
+<label for="source">Supporting source URL</label><input id="source" type="url" required maxlength="2000" placeholder="https://...">
+<label for="title">Source title</label><input id="title" required maxlength="500">
+<label for="excerpt">Evidence for this specific claim</label><textarea id="excerpt" required maxlength="4000" placeholder="Relevant excerpt or explanation; do not claim a link has been verified"></textarea>
+<button type="submit">Submit for botanical review</button></form>
+</section><section><h2>Published knowledge</h2><button id="refresh" type="button">Read latest edition</button><p id="edition"></p><div id="published"></div>
+<h2>Review desk</h2><p>Authorized human reviewers can inspect original contributions. Review decisions retain the previous value and reviewer identity.</p><button id="queue" type="button">Load review queue</button><div id="reviews"></div>
+</section></div>
+<h2>Exchange receipt</h2><p id="status" role="status" aria-live="polite">Ready to receive a contribution.</p>
+<footer><p class="kicker">Humans and AI cultivating knowledge together.</p><small>Confidence classes: scientifically verified · expert reviewed · practitioner guidance · community observed · AI estimated · simulation derived · disputed · unknown. AI approval alone is never scientific verification. Rune rewards are inactive.</small></footer>
+<script>
+'use strict';
+const api='/api/v1/botanical-exchange';
+const el=id=>document.getElementById(id);
+let edition=0;
+let pendingSubmission=null;
+function status(value){
+ if(typeof value==='string'){el('status').textContent=value;return;}
+ const labels={published:'Published',queued:'Awaiting human review',rejected:'Contribution rejected',duplicate:'Duplicate contribution recorded'};
+ el('status').textContent=(labels[value.status]||'Contribution recorded')+' · edition '+value.version+(value.reasons.length?'\n'+value.reasons.map(reason=>reason.replaceAll('_',' ')).join('\n'):'');
+}
+async function request(path,body,key){
+ const headers={};
+ const token=el('credential').value.trim();
+ if(token)headers.Authorization='Bearer '+token;
+ if(body!==undefined)headers['Content-Type']='application/json';
+ if(key)headers['Idempotency-Key']=key;
+ const response=await fetch(api+path,{method:body===undefined?'GET':'POST',headers,body:body===undefined?undefined:JSON.stringify(body),credentials:'omit',cache:'no-store',redirect:'error'});
+ const result=await response.json();
+ if(!response.ok)throw new Error(result.error||'Exchange request failed');
+ return result;
+}
+function record(parent,value){const node=document.createElement('pre');node.textContent=JSON.stringify(value,null,2);parent.append(node);}
+function assertion(parent,item){
+ const card=document.createElement('article');card.className='entry';
+ const title=document.createElement('h3');title.textContent=item.plant_id+' · '+item.field.replaceAll('_',' ');card.append(title);
+ const value=document.createElement('p');value.textContent=(typeof item.value==='object'?JSON.stringify(item.value):String(item.value))+(item.units?' '+item.units:'');card.append(value);
+ const classification=document.createElement('p');classification.textContent='Confidence: '+item.classification.replaceAll('_',' ')+' · '+item.review_status.replaceAll('_',' ');card.append(classification);
+ const context=document.createElement('p');context.textContent=Object.entries(item.context).map(([key,value])=>key.replaceAll('_',' ')+': '+value).join(' · ');card.append(context);
+ item.references.forEach(source=>{const sourceText=document.createElement('p');let url;try{url=new URL(source.url);}catch(error){}if(url&&url.protocol==='https:'&&!url.username&&!url.password){const link=document.createElement('a');link.href=url.href;link.textContent=source.title||source.url;link.target='_blank';link.rel='noreferrer noopener';sourceText.append(link);}else sourceText.textContent=source.title||'Unverified source';if(source.excerpt)sourceText.append(document.createTextNode(' — '+source.excerpt));card.append(sourceText);});
+ const participation={human:'Human Gardener',collaborative:'Collaborative Gardener',autonomous_ai:'Autonomous AI Gardener'};
+ const credit=document.createElement('small');credit.textContent='Contributed by '+item.contributor_id+' ('+item.contributor_type.replaceAll('_',' ')+', '+(participation[item.participation_type]||item.participation_type)+'). Edition '+item.version+'. Submitted '+item.submitted_at.slice(0,10)+(item.verified_at?'; human reviewed '+item.verified_at.slice(0,10):'')+'. Sources: '+item.evidence_status.replaceAll('_',' ')+'.';card.append(credit);parent.append(card);
+}
+async function refresh(){
+ const data=await request('/published');edition=data.version;
+ el('edition').textContent='Botanical edition '+edition+' · research knowledge; plant simulation unchanged';
+ el('published').replaceChildren();
+ if(!data.assertions.length)el('published').textContent='No published assertions yet. Empty fields remain unknown.';
+ data.assertions.slice(0,100).forEach(item=>assertion(el('published'),item));
+ if(data.assertions.length>100){const note=document.createElement('p');note.textContent='Showing the first 100 field assertions. Full published version history is available through the publication API.';el('published').append(note);}
+}
+el('refresh').addEventListener('click',()=>refresh().catch(error=>status(error.message)));
+el('submission').addEventListener('submit',async event=>{
+ event.preventDefault();const button=event.submitter;button.disabled=true;
+ try{
+  const field=el('field').value;
+  let value=el('value').value;
+  if(field==='observed_height_m'||field==='growth_height_m'){value=Number(value);if(!Number.isFinite(value))throw new Error('Enter a finite numeric height.');}
+  const claim={field,value,context:{domain:el('domain').value,geography:el('geography').value,environment:el('environment').value,observed_at:el('observed').value},references:[{url:el('source').value,title:el('title').value,excerpt:el('excerpt').value}]};
+  if(el('domain').value==='simulation'){if(!el('simulationVersion').value||!el('botanicalVersion').value)throw new Error('Virtual results require the simulation and botanical database versions.');claim.context.simulation_version=el('simulationVersion').value;claim.context.botanical_version=el('botanicalVersion').value;}
+  if(el('units').value)claim.units=el('units').value;
+  const body={schema_version:1,submission_type:el('kind').value,plant_id:el('plant').value,claims:[claim]};
+  if(el('name').value)body.scientific_name=el('name').value;
+  const serialized=JSON.stringify(body);
+  if(!pendingSubmission||pendingSubmission.serialized!==serialized)pendingSubmission={serialized,key:crypto.randomUUID()};
+  const receipt=await request('/submissions',body,pendingSubmission.key);status(receipt);pendingSubmission=null;await refresh();
+ }catch(error){status(error.message);}finally{button.disabled=false;}
+});
+el('queue').addEventListener('click',async()=>{
+ try{
+  await refresh();const data=await request('/queue');el('reviews').replaceChildren();
+  if(!data.submissions.length)el('reviews').textContent='No contributions awaiting review.';
+  data.submissions.forEach(item=>{
+   const entry=document.createElement('div');entry.className='entry';record(entry,item);
+   const inspect=document.createElement('button');inspect.type='button';inspect.textContent='Inspect original submission';
+   inspect.addEventListener('click',async()=>{try{record(entry,await request('/submissions/'+encodeURIComponent(item.submission_id)));}catch(error){status(error.message);}});entry.append(inspect);
+   const reason=document.createElement('textarea');reason.placeholder='Review reasoning and evidence assessment';reason.setAttribute('aria-label','Review reasoning');entry.append(reason);
+   const classification=document.createElement('select');classification.setAttribute('aria-label','Evidence classification');
+   ['expert_reviewed','practitioner_guidance','community_observed','ai_estimated','simulation_derived','disputed','unknown'].forEach(value=>{const option=document.createElement('option');option.value=value;option.textContent=value.replaceAll('_',' ');classification.append(option);});entry.append(classification);
+   ['approved','rejected'].forEach(decision=>{const button=document.createElement('button');button.type='button';button.textContent=decision==='approved'?'Approve and publish':'Reject contribution';button.addEventListener('click',async()=>{button.disabled=true;try{status(await request('/submissions/'+encodeURIComponent(item.submission_id)+'/review',{decision,reason:reason.value,expected_version:edition,classification:classification.value}));entry.remove();await refresh();}catch(error){status(error.message);}finally{button.disabled=false;}});entry.append(button);});
+   el('reviews').append(entry);
+  });
+ }catch(error){status(error.message);}
+});
+refresh().catch(error=>status(error.message));
+</script>
+</html>

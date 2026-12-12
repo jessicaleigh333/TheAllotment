@@ -179,8 +179,12 @@ still owns live purchase/placement fields during this migration: a missing/bad
 export does not make old items or saves disappear. This is an incremental query
 adapter, not replacement of the shop UI/save loader with editable spreadsheet data.
 
-All historical price numbers are preserved, but effective purchase price remains
-zero and Rune balances remain untouched. Resale values, durability and crafting
+Historical price numbers remain preserved. The atrium added by #42 has a canonical
+effective purchase price of 40,000 Runes (#46); other existing sandbox entries keep
+their free acquisition. The editor-only `--allotment-test-prices` flag permits a
+labeled 450 Rune atrium acquisition for disposable test profiles. Extraction always
+uses the canonical source price and does not publish test prices as effective prices.
+Existing inventory and Rune balances remain untouched on load. Resale values, durability and crafting
 costs stay null/contracts. Existing item limits, mature age interpretation, profile
 IDs, region scopes and save version 1 persist. Definition IDs, listing IDs, plant
 identities and placed instance UIDs remain distinct. Future health/lineage/harvest

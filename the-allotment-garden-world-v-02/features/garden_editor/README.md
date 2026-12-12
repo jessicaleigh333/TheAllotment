@@ -57,6 +57,18 @@ Borders include brick, stone, cobblestone, tile, timber, metallic edging, glowin
 
 ## Architecture
 
+The private estate integration keeps one editor session and save context per wedge.
+`editor_session.configure` accepts optional live authorization and shared-boundary
+callbacks after its seed argument. Every store command checks authorization in
+addition to its actor/owner match; revoking permission during a stroke restores
+the previous cells. `terrain_adapter.boundary_open(side)` receives `-1` for the
+negative-angle side and `+1` for the positive-angle side. Opening an owned shared
+hedge lifts its clearance margin, while every cell must still fit inside the
+selected wedge and avoid protected structures. Edit adjoining wedges separately;
+a single stroke does not cross parcel seams. Garden 01 retains its original
+context, owner, seed and save format. Standalone workshops and the retained
+neighborhood omit these callbacks and keep their existing behavior.
+
 | File | Responsibility |
 | --- | --- |
 | `ground_cover/catalog.json` | Versioned catalog data and border data |

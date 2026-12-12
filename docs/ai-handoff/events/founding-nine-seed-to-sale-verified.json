@@ -1,0 +1,61 @@
+{
+  "title": "Playable private basil seed-to-sale slice verified",
+  "status": "tested",
+  "summary": "Existing PR #44 now offers a discoverable basil seed route and explains private Rune scope; deterministic full-loop and seven regression suites pass, with four actual reviewed Godot screenshots. #45 source price review confirms 40000 production and explicit editor-only450; native export recheck remains open.",
+  "pr": 44,
+  "conversation": [
+    "Owner via issue #47 latest comment: continue a playable seed-to-harvest-to-sale slice using existing systems, deterministic tests and screenshots; review #45 pricing without a cheaper production override.",
+    "Codex gameplay agent: extended the existing #44 flow, preserved growth/save schema and produced isolated test and actual render evidence."
+  ],
+  "changes": [
+    "Source 7aef6b2: Backpack basil seed route, private/local purse explanation, wrapped care notes, per-store test clock defaulting to production device UTC, deterministic seed-to-sale test and four screenshots.",
+    "See docs/GAMEPLAY_SEED_TO_SALE_47.md and appended actual delegation/review entries in AGENT_REGISTRY.md."
+  ],
+  "tests": [
+    "PASS Godot4.6.3 verify_seed_to_sale: UI seed route, Garden01 placement, exact56-real-day maturity/offline reopen, harvest3/sale1/stock2/+2Runes, wrong-species/repeat/clock-rollback rejection, vault and Diary retention.",
+    "PASS existing verify_plant_care, verify_plant_harvest, verify_garden_guides, verify_market, verify_plant_growth(all16profiles), verify_local_vault and verify_local_profiles with separate disposable XDG roots.",
+    "PASS import (sandbox auxiliary TCP listener diagnostics) and actual Xorg/Compatibility/llvmpipe render test with reviewed1364x767captures.",
+    "Independent windows-p0-round2 source review: no blocking gameplay findings; primary rerun remains separate.",
+    "#45 b4cf162 source/test review only: 40000 canonical;450 requires editor feature plus explicit flag; #45 runtime/export tests not newly rerun by this agent."
+  ],
+  "decisions": [
+    "Keep observation schema limited to existing watering/harvest entries; sales remain visible in purse/stock and do not invent a new Diary schema.",
+    "Injected clock is per test store with no player-facing clock speed override. All files and dates in tests/captures are fictional; no real save read/write.",
+    "Keep offline local Runes outside authoritative shared ledger provenance."
+  ],
+  "issues": [
+    "Owner art/visual approval remains open. Native exported-template rejection of the test-price flag is not newly verified here.",
+    "#44/#45 both edit Market screen/store; review integration must preserve both focused changes and rerun combined suites."
+  ],
+  "screenshots": [
+    "[Growing steps](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/growing-steps.png)",
+    "[Ready harvest](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/ready-to-harvest.png)",
+    "[Sale and remaining stock](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/harvest-sale.png)",
+    "[Diary after reopen](https://github.com/jessicaleigh333/TheAllotment/blob/7aef6b2/docs/ai-handoff/evidence/seed-to-sale-47/garden-diary.png)"
+  ],
+  "next": [
+    "Primary independently rerun new suite and review #44.",
+    "Review #45 and preserve40000production/editor-only450 during eventual integration.",
+    "Continue reviewed save/enrollment work separately; no main merge, live payments, uploads or release."
+  ],
+  "backlog": {
+    "harvesting": "P1 · #44 deterministic playable seed→56real-days→harvest→sale→vault/Diary verified; four actual screenshots; awaiting review",
+    "game-guides": "P2 · #44 discoverable basil seed journey/private purse and source-backed care notes tested; owner visual approval open",
+    "greenhouse-atrium": "P1 · #45 exact b4cf162 source confirms40000production/editor-only450; no cheaper override; native export and art review remain gates"
+  },
+  "id": "founding-nine-seed-to-sale-verified",
+  "timestamp": "2026-11-30T23:22:57Z",
+  "branch": "codex/34-starter-observations",
+  "commit": "7aef6b29749e7f5e5b69595bfa6f1547c4f6125a",
+  "files": [
+    "docs/GAMEPLAY_SEED_TO_SALE_47.md",
+    "docs/ai-handoff/evidence/seed-to-sale-47/garden-diary.png",
+    "docs/ai-handoff/evidence/seed-to-sale-47/growing-steps.png",
+    "docs/ai-handoff/evidence/seed-to-sale-47/harvest-sale.png",
+    "docs/ai-handoff/evidence/seed-to-sale-47/ready-to-harvest.png",
+    "the-allotment-garden-world-v-02/features/market/market_screen.gd",
+    "the-allotment-garden-world-v-02/features/market/market_store.gd",
+    "the-allotment-garden-world-v-02/tests/verify_seed_to_sale.gd",
+    "the-allotment-garden-world-v-02/tests/verify_seed_to_sale.gd.uid"
+  ]
+}

@@ -86,3 +86,58 @@
 - Built a staging shell, modular framing, stair visuals, continuous collision transitions and guardrails.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- Extended existing Growing Guide/Louise with sourced soil checks, pollinator seasons and wildlife habitat; Backpack distinguishes rain forecast from measured soil.
+- Corrected Help/Diary docs and recorded phased soil/health/pollinator modeling dependencies.
+- Recorded actual delegated contribution in AGENT_REGISTRY.md; source commit precedes reporting commit.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- Reused stable ID greenhouse_atrium_multilevel_01 and existing market/catalog extraction/placement/save flow; rebuilt canonical source/runtime catalog.
+- Added visible TEST PRICES label for editor-only --allotment-test-prices; exported runtime cannot enable discount.
+- Recorded actual delegated contribution in AGENT_REGISTRY.md; source commit precedes reporting commit.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Source 7aef6b2: Backpack basil seed route, private/local purse explanation, wrapped care notes, per-store test clock defaulting to production device UTC, deterministic seed-to-sale test and four screenshots.
+- See docs/GAMEPLAY_SEED_TO_SALE_47.md and appended actual delegation/review entries in AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Source9a9ae23 adds daisy/lavender recipes and four seed shortcuts without new species, schemas or geometry; existing basil/cosmos values remain unchanged.
+- Maintained agent registry with actual resumed contributor; all prior event files remain intact.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
+
+- Added stable estate/player/parcel records, a separate local-test Rune wallet and both-owned shared-boundary overrides.
+- Added command authorization and owned-wedge destinations for planting, construction, retrieval, watering, harvesting and landscaping; retained Garden01 save scopes, seed and biological records.
+- Extended profile copying and all-parcel vault checkpoints with estate metadata and exact migration originals; documented manual matching-vault recovery.
+- Updated design specification, dependency audit, test evidence and actual delegated-agent registry at docs/ai-handoff/AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)
+
+## [2026-12-12T03:50:40Z · Botanical Exchange provenance, local portal and signed offline updates tested](events/botanical-exchange-local-tested.json)
+
+- Added field-level unknown legacy provenance, immutable submissions, normalized measurements, claim references, conflicts/duplicate routing, human review, publication versions and original history.
+- Added scoped authentication adapter, revocable local credentials, old-book portal and readable source/confidence/contributor cards.
+- Reused existing release signing primitives for authenticated complete/incremental botanical packages; transactional offline cache validates signed chains and supports audited rollback.
+- Recorded inspected revisions/acceptance boundaries in docs/BOTANICAL_EXCHANGE_AUDIT.md and actual delegated agents in AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)
+
+## [2026-12-12T04:23:20Z · Unified tonight playable development branch verified and pushed](events/tonight-unified-playtest.json)
+
+- See docs/TONIGHT_PLAYTEST.md for integration inventory, F5/F6 instructions and save directory isolation.
+- The master catalog and Shop share editor-only development pricing while canonical greenhouse target remains 40,000 Runes.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6b8a60b51cd69971d4bd86f63a8de34a9f7b5fc7)

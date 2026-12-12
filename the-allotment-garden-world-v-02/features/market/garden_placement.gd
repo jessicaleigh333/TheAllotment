@@ -37,10 +37,17 @@ var candidate_supports: Array = []
 func configure(target_world: Node3D) -> void:
 	world = target_world
 	areas = {"garden":world.get_node("Garden_01"),"courtyard":world.get_node("CircularCourtyard")}
-	var garden_terrain := Terrain.new()
-	garden_terrain.from_garden(areas.garden)
-	terrains = {"garden":garden_terrain,"courtyard":preload("res://features/market/courtyard_terrain.gd").new(areas.courtyard)}
+	if world.has_method("owns_estate_garden"):
+		for index in range(2, 10):
+			areas["garden_%02d" % index] = world.get_node("Garden_%02d" % index)
+	terrains = {"courtyard":preload("res://features/market/courtyard_terrain.gd").new(areas.courtyard)}
 	for scope in areas:
+		if scope != "courtyard":
+			var adapter := Terrain.new()
+			adapter.from_garden(areas[scope])
+			if world.has_method("is_estate_boundary_open"):
+				adapter.boundary_open = _boundary_policy(Store.garden_index(scope))
+			terrains[scope] = adapter
 		var root := Node3D.new()
 		root.name = "PurchasedItems"
 		areas[scope].add_child(root)
@@ -56,12 +63,14 @@ func _select_area(scope: String) -> void:
 
 func reload_items() -> void:
 	store = Store.new()
+	if world.has_method("can_edit_estate_area"): store.authorize_area = world.can_edit_estate_area
 	for root in roots.values():
 		for child in root.get_children():
 			root.remove_child(child)
 			child.queue_free()
 	for placement in store.data.placed:
 		var scope: String = placement.get("area","garden")
+		if not areas.has(scope): continue
 		var point := Vector2(placement.x,placement.z)
 		var item := Catalog.by_id(placement.id)
 		if not _terrain_allowed(item,point,scope): continue
@@ -87,11 +96,12 @@ func _model(id: String) -> Node3D:
 
 func begin(id: String, scope: String = "courtyard") -> bool:
 	if active: finish()
-	if not areas.has(scope): return false
+	if not areas.has(scope) or not _authorized(scope): return false
 	_select_area(scope)
 	reload_items()
 	if not store.ensure_placement_ids(func(record: Dictionary) -> float:
-		return terrains[record.get("area","garden")].sample_height(Vector2(record.x,record.z))): return false
+		var saved_scope: String = record.get("area", "garden")
+		return terrains[saved_scope].sample_height(Vector2(record.x,record.z)) if terrains.has(saved_scope) else float(record.get("ground_y", .1))): return false
 	if not store.readable or not Catalog.placeable(Catalog.by_id(id)): return false
 	item_id = id
 	stack_mode = Stack.Roman.SIZES.has(id)
@@ -166,8 +176,10 @@ func _build_overlay() -> void:
 
 func _terrain_allowed(item: Dictionary, point: Vector2, scope: String = "") -> bool:
 	if scope.is_empty(): scope = area
+	if not terrains.has(scope): return false
 	var surface = terrains[scope]
 	if not Catalog.placeable(item) or not surface.contains(point): return false
+	if item.id == Catalog.ATRIUM.ID and Store.garden_index(scope) == 0: return false
 	var radius := float(item.radius)+.2
 	if surface.has_method("fits") and not surface.fits(point,radius): return false
 	var height: float = surface.sample_height(point)
@@ -179,8 +191,10 @@ func _terrain_allowed(item: Dictionary, point: Vector2, scope: String = "") -> b
 	return true
 
 func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array = []) -> bool:
+	if not _authorized(area): return false
 	var item := Catalog.by_id(id)
 	if not _terrain_allowed(item,point) or not is_finite(elevation) or elevation < 0 or elevation+Stack.size(id).y > Stack.MAX_HEIGHT: return false
+	if Catalog.rune_cost(item) > 0 and store.count(id) == 0: return false
 	var bottom: float = terrain.sample_height(point)+elevation
 	if elevation > 0:
 		var required := Stack.supports_for(id,point,angle,bottom,store.data.placed,area)
@@ -205,6 +219,12 @@ func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array
 			if Boundary.overlap(id,point,angle,placement.id,Vector2(placement.x,placement.z),placement.angle): return false
 		elif point.distance_to(Vector2(placement.x,placement.z)) < float(item.radius)+float(other.radius)+.15: return false
 	return true
+
+func _authorized(scope: String) -> bool:
+	return not world.has_method("can_edit_estate_area") or bool(world.can_edit_estate_area(scope))
+
+func _boundary_policy(index: int) -> Callable:
+	return func(side: int) -> bool: return bool(world.is_estate_boundary_open(index, side))
 
 func place_at(point: Vector2, elevation: float = 0.0, supports: Array = []) -> bool:
 	if not active or not allowed(item_id,point,elevation,supports): return false
@@ -266,7 +286,7 @@ func _process(delta: float) -> void:
 	if candidate != null:
 		ghost.position = Vector3(candidate.x,terrain.sample_height(candidate)+candidate_elevation,candidate.y)
 		ghost.rotation.y = angle
-	var destination := "the inner circle" if area == "courtyard" else "Garden 01"
+	var destination := Store.area_label(area)
 	hint.text = "%s · %s · %.2f m above ground\n%s · WASD: pan · Wheel: zoom" % [Catalog.by_id(item_id).name,"Stack" if stack_mode else "Ground",candidate_elevation,"Click to place in "+destination if valid else "Choose a supported top or open ground; keep routes clear"]
 	if Vines.is_vine(item_id):
 		var training := Vines.nearby_support(item_id,candidate,terrain.sample_height(candidate),store.data.placed,area) if candidate != null else {}

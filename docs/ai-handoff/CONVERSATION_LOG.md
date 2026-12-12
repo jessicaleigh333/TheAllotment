@@ -32,3 +32,38 @@
 - Codex verified the existing launcher with fixtures and recorded what still needs native evidence.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/53d77101e0b2170c75a71464f2fdc0029774384b)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Owner via issue #47 latest comment: continue a playable seed-to-harvest-to-sale slice using existing systems, deterministic tests and screenshots; review #45 pricing without a cheaper production override.
+- Codex gameplay agent: extended the existing #44 flow, preserved growth/save schema and produced isolated test and actual render evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Owner: Expand playable seed-to-harvest-to-sale across additional plant varieties and publish reviewable development evidence.
+- Codex: Resumed preserved partial work, completed four-variety tests, documented source-backed harvest types versus calibrated local tuning, and published draft #56 stacked on #44.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
+
+- Owner requested private expandable estates while preserving all nine wedges, visual quality, existing saves, offline growth and independent botanical work.
+- Codex fetched current main, audited dependencies, retained the original neighborhood, implemented a separate inherited estate scene and published a draft review PR without merging.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)
+
+## [2026-12-12T03:50:40Z · Botanical Exchange provenance, local portal and signed offline updates tested](events/botanical-exchange-local-tested.json)
+
+- Owner: authorized implementation of botanical evidence intake and review, preserving estate/save/research work and continuing locally into Phase 2 without merge or deployment.
+- Codex: implemented the evidence/review service, local portal/API and signed knowledge-only update/cache path; independently reviewed adversarial findings and reported remaining production/scientific gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)
+
+## [2026-12-12T04:23:20Z · Unified tonight playable development branch verified and pushed](events/tonight-unified-playtest.json)
+
+- Owner: requested the newest compatible playable Godot development branch, prioritizing #64, preserving saves and running Godot checks; push without main merge or release.
+- Codex: integrated #64, #56/#44, #45, #59 and #65 over current main, fixed conflicts and rotated greenhouse traversal, isolated test saves, verified and pushed dev/tonight-unified-2026-12-12.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6b8a60b51cd69971d4bd86f63a8de34a9f7b5fc7)

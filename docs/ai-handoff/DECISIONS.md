@@ -45,3 +45,57 @@
 - Watering is recorded as care for the current planting. No weather, moisture or pest inference modifies growth or yield.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/557dede47225180eab0b75d1eb8e5416bceb19aa)
+
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- Preserved prior branch history; no automatic main merge, production release, live payment or deployment.
+- Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- Preserved prior branch history; no automatic main merge, production release, live payment or deployment.
+- Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Keep observation schema limited to existing watering/harvest entries; sales remain visible in purse/stock and do not invent a new Diary schema.
+- Injected clock is per test store with no player-facing clock speed override. All files and dates in tests/captures are fictional; no real save read/write.
+- Keep offline local Runes outside authoritative shared ledger provenance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Existing seed-to-full-size ages remain56/90/365/730real days. No artificial production acceleration or save timestamp rewrite.
+- Daisy/lavender quantities, local prices and intervals are prototype calibration, not biological yield claims or approved shared wholesale pricing; flowering seasons absent and visible limitation disclosed.
+- Private offline harvests and sale Runes do not enter shared authoritative provenance; canonical40000production greenhouse decision unchanged.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
+## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
+
+- Retain main.tscn and courtyard_world.gd unchanged; title/profile flow uses estate.tscn and an inherited controller.
+- Local test grants are unverified and never redeemable; future verified Runes, land purchases and tradable provenance require central-server authorization.
+- Initial acquisition remains limited to the original nine parcels. Individual objects/cells stay within one parcel, with walking allowed across removed shared hedges.
+- Estate previous-checkpoint recovery rolls back land metadata only. Consistent player recovery uses the matching complete vault archive, restored manually into a clean working set.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)
+
+## [2026-12-12T03:50:40Z · Botanical Exchange provenance, local portal and signed offline updates tested](events/botanical-exchange-local-tested.json)
+
+- Knowledge publication cannot activate biological parameters or alter existing plants; future #60/#61 adapters require explicit version/migration acceptance.
+- Automatic numeric observations/reference leads retain unverified evidence labels; free prose and consequential/conflicting claims require human review. Scientifically verified publication is refused until independent evidence verification exists.
+- Use mountable local routes with trusted Principal injection; do not duplicate the pending central authority or import its financial stack. No scheduled research agent was modified or rescheduled.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)
+
+## [2026-12-12T04:23:20Z · Unified tonight playable development branch verified and pushed](events/tonight-unified-playtest.json)
+
+- Normal saves remain untouched through a distinct Godot user directory; Tonight Test profile is created only when the test index is empty.
+- Keep unfinished network authority, trading, active encryption and distribution prototypes outside the required gameplay path. No main merge or release.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6b8a60b51cd69971d4bd86f63a8de34a9f7b5fc7)
