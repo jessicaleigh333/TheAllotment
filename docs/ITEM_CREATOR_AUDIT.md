@@ -1,5 +1,7 @@
 # Item Creator audit and owner handoff — 2026-12-12
 
+**Follow-up:** [Official catalog implementation and verification](ITEM_CREATOR_OFFICIAL_CATALOG.md) supersedes the save-destination gap below on the PR #70 branch. The following audit remains evidence of the earlier implementation, not the current completion status.
+
 Read this before further item/generator development. Issues [#68](https://github.com/jessicaleigh333/TheAllotment/issues/68) (including fountain and greenhouse comments) and [#69](https://github.com/jessicaleigh333/TheAllotment/issues/69) remain open. This is an audit, not a new implementation or completion claim.
 
 ## Revision and local-state evidence

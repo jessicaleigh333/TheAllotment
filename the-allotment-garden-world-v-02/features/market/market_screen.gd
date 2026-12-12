@@ -273,7 +273,7 @@ func _refresh_grid() -> void:
 			var id: String = source.id
 			if source.category == "Plants": id = Catalog.stage_id(id,0 if category == "Seeds" else shop_stage)
 			entries.append(Catalog.by_id(id))
-		for id in store.data.get("designs",{}):
+		for id in Store.Designs.active:
 			if id.begins_with("design_"): entries.append(Catalog.by_id(id))
 	for item in entries:
 		if item.is_empty(): continue

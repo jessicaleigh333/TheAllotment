@@ -2,6 +2,10 @@ extends RefCounted
 const Designs := preload("res://features/market/designs.gd")
 const Growth := preload("res://features/market/plant_growth.gd")
 const MasterIndex := preload("res://features/item_catalog/master_catalog.gd")
+const Authoring := preload("res://features/item_catalog/authoring_store.gd")
+static var official := {}
+static var official_error := ""
+static var _designs_loaded := false
 static var _source_index := {}
 const ATLAS := preload("res://features/market/item_atlas.png")
 const BASE_ITEMS := [
@@ -36,6 +40,7 @@ const WOODY_ITEMS := [{"id": "tree", "name": "English oak", "latin": "Quercus ro
 const ITEMS := BASE_ITEMS+CLIMBING_ITEMS+WOODY_ITEMS+preload("res://assets/garden_art/french_collection.gd").CATALOG+preload("res://assets/garden_art/roman_collection.gd").CATALOG+preload("res://assets/garden_art/enchanted_collection.gd").CATALOG+preload("res://assets/garden_art/rustic_collection.gd").CATALOG+preload("res://assets/garden_art/woodland_collection.gd").CATALOG
 
 static func by_id(id: String) -> Dictionary:
+	if not _designs_loaded: refresh_designs({})
 	var item := original(Designs.source(id))
 	if not item.is_empty() and Designs.active.has(id):
 		var recipe: Dictionary = Designs.active[id]
@@ -43,7 +48,26 @@ static func by_id(id: String) -> Dictionary:
 		item.id = id
 		if item.radius>0:
 			item.radius = maxf(recipe.width,recipe.depth)*.5+.05
-	return item
+	return item.duplicate(true)
+
+static func source_ids() -> Dictionary:
+	var result := {"candle":true}
+	result.merge(SUPPLIES)
+	for item in ITEMS:
+		result[item.id] = true
+		if item.category=="Plants":
+			for suffix in ["@seed","@seedling","@young"]: result[item.id+suffix] = true
+	return result
+
+static func refresh_designs(legacy: Dictionary) -> void:
+	_designs_loaded = true
+	var authored := Authoring.new()
+	if authored.read(source_ids()): official = authored.items
+	official_error = authored.error
+	# Existing personal designs remain readable. Official records take precedence.
+	Designs.active = legacy.duplicate(true)
+	Designs.active.merge(official,true)
+	MasterIndex._default = null
 
 const SUPPLIES := {"wick":"Cotton wick","wax":"Beeswax","honey":"Honey"}
 

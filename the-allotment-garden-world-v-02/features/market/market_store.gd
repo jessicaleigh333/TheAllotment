@@ -12,10 +12,12 @@ var path: String
 var data := {"version":1,"runes":STARTING_RUNES,"owned":{},"favorites":[],"placed":[]}
 var last_error := ""
 var readable := true
+var official_snapshot := {}
 
 func _init(save_path: String = "") -> void:
 	path = Profiles.save_root()+"market.json" if save_path.is_empty() else save_path
-	Designs.active = {}
+	Catalog.refresh_designs({})
+	official_snapshot = Catalog.official.duplicate(true)
 	if not FileAccess.file_exists(path): return
 	var file := FileAccess.open(path,FileAccess.READ)
 	var parser := JSON.new()
@@ -25,12 +27,14 @@ func _init(save_path: String = "") -> void:
 		readable = false
 	else:
 		data = parser.data
-		Designs.active = data.get("designs",{})
+		Catalog.refresh_designs(data.get("designs",{}))
 	if not readable: last_error = "Your market save could not be read. It has been kept unchanged."
 
 func _valid(value: Variant) -> bool:
 	var previous := Designs.active
-	if value is Dictionary and value.get("designs",{}) is Dictionary: Designs.active = value.get("designs",{})
+	if value is Dictionary and value.get("designs",{}) is Dictionary:
+		Designs.active = value.get("designs",{}).duplicate(true)
+		Designs.active.merge(Catalog.official,true)
 	var result := _validate_snapshot(value)
 	Designs.active = previous
 	return result
@@ -55,6 +59,7 @@ func _validate_snapshot(value: Variant) -> bool:
 			for suffix in ["@seed","@seedling","@young"]: sources[source.id+suffix] = true
 	for key in recipes:
 		if key.begins_with("design_"): sources[key] = true
+	for key in Catalog.official: sources[key] = true
 	for key in recipes:
 		if not Designs.valid(key,recipes[key],sources) or recipes[key].template.begins_with("design_"): return false
 	if not _whole(value.get("runes"),0,10000000): return false
@@ -128,20 +133,34 @@ func total_owned(id: String) -> int:
 		if placement.id == id: total += 1
 	return total
 
-func save_design(recipe: Dictionary, id: String = "") -> String:
+func save_design(recipe: Dictionary, id: String = "", expected_revision: Variant = null) -> String:
+	if not readable:
+		last_error = "Your existing inventory is unreadable and has been kept unchanged."
+		return ""
+	if not Catalog.official_error.is_empty():
+		last_error = Catalog.official_error
+		return ""
+	if not id.is_empty() and (Catalog.by_id(id).is_empty() or Designs.source(id)!=recipe.get("template")):
+		last_error = "The source template cannot be changed when editing an existing item."
+		return ""
+	var authored := Catalog.Authoring.new()
+	var expected: String = Catalog.Authoring.revision(official_snapshot.get(id,{})) if expected_revision==null else str(expected_revision)
+	var saved := authored.save(recipe,id,expected,Catalog.source_ids())
+	if saved.is_empty():
+		last_error = authored.error
+		return ""
+	Catalog.refresh_designs(data.get("designs",{}))
+	official_snapshot = Catalog.official.duplicate(true)
 	var next := data.duplicate(true)
-	if not next.has("designs"): next.designs = {}
-	if id.is_empty():
-		id = "design_"+Crypto.new().generate_random_bytes(12).hex_encode()
-		next.owned[id] = 1
-	elif Catalog.by_id(id).is_empty() or Designs.source(id)!=recipe.get("template"): return ""
-	next.designs[id] = recipe.duplicate(true)
+	# Catalog persistence succeeds independently of the optional inventory copy.
+	if id.is_empty(): next.owned[saved] = 1
 	if recipe.get("template")=="planter" and recipe.has("height") and (recipe.height is int or recipe.height is float):
 		for pot in next.placed:
-			if pot.id!=id or not pot.has("uid"): continue
+			if pot.id!=saved or not pot.has("uid"): continue
 			for child in next.placed:
 				if child.get("pot","")==pot.uid: child.soil_y = Stack.bottom_y(pot)+recipe.height*.86
-	return id if _commit(next) else ""
+	if not _commit(next): last_error = "Official catalog saved. Inventory could not be updated: "+last_error+" Reopen the Market to acquire the item."
+	return saved
 
 func craft(id: String) -> bool:
 	var inputs: Dictionary = Catalog.by_id(id).get("ingredients",{})
@@ -350,6 +369,7 @@ func _commit(next: Dictionary) -> bool:
 	if error != OK or DirAccess.rename_absolute(ProjectSettings.globalize_path(path+".tmp"),ProjectSettings.globalize_path(path)) != OK:
 		return _fail("The change could not be saved. Your previous save is unchanged.")
 	data = next
-	Designs.active = data.get("designs",{})
+	Designs.active = data.get("designs",{}).duplicate(true)
+	Designs.active.merge(Catalog.official,true)
 	last_error = ""
 	return true

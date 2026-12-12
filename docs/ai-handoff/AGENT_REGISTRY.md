@@ -58,3 +58,7 @@ Codex primary session implemented the [garden, Backpack and workshop playtest](e
 ## 2026-12-12 · Item Creator audit and #69 owner decisions
 
 Codex primary session audited existing branches and the available clean checkout, reran three focused Godot suites, and recorded the [Item Creator audit](../ITEM_CREATOR_AUDIT.md). No subagents were delegated. Owner-machine uncommitted work was unavailable. Official catalog saving remains unfinished; this session changed documentation only.
+
+## 2026-12-12 · Issue #69 implementation follow-up
+
+The primary Codex session extended the existing creator to write the [official authored catalog](../ITEM_CREATOR_OFFICIAL_CATALOG.md), preserving legacy designs and the existing base catalog. Verification uses isolated Godot processes and a disposable Git checkout. No subagents were delegated. Native Windows/Godot 4.7 visual acceptance remains open.
