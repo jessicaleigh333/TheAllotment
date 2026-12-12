@@ -114,3 +114,9 @@
 - PASS — godot --audio-driver Dummy --script tests/verify_ground_cover_rendering.gd on a virtual display with Mesa OpenGL. Separate runtime captures showed a lit grass patch, changing water highlights and a live candle preview. The headless test measured changes in ripple scale and lamp energy and checked playback state.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9abf229aaa7ed70984b3f6e8f46d243950742f5c)
+
+## [2026-12-12T13:09:17Z · Item Creator audited; official catalog saving remains unfinished](events/item-creator-official-catalog-audit.json)
+
+- PASS — Godot 4.6.3 headless import and verify_item_editor.gd, verify_workshop.gd and verify_water_light.gd on implementation 0e24a4a, each suite in an isolated temporary HOME. All exited 0 with PASS messages. These do not prove official catalog writes or native visual acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/8f35d6651673f0e8505613a2121956efb9aaa86d)

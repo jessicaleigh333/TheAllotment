@@ -57,3 +57,12 @@
 - Keep existing species age curves and save paths. Unmodified Market items remain free. Saved design prices, batch durations and sale rewards are local playtest tuning.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9abf229aaa7ed70984b3f6e8f46d243950742f5c)
+
+## [2026-12-12T13:09:17Z · Item Creator audited; official catalog saving remains unfinished](events/item-creator-official-catalog-audit.json)
+
+- Extend the existing Backpack creator, allowing create/edit/duplicate/save directly into official version-controlled catalog files in the development checkout, visible to GitHub Desktop.
+- Preserve stable IDs on edits and allocate fresh IDs on duplication; retain recipes, procedural parameters, text, prices and functional properties, refresh immediately and preserve unrelated records.
+- Keep developer access unrestricted; defer mastery gates and personal merchandise stores. Keep authoring category-extensible beyond lighting and preserve existing profile designs while planning migration.
+- Exported builds lacking writable repository access must explicitly report official-save unavailability. Never claim a profile-local save is an official catalog save.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/8f35d6651673f0e8505613a2121956efb9aaa86d)
