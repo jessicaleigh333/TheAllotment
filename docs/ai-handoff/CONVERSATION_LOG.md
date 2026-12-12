@@ -60,3 +60,10 @@
 - Codex: reused the existing UI, models, recipes, inventory and master catalog, implemented official saving and verified it through real Godot processes in a disposable Git checkout.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)
+
+## [2026-12-12T17:51:59Z · Item Creator integrated into development; botanical generator foundations audited](events/issue-61-renderer-audit.json)
+
+- Owner: complete the Item Creator work and look at issue #61.
+- Codex: integrated the verified Item Creator PR into its development target, inspected #61/#60 and the active research branch, then documented implementation boundaries and a bounded next slice.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9989f7e1864d0688893477289edd05d2974059db)

@@ -98,3 +98,10 @@
 - #68's modular candle/lighting families, fuller greenhouse parity, native bees, professions and broader commerce remain incomplete and were not rebuilt in this task.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)
+
+## [2026-12-12T17:51:59Z · Item Creator integrated into development; botanical generator foundations audited](events/issue-61-renderer-audit.json)
+
+- Native Windows/Godot 4.7 graphical acceptance for the development game remains unverified. #69 remains open for acceptance tracking despite development integration.
+- #61 still lacks the complete versioned species visual adapter, living fern renderer, persisted seeded variation, supported seasonal/pruning/harvest visuals, measured large-garden performance and required vertical-slice acceptance evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9989f7e1864d0688893477289edd05d2974059db)

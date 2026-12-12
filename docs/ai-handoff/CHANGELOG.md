@@ -125,3 +125,11 @@
 - Validate an existing-item recipe before using its dimensions, then check the current inventory/placement snapshot against the proposed definition before changing the official catalog. Reject invalid existing-item payloads and oversized placed-item edits without changing the tracked file.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/de8c699da11497a8722bed79014349867954a2ef)
+
+## [2026-12-12T17:51:59Z · Item Creator integrated into development; botanical generator foundations audited](events/issue-61-renderer-audit.json)
+
+- PR #70 merged into codex/68-playtest at ac9b0c82251d30dad5d6e82df8c2e8a3e7d3a890 with expected head 71cacbe. Main and release were not merged. Item Creator access instructions now point at that development branch.
+- Added docs/BOTANICAL_GENERATOR_AUDIT_61.md and AGENTS.md pointer; documented existing meshes, materials, LODs, cache, 16 runtime profile IDs, real-age growth, profile contracts and missing fern/species adapter/acceptance.
+- Inspected open draft PR #59 at 2666d06 with green integrity CI: registry contains 1,000 unique IDs, all visual_3d.model_status not_started and review.gameplay not_integrated. This metadata does not negate existing legacy renderer code, but it does not establish 1,000 integrated models. PR #59 remained unmerged.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9989f7e1864d0688893477289edd05d2974059db)

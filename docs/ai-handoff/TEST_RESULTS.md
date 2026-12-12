@@ -145,3 +145,11 @@
 - Published CI after the export-marker audit fix passed Python, build/workbook, Godot import and all 14 Godot regressions; its new authoring acceptance step was still running when this source revision was recorded.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/de8c699da11497a8722bed79014349867954a2ef)
+
+## [2026-12-12T17:51:59Z · Item Creator integrated into development; botanical generator foundations audited](events/issue-61-renderer-audit.json)
+
+- PASS — GitHub reported PR #70 merged into its development target; fetched origin/codex/68-playtest at ac9b0c8, with an identical file tree to tested head 71cacbe. Its AI handoff and Master item catalog checks were successful.
+- PASS — inspected actual code paths, branch histories, merge-base research diff, visual/profile schemas and parsed the 1,000-record registry. No fresh #61 Godot, Blender, frame-time, memory or visual acceptance claim is made.
+- Documentation-only changes: python -m tools.ai_handoff check and git diff --check are required before publication. Existing #70 runtime evidence remains linked; no gameplay test was rerun for this audit.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9989f7e1864d0688893477289edd05d2974059db)

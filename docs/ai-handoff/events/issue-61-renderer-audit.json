@@ -1,0 +1,47 @@
+{
+  "title": "Item Creator integrated into development; botanical generator foundations audited",
+  "status": "tested",
+  "pr": 71,
+  "summary": "Owner requested completion and a look at #61. PR #70 was merged into codex/68-playtest at ac9b0c8 after green checks. Documentation-only #61 audit records existing procedural/rendering foundations and missing tree/flower/fern acceptance. No botanical generator was rebuilt or implemented.",
+  "conversation": [
+    "Owner: complete the Item Creator work and look at issue #61.",
+    "Codex: integrated the verified Item Creator PR into its development target, inspected #61/#60 and the active research branch, then documented implementation boundaries and a bounded next slice."
+  ],
+  "changes": [
+    "PR #70 merged into codex/68-playtest at ac9b0c82251d30dad5d6e82df8c2e8a3e7d3a890 with expected head 71cacbe. Main and release were not merged. Item Creator access instructions now point at that development branch.",
+    "Added docs/BOTANICAL_GENERATOR_AUDIT_61.md and AGENTS.md pointer; documented existing meshes, materials, LODs, cache, 16 runtime profile IDs, real-age growth, profile contracts and missing fern/species adapter/acceptance.",
+    "Inspected open draft PR #59 at 2666d06 with green integrity CI: registry contains 1,000 unique IDs, all visual_3d.model_status not_started and review.gameplay not_integrated. This metadata does not negate existing legacy renderer code, but it does not establish 1,000 integrated models. PR #59 remained unmerged."
+  ],
+  "tests": [
+    "PASS — GitHub reported PR #70 merged into its development target; fetched origin/codex/68-playtest at ac9b0c8, with an identical file tree to tested head 71cacbe. Its AI handoff and Master item catalog checks were successful.",
+    "PASS — inspected actual code paths, branch histories, merge-base research diff, visual/profile schemas and parsed the 1,000-record registry. No fresh #61 Godot, Blender, frame-time, memory or visual acceptance claim is made.",
+    "Documentation-only changes: python -m tools.ai_handoff check and git diff --check are required before publication. Existing #70 runtime evidence remains linked; no gameplay test was rerun for this audit."
+  ],
+  "decisions": [
+    "Reuse existing procedural geometry, shared materials, three LODs, caches and elapsed-age state. Do not rebuild the merchandise creator, climbing system or approved growth foundations.",
+    "Keep #61's first slice to one tree, one flower and one reviewed fern; add ten morphology families only after visual review. Measure Godot rendering before selecting an offline Blender alternative.",
+    "Separate stable botanical IDs, legacy shop IDs and visual recipe IDs with an explicit adapter. Keep reviewed traits distinct from artistic defaults, preserve unknowns and saves, and do not auto-promote research records. Maintain unrestricted developer merchandise access separately from botanical research approval.",
+    "Do not interrupt #60 P0 scientific water/soil work or merge #59 without review. Keep #61 open."
+  ],
+  "issues": [
+    "Native Windows/Godot 4.7 graphical acceptance for the development game remains unverified. #69 remains open for acceptance tracking despite development integration.",
+    "#61 still lacks the complete versioned species visual adapter, living fern renderer, persisted seeded variation, supported seasonal/pruning/harvest visuals, measured large-garden performance and required vertical-slice acceptance evidence."
+  ],
+  "next": [
+    "Review the #61 audit before authorizing or implementing its first tree/flower/fern slice; recheck owner-machine edits and active branches. Use codex/68-playtest for the integrated Item Creator."
+  ],
+  "backlog": {
+    "item-creator-official-catalog": "P0 · PR #70 merged into development codex/68-playtest at ac9b0c8, green checks · native/main/release acceptance remains separate",
+    "botanical-model-generator": "P1 · #61 existing foundations audited in PR #71 · tree/flower/fern vertical slice and scientific/rendering adapter remain open; respect #60 P0"
+  },
+  "id": "issue-61-renderer-audit",
+  "timestamp": "2026-12-12T17:51:59Z",
+  "branch": "docs/61-botanical-generator-audit",
+  "commit": "9989f7e1864d0688893477289edd05d2974059db",
+  "files": [
+    "AGENTS.md",
+    "docs/BOTANICAL_GENERATOR_AUDIT_61.md",
+    "docs/ITEM_CREATOR_OFFICIAL_CATALOG.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md"
+  ]
+}
