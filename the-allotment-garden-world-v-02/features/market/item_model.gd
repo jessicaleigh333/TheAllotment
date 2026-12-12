@@ -34,11 +34,14 @@ func rebuild(age: float = -1.0) -> void:
   dimensions = Art.Woodland.SIZES.get(item_id,Art.Rustic.SIZES.get(item_id,Art.Enchanted.SIZES.get(item_id,Art.Roman.SIZES.get(item_id,Art.French.SIZES.get(item_id,Art.Boundary.SIZES.get(item_id,Art.SIZES.get(item_id,Vector3.ONE)))))))
  if item_id == "planter": dimensions.y = .43
  _fit_dimensions(dimensions)
- if Art.Enchanted.SIZES.has(item_id) or item_id == "fairy_light_arbor" or Art.Woodland.GLOW.has(item_id):
+ if item_id == "fountain" and not get_meta("placement_preview",false):
+  get_node("Geometry").add_child(preload("res://assets/garden_art/water_effect.gd").new())
+ if item_id == "lantern" or Art.Enchanted.SIZES.has(item_id) or item_id == "fairy_light_arbor" or Art.Woodland.GLOW.has(item_id):
   var effect := preload("res://assets/garden_art/enchanted_glow.gd").new()
   effect.name = "EnchantedGlow"
   effect.item_id = item_id
   effect.position = Art.Woodland.GLOW.get(item_id,Art.Enchanted.ANCHORS.get(item_id,Vector3(0,2,.30)))
+  if item_id == "lantern": effect.position = Vector3.UP*.19
   add_child(effect)
  if not plant.is_empty() and current_stage == 0:
   var marker := Label3D.new()

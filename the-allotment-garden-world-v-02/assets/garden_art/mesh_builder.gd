@@ -28,6 +28,8 @@ static func material(role: int) -> Material:
 		return glass
 	var result := ShaderMaterial.new()
 	result.shader = preload("res://assets/garden_art/garden_surface.gdshader")
+	if role == 14:
+		result.shader = preload("res://assets/garden_art/stream.gdshader")
 	result.set_shader_parameter("kind",role)
 	result.set_shader_parameter("night_amount",night_amount)
 	var settings := ConfigFile.new()

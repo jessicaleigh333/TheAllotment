@@ -317,9 +317,14 @@ static func _fountain(b: RefCounted) -> void:
 		if tier > 0:
 			for i in range(_count(12,b)):
 				var a := float(i)*TAU/_count(12,b)
-				var start := Vector3(cos(a)*radius*.94,y+.24,sin(a)*radius*.94)
-				var end := Vector3(cos(a)*radius*1.35,y-.55,sin(a)*radius*1.35)
-				b.tube(PackedVector3Array([start,start+Vector3(cos(a)*.10,-.12,sin(a)*.10),end]),PackedFloat32Array([.009,.006,.003]),9,Color("90c9c2"),5)
+				var path := PackedVector3Array()
+				var widths := PackedFloat32Array()
+				for step in 9:
+					var t := step/8.0
+					var reach := lerpf(radius,[0.0,.87,.49][tier],t)
+					path.append(Vector3(cos(a)*reach,lerpf(y+.30,[0.0,.425,1.305][tier],t*t),sin(a)*reach))
+					widths.append(lerpf(.014,.007,t))
+				b.tube(path,widths,14,Color("a5dfeb"),5)
 	b.lathe(PackedVector2Array([Vector2(.1,0),Vector2(.13,.06),Vector2(.08,.14),Vector2(0,.20)]),Vector3(0,1.88,0),4,STONE,20)
 	for i in range(_count(16,b)):
 		var a := float(i)*TAU/_count(16,b)
