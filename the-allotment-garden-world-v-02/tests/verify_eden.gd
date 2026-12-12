@@ -7,6 +7,14 @@ func verify() -> void:
 	var world = load("res://main.tscn").instantiate()
 	root.add_child(world)
 	await process_frame
+	for tick in 12: await physics_frame
+	var player = world.player
+	var start: Vector3 = player.position
+	var goal := start + Vector3.RIGHT * 1.5
+	player.walk_to_screen(world.camera,world.camera.unproject_position(goal),true)
+	for tick in 65: await physics_frame
+	assert(player.position.distance_to(goal) < .2)
+	assert(player.click_target == null)
 	var session = world.market_garden
 	assert(session.begin("sunflower@seed"))
 	var point := Vector2(4.5,12)

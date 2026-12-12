@@ -36,6 +36,7 @@ func _ready() -> void:
 	player.maximum_radius = outer_radius+14.0
 	add_child(player)
 	player.position = player.spawn_position
+	camera.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	_build_exploration_controls()
 	set_walking_mode(true)
 	market_garden = preload("res://features/market/garden_placement.gd").new()
@@ -56,6 +57,7 @@ func _ready() -> void:
 	local_vault.name = "LocalSaveVault"
 	add_child(local_vault)
 	local_vault.configure(self)
+	player.reset_physics_interpolation()
 	local_vault.status_changed.connect(func(message: String) -> void: vault_status.text = message)
 	vault_status.text = local_vault.status
 
@@ -100,7 +102,7 @@ func _build_exploration_controls() -> void:
 		elif garden_lighting.night_amount < .5: garden_lighting.set_night_amount(1)
 		else: garden_lighting.resume_clock())
 	box.add_child(lighting_button)
-	box.offset_top = -224
+	box.offset_top = -246
 	var save_layer := Control.new()
 	layer.add_child(save_layer)
 	save_layer.set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP)
@@ -150,7 +152,8 @@ func set_walking_mode(enabled: bool) -> void:
 		pitch = overview_pitch
 		orbit = overview_orbit
 	exploration_button.text = "Neighborhood overview  ·  Tab" if enabled else "Walk in the garden  ·  Tab"
-	exploration_hint.text = "WASD: stroll  •  Shift: faster  •  Right-drag: camera" if enabled else "WASD: pan  •  Wheel: zoom  •  Walk to explore up close"
+	exploration_hint.text = "Click / WASD: walk · Double-click / Shift: run
+Right-drag: orbit · Click a plant for care" if enabled else "WASD: pan  •  Wheel: zoom  •  Walk to explore up close"
 	if not enabled: exploration_hint.text += "\nEach garden: 1.84 acres · Central paving: 0.52 acre"
 	_update_camera()
 
@@ -167,7 +170,7 @@ func _process(delta: float) -> void:
 	if ui_panel_open or get_viewport().gui_get_focus_owner() is LineEdit: return
 	if Input.is_key_pressed(KEY_Q): orbit -= delta*1.1
 	if Input.is_key_pressed(KEY_E): orbit += delta*1.1
-	focus = focus.lerp(player.position+Vector3(0,1.0,0),minf(1,delta*9))
+	focus = player.get_global_transform_interpolated().origin + Vector3.UP
 	_update_camera()
 
 func _input(event: InputEvent) -> void:
@@ -183,12 +186,17 @@ func _unhandled_input(event: InputEvent) -> void:
 		super._unhandled_input(event)
 		return
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		player.cancel_walk()
 		if plant_actions.pick(event.position):
+			get_viewport().set_input_as_handled()
+			return
+		if walking_mode:
+			player.walk_to_screen(camera,event.position,event.double_click)
 			get_viewport().set_input_as_handled()
 			return
 	if walking_mode:
 		if event is InputEventMouseButton and event.pressed and event.button_index in [MOUSE_BUTTON_WHEEL_UP,MOUSE_BUTTON_WHEEL_DOWN]:
-			distance = clampf(distance+(-.4 if event.button_index == MOUSE_BUTTON_WHEEL_UP else .4),2.8,10)
+			distance = clampf(distance+(-.4 if event.button_index == MOUSE_BUTTON_WHEEL_UP else .4),1.25,10)
 			return
 		if event is InputEventKey and event.pressed and event.keycode == KEY_R:
 			distance = 4.6
