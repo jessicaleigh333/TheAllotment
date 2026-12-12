@@ -12,7 +12,9 @@
       "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Abies%20alba",
-        "https://plants.ces.ncsu.edu/plants/abies-alba/"
+        "https://plants.ces.ncsu.edu/plants/abies-alba/",
+        "https://landscapeplants.oregonstate.edu/plants/abies-alba",
+        "https://www.rhs.org.uk/plants/11/abies-alba/details"
       ],
       "evidence_note": "Only fields enumerated in field_evidence are supported by reviewed source excerpts. Height values are reported horticultural ranges converted from feet to metres; not growth curves. Other URLs remain leads. Runtime approval unchanged.",
       "environment": {
@@ -27,8 +29,14 @@
         "heat_note": "Cool summers favored"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          30,
+          50
+        ],
+        "mature_width_m": [
+          4,
+          8
+        ],
         "maturity_days": null
       },
       "propagation": null,
@@ -236,6 +244,20 @@
           "classification": "academically_verified",
           "accessed": "2026-12-06",
           "scope_note": "Reviewed horticultural profile; ranges converted to SI; regional observations, not approved runtime coefficients."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://landscapeplants.oregonstate.edu/plants/abies-alba",
+          "source_name": "Oregon State University Landscape Plants",
+          "classification": "academically_verified",
+          "accessed": "2026-12-12",
+          "scope_note": "Typical reported height range in metres; exceptional specimens reach 65 m; not a growth curve."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://www.rhs.org.uk/plants/11/abies-alba/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-12",
+          "scope_note": "UK horticultural maximum spread category, metres; not a universal forest crown width."
         }
       },
       "family": "Pinaceae",
