@@ -16,13 +16,24 @@ static var cache := {}
 
 static func meshes(id: String, stage: int = 4, tint: Color = Color.WHITE, growth_state: Dictionary = {}) -> Array[ArrayMesh]:
 	var key := "%s:%d:%s" % [id,stage,tint.to_html()]
-	if not growth_state.is_empty(): key += ":%d:%d:%d:%d" % [roundi(growth_state.height*100),roundi(growth_state.width*100),roundi(growth_state.depth*100),roundi(growth_state.trunk*1000)]
+	if not growth_state.is_empty():
+		var dimensions := []
+		for field in ["height","width","depth","trunk"]:
+			var value = growth_state.get(field,0.0)
+			if not (value is float or value is int) or not is_finite(float(value)): return []
+			dimensions.append(roundi(value*(1000 if field=="trunk" else 100)))
+		key += ":"+JSON.stringify(dimensions)
+	var visual := {}
+	if id.ends_with("@growing") and WoodyArt.Data.PROFILES.has(id.get_slice("@",0)):
+		visual = WoodyArt.appearance(id.get_slice("@",0),stage,growth_state)
+		if visual.is_empty(): return []
+		key += ":appearance%d:%s" % [WoodyArt.Appearance.VERSION,JSON.stringify([visual.branch_count,visual.foliage_fraction])]
 	if cache.has(key): return cache[key]
 	var result: Array[ArrayMesh] = []
 	for lod in range(3):
 		var builder := Builder.new(lod)
 		if id.ends_with("@growing") and WoodyArt.Data.PROFILES.has(id.get_slice("@",0)):
-			WoodyArt.build(builder,id.get_slice("@",0),stage,growth_state)
+			WoodyArt.build(builder,id.get_slice("@",0),stage,growth_state,visual)
 		elif id in ["sunflower","rose","lavender","hydrangea","cosmos","daisy","basil"] or preload("res://assets/garden_art/vine_art.gd").COLORS.has(id):
 			_plant(builder,id,stage,tint)
 		else:
@@ -33,6 +44,7 @@ static func meshes(id: String, stage: int = 4, tint: Color = Color.WHITE, growth
 
 static func attach(root: Node3D, id: String, stage: int = 4, tint: Color = Color.WHITE, growth_state: Dictionary = {}) -> void:
 	var resources := meshes(id,stage,tint,growth_state)
+	if resources.is_empty(): return
 	var reference: AABB = resources[0].get_aabb()
 	for lod in range(3):
 		var node := MeshInstance3D.new()

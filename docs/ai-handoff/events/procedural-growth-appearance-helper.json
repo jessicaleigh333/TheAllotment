@@ -1,0 +1,58 @@
+{
+  "title": "Owner growth helper integrated into existing woody appearance rendering",
+  "status": "tested",
+  "pr": 71,
+  "summary": "Adapted the owner's ProceduralGrowthStage snippet into a pure rendering helper with species-resolved dimensions, configurable artistic branch/foliage curves and finite-input validation. Integrated existing woody art/cache/model paths and added preview controls to the existing showcase. #61's full botanical vertical slice remains open.",
+  "conversation": [
+    "Owner proposed a maturity-based ProceduralGrowthStage helper and agreed to adapt it after discussion of real-age growth, species-specific dimensions, artistic defaults and evergreen dormancy.",
+    "Codex implemented the adapted resolver, preserving existing growth/save paths and keeping seasonal rendering inputs separate from scientific state."
+  ],
+  "changes": [
+    "Added assets/garden_art/procedural_growth_stage.gd. Current species height/spread pass through unchanged; maturity shapes branch/foliage appearance only. Invalid/nonfinite inputs return an empty result and artistic branch budgets are bounded.",
+    "Added separate visual settings to woody_art.gd, retaining existing named-stage branch counts, main stems and seed/sprout construction. Dormant deciduous crowns become leafless; evergreen dormancy alone retains foliage; explicit retention supports partial foliage.",
+    "Mesh cache keys include appearance version and resolved branch/foliage values; unchanged seeds reuse cached geometry. Transient item_model foliage_context does not enter biological growth state or player saves.",
+    "Extended the existing staging/woody_growth_showcase.tscn controls with dormancy and leaf retention. Updated AGENTS.md, documentation and primary-session registry. No agents were delegated."
+  ],
+  "tests": [
+    "PASS — Godot 4.6.3 headless editor import with no script parse errors; environment emitted socket-listener warnings.",
+    "PASS — python -m tools.item_catalog.check_godot --out /tmp/growth-resolver-final-tests: all 15 suites, including new resolver geometry/cache/preview tests, all existing plant/woody growth, real-scale, placement/save and collection regressions.",
+    "PASS — 48 Python catalog/botanical tests using the repository requirements in the existing temporary virtual environment.",
+    "PASS — git diff --check. New Godot test verifies configurable curves, nonfinite/invalid inputs, unchanged dimensions, four woody profiles/five stages/three LODs, deciduous/evergreen/partial foliage geometry, seed-cache reuse, transient model state, preview controls and unchanged age/save data. Runtime evidence is retained under docs/ai-handoff/evidence/growth-appearance."
+  ],
+  "decisions": [
+    "The helper receives current dimensions from existing species age/size state; do not apply universal maturity exponents to those dimensions or start another growth clock.",
+    "Visual maturity/branch/foliage settings are artistic calibration, separate from referenced botanical facts. Retain species/stage-specific construction rather than scaling an adult mesh into a seedling.",
+    "Dormancy and leaf retention are supplied transient rendering inputs. This task does not infer a calendar or implement automatic seasonal physiology; that remains a shared-simulation adapter concern.",
+    "Keep developer Item Creator access unrestricted and official catalog saving intact. This rendering helper does not promote research records or alter the existing biological catalog."
+  ],
+  "issues": [
+    "Fresh graphical/native Windows/Godot 4.7 art acceptance is unverified. Use the existing woody showcase for visual review; headless geometry assertions are not a screenshot or rendered-frame-rate benchmark.",
+    "#61 still needs the canonical botanical-to-visual adapter, living fern slice, complete seeded species variation and measured large-garden acceptance. No bounded-cache eviction or complete seasonal/pruning/harvest simulation is claimed here."
+  ],
+  "next": [
+    "Review PR #71 and preview the existing woody_growth_showcase.tscn with F6. Compare oak dormancy/partial foliage against evergreen profiles before broader #61 work."
+  ],
+  "backlog": {
+    "botanical-model-generator": "P1 · #61 appearance-only owner growth helper integrated/tested in PR #71; full tree/flower/fern slice and scientific adapter remain open; respect #60 P0"
+  },
+  "id": "procedural-growth-appearance-helper",
+  "timestamp": "2026-12-12T18:02:51Z",
+  "branch": "docs/61-botanical-generator-audit",
+  "commit": "f6e8a61d1ee2e5e742b6974eef80b6ef56bf1a55",
+  "files": [
+    "AGENTS.md",
+    "docs/BOTANICAL_GENERATOR_AUDIT_61.md",
+    "docs/PROCEDURAL_GROWTH_STAGE.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/evidence/growth-appearance/resolver.log",
+    "the-allotment-garden-world-v-02/assets/garden_art/garden_library.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/procedural_growth_stage.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/procedural_growth_stage.gd.uid",
+    "the-allotment-garden-world-v-02/assets/garden_art/woody_art.gd",
+    "the-allotment-garden-world-v-02/features/market/item_model.gd",
+    "the-allotment-garden-world-v-02/staging/woody_growth_showcase.gd",
+    "the-allotment-garden-world-v-02/tests/verify_procedural_growth_stage.gd",
+    "the-allotment-garden-world-v-02/tests/verify_procedural_growth_stage.gd.uid",
+    "tools/item_catalog/check_godot.py"
+  ]
+}

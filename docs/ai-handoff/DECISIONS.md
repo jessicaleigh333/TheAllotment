@@ -86,3 +86,21 @@
 - Do not persist a catalog edit that would make the current garden's placement snapshot unreadable. Keep the draft and report the constraint before writing.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/de8c699da11497a8722bed79014349867954a2ef)
+
+## [2026-12-12T17:51:59Z · Item Creator integrated into development; botanical generator foundations audited](events/issue-61-renderer-audit.json)
+
+- Reuse existing procedural geometry, shared materials, three LODs, caches and elapsed-age state. Do not rebuild the merchandise creator, climbing system or approved growth foundations.
+- Keep #61's first slice to one tree, one flower and one reviewed fern; add ten morphology families only after visual review. Measure Godot rendering before selecting an offline Blender alternative.
+- Separate stable botanical IDs, legacy shop IDs and visual recipe IDs with an explicit adapter. Keep reviewed traits distinct from artistic defaults, preserve unknowns and saves, and do not auto-promote research records. Maintain unrestricted developer merchandise access separately from botanical research approval.
+- Do not interrupt #60 P0 scientific water/soil work or merge #59 without review. Keep #61 open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9989f7e1864d0688893477289edd05d2974059db)
+
+## [2026-12-12T18:02:51Z · Owner growth helper integrated into existing woody appearance rendering](events/procedural-growth-appearance-helper.json)
+
+- The helper receives current dimensions from existing species age/size state; do not apply universal maturity exponents to those dimensions or start another growth clock.
+- Visual maturity/branch/foliage settings are artistic calibration, separate from referenced botanical facts. Retain species/stage-specific construction rather than scaling an adult mesh into a seedling.
+- Dormancy and leaf retention are supplied transient rendering inputs. This task does not infer a calendar or implement automatic seasonal physiology; that remains a shared-simulation adapter concern.
+- Keep developer Item Creator access unrestricted and official catalog saving intact. This rendering helper does not promote research records or alter the existing biological catalog.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f6e8a61d1ee2e5e742b6974eef80b6ef56bf1a55)

@@ -6,7 +6,7 @@ import subprocess
 import tempfile
 from .catalog import PROJECT,ROOT
 
-SUITES=["verify_item_catalog","verify_plant_growth","verify_woody_growth","verify_market","verify_local_vault",
+SUITES=["verify_item_catalog","verify_plant_growth","verify_woody_growth","verify_procedural_growth_stage","verify_market","verify_local_vault",
         "verify_local_profiles","verify_weather","verify_courtyard_decor","verify_real_scale","verify_french_collection",
         "verify_enchanted_collection","verify_rustic_collection","verify_woodland_collection","verify_garden_boundaries"]
 

@@ -4,7 +4,7 @@ The existing Backpack creator now saves directly into the official version-contr
 
 ## Access and saving
 
-Use the implementation in [PR #70](https://github.com/jessicaleigh333/TheAllotment/pull/70), branch `docs/item-creator-audit`. Open `the-allotment-garden-world-v-02/project.godot`, run the game, enter a local profile and open the left-side Inventory/backpack icon.
+Use **`codex/68-playtest`**, where [PR #70](https://github.com/jessicaleigh333/TheAllotment/pull/70) was merged at `ac9b0c8`. Open `the-allotment-garden-world-v-02/project.godot`, run the game, enter a local profile and open the left-side Inventory/backpack icon. This is the development branch, not a main-branch release.
 
 - **+ Create New Item** opens the existing creator, initially showing a pillar candle.
 - Select an item → **Edit Item** → **Save Changes** to retain its stable ID.
