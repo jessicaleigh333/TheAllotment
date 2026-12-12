@@ -280,7 +280,7 @@ func _refresh_grid() -> void:
 		image.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		image.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		contents.add_child(image)
-		if item.has("plant") and int(item.growth_stage) < 4:
+		if item.has("plant") and (int(item.growth_stage) < 4 or Growth.Woody.PROFILES.has(item.plant)):
 			image.hide()
 			contents.add_child(_stage_thumbnail(item.id))
 		var name := _text(item.name,14)
@@ -525,11 +525,12 @@ func _stage_thumbnail(id: String) -> SubViewportContainer:
 	view.add_child(sun)
 	var model := Model.instantiate()
 	model.item_id = id
+	model.growth_age_days = _display_age(id)
 	view.add_child(model)
 	# Nodes are not in the tree yet, so build on the next ready notification.
 	view.ready.connect(func() -> void:
 		var bounds: AABB = model.mesh_bounds()
-		var span := maxf(.04,maxf(bounds.size.x,bounds.size.y))
+		var span := maxf(.04,maxf(bounds.size.x,maxf(bounds.size.y,bounds.size.z)))
 		var camera := Camera3D.new()
 		camera.near = .001
 		camera.fov = 40

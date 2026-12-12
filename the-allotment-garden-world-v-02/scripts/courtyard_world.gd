@@ -101,7 +101,23 @@ func _build_exploration_controls() -> void:
 		if not garden_lighting.manual_override: garden_lighting.set_night_amount(0)
 		elif garden_lighting.night_amount < .5: garden_lighting.set_night_amount(1)
 		else: garden_lighting.resume_clock())
-	box.add_child(lighting_button)
+	var lighting_row := HBoxContainer.new()
+	box.add_child(lighting_row)
+	lighting_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	lighting_row.add_child(lighting_button)
+	var lamp := OmniLight3D.new()
+	lamp.name = "WalkingLight"
+	lamp.light_color = Color("ffdc9e")
+	lamp.light_energy = 1.1
+	lamp.omni_range = 6
+	lamp.position = Vector3(.8,2.15,.65)
+	lamp.visible = false
+	player.add_child(lamp)
+	var toggle := Button.new()
+	toggle.text = "Lantern"
+	toggle.toggle_mode = true
+	toggle.toggled.connect(func(on: bool) -> void: lamp.visible = on)
+	lighting_row.add_child(toggle)
 	box.offset_top = -246
 	var save_layer := Control.new()
 	layer.add_child(save_layer)

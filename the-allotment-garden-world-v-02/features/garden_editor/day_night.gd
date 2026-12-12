@@ -71,20 +71,20 @@ func _apply_night(amount: float) -> void:
  Builder.set_night(night_amount)
  for catalog in catalogs: catalog.set_night(night_amount)
  for item in suns:
-  item.node.light_energy = lerpf(item.energy,.07,night_amount)
+  item.node.light_energy = lerpf(item.energy,.009,night_amount)
   item.node.light_color = item.color.lerp(Color("8699d9"),night_amount)
  for item in environments:
   var env: Environment = item.resource
-  env.ambient_light_energy = lerpf(item.energy,.18,night_amount)
+  env.ambient_light_energy = lerpf(item.energy,.023,night_amount)
   env.ambient_light_color = item.color.lerp(Color("7185b0"),night_amount)
   env.ambient_light_source = item.source if night_amount < .001 else Environment.AMBIENT_SOURCE_COLOR
   if item.mode == Environment.BG_COLOR: env.background_color = item.background.lerp(Color("10172b"),night_amount)
-  if item.sky_material is PanoramaSkyMaterial: item.sky_material.energy_multiplier = lerpf(item.sky_energy,.05,night_amount)
+  if item.sky_material is PanoramaSkyMaterial: item.sky_material.energy_multiplier = lerpf(item.sky_energy,.008,night_amount)
   if ProjectSettings.get_setting("rendering/renderer/rendering_method","gl_compatibility") != "gl_compatibility":
    env.glow_enabled = true
    env.glow_intensity = .65
  if world != null and world.has_node("StorybookBackdrop/Countryside"):
-  world.get_node("StorybookBackdrop/Countryside").modulate = Color.WHITE.lerp(Color("253452"),night_amount)
+  world.get_node("StorybookBackdrop/Countryside").modulate = Color.WHITE.lerp(Color("0d1426"),night_amount)
  update_decor_lights()
  phase_changed.emit(night_amount)
 

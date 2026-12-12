@@ -60,7 +60,9 @@ func _build_column(root: Control, items: Array, right: bool) -> void:
 			weather_button = button
 			button.text = "—"
 			button.add_theme_font_size_override("font_size", 22)
-			button.add_theme_color_override("font_color", Color("334632"))
+			button.add_theme_color_override("font_color", Color("fff0ca"))
+			button.add_theme_color_override("font_outline_color", Color("19332b"))
+			button.add_theme_constant_override("outline_size", 6)
 			button.add_theme_color_override("font_shadow_color", Color("fff0ca"))
 			button.add_theme_constant_override("shadow_offset_x", 1)
 			button.add_theme_constant_override("shadow_offset_y", 2)

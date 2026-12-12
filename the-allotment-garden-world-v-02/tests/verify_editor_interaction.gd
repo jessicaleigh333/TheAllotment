@@ -94,6 +94,9 @@ func _verify() -> void:
 	root.push_input(key, true)
 	await process_frame
 	assert(session.pending.is_empty())
+	# At dawn the clock may already round to the final slider tick.
+	panel.night_slider.value = 0.5
+	assert(is_equal_approx(session.clock.night_amount,0.5))
 	panel.night_slider.value = 1.0
 	assert(session.clock.night_amount == 1.0 and session.store.catalog.night_amount == 1.0)
 	var hud = world.get_node("GameHUD")
