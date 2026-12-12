@@ -129,3 +129,12 @@
 - PASS — git diff --check. Runtime logs and actual tracked-catalog diff are retained under docs/ai-handoff/evidence/item-creator. Import/export reported the environment's socket-listener warnings; runtime assertions and export completed.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)
+
+## [2026-12-12T13:54:11Z · Official creator clean regressions passed; generated export marker classified](events/item-creator-clean-regressions.json)
+
+- PASS — python -m tools.item_catalog.check_godot --out /tmp/official-published-godot: fresh import and all 14 existing Godot suites in one run, including Market and all collection tests.
+- PASS — 48 Python catalog/botanical tests rerun after the scanner correction, using /tmp/allotment-verify-venv/bin/python.
+- Initial published catalog CI failed only test_asset_reuse_and_paths because the newly added packed-game guard probes project.binary, which Godot generates during export. This was reproduced from CI logs and corrected; the workflow will be checked again on the new head.
+- An overlapping superseded local regression run was disrupted by removal of audit-generated import sidecars. The subsequent clean import/full 14-suite run passed; no gameplay change was needed for those import errors.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6445f8d881fbe1c1b7a4e17a6760849a912a7385)

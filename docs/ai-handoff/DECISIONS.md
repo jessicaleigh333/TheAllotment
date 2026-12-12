@@ -74,3 +74,9 @@
 - Official catalog persistence and the optional inventory copy are separate writes. If inventory updating fails after catalog success, report that distinction and direct acquisition through Market rather than duplicate the saved item.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)
+
+## [2026-12-12T13:54:11Z · Official creator clean regressions passed; generated export marker classified](events/item-creator-clean-regressions.json)
+
+- Preserve real missing-asset validation. Known Godot-generated export marker references are recorded with their own classification rather than inventing a source asset.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6445f8d881fbe1c1b7a4e17a6760849a912a7385)

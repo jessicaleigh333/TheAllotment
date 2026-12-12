@@ -113,3 +113,9 @@
 - Added isolated authoring/restart/export verification and CI integration, retained tracked catalog diff/runtime logs, updated AGENTS.md and the persistent implementation guide. No agents were delegated.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)
+
+## [2026-12-12T13:54:11Z · Official creator clean regressions passed; generated export marker classified](events/item-creator-clean-regressions.json)
+
+- Classified project.binary as a generated export marker in the existing asset-reference audit, preserving its inventory record without treating its expected absence in source checkouts as a missing input asset.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6445f8d881fbe1c1b7a4e17a6760849a912a7385)
