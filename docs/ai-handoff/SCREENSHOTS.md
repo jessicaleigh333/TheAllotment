@@ -66,3 +66,9 @@
 - [Two acquired gardens](https://github.com/jessicaleigh333/TheAllotment/blob/d841a5674e355fcf4d75d0145d530014dbcee628/docs/screenshots/personal-estate/estate-two-owned-gardens.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)
+
+## [2026-12-12T03:50:40Z · Botanical Exchange provenance, local portal and signed offline updates tested](events/botanical-exchange-local-tested.json)
+
+- [Local Botanical Exchange browser acceptance](https://github.com/jessicaleigh333/TheAllotment/blob/aacdd7822d7e712c79b2f9418a9273baa0a5e78c/docs/ai-handoff/evidence/botanical-exchange/portal.png) — fictional local fixtures, credential cleared, edition 2.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)

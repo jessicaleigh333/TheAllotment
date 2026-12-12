@@ -146,3 +146,15 @@
 - PASS — actual Compatibility renders captured and opened for inspection.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)
+
+## [2026-12-12T03:50:40Z · Botanical Exchange provenance, local portal and signed offline updates tested](events/botanical-exchange-local-tested.json)
+
+- PASS — python -m unittest discover -s tools/botanical -t . -p test_*.py -q: 74 tests, 53.924 seconds (28 foundation, 31 core, 8 HTTP, 7 update/cache). Real HTTP sockets required sandbox escalation.
+- PASS — final portal revision: eight HTTP tests rerun in 9.027 seconds; Chromium observation submit/publication, correction queue, original inspection and human publication through edition 2, no page errors.
+- PASS — existing foundation build: 833 stable IDs, 851 source rows, 18,553 fields; complete signed snapshot/cache round-trip 22,079,369 bytes.
+- PASS — isolated PR #59 source fixture: 1,000 stable IDs, 1,018 source rows, 43,229 fields; complete signed snapshot/cache round-trip 52,471,257 bytes. Initial incomplete fixture lacked growth files; corrected fixture included exact PR growth source files and passed.
+- PASS — independent reproductions closed identity-family confusion, unrelated DB mutation, private IP URL handling, duplicate poisoning, snapshot mutation, corrupted cache and delta-chain activation/recovery findings.
+- PASS — python -m unittest tools.ai_handoff.test_handoff tools.ai_handoff.test_dispatch -q: four tests; git diff --check and handoff check passed before recording.
+- NOT RUN — new Godot/native Windows runtime checks: no gameplay, source research or save path changed. Prior PR evidence is distinguished in the architecture audit; it is not claimed rerun.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)

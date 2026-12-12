@@ -125,3 +125,12 @@
 - Updated design specification, dependency audit, test evidence and actual delegated-agent registry at docs/ai-handoff/AGENT_REGISTRY.md.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)
+
+## [2026-12-12T03:50:40Z · Botanical Exchange provenance, local portal and signed offline updates tested](events/botanical-exchange-local-tested.json)
+
+- Added field-level unknown legacy provenance, immutable submissions, normalized measurements, claim references, conflicts/duplicate routing, human review, publication versions and original history.
+- Added scoped authentication adapter, revocable local credentials, old-book portal and readable source/confidence/contributor cards.
+- Reused existing release signing primitives for authenticated complete/incremental botanical packages; transactional offline cache validates signed chains and supports audited rollback.
+- Recorded inspected revisions/acceptance boundaries in docs/BOTANICAL_EXCHANGE_AUDIT.md and actual delegated agents in AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)

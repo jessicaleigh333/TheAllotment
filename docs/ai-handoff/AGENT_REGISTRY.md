@@ -88,3 +88,26 @@ Preserved the interrupted agent’s partial edits; no earlier incomplete work wa
 | Agent alias | Delegator | Assignment | Status | Evidence | Next |
 | --- | --- | --- | --- | --- | --- |
 | atrium | primary | Existing PR #45 continuation | Tested locally; native/visual gates as recorded | Source `7794ca94eb0d16011d561e92bbf97b581e2e5405`; event `founding-nine-atrium-price-corrected`; primary reviewed diff | Review #45 against #46 and preserve explicit test-only acquisition. |
+
+## 2026-12-12 Botanical Exchange implementation
+
+Project-local aliases below identify actual delegated agents observed in this session.
+They do not identify external scheduled research agents, whose state was unavailable.
+
+| Agent | Parent | Assignment | Status and observed evidence |
+| --- | --- | --- | --- |
+| exchange-primary | Owner session | Integrate Phase 1/2; signed packages/cache; review and PR handoff | Implemented updates, documentation and CI; independently ran the combined suite and 833/1,000-ID snapshot round-trips. |
+| exchange-core | exchange-primary | Additive provenance/submissions/review service | Completed core/schema; reported 31 passing core tests, independently covered by combined suite. |
+| exchange-core-tests | exchange-core | Adversarial core tests | Completed tests for invalid/hostile inputs, auth, conflicts, concurrency, failed publication and immutable history; reported 31 passing tests. |
+| exchange-portal | exchange-primary | Local portal, scoped HTTP adapter, fixture credentials and transport tests | Completed portal/API and eight real HTTP tests; browser evidence recorded in the milestone. |
+| exchange-audit | exchange-primary | Architecture/PR audit and independent adversarial review | Completed audit; independently reproduced and confirmed closure of identity, unrelated-database, deduplication and update-cache findings; seven updates tests passed. |
+
+Original inputs, game files and external research schedules were not edited. The
+primary session reviewed delegated changes; production integration and owner review
+remain acceptance gates. See the generated milestone for exact final checks/PR.
+
+## 2026-12-12 Botanical Exchange audit
+
+| UTC date | Agent | Parent and assignment | Status | Evidence and verification |
+| --- | --- | --- | --- | --- |
+| 2026-12-12 | Exchange audit (project-local alias for the actual delegated audit agent) | Primary Exchange session; inspect main, #64/#62/#59, #60/#61 and botanical/central-service architecture without mutations to existing work | Audit completed; implementation review remains with the primary session | [Architecture audit](../BOTANICAL_EXCHANGE_AUDIT.md); connected GitHub source/revision reads. Prior runtime test claims are explicitly identified as reported evidence, not independently rerun by this agent. |

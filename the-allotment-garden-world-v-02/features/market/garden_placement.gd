@@ -179,7 +179,7 @@ func _terrain_allowed(item: Dictionary, point: Vector2, scope: String = "") -> b
 	if not terrains.has(scope): return false
 	var surface = terrains[scope]
 	if not Catalog.placeable(item) or not surface.contains(point): return false
-	if item.id == Catalog.ATRIUM.ID and scope != "garden": return false
+	if item.id == Catalog.ATRIUM.ID and Store.garden_index(scope) == 0: return false
 	var radius := float(item.radius)+.2
 	if surface.has_method("fits") and not surface.fits(point,radius): return false
 	var height: float = surface.sample_height(point)

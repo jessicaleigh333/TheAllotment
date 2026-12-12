@@ -1,5 +1,10 @@
 # Botanical foundation, stage 1
 
+The additive [Botanical Exchange](EXCHANGE.md) now provides field-level provenance,
+submission/review history, a [local portal and scoped API](EXCHANGE_LOCAL.md), and
+signed offline knowledge packages. This foundation remains its immutable input;
+neither Exchange publication nor package installation activates gameplay parameters.
+
 This is an offline, read-only ingestion and review system. It does not change
 Godot growth, catalog IDs, scenery, player saves, economics or game time.
 Python 3.10+ and SQLite are sufficient to build. Development tests use

@@ -103,3 +103,11 @@
 - Recovery UI, native Windows acceptance and server-economic authority remain outstanding. No peer-to-peer service or home-network port is required.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/d841a5674e355fcf4d75d0145d530014dbcee628)
+
+## [2026-12-12T03:50:40Z · Botanical Exchange provenance, local portal and signed offline updates tested](events/botanical-exchange-local-tested.json)
+
+- Production central website/authentication, authoritative name/synonym resolution, independent citation/claim-support verification and expert proofing remain open.
+- Binary photographs, typed source-field/new-identity/rebase adapters, scalable pagination, Field Guide integration and contributor reputation remain open.
+- Full research registry, owner-controlled gameplay AI commands and RootSpeak remain later phases. Economically valuable rewards remain inactive.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)
