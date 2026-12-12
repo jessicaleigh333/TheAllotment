@@ -46,6 +46,29 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/557dede47225180eab0b75d1eb8e5416bceb19aa)
 
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- Preserved prior branch history; no automatic main merge, production release, live payment or deployment.
+- Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Keep observation schema limited to existing watering/harvest entries; sales remain visible in purse/stock and do not invent a new Diary schema.
+- Injected clock is per test store with no player-facing clock speed override. All files and dates in tests/captures are fictional; no real save read/write.
+- Keep offline local Runes outside authoritative shared ledger provenance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Existing seed-to-full-size ages remain56/90/365/730real days. No artificial production acceleration or save timestamp rewrite.
+- Daisy/lavender quantities, local prices and intervals are prototype calibration, not biological yield claims or approved shared wholesale pricing; flowering seasons absent and visible limitation disclosed.
+- Private offline harvests and sale Runes do not enter shared authoritative provenance; canonical40000production greenhouse decision unchanged.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
 ## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
 
 - Retain main.tscn and courtyard_world.gd unchanged; title/profile flow uses estate.tscn and an inherited controller.

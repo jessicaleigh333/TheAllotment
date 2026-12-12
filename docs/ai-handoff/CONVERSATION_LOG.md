@@ -33,6 +33,20 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/53d77101e0b2170c75a71464f2fdc0029774384b)
 
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- Owner via issue #47 latest comment: continue a playable seed-to-harvest-to-sale slice using existing systems, deterministic tests and screenshots; review #45 pricing without a cheaper production override.
+- Codex gameplay agent: extended the existing #44 flow, preserved growth/save schema and produced isolated test and actual render evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- Owner: Expand playable seed-to-harvest-to-sale across additional plant varieties and publish reviewable development evidence.
+- Codex: Resumed preserved partial work, completed four-variety tests, documented source-backed harvest types versus calibrated local tuning, and published draft #56 stacked on #44.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
 ## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
 
 - Owner requested private expandable estates while preserving all nine wedges, visual quality, existing saves, offline growth and independent botanical work.

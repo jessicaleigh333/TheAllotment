@@ -101,6 +101,7 @@ func _build() -> void:
 	serif.font_names = PackedStringArray(["Georgia","DejaVu Serif"])
 	heading.add_theme_font_override("font",serif)
 	heading.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	heading.clip_text = true
 	top.add_child(heading)
 	balance = _text("",21)
 	top.add_child(balance)
@@ -421,6 +422,27 @@ func _retrieve(index: int) -> void:
 func _show_placed() -> void:
 	_clear(details)
 	details.add_child(_text("Plants and harvest", 19, Color("334632")))
+	var journey := _detail_note("Choose seeds for basil (56 real days), cosmos (90), Shasta daisy (365) or lavender (730). Growth includes time offline. Harvest and sell here; care records stay in the Garden Diary.", 13, Color("425b3c"))
+	details.add_child(journey)
+	var starter := _button("Choose basil seeds", _choose_basil_seeds)
+	starter.name = "ChooseBasilSeeds"
+	details.add_child(starter)
+	for species in ["cosmos", "daisy", "lavender"]:
+		var seed_name: String = "Shasta daisy" if species == "daisy" else Catalog.by_id(species).name.to_lower()
+		var seed_button := _button("Choose %s seeds" % seed_name, _choose_harvest_seeds.bind(species))
+		seed_button.name = "ChooseSeeds_" + species
+		details.add_child(seed_button)
+	details.add_child(_detail_note("Cut stems and flower spikes are decorative harvests. Quantities and waiting intervals are prototype tuning; flowering seasons are not simulated.", 13, Color("425b3c")))
+	var private_purse := _detail_note("Local purse · %d Runes. Sales stay in this offline profile. Shared neighborhood Runes are separate.", 13, Color("425b3c"))
+	private_purse.text = private_purse.text % store.data.runes
+	details.add_child(private_purse)
+	if world != null:
+		var weather = world.get_node_or_null("GardenWeather")
+		if weather != null:
+			var today: Dictionary = weather.current_weather()
+			var forecast_note := "%s today · %d%% chance of rain. Check the soil before watering." % [today.condition, today.rain_chance]
+			details.add_child(_detail_note(forecast_note, 13, Color("425b3c")))
+			details.add_child(_detail_note("A neighborhood forecast is not a soil-moisture reading. A watering date records care, not whether a plant needs water now.", 13, Color("425b3c")))
 	var stock: Dictionary = store.data.get("harvest_stock", {})
 	for species in Store.Harvest.CROPS:
 		if int(stock.get(species, 0)) == 0: continue
@@ -441,7 +463,7 @@ func _show_placed() -> void:
 		details.add_child(_text(Store.area_label(str(placement.get("area", "garden"))), 12, Color("657058")))
 		if not plant.is_empty():
 			display_name = Catalog.by_id(plant).name
-			var state := Growth.state(plant,Growth.age_days(placement,Time.get_unix_time_from_system()))
+			var state := Growth.state(plant,Growth.age_days(placement,store.now()))
 			details.add_child(_text("%s · %s · %.2f m" % [display_name,state.name,state.height],14,Color("425b3c")))
 			var watered_at := int(placement.get("last_watered_at", 0))
 			if watered_at > 0:
@@ -451,13 +473,32 @@ func _show_placed() -> void:
 			water.disabled = not store.readable
 			details.add_child(water)
 			if Store.Harvest.CROPS.has(plant):
-				var reason: String = Store.Harvest.status(placement, int(Time.get_unix_time_from_system()))
+				var reason: String = Store.Harvest.status(placement, int(store.now()))
 				if reason.is_empty():
 					var crop: Dictionary = Store.Harvest.CROPS[plant]
 					details.add_child(_button("Harvest %d · %s" % [crop.quantity, display_name], _harvest.bind(index), true))
 				else:
 					details.add_child(_text(reason, 13, Color("425b3c")))
 		details.add_child(_button("Return %s · %.2f m up" % [display_name,Store.Stack.elevation(placement)],_retrieve.bind(index)))
+
+func _detail_note(value: String, font_size: int, color: Color) -> Label:
+	var note := _text(value, font_size, color)
+	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	note.custom_minimum_size.x = 260
+	return note
+
+func _choose_basil_seeds() -> void:
+	_choose_harvest_seeds("basil")
+
+func _choose_harvest_seeds(species: String) -> void:
+	if not Store.Harvest.CROPS.has(species): return
+	mode = "market"
+	category = "Seeds"
+	shop_stage = 0
+	stage_choice.select(0)
+	selected = species + "@seed"
+	refresh()
+	status.text = "Choose Place in Garden 01, then a clear spot. %s grows over %d real days, including time offline." % [Catalog.by_id(species).name, Growth.PLANTS[species].days[4]]
 
 func _water(index: int) -> void:
 	if store.water(index):

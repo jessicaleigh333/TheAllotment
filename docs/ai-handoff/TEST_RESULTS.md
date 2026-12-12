@@ -100,6 +100,33 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
 
+## [2026-11-30T02:17:10Z · Sourced soil and wildlife observations extend Louise and plant care](events/founding-nine-gardening-guidance.json)
+
+- PASS — delegated seven isolated Godot4.6.3 suites: garden guides, plant care, Market, weather, HUD, all16 growth profiles and local vault.
+- PASS — primary independently imported review worktree and reran guide navigation/source links/Diary save-reopen/Escape, exit0.
+- SETUP RECOVERED — primary initial rerun before resource import failed PNG preloads; importing resources resolved it. Import exits0 with sandbox auxiliary TCP-listen diagnostics.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
+
+## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
+
+- PASS Godot4.6.3 verify_seed_to_sale: UI seed route, Garden01 placement, exact56-real-day maturity/offline reopen, harvest3/sale1/stock2/+2Runes, wrong-species/repeat/clock-rollback rejection, vault and Diary retention.
+- PASS existing verify_plant_care, verify_plant_harvest, verify_garden_guides, verify_market, verify_plant_growth(all16profiles), verify_local_vault and verify_local_profiles with separate disposable XDG roots.
+- PASS import (sandbox auxiliary TCP listener diagnostics) and actual Xorg/Compatibility/llvmpipe render test with reviewed1364x767captures.
+- Independent windows-p0-round2 source review: no blocking gameplay findings; primary rerun remains separate.
+- #45 b4cf162 source/test review only: 40000 canonical;450 requires editor feature plus explicit flag; #45 runtime/export tests not newly rerun by this agent.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7aef6b29749e7f5e5b69595bfa6f1547c4f6125a)
+
+## [2026-12-06T03:05:35Z · Four private harvest varieties verified through the playable loop](events/harvest-varieties-round3-tested.json)
+
+- PASS — official Godot4.6.3 new verify_harvest_varieties headless and actual Compatibility/llvmpipe render: playable seed/terrain routes, four exact maturity boundaries, per-species cooldown, replay/rollback rejection, stock/Rune conservation, stable IDs, vault/reopen and twelve Diary observations.
+- PASS — nine prior suites: verify_seed_to_sale, verify_plant_care, verify_plant_harvest, verify_garden_guides, verify_market, verify_plant_growth(all16profiles), verify_local_vault, verify_local_profiles, verify_real_scale.
+- Resolved unfinished fixture errors: profile label exceeded existing24-character limit, and Diary assertion used English-lavender alias instead of canonical Lavender catalog label; production rules preserved.
+- PASS — import and diff checks; auxiliary sandbox TCP and initial audio fallback diagnostics are environment limitations, not native platform acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9a9ae2304a2e8fa7e2a429de05f8a09fe454d681)
+
 ## [2026-12-11T16:00:37Z · Private nine-wedge estate migration tested and ready for review](events/personal-estate-migration-tested.json)
 
 - PASS — 20 Godot verification scripts on Godot4.6.3, including 88 estate model assertions and all nine possible free starters.
