@@ -92,3 +92,10 @@
 - [Checklist, controls, build and limitations](../EDEN_PLAYABLE.md) for ad7bf19 through ae1854f0 cover camera tracking, avatar filtering, mouse movement, planting, care, moving, night lighting and woody portraits.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-12T08:34:34Z · Garden care, Backpack designs and local workshop playtest](events/issue-68-garden-workshop.json)
+
+- 59ba3d1 through 9abf229 cover elevated planting, persistent care, lanterns and water, procedural designs, recipes, a hive and optional middle-ring sales.
+- Use Backpack → + Create New Item or Edit Item. Workshop & shop opens the local supply and trade panel. The foraging preview requires dry daylight from March through October.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9abf229aaa7ed70984b3f6e8f46d243950742f5c)

@@ -50,3 +50,7 @@ Append one entry per material assignment or status transition. Preserve prior en
 ## 2026-12-12 Garden of Eden preview
 
 Codex primary session completed the [playable increments and verification](../EDEN_PLAYABLE.md) from ad7bf19 through ae1854f0. No subagents were delegated. Native Windows playtesting remains open.
+
+## 2026-12-12 · Issue #68
+
+Codex primary session implemented the [garden, Backpack and workshop playtest](events/issue-68-garden-workshop.json). No subagents were delegated. Linux Godot tests passed. Native Windows and Godot 4.7 review remain open.

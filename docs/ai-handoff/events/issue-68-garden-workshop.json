@@ -1,0 +1,43 @@
+{
+  "title": "Garden care, Backpack designs and local workshop playtest",
+  "status": "tested",
+  "summary": "Issue #68 has a playable first pass in Garden 01 and the courtyard. The profile-local editor is unrestricted. Windows, Godot 4.7 and full botanical and commerce acceptance remain open.",
+  "conversation": [
+    "The owner requested living garden plants, lighting, fountain animation and production, then unrestricted creation and editing inside the existing inventory.",
+    "Codex implemented and tested a local playable slice on the Eden mainline."
+  ],
+  "changes": [
+    "59ba3d1 through 9abf229 cover elevated planting, persistent care, lanterns and water, procedural designs, recipes, a hive and optional middle-ring sales.",
+    "Use Backpack → + Create New Item or Edit Item. Workshop & shop opens the local supply and trade panel. The foraging preview requires dry daylight from March through October."
+  ],
+  "tests": [
+    "Linux Godot 4.6.3 ran godot --headless --editor --import and all 33 single-run headless tests with isolated HOME directories using godot --headless --script tests/verify_NAME.gd. Godot reported socket warnings during import. All 33 tests passed. Eight affected tests passed again after final changes.",
+    "PASS — godot --headless --script tests/verify_eden_restart.gd -- write followed by -- read in the same temporary home.",
+    "PASS — godot --audio-driver Dummy --script tests/verify_ground_cover_rendering.gd on a virtual display with Mesa OpenGL. Separate runtime captures showed a lit grass patch, changing water highlights and a live candle preview. The headless test measured changes in ripple scale and lamp energy and checked playback state."
+  ],
+  "decisions": [
+    "Keep existing species age curves and save paths. Unmodified Market items remain free. Saved design prices, batch durations and sale rewards are local playtest tuning."
+  ],
+  "issues": [
+    "Review lighting, water sound, performance, pot targeting, shop access and avatar interactions in native Godot 4.7 on Windows. Check representative backed-up player gardens.",
+    "Garden 01 and the courtyard are the playable areas. Neighbor landscaping remains scenery. Climate and hydration are estimates. Broad pruning, plant health and propagation, native bee simulation, specialized manufacturing and network trade remain open."
+  ],
+  "next": [
+    "Playtest the current branch before expanding species, product families and storefronts. Keep #68 open."
+  ],
+  "backlog": {
+    "eden-playtest": "P0 · issue #68 initial local interactions and Backpack authoring tested on Linux. Await native review and further botanical and production work."
+  },
+  "id": "issue-68-garden-workshop",
+  "timestamp": "2026-12-12T08:34:34Z",
+  "branch": "codex/68-playtest",
+  "commit": "9abf229aaa7ed70984b3f6e8f46d243950742f5c",
+  "files": [
+    "the-allotment-garden-world-v-02/features/market/garden_placement.gd",
+    "the-allotment-garden-world-v-02/features/market/item_editor.gd",
+    "the-allotment-garden-world-v-02/features/market/market_screen.gd",
+    "the-allotment-garden-world-v-02/features/market/market_store.gd",
+    "the-allotment-garden-world-v-02/features/market/plant_actions.gd",
+    "the-allotment-garden-world-v-02/tests/verify_living_sites.gd"
+  ]
+}

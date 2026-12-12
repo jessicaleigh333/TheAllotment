@@ -76,3 +76,10 @@
 - Native Windows execution, creator confirmation of flicker and obstacle pathfinding remain open. Short title shutdown reported four leaked objects.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-12T08:34:34Z · Garden care, Backpack designs and local workshop playtest](events/issue-68-garden-workshop.json)
+
+- Review lighting, water sound, performance, pot targeting, shop access and avatar interactions in native Godot 4.7 on Windows. Check representative backed-up player gardens.
+- Garden 01 and the courtyard are the playable areas. Neighbor landscaping remains scenery. Climate and hydration are estimates. Broad pruning, plant health and propagation, native bee simulation, specialized manufacturing and network trade remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9abf229aaa7ed70984b3f6e8f46d243950742f5c)

@@ -51,3 +51,9 @@
 - Use a revision-specific directory in the preview only. Keep existing save formats and the regular launcher unchanged.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-12T08:34:34Z · Garden care, Backpack designs and local workshop playtest](events/issue-68-garden-workshop.json)
+
+- Keep existing species age curves and save paths. Unmodified Market items remain free. Saved design prices, batch durations and sale rewards are local playtest tuning.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9abf229aaa7ed70984b3f6e8f46d243950742f5c)

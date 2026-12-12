@@ -106,3 +106,11 @@
 - PASS — extracted Windows pack booted in Linux Godot and preserved a watered seed across separate launches under the preview save directory.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-12T08:34:34Z · Garden care, Backpack designs and local workshop playtest](events/issue-68-garden-workshop.json)
+
+- Linux Godot 4.6.3 ran godot --headless --editor --import and all 33 single-run headless tests with isolated HOME directories using godot --headless --script tests/verify_NAME.gd. Godot reported socket warnings during import. All 33 tests passed. Eight affected tests passed again after final changes.
+- PASS — godot --headless --script tests/verify_eden_restart.gd -- write followed by -- read in the same temporary home.
+- PASS — godot --audio-driver Dummy --script tests/verify_ground_cover_rendering.gd on a virtual display with Mesa OpenGL. Separate runtime captures showed a lit grass patch, changing water highlights and a live candle preview. The headless test measured changes in ripple scale and lamp energy and checked playback state.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9abf229aaa7ed70984b3f6e8f46d243950742f5c)
