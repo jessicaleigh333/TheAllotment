@@ -30,6 +30,8 @@ common/physics_interpolation=true
 
 [rendering]
 
+antialiasing/quality/msaa_3d=1
+
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
 environment/defaults/default_clear_color=Color(0.71, 0.82, 0.81, 1)

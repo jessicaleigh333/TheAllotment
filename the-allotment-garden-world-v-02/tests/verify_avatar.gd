@@ -46,6 +46,7 @@ func _verify_textured_surfaces(visual: Node3D, second: Node3D, restore: Dictiona
 			var uniform: String = entry[2][index]
 			var texture = material.get_shader_parameter(uniform)
 			assert(texture is Texture2D,"Missing surface map: "+entry[0]+"/"+uniform)
+			assert(texture.get_image().has_mipmaps(),"Missing distance filtering: "+entry[0]+"/"+uniform)
 			assert(texture.get_width() >= 128 and texture.get_height() >= 128,"Surface map is too small: "+entry[0]+"/"+uniform)
 			assert(texture == other.get_shader_parameter(uniform),"Immutable surface map was duplicated per avatar: "+entry[0]+"/"+uniform)
 			if entry.size() > 3:
