@@ -111,3 +111,7 @@ remain acceptance gates. See the generated milestone for exact final checks/PR.
 | UTC date | Agent | Parent and assignment | Status | Evidence and verification |
 | --- | --- | --- | --- | --- |
 | 2026-12-12 | Exchange audit (project-local alias for the actual delegated audit agent) | Primary Exchange session; inspect main, #64/#62/#59, #60/#61 and botanical/central-service architecture without mutations to existing work | Audit completed; implementation review remains with the primary session | [Architecture audit](../BOTANICAL_EXCHANGE_AUDIT.md); connected GitHub source/revision reads. Prior runtime test claims are explicitly identified as reported evidence, not independently rerun by this agent. |
+
+## Unified tonight development branch — 2026-12-12
+
+Primary Codex integrated existing PRs #64, #56/#44, #45, #59 and #65, resolved conflicts, repaired rotated atrium collision, added isolated test-profile entry, and ran the verification recorded in [Tonight results](../TONIGHT_TEST_RESULTS.md). No subagents were spawned in this session; earlier histories above are preserved. Handoff: draft [#66](https://github.com/jessicaleigh333/TheAllotment/pull/66).
