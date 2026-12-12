@@ -3622,7 +3622,8 @@
       "research_status": "partial_academic_evidence",
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Iris%20laevigata",
-        "https://plants.ces.ncsu.edu/plants/iris-laevigata/"
+        "https://plants.ces.ncsu.edu/plants/iris-laevigata/",
+        "https://www.rhs.org.uk/plants/9294/iris-laevigata/details"
       ],
       "evidence_note": "Field-level evidence from inspected university profile. Dimensions converted from imperial units; no growth curves inferred. Runtime approval unchanged.",
       "environment": {
@@ -3633,8 +3634,14 @@
         "hardiness_zones": "5a–9b"
       },
       "growth": {
-        "mature_height_m": null,
-        "mature_width_m": null,
+        "mature_height_m": [
+          0.5,
+          1
+        ],
+        "mature_width_m": [
+          0.1,
+          0.5
+        ],
         "maturity_days": null
       },
       "propagation": [
@@ -3805,6 +3812,20 @@
           "source_name": "NC State Extension Gardener Plant Toolbox",
           "classification": "academically_verified",
           "accessed": "2026-12-05"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://www.rhs.org.uk/plants/9294/iris-laevigata/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-12",
+          "scope_note": "Published UK horticultural ultimate size band in metres; not a universal biological limit or growth coefficient."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://www.rhs.org.uk/plants/9294/iris-laevigata/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-12",
+          "scope_note": "Published UK horticultural ultimate size band in metres; not a universal biological limit or growth coefficient."
         }
       },
       "family": "Iridaceae",
