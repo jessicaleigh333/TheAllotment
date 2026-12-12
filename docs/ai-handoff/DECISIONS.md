@@ -92,3 +92,10 @@
 - Use mountable local routes with trusted Principal injection; do not duplicate the pending central authority or import its financial stack. No scheduled research agent was modified or rescheduled.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)
+
+## [2026-12-12T04:23:20Z · Unified tonight playable development branch verified and pushed](events/tonight-unified-playtest.json)
+
+- Normal saves remain untouched through a distinct Godot user directory; Tonight Test profile is created only when the test index is empty.
+- Keep unfinished network authority, trading, active encryption and distribution prototypes outside the required gameplay path. No main merge or release.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6b8a60b51cd69971d4bd86f63a8de34a9f7b5fc7)

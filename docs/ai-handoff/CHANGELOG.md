@@ -134,3 +134,10 @@
 - Recorded inspected revisions/acceptance boundaries in docs/BOTANICAL_EXCHANGE_AUDIT.md and actual delegated agents in AGENT_REGISTRY.md.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)
+
+## [2026-12-12T04:23:20Z · Unified tonight playable development branch verified and pushed](events/tonight-unified-playtest.json)
+
+- See docs/TONIGHT_PLAYTEST.md for integration inventory, F5/F6 instructions and save directory isolation.
+- The master catalog and Shop share editor-only development pricing while canonical greenhouse target remains 40,000 Runes.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6b8a60b51cd69971d4bd86f63a8de34a9f7b5fc7)

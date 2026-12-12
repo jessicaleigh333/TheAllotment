@@ -1,0 +1,61 @@
+{
+  "title": "Unified tonight playable development branch verified and pushed",
+  "status": "tested",
+  "summary": "PR #66 combines the private expandable estate with newer harvest/Diary, purchasable greenhouse and independent botanical updates. F5 provisions an isolated Tonight Test profile. Native Windows/4.7 acceptance and renderer shutdown allocation diagnostics remain documented limits.",
+  "pr": 66,
+  "conversation": [
+    "Owner: requested the newest compatible playable Godot development branch, prioritizing #64, preserving saves and running Godot checks; push without main merge or release.",
+    "Codex: integrated #64, #56/#44, #45, #59 and #65 over current main, fixed conflicts and rotated greenhouse traversal, isolated test saves, verified and pushed dev/tonight-unified-2026-12-12."
+  ],
+  "changes": [
+    "See docs/TONIGHT_PLAYTEST.md for integration inventory, F5/F6 instructions and save directory isolation.",
+    "The master catalog and Shop share editor-only development pricing while canonical greenhouse target remains 40,000 Runes."
+  ],
+  "tests": [
+    "PASS: final Godot 4.6.3 import/parse; 38 existing suites with focused rechecks plus new isolated-profile startup check.",
+    "PASS: 74 botanical and 20 item-tooling Python tests; 1,000-ID botanical build.",
+    "PASS: Compatibility ground-cover rendering, estate captures and greenhouse physical traversal/save/reopen; renderer shutdown texture diagnostics documented in docs/TONIGHT_TEST_RESULTS.md.",
+    "PASS: local generated handoff and whitespace checks. GitHub Actions not yet asserted."
+  ],
+  "decisions": [
+    "Normal saves remain untouched through a distinct Godot user directory; Tonight Test profile is created only when the test index is empty.",
+    "Keep unfinished network authority, trading, active encryption and distribution prototypes outside the required gameplay path. No main merge or release."
+  ],
+  "issues": [
+    "Native Windows and Godot 4.7 acceptance remain unrun.",
+    "Godot 4.6.3 reports two GL texture allocations at shutdown of rendered greenhouse reopen test; gameplay assertions pass."
+  ],
+  "screenshots": [
+    "[Unified estate](../../screenshots/tonight/estate-two-owned-gardens.png)"
+  ],
+  "next": [
+    "Owner: fetch and select dev/tonight-unified-2026-12-12 in GitHub Desktop; open project.godot, press F5, Login as Tonight Test."
+  ],
+  "backlog": {
+    "tonight-unified-playtest": "P0 · tested and pushed in #66 · owner playtest pending; no merge or release"
+  },
+  "id": "tonight-unified-playtest",
+  "timestamp": "2026-12-12T04:23:20Z",
+  "branch": "dev/tonight-unified-2026-12-12",
+  "commit": "6b8a60b51cd69971d4bd86f63a8de34a9f7b5fc7",
+  "files": [
+    "docs/TONIGHT_PLAYTEST.md",
+    "docs/screenshots/tonight/estate-land-and-boundaries.png",
+    "docs/screenshots/tonight/estate-preserved-world.png",
+    "docs/screenshots/tonight/estate-two-owned-gardens.png",
+    "the-allotment-garden-world-v-02/assets/garden_art/greenhouse_atrium.gd",
+    "the-allotment-garden-world-v-02/data/items/catalog.v1.json",
+    "the-allotment-garden-world-v-02/features/development/tonight.gd",
+    "the-allotment-garden-world-v-02/features/development/tonight.gd.uid",
+    "the-allotment-garden-world-v-02/features/development/tonight.tscn",
+    "the-allotment-garden-world-v-02/features/item_catalog/master_catalog.gd",
+    "the-allotment-garden-world-v-02/features/market/catalog.gd",
+    "the-allotment-garden-world-v-02/project.godot",
+    "the-allotment-garden-world-v-02/tests/verify_greenhouse_market.gd",
+    "the-allotment-garden-world-v-02/tests/verify_tonight_startup.gd",
+    "the-allotment-garden-world-v-02/tests/verify_tonight_startup.gd.uid",
+    "tools/botanical/test_exchange.py",
+    "tools/item_catalog/source_snapshot.json",
+    "tools/item_catalog/test_catalog.py"
+  ]
+}

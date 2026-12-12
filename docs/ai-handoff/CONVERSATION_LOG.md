@@ -60,3 +60,10 @@
 - Codex: implemented the evidence/review service, local portal/API and signed knowledge-only update/cache path; independently reviewed adversarial findings and reported remaining production/scientific gates.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)
+
+## [2026-12-12T04:23:20Z · Unified tonight playable development branch verified and pushed](events/tonight-unified-playtest.json)
+
+- Owner: requested the newest compatible playable Godot development branch, prioritizing #64, preserving saves and running Godot checks; push without main merge or release.
+- Codex: integrated #64, #56/#44, #45, #59 and #65 over current main, fixed conflicts and rotated greenhouse traversal, isolated test saves, verified and pushed dev/tonight-unified-2026-12-12.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6b8a60b51cd69971d4bd86f63a8de34a9f7b5fc7)
