@@ -1,0 +1,31 @@
+{
+  "title": "Official creator clean regressions passed; generated export marker classified",
+  "status": "tested",
+  "pr": 70,
+  "summary": "All 14 Godot catalog suites passed in one clean-import run at the published implementation, and all 48 Python tests passed after correcting the asset audit classification of Godot's generated export marker. Official create/edit/duplicate/restart/export acceptance remains passed.",
+  "changes": [
+    "Classified project.binary as a generated export marker in the existing asset-reference audit, preserving its inventory record without treating its expected absence in source checkouts as a missing input asset."
+  ],
+  "tests": [
+    "PASS — python -m tools.item_catalog.check_godot --out /tmp/official-published-godot: fresh import and all 14 existing Godot suites in one run, including Market and all collection tests.",
+    "PASS — 48 Python catalog/botanical tests rerun after the scanner correction, using /tmp/allotment-verify-venv/bin/python.",
+    "Initial published catalog CI failed only test_asset_reuse_and_paths because the newly added packed-game guard probes project.binary, which Godot generates during export. This was reproduced from CI logs and corrected; the workflow will be checked again on the new head.",
+    "An overlapping superseded local regression run was disrupted by removal of audit-generated import sidecars. The subsequent clean import/full 14-suite run passed; no gameplay change was needed for those import errors."
+  ],
+  "decisions": [
+    "Preserve real missing-asset validation. Known Godot-generated export marker references are recorded with their own classification rather than inventing a source asset."
+  ],
+  "next": [
+    "Confirm CI on the latest head and review PR #70. Native Windows/Godot 4.7 graphical acceptance and broader #68 work remain open."
+  ],
+  "backlog": {
+    "item-creator-official-catalog": "P0 · #69 implemented in PR #70 · official UI/restart/export acceptance, 14 clean Godot regressions and 48 Python tests passed; awaiting CI/review/native acceptance"
+  },
+  "id": "item-creator-clean-regressions",
+  "timestamp": "2026-12-12T13:54:11Z",
+  "branch": "docs/item-creator-audit",
+  "commit": "6445f8d881fbe1c1b7a4e17a6760849a912a7385",
+  "files": [
+    "tools/item_catalog/catalog.py"
+  ]
+}

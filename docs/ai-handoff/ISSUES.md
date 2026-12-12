@@ -83,3 +83,18 @@
 - Garden 01 and the courtyard are the playable areas. Neighbor landscaping remains scenery. Climate and hydration are estimates. Broad pruning, plant health and propagation, native bee simulation, specialized manufacturing and network trade remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9abf229aaa7ed70984b3f6e8f46d243950742f5c)
+
+## [2026-12-12T13:09:17Z · Item Creator audited; official catalog saving remains unfinished](events/item-creator-official-catalog-audit.json)
+
+- #69 remains open: editor saves to user://profiles/<id>/market.json, not tracked catalog data. Official write integration, safe conflicts, reload/migration and acceptance evidence remain unfinished.
+- #68 remains open: current pillar candle and simplified local workshop do not complete modular lighting families, botanical parity, bees/professions or commerce scope. Native Windows/Godot 4.7 acceptance remains open.
+- Initial available checkout was clean work at a204d93. Owner-machine uncommitted changes and other session work were unavailable. Recheck them before implementation.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/8f35d6651673f0e8505613a2121956efb9aaa86d)
+
+## [2026-12-12T13:50:52Z · Item Creator official catalog saving implemented and runtime verified](events/item-creator-official-catalog-implemented.json)
+
+- #69 implementation and automated acceptance are ready for review in #70; no merge or automatic issue closure. Native Windows/Godot 4.7 and fresh graphical acceptance remain unverified.
+- #68's modular candle/lighting families, fuller greenhouse parity, native bees, professions and broader commerce remain incomplete and were not rebuilt in this task.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)

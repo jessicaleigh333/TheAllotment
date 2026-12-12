@@ -46,3 +46,17 @@
 - Codex implemented and tested a local playable slice on the Eden mainline.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9abf229aaa7ed70984b3f6e8f46d243950742f5c)
+
+## [2026-12-12T13:09:17Z · Item Creator audited; official catalog saving remains unfinished](events/item-creator-official-catalog-audit.json)
+
+- Owner requested an audit of #68/#69 and existing local/branch work before any new development, with persistent decisions for future sessions.
+- Codex preserved the original clean Cloud checkout, inspected the existing development branch in a separate worktree and documented the gap between profile-local saves and official catalog authoring.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/8f35d6651673f0e8505613a2121956efb9aaa86d)
+
+## [2026-12-12T13:50:52Z · Item Creator official catalog saving implemented and runtime verified](events/item-creator-official-catalog-implemented.json)
+
+- Owner: finish the audited Item Creator work.
+- Codex: reused the existing UI, models, recipes, inventory and master catalog, implemented official saving and verified it through real Godot processes in a disposable Git checkout.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)

@@ -37,6 +37,7 @@
 
 ## Development reporting
 
+- Before item/generator work, read `docs/ITEM_CREATOR_OFFICIAL_CATALOG.md`, the historical `docs/ITEM_CREATOR_AUDIT.md` and live issues #68/#69. The existing Backpack creator writes `data/items/catalog.authored.v1.json` as the official layer over the base catalog. Preserve unrestricted development access and category-extensible authoring. Do not rebuild this or replace official saves with a personal design store. Recheck local edits and development branches before implementing.
 - Read `docs/ai-handoff/LATEST.md` and `docs/ai-handoff/BACKLOG.md` when resuming work.
 - Record material milestones using `docs/ai-handoff/HANDOFF_GUIDE.md` and publish the records with the task's branch and pull request. Use reviewed development summaries in the public repository.
 - Maintain `docs/ai-handoff/AGENT_REGISTRY.md` for actual delegated agents and their assignments, deliverables, status and verification. Update it alongside milestone reports, preserve history, and explicitly disclose unavailable agent information rather than guessing.

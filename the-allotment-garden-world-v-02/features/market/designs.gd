@@ -1,5 +1,5 @@
 extends RefCounted
-## Profile-local overrides. Only shipped template IDs can resolve geometry.
+## Effective official recipes plus preserved legacy profile designs. Geometry uses shipped templates.
 static var active := {}
 const FINISHES := ["Original","Matte","Glazed","Brass","Iron","Wax"]
 

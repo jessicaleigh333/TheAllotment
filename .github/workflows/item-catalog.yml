@@ -34,6 +34,7 @@ jobs:
           echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
       - run: godot --headless --path the-allotment-garden-world-v-02 --editor --import --quit
       - run: python -m tools.item_catalog.check_godot --out .item-build/godot-tests
+      - run: python -m tools.item_catalog.check_creator --out .item-build/official-creator
       - uses: actions/upload-artifact@v4
         if: always()
         with:

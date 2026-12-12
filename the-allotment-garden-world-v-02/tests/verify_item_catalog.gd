@@ -8,10 +8,15 @@ const Gate = preload("res://assets/garden_art/gate_controller.gd")
 func _initialize() -> void:
 	var master = Master.shared()
 	assert(master.error.is_empty(),master.error)
-	assert(master.items.size()==262)
+	var baseline: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(Master.DEFAULT_PATH))
+	var expected_ids := {}
+	for record in baseline.items: expected_ids[record.item_id] = true
+	var authored: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(Catalog.Authoring.PATH))
+	for id in authored.items: expected_ids[id] = true
+	assert(master.items.size()==expected_ids.size())
 	for id in master.items:
 		var item: Dictionary = master.by_id(id)
-		if item.domain=="shop": assert(JSON.parse_string(JSON.stringify(Catalog.by_id(id)))==item.legacy_shop_data,"Legacy shop data changed: "+id)
+		if item.domain=="shop": assert(JSON.parse_string(JSON.stringify(Catalog.by_id(id)))==JSON.parse_string(JSON.stringify(item.legacy_shop_data)),"Legacy shop data changed: "+id)
 	assert(master.by_id("unknown").is_empty())
 	assert(Catalog.by_id("rose@adult").is_empty())
 	assert(Catalog.by_id("bench@seed").is_empty())

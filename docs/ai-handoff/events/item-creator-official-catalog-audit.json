@@ -1,0 +1,42 @@
+{
+  "title": "Item Creator audited; official catalog saving remains unfinished",
+  "status": "in progress",
+  "summary": "Documentation-only audit of codex/68-playtest at 0e24a4a. Existing Backpack creator and local workshop work; #69 official version-controlled catalog saving is absent. See docs/ITEM_CREATOR_AUDIT.md before further development.",
+  "conversation": [
+    "Owner requested an audit of #68/#69 and existing local/branch work before any new development, with persistent decisions for future sessions.",
+    "Codex preserved the original clean Cloud checkout, inspected the existing development branch in a separate worktree and documented the gap between profile-local saves and official catalog authoring."
+  ],
+  "changes": [
+    "Added docs/ITEM_CREATOR_AUDIT.md with access instructions, source revisions, implementation boundaries, verification and unfinished acceptance; linked it from AGENTS.md and updated the primary-session registry. No gameplay implementation changed."
+  ],
+  "tests": [
+    "PASS — Godot 4.6.3 headless import and verify_item_editor.gd, verify_workshop.gd and verify_water_light.gd on implementation 0e24a4a, each suite in an isolated temporary HOME. All exited 0 with PASS messages. These do not prove official catalog writes or native visual acceptance."
+  ],
+  "decisions": [
+    "Extend the existing Backpack creator, allowing create/edit/duplicate/save directly into official version-controlled catalog files in the development checkout, visible to GitHub Desktop.",
+    "Preserve stable IDs on edits and allocate fresh IDs on duplication; retain recipes, procedural parameters, text, prices and functional properties, refresh immediately and preserve unrelated records.",
+    "Keep developer access unrestricted; defer mastery gates and personal merchandise stores. Keep authoring category-extensible beyond lighting and preserve existing profile designs while planning migration.",
+    "Exported builds lacking writable repository access must explicitly report official-save unavailability. Never claim a profile-local save is an official catalog save."
+  ],
+  "issues": [
+    "#69 remains open: editor saves to user://profiles/<id>/market.json, not tracked catalog data. Official write integration, safe conflicts, reload/migration and acceptance evidence remain unfinished.",
+    "#68 remains open: current pillar candle and simplified local workshop do not complete modular lighting families, botanical parity, bees/professions or commerce scope. Native Windows/Godot 4.7 acceptance remains open.",
+    "Initial available checkout was clean work at a204d93. Owner-machine uncommitted changes and other session work were unavailable. Recheck them before implementation."
+  ],
+  "next": [
+    "Read docs/ITEM_CREATOR_AUDIT.md and live issues #68/#69 before development; inspect existing local edits and branch work, then extend rather than rebuild the creator and master catalog."
+  ],
+  "backlog": {
+    "item-creator-official-catalog": "P0 · #69 open · existing creator audited; official repository catalog save not implemented",
+    "eden-playtest": "P0 · #68 prototype exists on codex/68-playtest; three focused suites reverified, broader and native acceptance open"
+  },
+  "id": "item-creator-official-catalog-audit",
+  "timestamp": "2026-12-12T13:09:17Z",
+  "branch": "docs/item-creator-audit",
+  "commit": "8f35d6651673f0e8505613a2121956efb9aaa86d",
+  "files": [
+    "AGENTS.md",
+    "docs/ITEM_CREATOR_AUDIT.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md"
+  ]
+}

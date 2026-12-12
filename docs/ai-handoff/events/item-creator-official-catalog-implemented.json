@@ -1,0 +1,64 @@
+{
+  "title": "Item Creator official catalog saving implemented and runtime verified",
+  "status": "tested",
+  "pr": 70,
+  "summary": "Extended the existing Backpack creator for #69: create/edit/duplicate now persist to the official Git-tracked catalog authoring layer, refresh immediately and survive process restart. Development access stays unrestricted and the framework supports non-lighting templates. See docs/ITEM_CREATOR_OFFICIAL_CATALOG.md; broader #68 and native visual acceptance remain open.",
+  "conversation": [
+    "Owner: finish the audited Item Creator work.",
+    "Codex: reused the existing UI, models, recipes, inventory and master catalog, implemented official saving and verified it through real Godot processes in a disposable Git checkout."
+  ],
+  "changes": [
+    "Added data/items/catalog.authored.v1.json to the official catalog and connected it to existing Market lookups and master metadata; included stable honey/rose pillar candles created through the editor. The base catalog file remains unchanged.",
+    "Added atomic locked writing, per-item stale-edit protection, whole-catalog recipe validation, cycle rejection, immediate model/catalog refresh, cross-profile visibility, explicit exported-pack save limitations and preservation/promotion of legacy profile designs.",
+    "Added isolated authoring/restart/export verification and CI integration, retained tracked catalog diff/runtime logs, updated AGENTS.md and the persistent implementation guide. No agents were delegated."
+  ],
+  "tests": [
+    "PASS — python -m tools.item_catalog.check_creator --out /tmp/official-creator-acceptance: Godot import; UI create, description edit, duplicate; second-process reload; dimensions/light/recipes/placement; second-profile acquisition; legacy promotion; stale-edit/cycle/lock/corruption/missing-checkout guards; actual PCK export and explicit save refusal; four existing creator/workshop/light-water/living-site suites. Unrelated authored records and original catalog bytes preserved.",
+    "PASS — existing 14-suite Godot catalog regression set, with targeted verify_market.gd rerun after updating its fixed pre-authoring item-count assertion. Master metadata test now includes authored items and normalizes JSON numeric types on both sides. No gameplay behavior failure remained.",
+    "PASS — 48 Python catalog/botanical tests using the repository requirements in a temporary virtual environment. Initial missing CairoSVG dependency was installed; complete suite then passed.",
+    "PASS — git diff --check. Runtime logs and actual tracked-catalog diff are retained under docs/ai-handoff/evidence/item-creator. Import/export reported the environment's socket-listener warnings; runtime assertions and export completed."
+  ],
+  "decisions": [
+    "Official authoring is a tracked JSON layer merged over the existing audited catalog, preserving its generated base snapshot and hashes. The game saves files but does not commit, push or merge them.",
+    "Keep authoring unrestricted in development and extensible beyond lighting. Old personal design data remains intact; new saves go to the official catalog, with explicit promotion on saving old designs.",
+    "Official catalog persistence and the optional inventory copy are separate writes. If inventory updating fails after catalog success, report that distinction and direct acquisition through Market rather than duplicate the saved item."
+  ],
+  "issues": [
+    "#69 implementation and automated acceptance are ready for review in #70; no merge or automatic issue closure. Native Windows/Godot 4.7 and fresh graphical acceptance remain unverified.",
+    "#68's modular candle/lighting families, fuller greenhouse parity, native bees, professions and broader commerce remain incomplete and were not rebuilt in this task."
+  ],
+  "next": [
+    "Review PR #70 and use Inventory/Backpack → Create New Item or Edit Item on its branch. Verify native Windows/Godot 4.7 appearance and save flow before merge/release. Keep the broader #68 backlog open."
+  ],
+  "backlog": {
+    "item-creator-official-catalog": "P0 · #69 official catalog save implemented and runtime/restart/export tested in PR #70 · awaiting review/native acceptance",
+    "eden-playtest": "P0 · #68 existing prototype preserved; full lighting/ecology/commerce and native acceptance remain open"
+  },
+  "id": "item-creator-official-catalog-implemented",
+  "timestamp": "2026-12-12T13:50:52Z",
+  "branch": "docs/item-creator-audit",
+  "commit": "cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85",
+  "files": [
+    ".github/workflows/item-catalog.yml",
+    "AGENTS.md",
+    "docs/ITEM_CREATOR_AUDIT.md",
+    "docs/ITEM_CREATOR_OFFICIAL_CATALOG.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/evidence/item-creator/export-save-limitation.log",
+    "docs/ai-handoff/evidence/item-creator/official-read.log",
+    "docs/ai-handoff/evidence/item-creator/official-write.log",
+    "docs/ai-handoff/evidence/item-creator/tracked-catalog.diff",
+    "the-allotment-garden-world-v-02/data/items/catalog.authored.v1.json",
+    "the-allotment-garden-world-v-02/features/item_catalog/authoring_store.gd",
+    "the-allotment-garden-world-v-02/features/item_catalog/master_catalog.gd",
+    "the-allotment-garden-world-v-02/features/market/catalog.gd",
+    "the-allotment-garden-world-v-02/features/market/designs.gd",
+    "the-allotment-garden-world-v-02/features/market/item_editor.gd",
+    "the-allotment-garden-world-v-02/features/market/market_screen.gd",
+    "the-allotment-garden-world-v-02/features/market/market_store.gd",
+    "the-allotment-garden-world-v-02/tests/verify_item_catalog.gd",
+    "the-allotment-garden-world-v-02/tests/verify_market.gd",
+    "the-allotment-garden-world-v-02/tests/verify_official_creator.gd",
+    "tools/item_catalog/check_creator.py"
+  ]
+}
