@@ -6,6 +6,7 @@
 - `architecture-audit` — P0 · tested and documented in [#32](https://github.com/jessicaleigh333/TheAllotment/pull/32) · awaiting acceptance review ([2026-11-27T20:09:17Z · Architecture and regression audit ready for review](events/architecture-audit-baseline-verified.json))
 - `backlog-dispatch` — P0 · concurrent claim and routing checks passed · awaiting review ([2026-11-27T20:31:06Z · Windows gates rechecked and reporting branches reconciled](events/issue-34-reporting-reconciled.json))
 - `botanical-library` — P1 · verified existing research ingestion · zero approved runtime records ([2026-11-27T20:36:33Z · Botanical intake and elapsed UTC growth verified](events/issue-34-plant-verification.json))
+- `eden-playtest` — P1 · first playable increments tested in Linux Godot · Windows review pending ([2026-12-12T06:21:26Z · Garden of Eden gameplay preview and isolated restart checks](events/eden-playable-dec12.json))
 - `environment` — P1 · open · scope seasonal weather and soil behavior against existing mechanics. ([2026-11-22T03:31:34Z · Development handoff requested](events/ai-handoff-request.json))
 - `game-guides` — P2 · starter Louise, Growing Guide and Garden Diary tested · awaiting review ([2026-11-27T20:44:44Z · Louise, Growing Guide and Garden Diary verified](events/issue-34-garden-guides.json))
 - `greenhouse-atrium` — P2 · staging shell and traversal tested · await owner acquisition and art review ([2026-11-27T20:49:33Z · Multi-level greenhouse staging collision tested](events/issue-34-greenhouse-staging.json))

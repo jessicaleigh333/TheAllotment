@@ -20,6 +20,17 @@ func _ready() -> void:
  folder.text = "Open my save folder"
  folder.pressed.connect(_open_save_folder)
  add_child(folder)
+ var smoothing := Button.new()
+ smoothing.name = "SmoothEdges"
+ smoothing.theme = preload("res://features/garden_theme.gd").build()
+ smoothing.toggle_mode = true
+ smoothing.toggled.connect(func(enabled: bool) -> void:
+  get_viewport().msaa_3d = Viewport.MSAA_2X if enabled else Viewport.MSAA_DISABLED
+  smoothing.text = "Smooth edges · 2×" if enabled else "Smooth edges · Off")
+ smoothing.text = "Smooth edges · Off"
+ smoothing.button_pressed = get_viewport().msaa_3d != Viewport.MSAA_DISABLED
+ smoothing.tooltip_text = "Turn off for faster rendering. Applies until you quit."
+ add_child(smoothing)
  status.text = world.local_vault.status if world != null else "Open this panel from your garden."
  save_button.disabled = world == null
  folder.disabled = world == null

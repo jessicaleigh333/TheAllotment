@@ -280,9 +280,9 @@ func _refresh_grid() -> void:
 		image.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		image.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		contents.add_child(image)
-		if item.has("plant") and int(item.growth_stage) < 4:
+		if item.has("plant") and (int(item.growth_stage) < 4 or Growth.Woody.PROFILES.has(item.plant)):
 			image.hide()
-			contents.add_child(_stage_thumbnail(item.id))
+			contents.add_child(preload("res://features/market/plant_portrait.gd").build(item.id,_display_age(item.id)))
 		var name := _text(item.name,14)
 		name.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 		name.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -501,43 +501,6 @@ func _display_age(id: String) -> float:
 	var bag: Dictionary = store.data.get("bag_growth",{})
 	if mode == "backpack" and bag.has(id) and not bag[id].is_empty(): return float(bag[id][0])
 	return Growth.starting_age(id)
-
-func _stage_thumbnail(id: String) -> SubViewportContainer:
-	var container := SubViewportContainer.new()
-	container.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	container.custom_minimum_size = Vector2(140,125)
-	container.stretch = true
-	var view := SubViewport.new()
-	view.size = Vector2i(160,140)
-	view.own_world_3d = true
-	view.render_target_update_mode = SubViewport.UPDATE_ONCE
-	container.add_child(view)
-	var environment := WorldEnvironment.new()
-	environment.environment = Environment.new()
-	environment.environment.background_mode = Environment.BG_COLOR
-	environment.environment.background_color = Color("c8c7a9")
-	environment.environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
-	environment.environment.ambient_light_color = Color("fff1d0")
-	environment.environment.ambient_light_energy = .85
-	view.add_child(environment)
-	var sun := DirectionalLight3D.new()
-	sun.rotation_degrees = Vector3(-50,-30,0)
-	view.add_child(sun)
-	var model := Model.instantiate()
-	model.item_id = id
-	view.add_child(model)
-	# Nodes are not in the tree yet, so build on the next ready notification.
-	view.ready.connect(func() -> void:
-		var bounds: AABB = model.mesh_bounds()
-		var span := maxf(.04,maxf(bounds.size.x,bounds.size.y))
-		var camera := Camera3D.new()
-		camera.near = .001
-		camera.fov = 40
-		view.add_child(camera)
-		camera.position = bounds.get_center()+Vector3(span*1.2,span*.7,span*1.2)
-		camera.look_at(bounds.get_center())
-	)
-	return container
 
 func _process(delta: float) -> void:
 	if is_instance_valid(preview_model): preview_model.rotation.y += delta*.35

@@ -46,6 +46,11 @@ func verify() -> void:
  hud._open("settings",null)
  var settings = hud.content.get_child(0)
  assert(settings.get_child(2).text == "Save garden now")
+ var smooth = settings.get_node("SmoothEdges")
+ smooth.button_pressed = true
+ assert(root.msaa_3d == Viewport.MSAA_2X)
+ smooth.button_pressed = false
+ assert(root.msaa_3d == Viewport.MSAA_DISABLED)
  hud._close()
  world.free()
  world = load("res://main.tscn").instantiate()

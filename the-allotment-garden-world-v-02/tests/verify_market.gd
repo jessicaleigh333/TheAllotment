@@ -57,6 +57,9 @@ func verify() -> void:
  screen.category = "Plants"
  screen._refresh_grid()
  assert(screen.card_buttons.size() == 16)
+ for woody in ["tree","cypress","shrub","hedge"]:
+  var views = screen.card_buttons[woody].find_children("*","SubViewport",true,false)
+  assert(views.size() == 1 and views[0].get_camera_3d() != null)
  screen.query = "lavendula"
  screen._refresh_grid()
  assert(screen.card_buttons.is_empty())

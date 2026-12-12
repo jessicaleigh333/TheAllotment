@@ -16,6 +16,7 @@ var outer_radius := sqrt(INNER_RADIUS * INNER_RADIUS + 2.0 * STANDARD_ACRES * AC
 var player
 var local_vault
 var vault_status: Label
+var plant_actions := preload("res://features/market/plant_actions.gd").new()
 var market_garden
 var lighting_button: Button
 var garden_lighting
@@ -35,12 +36,15 @@ func _ready() -> void:
 	player.maximum_radius = outer_radius+14.0
 	add_child(player)
 	player.position = player.spawn_position
+	camera.physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
 	_build_exploration_controls()
 	set_walking_mode(true)
 	market_garden = preload("res://features/market/garden_placement.gd").new()
 	market_garden.name = "MarketGarden"
 	add_child(market_garden)
 	market_garden.configure(self)
+	plant_actions.world = self
+	$ExplorationControls.add_child(plant_actions)
 	garden_lighting = get_node_or_null("DayNightCycle")
 	if garden_lighting == null:
 		garden_lighting = preload("res://features/garden_editor/day_night.gd").new()
@@ -53,6 +57,7 @@ func _ready() -> void:
 	local_vault.name = "LocalSaveVault"
 	add_child(local_vault)
 	local_vault.configure(self)
+	player.reset_physics_interpolation()
 	local_vault.status_changed.connect(func(message: String) -> void: vault_status.text = message)
 	vault_status.text = local_vault.status
 
@@ -61,6 +66,7 @@ func _build_exploration_controls() -> void:
 	layer.name = "ExplorationControls"
 	add_child(layer)
 	var box := VBoxContainer.new()
+	box.theme = preload("res://features/garden_theme.gd").build()
 	layer.add_child(box)
 	box.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_RIGHT)
 	box.offset_left = -440
@@ -95,8 +101,24 @@ func _build_exploration_controls() -> void:
 		if not garden_lighting.manual_override: garden_lighting.set_night_amount(0)
 		elif garden_lighting.night_amount < .5: garden_lighting.set_night_amount(1)
 		else: garden_lighting.resume_clock())
-	box.add_child(lighting_button)
-	box.offset_top = -224
+	var lighting_row := HBoxContainer.new()
+	box.add_child(lighting_row)
+	lighting_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	lighting_row.add_child(lighting_button)
+	var lamp := OmniLight3D.new()
+	lamp.name = "WalkingLight"
+	lamp.light_color = Color("ffdc9e")
+	lamp.light_energy = 1.1
+	lamp.omni_range = 6
+	lamp.position = Vector3(.8,2.15,.65)
+	lamp.visible = false
+	player.add_child(lamp)
+	var toggle := Button.new()
+	toggle.text = "Lantern"
+	toggle.toggle_mode = true
+	toggle.toggled.connect(func(on: bool) -> void: lamp.visible = on)
+	lighting_row.add_child(toggle)
+	box.offset_top = -246
 	var save_layer := Control.new()
 	layer.add_child(save_layer)
 	save_layer.set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP)
@@ -105,6 +127,7 @@ func _build_exploration_controls() -> void:
 	save_layer.offset_top = 16
 	var save_box := VBoxContainer.new()
 	save_box.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	save_box.theme = box.theme
 	save_layer.add_child(save_box)
 	var save_button := Button.new()
 	save_button.name = "SaveGarden"
@@ -145,7 +168,8 @@ func set_walking_mode(enabled: bool) -> void:
 		pitch = overview_pitch
 		orbit = overview_orbit
 	exploration_button.text = "Neighborhood overview  ·  Tab" if enabled else "Walk in the garden  ·  Tab"
-	exploration_hint.text = "WASD: stroll  •  Shift: faster  •  Right-drag: camera" if enabled else "WASD: pan  •  Wheel: zoom  •  Walk to explore up close"
+	exploration_hint.text = "Click / WASD: walk · Double-click / Shift: run
+Right-drag: orbit · Click a plant for care" if enabled else "WASD: pan  •  Wheel: zoom  •  Walk to explore up close"
 	if not enabled: exploration_hint.text += "\nEach garden: 1.84 acres · Central paving: 0.52 acre"
 	_update_camera()
 
@@ -155,13 +179,14 @@ func _process(delta: float) -> void:
 		return
 	var editing: bool = ground_editor_session != null and ground_editor_session.active
 	$ExplorationControls.visible = not editing and not ui_panel_open
+	if editing or ui_panel_open: plant_actions.hide()
 	if editing or not walking_mode:
 		super._process(delta)
 		return
 	if ui_panel_open or get_viewport().gui_get_focus_owner() is LineEdit: return
 	if Input.is_key_pressed(KEY_Q): orbit -= delta*1.1
 	if Input.is_key_pressed(KEY_E): orbit += delta*1.1
-	focus = focus.lerp(player.position+Vector3(0,1.0,0),minf(1,delta*9))
+	focus = player.get_global_transform_interpolated().origin + Vector3.UP
 	_update_camera()
 
 func _input(event: InputEvent) -> void:
@@ -176,9 +201,18 @@ func _unhandled_input(event: InputEvent) -> void:
 	if ground_editor_session != null and ground_editor_session.active:
 		super._unhandled_input(event)
 		return
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		player.cancel_walk()
+		if plant_actions.pick(event.position):
+			get_viewport().set_input_as_handled()
+			return
+		if walking_mode:
+			player.walk_to_screen(camera,event.position,event.double_click)
+			get_viewport().set_input_as_handled()
+			return
 	if walking_mode:
 		if event is InputEventMouseButton and event.pressed and event.button_index in [MOUSE_BUTTON_WHEEL_UP,MOUSE_BUTTON_WHEEL_DOWN]:
-			distance = clampf(distance+(-.4 if event.button_index == MOUSE_BUTTON_WHEEL_UP else .4),2.8,10)
+			distance = clampf(distance+(-.4 if event.button_index == MOUSE_BUTTON_WHEEL_UP else .4),2.0,10)
 			return
 		if event is InputEventKey and event.pressed and event.keycode == KEY_R:
 			distance = 4.6

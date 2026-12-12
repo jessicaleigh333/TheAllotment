@@ -45,3 +45,9 @@
 - Watering is recorded as care for the current planting. No weather, moisture or pest inference modifies growth or yield.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/557dede47225180eab0b75d1eb8e5416bceb19aa)
+
+## [2026-12-12T06:21:26Z · Garden of Eden gameplay preview and isolated restart checks](events/eden-playable-dec12.json)
+
+- Use a revision-specific directory in the preview only. Keep existing save formats and the regular launcher unchanged.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)

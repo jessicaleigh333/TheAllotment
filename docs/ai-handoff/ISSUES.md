@@ -70,3 +70,9 @@
 - Acquisition rule awaits owner decision. Final arched bays, camera clearance in the real garden, catalog extraction, thumbnail, placement permissions and save/reopen still need implementation or acceptance.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-12-12T06:21:26Z · Garden of Eden gameplay preview and isolated restart checks](events/eden-playable-dec12.json)
+
+- Native Windows execution, creator confirmation of flicker and obstacle pathfinding remain open. Short title shutdown reported four leaked objects.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)

@@ -1,0 +1,42 @@
+{
+  "title": "Garden of Eden gameplay preview and isolated restart checks",
+  "status": "tested",
+  "summary": "A standalone Windows preview is built from ae1854f0. The exported game data passed Linux Godot restart checks. Windows playtesting remains open.",
+  "conversation": [
+    "The creator requested playable corrections from the December playtest and protection of existing gardens.",
+    "Codex implemented and checked the early gameplay increments and built a preview with separate save storage."
+  ],
+  "changes": [
+    "[Checklist, controls, build and limitations](../EDEN_PLAYABLE.md) for ad7bf19 through ae1854f0 cover camera tracking, avatar filtering, mouse movement, planting, care, moving, night lighting and woody portraits."
+  ],
+  "tests": [
+    "PASS — 31 Godot 4.7.2 verification scripts across the batches, including graphical ground-cover contrast and a two-process restart.",
+    "PASS — extracted Windows pack booted in Linux Godot and preserved a watered seed across separate launches under the preview save directory."
+  ],
+  "decisions": [
+    "Use a revision-specific directory in the preview only. Keep existing save formats and the regular launcher unchanged."
+  ],
+  "issues": [
+    "Native Windows execution, creator confirmation of flicker and obstacle pathfinding remain open. Short title shutdown reported four leaked objects."
+  ],
+  "screenshots": [
+    "[Lantern](evidence/eden/lantern.png) and [matched movement frames](evidence/eden/edges.png)"
+  ],
+  "next": [
+    "Verify Windows movement and review the open playtest sections."
+  ],
+  "backlog": {
+    "eden-playtest": "P1 · first playable increments tested in Linux Godot · Windows review pending"
+  },
+  "id": "eden-playable-dec12",
+  "timestamp": "2026-12-12T06:21:26Z",
+  "branch": "eden-playable",
+  "commit": "2a58f788b202c681732530c591d62237e2a5d908",
+  "files": [
+    "distribution/tools/build_preview.py",
+    "docs/EDEN_PLAYABLE.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/evidence/eden/edges.png",
+    "docs/ai-handoff/evidence/eden/lantern.png"
+  ]
+}
