@@ -133,3 +133,12 @@
 - Inspected open draft PR #59 at 2666d06 with green integrity CI: registry contains 1,000 unique IDs, all visual_3d.model_status not_started and review.gameplay not_integrated. This metadata does not negate existing legacy renderer code, but it does not establish 1,000 integrated models. PR #59 remained unmerged.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9989f7e1864d0688893477289edd05d2974059db)
+
+## [2026-12-12T18:02:51Z · Owner growth helper integrated into existing woody appearance rendering](events/procedural-growth-appearance-helper.json)
+
+- Added assets/garden_art/procedural_growth_stage.gd. Current species height/spread pass through unchanged; maturity shapes branch/foliage appearance only. Invalid/nonfinite inputs return an empty result and artistic branch budgets are bounded.
+- Added separate visual settings to woody_art.gd, retaining existing named-stage branch counts, main stems and seed/sprout construction. Dormant deciduous crowns become leafless; evergreen dormancy alone retains foliage; explicit retention supports partial foliage.
+- Mesh cache keys include appearance version and resolved branch/foliage values; unchanged seeds reuse cached geometry. Transient item_model foliage_context does not enter biological growth state or player saves.
+- Extended the existing staging/woody_growth_showcase.tscn controls with dormancy and leaf retention. Updated AGENTS.md, documentation and primary-session registry. No agents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f6e8a61d1ee2e5e742b6974eef80b6ef56bf1a55)

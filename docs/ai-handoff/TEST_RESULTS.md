@@ -153,3 +153,12 @@
 - Documentation-only changes: python -m tools.ai_handoff check and git diff --check are required before publication. Existing #70 runtime evidence remains linked; no gameplay test was rerun for this audit.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9989f7e1864d0688893477289edd05d2974059db)
+
+## [2026-12-12T18:02:51Z · Owner growth helper integrated into existing woody appearance rendering](events/procedural-growth-appearance-helper.json)
+
+- PASS — Godot 4.6.3 headless editor import with no script parse errors; environment emitted socket-listener warnings.
+- PASS — python -m tools.item_catalog.check_godot --out /tmp/growth-resolver-final-tests: all 15 suites, including new resolver geometry/cache/preview tests, all existing plant/woody growth, real-scale, placement/save and collection regressions.
+- PASS — 48 Python catalog/botanical tests using the repository requirements in the existing temporary virtual environment.
+- PASS — git diff --check. New Godot test verifies configurable curves, nonfinite/invalid inputs, unchanged dimensions, four woody profiles/five stages/three LODs, deciduous/evergreen/partial foliage geometry, seed-cache reuse, transient model state, preview controls and unchanged age/save data. Runtime evidence is retained under docs/ai-handoff/evidence/growth-appearance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f6e8a61d1ee2e5e742b6974eef80b6ef56bf1a55)

@@ -67,3 +67,10 @@
 - Codex: integrated the verified Item Creator PR into its development target, inspected #61/#60 and the active research branch, then documented implementation boundaries and a bounded next slice.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9989f7e1864d0688893477289edd05d2974059db)
+
+## [2026-12-12T18:02:51Z · Owner growth helper integrated into existing woody appearance rendering](events/procedural-growth-appearance-helper.json)
+
+- Owner proposed a maturity-based ProceduralGrowthStage helper and agreed to adapt it after discussion of real-age growth, species-specific dimensions, artistic defaults and evergreen dormancy.
+- Codex implemented the adapted resolver, preserving existing growth/save paths and keeping seasonal rendering inputs separate from scientific state.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f6e8a61d1ee2e5e742b6974eef80b6ef56bf1a55)
