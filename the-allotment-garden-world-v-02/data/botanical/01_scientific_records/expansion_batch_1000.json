@@ -1248,7 +1248,9 @@
       "reference_urls": [
         "https://powo.science.kew.org/results?q=Annona%20cherimola",
         "https://plants.ces.ncsu.edu/plants/annona-cherimola/",
-        "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya"
+        "https://ucanr.edu/county/cooperative-extension-ventura-county/cherimoya",
+        "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=2194",
+        "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-17.pdf"
       ],
       "evidence_note": "Retrieved academic or university source; regional/cultivar context retained. Converted units where necessary. No inferred Kc or runtime approval.",
       "environment": {
@@ -1272,7 +1274,10 @@
         "cold_tolerance_note": "Hardy mature cultivars may withstand brief -3.3°C exposure; generally frost tender"
       },
       "growth": {
-        "mature_height_m": null,
+        "mature_height_m": [
+          3,
+          10
+        ],
         "mature_width_m": null,
         "maturity_days": null
       },
@@ -1496,6 +1501,20 @@
           "source_name": "UC Cooperative Extension Ventura County",
           "classification": "academically_verified",
           "accessed": "2026-12-06"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=2194",
+          "source_name": "FAO EcoCrop",
+          "classification": "academically_verified",
+          "accessed": "2026-12-12",
+          "scope_note": "Descriptive species height range in metres; not a calibrated growth curve or pruning target."
+        },
+        "/growth_habit": {
+          "source_url": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/F_N-17.pdf",
+          "source_name": "University of Hawaii CTAHR, F_N-17",
+          "classification": "academically_verified",
+          "accessed": "2026-12-12",
+          "scope_note": "Qualitative architecture in Hawaii garden profile; no measured branch angles."
         }
       },
       "family": "Annonaceae",
@@ -1559,7 +1578,8 @@
       "common_pests": [
         "mealybugs",
         "ants tending mealybugs"
-      ]
+      ],
+      "growth_habit": "Low branching; shrub-like or spreading tree"
     },
     {
       "id": "species-abies-balsamea",
