@@ -1,4 +1,5 @@
 extends RefCounted
+const Designs := preload("res://features/market/designs.gd")
 const Growth := preload("res://features/market/plant_growth.gd")
 const MasterIndex := preload("res://features/item_catalog/master_catalog.gd")
 static var _source_index := {}
@@ -35,6 +36,17 @@ const WOODY_ITEMS := [{"id": "tree", "name": "English oak", "latin": "Quercus ro
 const ITEMS := BASE_ITEMS+CLIMBING_ITEMS+WOODY_ITEMS+preload("res://assets/garden_art/french_collection.gd").CATALOG+preload("res://assets/garden_art/roman_collection.gd").CATALOG+preload("res://assets/garden_art/enchanted_collection.gd").CATALOG+preload("res://assets/garden_art/rustic_collection.gd").CATALOG+preload("res://assets/garden_art/woodland_collection.gd").CATALOG
 
 static func by_id(id: String) -> Dictionary:
+	var item := original(Designs.source(id))
+	if not item.is_empty() and Designs.active.has(id):
+		var recipe: Dictionary = Designs.active[id]
+		item.merge(recipe,true)
+		item.id = id
+		if item.radius>0:
+			item.radius = maxf(recipe.width,recipe.depth)*.5+.05
+	return item
+
+static func original(id: String) -> Dictionary:
+	if id=="candle": return {"id":"candle","name":"Pillar candle","description":"A hand-poured candle.","category":"Decor","price":0,"icon":11,"radius":.12}
 	if id.count("@") > 1: return {}
 	var base := id.get_slice("@",0)
 	var suffix := id.get_slice("@",1)
@@ -62,11 +74,13 @@ static func master_record(id: String) -> Dictionary:
 	return MasterIndex.shared().by_id(id)
 
 static func stage_id(id: String, stage: int) -> String:
+	if id.begins_with("design_"): return id
 	var plant := Growth.species(id)
 	if plant.is_empty(): return id
 	return plant+{0:"@seed",2:"@seedling",3:"@young",4:""}.get(stage,"")
 
 static func icon(item: Dictionary) -> Texture2D:
+	if item.has("template"): item = original(item.template)
 	if Growth.Woody.PROFILES.has(item.get("plant",item.id)):
 		return load("res://assets/garden_art/icons/"+str(item.get("plant",item.id))+"_growing.svg")
 	if item.get("plant",item.id) in ["climbing_rose","clematis","honeysuckle","ivy","wisteria"]:

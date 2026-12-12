@@ -1,4 +1,5 @@
 extends RefCounted
+const Designs := preload("res://features/market/designs.gd")
 ## Atomic local economy/inventory/placement snapshot. No real-money purchases.
 const Stack := preload("res://features/market/stack_rules.gd")
 const Growth := preload("res://features/market/plant_growth.gd")
@@ -14,6 +15,7 @@ var readable := true
 
 func _init(save_path: String = "") -> void:
 	path = Profiles.save_root()+"market.json" if save_path.is_empty() else save_path
+	Designs.active = {}
 	if not FileAccess.file_exists(path): return
 	var file := FileAccess.open(path,FileAccess.READ)
 	var parser := JSON.new()
@@ -23,10 +25,29 @@ func _init(save_path: String = "") -> void:
 		readable = false
 	else:
 		data = parser.data
+		Designs.active = data.get("designs",{})
 	if not readable: last_error = "Your market save could not be read. It has been kept unchanged."
 
 func _valid(value: Variant) -> bool:
+	var previous := Designs.active
+	if value is Dictionary and value.get("designs",{}) is Dictionary: Designs.active = value.get("designs",{})
+	var result := _validate_snapshot(value)
+	Designs.active = previous
+	return result
+
+func _validate_snapshot(value: Variant) -> bool:
 	if not value is Dictionary or value.get("version") != 1: return false
+	var recipes = value.get("designs",{})
+	if not recipes is Dictionary: return false
+	var sources := {"candle":true}
+	for source in Catalog.ITEMS:
+		sources[source.id] = true
+		if source.category=="Plants":
+			for suffix in ["@seed","@seedling","@young"]: sources[source.id+suffix] = true
+	for key in recipes:
+		if key.begins_with("design_"): sources[key] = true
+	for key in recipes:
+		if not Designs.valid(key,recipes[key],sources) or recipes[key].template.begins_with("design_"): return false
 	if not _whole(value.get("runes"),0,10000000): return false
 	if not value.get("owned") is Dictionary or not value.get("placed") is Array or not value.get("favorites") is Array: return false
 	if value.placed.size() > 500 or value.favorites.size() > 6: return false
@@ -84,11 +105,36 @@ func total_owned(id: String) -> int:
 		if placement.id == id: total += 1
 	return total
 
+func save_design(recipe: Dictionary, id: String = "") -> String:
+	var next := data.duplicate(true)
+	if not next.has("designs"): next.designs = {}
+	if id.is_empty():
+		id = "design_"+Crypto.new().generate_random_bytes(12).hex_encode()
+		next.owned[id] = 1
+	elif Catalog.by_id(id).is_empty() or Designs.source(id)!=recipe.get("template"): return ""
+	next.designs[id] = recipe.duplicate(true)
+	return id if _commit(next) else ""
+
+func craft(id: String) -> bool:
+	var inputs: Dictionary = data.get("designs",{}).get(id,{}).get("ingredients",{})
+	if inputs.is_empty() or count(id)>=999: return _fail("Choose a recipe with ingredients and space in the Backpack.")
+	var next := data.duplicate(true)
+	for input in inputs:
+		if count(input)<inputs[input]: return _fail("Missing "+Catalog.by_id(input).name)
+		next.owned[input] -= int(inputs[input])
+		var ages: Array = next.get("bag_growth",{}).get(input,[])
+		while ages.size()>next.owned[input]: ages.pop_back()
+	next.owned[id] = count(id)+1
+	return _commit(next)
+
 func buy(id: String) -> bool:
 	var item := Catalog.by_id(id)
 	if item.is_empty() or not item.get("available",true): return _fail("This item is not available yet.")
 	if count(id) >= 999: return _fail("Your backpack has enough of this item.")
 	var next := data.duplicate(true)
+	var cost := int(item.price) if item.has("template") else 0
+	if cost>next.runes: return _fail("Not enough Runes.")
+	next.runes -= cost
 	next.owned[id] = count(id)+1
 	return _commit(next)
 
@@ -102,6 +148,7 @@ func favorite(id: String) -> bool:
 
 func place(id: String, point: Vector2, angle: float, area: String = "garden", elevation: float = 0.0, supports: Array = [], ground_y: float = 0.0, soil: Dictionary = {}) -> bool:
 	if not Catalog.placeable(Catalog.by_id(id)): return _fail("Choose a plant or decoration.")
+	if Designs.active.has(id) and count(id)<1: return _fail("Add this design to the Backpack first.")
 	if data.placed.size() >= 500: return _fail("This local garden has reached its item limit.")
 	var next := data.duplicate(true)
 	next.owned[id] = maxi(0,count(id)-1)
@@ -232,5 +279,6 @@ func _commit(next: Dictionary) -> bool:
 	if error != OK or DirAccess.rename_absolute(ProjectSettings.globalize_path(path+".tmp"),ProjectSettings.globalize_path(path)) != OK:
 		return _fail("The change could not be saved. Your previous save is unchanged.")
 	data = next
+	Designs.active = data.get("designs",{})
 	last_error = ""
 	return true

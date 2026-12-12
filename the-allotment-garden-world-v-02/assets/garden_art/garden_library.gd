@@ -231,6 +231,10 @@ static func _object(b: RefCounted, id: String, tint: Color) -> void:
 		"open_pot": _planter(b,false,tint,false)
 		"planter", "central_planter": _planter(b,id == "central_planter",tint)
 		"lantern": _lantern(b)
+		"candle":
+			b.lathe(PackedVector2Array([Vector2(0,0),Vector2(.045,0),Vector2(.045,.16),Vector2(.039,.162),Vector2(.01,.154),Vector2(0,.154)]),Vector3.ZERO,4,Color("ffe4a9"),32)
+			b.beam(Vector3.UP*.152,Vector3.UP*.17,.002,3,Color("432619"))
+			b.lathe(PackedVector2Array([Vector2(0,.166),Vector2(.009,.176),Vector2(.006,.188),Vector2(0,.2)]),Vector3.ZERO,8,Color("ffc552"),12)
 		"watering_can": _watering_can(b)
 		"straw_hat": _hat(b)
 		"tree", "cypress", "hedge", "shrub": _foliage(b,id)
@@ -527,6 +531,7 @@ static func add_collision(root: Node3D) -> int:
 		"fountain": recipes = [[Vector3(0,.24,0),Vector3(2.2,.48,2.2),"cylinder"],[Vector3(0,1.15,0),Vector3(.35,1.7,.35),"cylinder"]]
 		"planter": recipes = [[Vector3(0,.22,0),Vector3(.5,.44,.5),"cylinder"]]
 		"central_planter": recipes = [[Vector3(0,.33,0),Vector3(6.4,.66,6.4),"cylinder"]]
+		"candle": recipes = [[Vector3(0,.08,0),Vector3(.09,.16,.09),"cylinder"]]
 		"lantern": recipes = [[Vector3(0,.18,0),Vector3(.20,.36,.20),"box"]]
 		"watering_can": recipes = [[Vector3(0,.16,0),Vector3(.30,.32,.30),"cylinder"]]
 		"tree", "cypress": recipes = [[Vector3(0,1.25,0),Vector3(.34,2.5,.34),"cylinder"]]
@@ -561,11 +566,12 @@ static func add_collision(root: Node3D) -> int:
 	if (Woodland.SIZES.has(source_id) or source_id in ["branch_gate","rustic_arbor","fairy_light_arbor","garden_chess_set","backyard_bowling_lane","formal_parterre"] or source_id in ["vine_pergola","iron_pavilion","espalier_screen","wall_fountain","stone_alcove","moon_arch","fairy_ring","enchanted_tree","moon_lantern","star_mobile"]) and root.has_node("Geometry"):
 		collision_parent = root.get_node("Geometry")
 	collision_parent.add_child(body)
+	var ratio: Vector3 = root.get_meta("design_scale",Vector3.ONE) if collision_parent==root else Vector3.ONE
 	for recipe in recipes:
 		var collision := CollisionShape3D.new()
 		if recipe[2] == "box":
 			var shape := BoxShape3D.new()
-			shape.size = recipe[1]
+			shape.size = recipe[1]*ratio
 			collision.shape = shape
 		elif recipe[2] == "ramp":
 			var shape := ConvexPolygonShape3D.new()
@@ -574,10 +580,10 @@ static func add_collision(root: Node3D) -> int:
 			collision.shape = shape
 		else:
 			var shape := CylinderShape3D.new()
-			shape.radius = recipe[1].x*.5
-			shape.height = recipe[1].y
+			shape.radius = recipe[1].x*.5*maxf(ratio.x,ratio.z)
+			shape.height = recipe[1].y*ratio.y
 			collision.shape = shape
-		collision.position = recipe[0]
+		collision.position = recipe[0]*ratio
 		if recipe.size() > 3: collision.rotation = recipe[3]
 		body.add_child(collision)
 	return recipes.size()

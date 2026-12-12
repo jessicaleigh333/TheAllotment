@@ -1,10 +1,12 @@
 extends Node3D
+const Designs := preload("res://features/market/designs.gd")
 ## Shared UV-mapped art meshes; size and growth are independent of mesh detail.
 @export var item_id := "rose"
 @export var growth_age_days := -1.0
 @export var blossom_tint := Color.WHITE
 const Growth := preload("res://features/market/plant_growth.gd")
 const Art := preload("res://assets/garden_art/garden_library.gd")
+var draft := {}
 var current_stage := 4
 var current_growth_state := {}
 
@@ -16,7 +18,9 @@ func rebuild(age: float = -1.0) -> void:
  for key in ["woody_growth_state","woody_growth_id"]:
   if has_meta(key): remove_meta(key)
  current_growth_state = {}
- var plant := Growth.species(item_id)
+ var recipe: Dictionary = draft if not draft.is_empty() else Designs.active.get(item_id,{})
+ var source: String = recipe.get("template",item_id)
+ var plant := Growth.species(source)
  var dimensions: Vector3
  if not plant.is_empty():
   if age < 0: age = Growth.starting_age(item_id)
@@ -30,18 +34,29 @@ func rebuild(age: float = -1.0) -> void:
    set_meta("woody_growth_id",plant)
   Art.attach(self,plant+"@growing" if Growth.Woody.PROFILES.has(plant) else plant,current_stage,blossom_tint,state if Growth.Woody.PROFILES.has(plant) else {})
  else:
-  Art.attach(self,"open_pot" if item_id == "planter" else item_id)
-  dimensions = Art.Woodland.SIZES.get(item_id,Art.Rustic.SIZES.get(item_id,Art.Enchanted.SIZES.get(item_id,Art.Roman.SIZES.get(item_id,Art.French.SIZES.get(item_id,Art.Boundary.SIZES.get(item_id,Art.SIZES.get(item_id,Vector3.ONE)))))))
- if item_id == "planter": dimensions.y = .43
+  Art.attach(self,"open_pot" if source == "planter" else source)
+  dimensions = Art.Woodland.SIZES.get(source,Art.Rustic.SIZES.get(source,Art.Enchanted.SIZES.get(source,Art.Roman.SIZES.get(source,Art.French.SIZES.get(source,Art.Boundary.SIZES.get(source,Art.SIZES.get(source,Vector3.ONE)))))))
+ if source == "planter": dimensions.y = .43
+ if source == "candle": dimensions = Vector3(.09,.2,.09)
+ if not recipe.is_empty():
+  set_meta("design_scale",Designs.dimensions(recipe)/preload("res://features/market/stack_rules.gd").original_size(source))
+  dimensions *= Designs.dimensions(recipe)/preload("res://features/market/stack_rules.gd").original_size(source)
+  Designs.finish(self,recipe)
+ if not plant.is_empty(): current_growth_state.height = dimensions.y
  _fit_dimensions(dimensions)
- if item_id == "fountain" and not get_meta("placement_preview",false):
-  get_node("Geometry").add_child(preload("res://assets/garden_art/water_effect.gd").new())
- if item_id == "lantern" or Art.Enchanted.SIZES.has(item_id) or item_id == "fairy_light_arbor" or Art.Woodland.GLOW.has(item_id):
+ if source == "fountain" and not get_meta("placement_preview",false):
+  var water := preload("res://assets/garden_art/water_effect.gd").new()
+  get_node("Geometry").add_child(water)
+  water.audio.volume_db = linear_to_db(recipe.get("volume",.14))
+ if source in ["lantern","candle"] or Art.Enchanted.SIZES.has(source) or source == "fairy_light_arbor" or Art.Woodland.GLOW.has(source):
   var effect := preload("res://assets/garden_art/enchanted_glow.gd").new()
   effect.name = "EnchantedGlow"
-  effect.item_id = item_id
-  effect.position = Art.Woodland.GLOW.get(item_id,Art.Enchanted.ANCHORS.get(item_id,Vector3(0,2,.30)))
-  if item_id == "lantern": effect.position = Vector3.UP*.19
+  effect.item_id = source
+  effect.position = Art.Woodland.GLOW.get(source,Art.Enchanted.ANCHORS.get(source,Vector3(0,2,.30)))
+  if source in ["lantern","candle"]:
+   effect.item_id = "lantern"
+   effect.intensity = recipe.get("brightness",1.0)
+   effect.position = Vector3.UP*dimensions.y*(.9 if source=="candle" else .42)
   add_child(effect)
  if not plant.is_empty() and current_stage == 0:
   var marker := Label3D.new()

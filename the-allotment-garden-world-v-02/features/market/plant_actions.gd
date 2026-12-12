@@ -59,7 +59,7 @@ func clear_column() -> void:
 func display() -> void:
 	clear_column()
 	var species := Growth.species(selected.id)
-	var item := Store.Catalog.by_id(species)
+	var item := Store.Catalog.by_id(selected.id)
 	var now := int(Time.get_unix_time_from_system())
 	var state := Growth.state(species,Growth.age_days(selected,now))
 	message = Label.new()

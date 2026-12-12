@@ -77,8 +77,8 @@ func _soil(id: String, point: Vector2, scope: String) -> Dictionary:
 				return {"soil_y":.38}
 	if species in ["basil","daisy","cosmos"]:
 		for pot in store.data.placed:
-			if pot.id == "planter" and pot.has("uid") and pot.get("area","garden")==scope and point.distance_to(Vector2(pot.x,pot.z)) < .16:
-				return {"soil_y":Stack.bottom_y(pot)+.37,"pot":pot.uid}
+			if Store.Designs.source(pot.id) == "planter" and pot.has("uid") and pot.get("area","garden")==scope and point.distance_to(Vector2(pot.x,pot.z)) < .16:
+				return {"soil_y":Stack.bottom_y(pot)+Stack.size(pot.id).y*.86,"pot":pot.uid}
 	return {}
 
 func configure(target_world: Node3D) -> void:

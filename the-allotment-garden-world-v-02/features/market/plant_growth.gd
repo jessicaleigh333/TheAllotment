@@ -1,4 +1,5 @@
 extends RefCounted
+const Designs := preload("res://features/market/designs.gd")
 ## Real elapsed days, including offline time; representative ideal-condition schedules.
 const Woody := preload("res://features/market/woody_growth.gd")
 const STAGES := ["Seed","Sprout","Seedling","Young plant","Mature plant"]
@@ -19,12 +20,14 @@ const PLANTS := {
 }
 
 static func species(id: String) -> String:
+	id = Designs.source(id)
 	if id == "sunflower_seeds": return "sunflower"
 	if id == "basil_seeds": return "basil"
 	var base := id.get_slice("@",0)
 	return base if PLANTS.has(base) else ""
 
 static func starting_stage(id: String) -> int:
+	id = Designs.source(id)
 	if id.ends_with("_seeds") or id.ends_with("@seed"): return 0
 	if id.ends_with("@seedling"): return 2
 	if id.ends_with("@young"): return 3

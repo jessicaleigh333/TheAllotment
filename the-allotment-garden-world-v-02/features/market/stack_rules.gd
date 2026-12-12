@@ -1,4 +1,5 @@
 extends RefCounted
+const Designs := preload("res://features/market/designs.gd")
 ## Geometry-only assembly rules; heights are metres above each saved ground surface.
 const Woodland := preload("res://assets/garden_art/woodland_collection.gd")
 const Rustic := preload("res://assets/garden_art/rustic_collection.gd")
@@ -11,6 +12,12 @@ const MAX_HEIGHT := 24.0
 const EPS := .018
 
 static func size(id: String) -> Vector3:
+ if Designs.active.has(id): return Designs.dimensions(Designs.active[id])
+ return original_size(id)
+
+static func original_size(id: String) -> Vector3:
+ if id=="planter": return Vector3(.55,.43,.55)
+ if id=="candle": return Vector3(.09,.2,.09)
  if Woodland.SIZES.has(id): return Woodland.SIZES[id]
  if Rustic.SIZES.has(id): return Rustic.SIZES[id]
  if Enchanted.SIZES.has(id): return Enchanted.SIZES[id]
