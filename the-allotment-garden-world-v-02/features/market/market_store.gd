@@ -39,7 +39,16 @@ func _validate_snapshot(value: Variant) -> bool:
 	if not value is Dictionary or value.get("version") != 1: return false
 	var recipes = value.get("designs",{})
 	if not recipes is Dictionary: return false
+	if not _whole(value.get("foraging",0),0,60): return false
+	for key in ["apiary","stall"]:
+		if not value.get(key,false) is bool: return false
+	for key in ["pours","sales","batches"]:
+		if not _whole(value.get(key,0),0,10000000): return false
+	if not value.get("receipts",[]) is Array: return false
+	for entry in value.get("receipts",[]):
+		if not entry is String: return false
 	var sources := {"candle":true}
+	sources.merge(Catalog.SUPPLIES)
 	for source in Catalog.ITEMS:
 		sources[source.id] = true
 		if source.category=="Plants":
@@ -116,7 +125,7 @@ func save_design(recipe: Dictionary, id: String = "") -> String:
 	return id if _commit(next) else ""
 
 func craft(id: String) -> bool:
-	var inputs: Dictionary = data.get("designs",{}).get(id,{}).get("ingredients",{})
+	var inputs: Dictionary = Catalog.by_id(id).get("ingredients",{})
 	if inputs.is_empty() or count(id)>=999: return _fail("Choose a recipe with ingredients and space in the Backpack.")
 	var next := data.duplicate(true)
 	for input in inputs:
@@ -125,9 +134,38 @@ func craft(id: String) -> bool:
 		var ages: Array = next.get("bag_growth",{}).get(input,[])
 		while ages.size()>next.owned[input]: ages.pop_back()
 	next.owned[id] = count(id)+1
+	if Designs.source(id)=="candle": next.pours = int(next.get("pours",0))+1
+	return _commit(next)
+
+func harvest_hive() -> bool:
+	if not data.get("apiary",false) or data.get("foraging",0)<60: return _fail("The colony needs more foraging time.")
+	var next := data.duplicate(true)
+	next.foraging = 0
+	for id in ["honey","wax"]:
+		if count(id)>=999: return _fail("Make space in the Backpack.")
+		next.owned[id] = count(id)+1
+	next.batches = int(next.get("batches",0))+1
+	return _commit(next)
+
+func sell_local(id: String) -> bool:
+	if not data.get("stall",false) or count(id)<1: return _fail("Open a stall and choose an item in stock.")
+	if id not in ["honey","candle"] and not id.begins_with("design_"): return _fail("Select a finished product.")
+	var item := Catalog.by_id(id)
+	var price := int(item.price) if item.has("template") else (4 if id=="honey" else 8)
+	if price<1 or data.runes+price>10000000: return _fail("Check the product price and Rune balance.")
+	var next := data.duplicate(true)
+	next.owned[id] -= 1
+	var ages: Array = next.get("bag_growth",{}).get(id,[])
+	if ages.size()>next.owned[id]: ages.pop_back()
+	next.runes += price
+	next.sales = int(next.get("sales",0))+1
+	if not next.has("receipts"): next.receipts = []
+	next.receipts.append("#%d · %s · +%d Runes" % [next.sales,item.name,price])
+	if next.receipts.size()>50: next.receipts.pop_front()
 	return _commit(next)
 
 func buy(id: String) -> bool:
+	if id in ["honey","candle"]: return _fail("Harvest or craft this product.")
 	var item := Catalog.by_id(id)
 	if item.is_empty() or not item.get("available",true): return _fail("This item is not available yet.")
 	if count(id) >= 999: return _fail("Your backpack has enough of this item.")
@@ -148,7 +186,7 @@ func favorite(id: String) -> bool:
 
 func place(id: String, point: Vector2, angle: float, area: String = "garden", elevation: float = 0.0, supports: Array = [], ground_y: float = 0.0, soil: Dictionary = {}) -> bool:
 	if not Catalog.placeable(Catalog.by_id(id)): return _fail("Choose a plant or decoration.")
-	if Designs.active.has(id) and count(id)<1: return _fail("Add this design to the Backpack first.")
+	if (Designs.active.has(id) or id=="candle") and count(id)<1: return _fail("Add this design to the Backpack first.")
 	if data.placed.size() >= 500: return _fail("This local garden has reached its item limit.")
 	var next := data.duplicate(true)
 	next.owned[id] = maxi(0,count(id)-1)
@@ -272,7 +310,11 @@ func _commit(next: Dictionary) -> bool:
 	if DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(path.get_base_dir())) != OK: return _fail("The save folder could not be created.")
 	var file := FileAccess.open(path+".tmp",FileAccess.WRITE)
 	if file == null: return _fail("Your purchase could not be saved. No Runes were spent.")
-	file.store_string(JSON.stringify(next))
+	var serialized := JSON.stringify(next)
+	if serialized.to_utf8_buffer().size()>2000000:
+		file.close()
+		return _fail("The local garden save is full.")
+	file.store_string(serialized)
 	file.flush()
 	var error := file.get_error()
 	file.close()

@@ -203,6 +203,14 @@ func _unhandled_input(event: InputEvent) -> void:
 		return
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
 		player.cancel_walk()
+		var stall: Node3D = market_garden.stall
+		if is_instance_valid(stall) and player.global_position.distance_to(stall.global_position)<4:
+			var counter := stall.global_position+Vector3.UP
+			if not camera.is_position_behind(counter) and camera.unproject_position(counter).distance_to(event.position)<100:
+				$GameHUD._open_market("inventory")
+				$GameHUD.market_screen._workshop()
+				get_viewport().set_input_as_handled()
+				return
 		if plant_actions.pick(event.position):
 			get_viewport().set_input_as_handled()
 			return

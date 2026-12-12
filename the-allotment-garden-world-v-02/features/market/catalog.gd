@@ -45,8 +45,12 @@ static func by_id(id: String) -> Dictionary:
 			item.radius = maxf(recipe.width,recipe.depth)*.5+.05
 	return item
 
+const SUPPLIES := {"wick":"Cotton wick","wax":"Beeswax","honey":"Honey"}
+
 static func original(id: String) -> Dictionary:
-	if id=="candle": return {"id":"candle","name":"Pillar candle","description":"A hand-poured candle.","category":"Decor","price":0,"icon":11,"radius":.12}
+	if SUPPLIES.has(id):
+		return {"id":id,"name":SUPPLIES[id],"category":"Tools","price":0,"icon":11,"radius":0,"description":"Local workshop ingredient."}
+	if id=="candle": return {"id":"candle","name":"Pillar candle","description":"A hand-poured candle.","ingredients":{"wax":1,"wick":1},"category":"Decor","price":0,"icon":11,"radius":.12}
 	if id.count("@") > 1: return {}
 	var base := id.get_slice("@",0)
 	var suffix := id.get_slice("@",1)

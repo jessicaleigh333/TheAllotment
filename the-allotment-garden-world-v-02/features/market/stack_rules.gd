@@ -17,6 +17,7 @@ static func size(id: String) -> Vector3:
 
 static func original_size(id: String) -> Vector3:
  if id=="planter": return Vector3(.55,.43,.55)
+ if id in ["honey","wick","wax"]: return Vector3(.08,.1,.08)
  if id=="candle": return Vector3(.09,.2,.09)
  if Woodland.SIZES.has(id): return Woodland.SIZES[id]
  if Rustic.SIZES.has(id): return Rustic.SIZES[id]

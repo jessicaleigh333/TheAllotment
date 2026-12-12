@@ -28,6 +28,7 @@ var shop_stage := 4
 var stage_choice: OptionButton
 var editor
 var create_button: Button
+var workshop: Button
 var planted_items_button: Button
 
 func _ready() -> void:
@@ -111,6 +112,8 @@ func _build() -> void:
 	planted_items_button = _button("Plants and harvest", _show_placed)
 	planted_items_button.name = "PlantsAndHarvest"
 	tabs.add_child(planted_items_button)
+	workshop = _button("Workshop & shop",_workshop)
+	tabs.add_child(workshop)
 	var toolbar := HBoxContainer.new()
 	layout.add_child(toolbar)
 	var search := LineEdit.new()
@@ -213,6 +216,7 @@ func _set_mode(value: String) -> void:
 
 func refresh() -> void:
 	create_button.visible = mode=="backpack"
+	workshop.visible = mode=="backpack" and world!=null
 	balance.text = "%d Runes" % store.data.runes
 	stage_choice.disabled = mode == "backpack"
 	planted_items_button.visible = mode == "backpack"
@@ -378,7 +382,7 @@ func _refresh_details() -> void:
 	if item.has("season"):
 		details.add_child(_text("%s · %s\nWater: %s" % [item.season,item.sun,item.water],14,Color("5a664a")))
 	details.add_child(_text("In backpack: %d" % store.count(item.id),16,Color("334632")))
-	if mode != "backpack":
+	if mode != "backpack" and item.id not in ["honey","candle"]:
 		var buy := _button("Buy · %d Runes" % item.price if item.has("template") else "Add to backpack · Free",_buy.bind(item.id),true)
 		buy.name = "Buy"
 		buy.disabled = not store.readable or not item.get("available",true)
@@ -409,7 +413,7 @@ func _refresh_details() -> void:
 		var placed_count: int = store.data.placed.size()
 		if placed_count > 0:
 			details.add_child(_text("Placed in garden: %d" % placed_count,13,Color("5a664a")))
-	if item.has("plant"): _preview(item.id)
+	if item.has("plant") or item.has("template") or item.id=="candle": _preview(item.id)
 
 func _craft(id: String) -> void:
 	store = Store.new()
@@ -549,3 +553,57 @@ func _display_age(id: String) -> float:
 
 func _process(delta: float) -> void:
 	if is_instance_valid(preview_model): preview_model.rotation.y += delta*.35
+
+func _note(text: String) -> void:
+	var note := _text(text,15,Color("334632"))
+	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	details.add_child(note)
+
+func _workshop() -> void:
+	_close_editor()
+	_clear(details)
+	store = Store.new()
+	var session = world.market_garden
+	_note("Garden 01 · Apiary")
+	if not store.data.get("apiary",false):
+		details.add_child(_button("Start hive near garden stall",_trade.bind("apiary")))
+	else:
+		_note("%s · %d / 60 seconds" % [session.hive.status,store.data.get("foraging",0)])
+		details.add_child(_button("Collect honey & wax",_trade.bind("collect")))
+	_note("Workshop · %d wax · %d wicks" % [store.count("wax"),store.count("wick")])
+	for id in ["wax","wick"]:
+		details.add_child(_button("Local supply · "+Catalog.SUPPLIES[id],_trade.bind(id)))
+	details.add_child(_button("Pour candle · 1 wax + 1 wick",_trade.bind("pour")))
+	for record in [["batches","Beekeeper"],["pours","Chandler"],["sales","Shopkeeper"]]:
+		var total := int(store.data.get(record[0],0))
+		if total>0: _note("✓ %s · %d" % [record[1],total])
+	if not store.data.get("stall",false):
+		details.add_child(_button("Open my middle-ring stall",_trade.bind("stall")))
+	else:
+		_note("My garden shop · Sell one to a local customer")
+		for id in store.data.owned:
+			if store.count(id)<1 or (id not in ["honey","candle"] and not id.begins_with("design_")): continue
+			var item := Catalog.by_id(id)
+			var price := int(item.price) if item.has("template") else (4 if id=="honey" else 8)
+			if price>0: details.add_child(_button("%s · %d Runes" % [item.name,price],_trade.bind("sale",id)))
+		var receipts: Array = store.data.get("receipts",[])
+		if not receipts.is_empty(): _note(receipts[-1])
+
+func _trade(action: String,id: String = "") -> void:
+	var latest := Store.new()
+	var session = world.market_garden
+	var ok := false
+	match action:
+		"stall","apiary":
+			ok = session.open_business(action)
+			latest = session.store
+		"wax","wick": ok = latest.buy(action)
+		"collect":
+			ok = latest.harvest_hive()
+			if ok: session.hive.seconds = 0
+		"pour": ok = latest.craft("candle")
+		"sale": ok = latest.sell_local(id)
+	store = latest
+	refresh()
+	_workshop()
+	status.text = "Workshop updated" if ok else latest.last_error

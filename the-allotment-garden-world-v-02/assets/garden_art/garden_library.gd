@@ -231,6 +231,8 @@ static func _object(b: RefCounted, id: String, tint: Color) -> void:
 		"open_pot": _planter(b,false,tint,false)
 		"planter", "central_planter": _planter(b,id == "central_planter",tint)
 		"lantern": _lantern(b)
+		"honey","wax","wick":
+			b.lathe(PackedVector2Array([Vector2.ZERO,Vector2(.04,0),Vector2(.04,.08),Vector2(.033,.09),Vector2(.033,.1),Vector2(0,.1)]),Vector3.ZERO,4,Color("e79e32") if id=="honey" else Color("edcd87"),20)
 		"candle":
 			b.lathe(PackedVector2Array([Vector2(0,0),Vector2(.045,0),Vector2(.045,.16),Vector2(.039,.162),Vector2(.01,.154),Vector2(0,.154)]),Vector3.ZERO,4,Color("ffe4a9"),32)
 			b.beam(Vector3.UP*.152,Vector3.UP*.17,.002,3,Color("432619"))

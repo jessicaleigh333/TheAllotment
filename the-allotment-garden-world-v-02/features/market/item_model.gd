@@ -37,6 +37,7 @@ func rebuild(age: float = -1.0) -> void:
   Art.attach(self,"open_pot" if source == "planter" else source)
   dimensions = Art.Woodland.SIZES.get(source,Art.Rustic.SIZES.get(source,Art.Enchanted.SIZES.get(source,Art.Roman.SIZES.get(source,Art.French.SIZES.get(source,Art.Boundary.SIZES.get(source,Art.SIZES.get(source,Vector3.ONE)))))))
  if source == "planter": dimensions.y = .43
+ if source in ["honey","wick","wax"]: dimensions = Vector3(.08,.1,.08)
  if source == "candle": dimensions = Vector3(.09,.2,.09)
  if not recipe.is_empty():
   set_meta("design_scale",Designs.dimensions(recipe)/preload("res://features/market/stack_rules.gd").original_size(source))

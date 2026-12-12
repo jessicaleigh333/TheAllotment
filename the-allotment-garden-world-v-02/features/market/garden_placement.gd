@@ -40,6 +40,43 @@ var stack_button: Button
 var candidate_elevation := 0.0
 var candidate_supports: Array = []
 
+const Apiary := preload("res://features/market/apiary.gd")
+const STALL := Vector3(4.1,.125,11.28)
+var hive
+var stall: Node3D
+
+func open_business(kind: String) -> bool:
+	store = Store.new()
+	if kind not in ["apiary","stall"] or store.data.get(kind,false): return false
+	var location := Apiary.POSITION if kind=="apiary" else STALL
+	var scope := "garden" if kind=="apiary" else "courtyard"
+	for record in store.data.placed:
+		if record.get("area","garden")!=scope: continue
+		if Vector2(record.x-location.x,record.z-location.z).length()<Catalog.by_id(record.id).radius+(2.1 if kind=="stall" else .45):
+			return store._fail("Move items away from the site first.")
+	var next: Dictionary = store.data.duplicate(true)
+	next[kind] = true
+	if not store._commit(next): return false
+	_restore_business()
+	return true
+
+func _restore_business() -> void:
+	if store.data.get("apiary",false) and not is_instance_valid(hive):
+		hive = Apiary.new()
+		hive.garden = self
+		areas.garden.add_child(hive)
+	if store.data.get("stall",false) and not is_instance_valid(stall):
+		stall = world._garden_art(areas.courtyard,"stall",STALL)
+		stall.rotation.y = PI+PI/9
+		preload("res://features/avatar/world_collisions.gd").install(stall)
+		var sign := Label3D.new()
+		sign.text = "My garden shop · Click to trade"
+		sign.position.y = 2.8
+		sign.billboard = BaseMaterial3D.BILLBOARD_ENABLED
+		sign.pixel_size = .005
+		sign.visibility_range_end = 18
+		stall.add_child(sign)
+
 var starters := {}
 var starter_roots := {}
 var beds: Array[Vector2] = []
@@ -106,6 +143,7 @@ func _select_area(scope: String) -> void:
 
 func reload_items() -> void:
 	store = Store.new()
+	_restore_business()
 	for root in roots.values()+starter_roots.values():
 		for child in root.get_children():
 			root.remove_child(child)
@@ -314,6 +352,8 @@ static func separation(a: Dictionary, b: Dictionary) -> float:
 
 func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array = []) -> bool:
 	var item := Catalog.by_id(id)
+	if area=="garden" and is_instance_valid(hive) and point.distance_to(Vector2(hive.position.x,hive.position.z))<item.radius+.45: return false
+	if area=="courtyard" and is_instance_valid(stall) and point.distance_to(Vector2(STALL.x,STALL.z))<item.radius+2.1: return false
 	var soil := _soil(id,point,area)
 	if (soil.is_empty() and not _terrain_allowed(item,point)) or not is_finite(elevation) or elevation < 0 or elevation+Stack.size(id).y > Stack.MAX_HEIGHT: return false
 	var bottom: float = soil.get("soil_y",terrain.sample_height(point)+elevation)

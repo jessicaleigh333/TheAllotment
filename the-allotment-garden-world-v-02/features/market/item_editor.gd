@@ -15,6 +15,7 @@ func open(owner_screen, id: String) -> void:
 	size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	add_theme_constant_override("separation",9)
 	add_child(screen._text("Create New Item" if id.is_empty() else "Edit Item",23))
+	choices.merge(Catalog.SUPPLIES)
 	for item in Catalog.ITEMS: choices[item.id] = item.name
 	for key in screen.store.data.get("designs",{}): choices[key] = Catalog.by_id(key).name
 	if id.is_empty():
@@ -62,7 +63,7 @@ func load_template(id: String) -> void:
 	var size_m := Store.Stack.size(id)
 	draft = {"version":1,"template":Designs.source(id),"name":item.name,"category":item.category,
 		"description":item.description,"price":0,"flavor":"","width":size_m.x,"height":size_m.y,
-		"depth":size_m.z,"material":"Original","color":"ffffff","brightness":1,"volume":.14,"ingredients":{}}
+		"depth":size_m.z,"material":"Original","color":"ffffff","brightness":1,"volume":.14,"ingredients":item.get("ingredients",{}).duplicate(true)}
 	draft.merge(Designs.active.get(id,{}).duplicate(true),true)
 	for key in ["name","description","flavor","category"]:
 		var field := LineEdit.new()
