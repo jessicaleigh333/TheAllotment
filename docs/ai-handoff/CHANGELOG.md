@@ -95,6 +95,14 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
 
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- Reused stable ID greenhouse_atrium_multilevel_01 and existing market/catalog extraction/placement/save flow; rebuilt canonical source/runtime catalog.
+- Added visible TEST PRICES label for editor-only --allotment-test-prices; exported runtime cannot enable discount.
+- Recorded actual delegated contribution in AGENT_REGISTRY.md; source commit precedes reporting commit.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
 ## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
 
 - Source 7aef6b2: Backpack basil seed route, private/local purse explanation, wrapped care notes, per-store test clock defaulting to production device UTC, deterministic seed-to-sale test and four screenshots.

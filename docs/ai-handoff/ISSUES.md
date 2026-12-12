@@ -77,6 +77,12 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
 
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- No new screenshot: graphical display unavailable; existing PR45 garden.png depicts unchanged artwork. Owner final material/door and manual camera/art review remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
 ## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
 
 - Owner art/visual approval remains open. Native exported-template rejection of the test-price flag is not newly verified here.

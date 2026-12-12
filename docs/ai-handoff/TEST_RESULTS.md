@@ -108,6 +108,15 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
 
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- PASS — delegated normal40,000 and test450 gameplay checks: exact deduction, insufficient funds, existing ownership/load preservation, placement/footprint, entrance/stairs/rail collision, save/reopen and retrieval.
+- PASS — primary independently imported review worktree and reran normal40,000 greenhouse gameplay suite, exit0.
+- PASS — Godot catalog/Market/vault/profile suites; extraction160 shop definitions and14 recipes;48 Python catalog/botanical tests after installing declared dependencies in temporary location.
+- SETUP RECOVERED — primary initial rerun before import failed PNG preloads; resource import resolved. Initial delegated Python suite lacked CairoSVG; declared dependency installation resolved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
 ## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
 
 - PASS Godot4.6.3 verify_seed_to_sale: UI seed route, Garden01 placement, exact56-real-day maturity/offline reopen, harvest3/sale1/stock2/+2Runes, wrong-species/repeat/clock-rollback rejection, vault and Diary retention.

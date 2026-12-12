@@ -53,6 +53,13 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/abf2c9f83ffb40553175f4b3fba261ecd72d4fc5)
 
+## [2026-11-30T02:17:11Z · Grand greenhouse target corrected to 40,000 Runes](events/founding-nine-atrium-price-corrected.json)
+
+- Preserved prior branch history; no automatic main merge, production release, live payment or deployment.
+- Architecture/prototype work is coordinated through #47/#48 and existing #46; no duplicate game systems.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/7794ca94eb0d16011d561e92bbf97b581e2e5405)
+
 ## [2026-11-30T23:22:57Z · Playable private basil seed-to-sale slice verified](events/founding-nine-seed-to-sale-verified.json)
 
 - Keep observation schema limited to existing watering/harvest entries; sales remain visible in purse/stock and do not invent a new Diary schema.
