@@ -32,3 +32,10 @@
 - Codex verified the existing launcher with fixtures and recorded what still needs native evidence.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/53d77101e0b2170c75a71464f2fdc0029774384b)
+
+## [2026-12-12T03:50:40Z · Botanical Exchange provenance, local portal and signed offline updates tested](events/botanical-exchange-local-tested.json)
+
+- Owner: authorized implementation of botanical evidence intake and review, preserving estate/save/research work and continuing locally into Phase 2 without merge or deployment.
+- Codex: implemented the evidence/review service, local portal/API and signed knowledge-only update/cache path; independently reviewed adversarial findings and reported remaining production/scientific gates.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)
