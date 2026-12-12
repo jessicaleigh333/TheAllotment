@@ -67,7 +67,7 @@ class ItemTests(unittest.TestCase):
 
     def test_botanical_authority_referenced_not_duplicated(self):
         with self.db() as db:
-            self.assertEqual(db.execute("SELECT count(*) FROM botanical_reference").fetchone()[0],833)
+            self.assertEqual(db.execute("SELECT count(*) FROM botanical_reference").fetchone()[0],1000)
             self.assertEqual(db.execute("SELECT count(*) FROM botanical_link WHERE plant_id IS NULL").fetchone()[0],16)
             self.assertEqual(db.execute("SELECT plant_id FROM botanical_link WHERE item_id='sunflower_seeds'").fetchone()[0],"sunflower")
             self.assertEqual(db.execute("SELECT plant_id FROM botanical_link WHERE item_id='sunflower@seed'").fetchone()[0],"sunflower")

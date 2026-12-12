@@ -15,8 +15,14 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="The Allotment - Garden World v0.2"
-run/main_scene="res://features/title/title_screen.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="TheAllotment-Tonight-Test"
+run/main_scene="res://features/development/tonight.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[development]
+
+test_prices=true
 
 [display]
 

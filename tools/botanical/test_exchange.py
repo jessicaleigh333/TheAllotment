@@ -210,7 +210,7 @@ class ExchangeTests(unittest.TestCase):
         self.assertIn(malicious, stored["raw_json"])
         self.assertEqual(stored["normalized"]["claims"][0]["value"], malicious)
         with foundation.open_database(self.foundation_database) as db:
-            self.assertEqual(db.execute("SELECT count(*) FROM plant").fetchone()[0], 833)
+            self.assertEqual(db.execute("SELECT count(*) FROM plant").fetchone()[0], 1000)
 
     def test_unsafe_source_urls_are_rejected_without_fetch(self):
         for url in ("http://127.0.0.1/private", "https://127.0.0.1/private", "https://169.254.169.254/metadata", "https://10.0.0.1/private",

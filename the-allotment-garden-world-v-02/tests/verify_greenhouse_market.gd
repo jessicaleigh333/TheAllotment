@@ -10,6 +10,8 @@ func _initialize() -> void:
 
 func _verify() -> void:
 	assert(not Profiles.new().create("Atrium verification").is_empty())
+	var estate = preload("res://features/estate/estate_store.gd").new()
+	assert(estate.select_starting("Garden_02"))
 	var item := Catalog.by_id(ID)
 	assert(item.price == 40000 and item.test_price == 450)
 	var cost := Catalog.rune_cost(item)
@@ -32,9 +34,10 @@ func _verify() -> void:
 	baseline.runes = cost
 	baseline.owned = {}
 	assert(fixture._commit(baseline))
-	var world = preload("res://main.tscn").instantiate()
+	var world = preload("res://estate.tscn").instantiate()
 	root.add_child(world)
 	await process_frame
+	assert(world.estate.owns("Garden_02") and not world.estate.owns("Garden_01"))
 	var garden = world.market_garden
 	var hud = world.get_node("GameHUD")
 	hud._open_market("shop")
@@ -44,7 +47,7 @@ func _verify() -> void:
 	assert(purchase.text.contains(str(cost)) and not purchase.disabled)
 	assert(shop.balance.text.contains("TEST PRICES") == Catalog.test_prices_enabled())
 	var store: Store = garden.store
-	assert(not store.place(ID, Vector2.ZERO, 0, "garden"))
+	assert(not store.place(ID, Vector2.ZERO, 0, "garden_02"))
 	var before: int = shop.store.data.runes
 	purchase.pressed.emit()
 	assert(shop.store.data.runes == before - cost and shop.store.count(ID) == 1)
@@ -52,7 +55,7 @@ func _verify() -> void:
 	garden.reload_items()
 	store = garden.store
 	assert(not garden._terrain_allowed(Catalog.by_id(ID), Vector2.ZERO, "courtyard"))
-	assert(garden.begin(ID, "garden"))
+	assert(garden.begin(ID, "garden_02"))
 	assert(not garden.place_at(Vector2.ZERO))
 	var point := Vector2(-35, 120)
 	assert(garden.place_at(point), "Placement on the tested flat plot")
@@ -64,22 +67,24 @@ func _verify() -> void:
 	assert(world.local_vault.save())
 	world.free()
 
-	world = preload("res://main.tscn").instantiate()
+	world = preload("res://estate.tscn").instantiate()
 	root.add_child(world)
 	await process_frame
 	garden = world.market_garden
 	store = garden.store
 	assert(store.data.placed.size() == 1 and store.data.placed[0].id == ID)
 	assert(store.data.runes == before - cost and store.count(ID) == 0)
-	atrium = garden.roots.garden.get_child(0)
+	atrium = garden.roots.garden_02.get_child(0)
 	assert(atrium.find_children("*", "CollisionShape3D", true, false).size() > 10)
 	assert(store.retrieve(0) and store.count(ID) == 1 and store.data.runes == before - cost)
 	garden.reload_items()
-	assert(garden.roots.garden.get_child_count() == 0)
+	assert(garden.roots.garden_02.get_child_count() == 0)
 	poor = store.data.duplicate(true)
 	poor.runes = cost - 1
 	assert(store._commit(poor) and not store.buy(ID) and store.data == poor)
 	world.free()
+	await process_frame
+	await process_frame
 	print("PASS: atrium price %d, insufficient funds, ownership preservation, footprint, live avatar traversal, rail collision, save/reopen and retrieval" % cost)
 	quit()
 

@@ -112,7 +112,10 @@ func load_data(data: Variant) -> bool:
 	return true
 
 func by_id(id: String) -> Dictionary:
-	return items.get(id,{}).duplicate(true)
+	var item: Dictionary = items.get(id,{}).duplicate(true)
+	if item.get("domain") == "shop" and item.has("shop_listing"):
+		item.shop_listing.effective_price = load("res://features/market/catalog.gd").rune_cost(item.legacy_shop_data)
+	return item
 
 func search(query: String = "", category: String = "", limit: int = 100) -> Array:
 	var result := []

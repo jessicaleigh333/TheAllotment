@@ -126,11 +126,11 @@ func _guard(from: Vector3, to: Vector3) -> void:
 		_box("Baluster", point + Vector3.UP * rails * 0.5, Vector3(0.04, rails, 0.04), FRAME)
 	var blocker := _box("RailCollision", (from + to) * 0.5 + Vector3.UP * 0.47,
 		Vector3(0.07, 0.98, from.distance_to(to)), Color.TRANSPARENT, true)
-	blocker.look_at(blocker.global_position + to - from, Vector3.UP)
+	blocker.basis = Basis.looking_at(to - from, Vector3.UP)
 
 func _beam(title: String, from: Vector3, to: Vector3, thickness: float, tint := FRAME) -> void:
 	var beam := _box(title, (from + to) * 0.5, Vector3(thickness, thickness, from.distance_to(to)), tint)
-	beam.look_at(beam.global_position + to - from, Vector3.UP)
+	beam.basis = Basis.looking_at(to - from, Vector3.UP)
 
 func _box(title: String, point: Vector3, size: Vector3, tint: Color, collide := false) -> MeshInstance3D:
 	var node := MeshInstance3D.new()
