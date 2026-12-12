@@ -119,3 +119,9 @@
 - Classified project.binary as a generated export marker in the existing asset-reference audit, preserving its inventory record without treating its expected absence in source checkouts as a missing input asset.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6445f8d881fbe1c1b7a4e17a6760849a912a7385)
+
+## [2026-12-12T13:56:48Z · Official catalog edits protect existing placed-item supports](events/item-creator-placed-support-guard.json)
+
+- Validate an existing-item recipe before using its dimensions, then check the current inventory/placement snapshot against the proposed definition before changing the official catalog. Reject invalid existing-item payloads and oversized placed-item edits without changing the tracked file.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/de8c699da11497a8722bed79014349867954a2ef)

@@ -138,3 +138,10 @@
 - An overlapping superseded local regression run was disrupted by removal of audit-generated import sidecars. The subsequent clean import/full 14-suite run passed; no gameplay change was needed for those import errors.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6445f8d881fbe1c1b7a4e17a6760849a912a7385)
+
+## [2026-12-12T13:56:48Z · Official catalog edits protect existing placed-item supports](events/item-creator-placed-support-guard.json)
+
+- PASS — python -m tools.item_catalog.check_creator --out /tmp/official-creator-release-check: full UI create/edit/duplicate/restart, second profile, legacy promotion, conflict/corruption/cycle guards, malformed existing-item edit, placed-item size guard, exported PCK and four existing focused suites.
+- Published CI after the export-marker audit fix passed Python, build/workbook, Godot import and all 14 Godot regressions; its new authoring acceptance step was still running when this source revision was recorded.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/de8c699da11497a8722bed79014349867954a2ef)

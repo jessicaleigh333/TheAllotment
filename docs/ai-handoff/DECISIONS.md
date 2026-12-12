@@ -80,3 +80,9 @@
 - Preserve real missing-asset validation. Known Godot-generated export marker references are recorded with their own classification rather than inventing a source asset.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6445f8d881fbe1c1b7a4e17a6760849a912a7385)
+
+## [2026-12-12T13:56:48Z · Official catalog edits protect existing placed-item supports](events/item-creator-placed-support-guard.json)
+
+- Do not persist a catalog edit that would make the current garden's placement snapshot unreadable. Keep the draft and report the constraint before writing.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/de8c699da11497a8722bed79014349867954a2ef)
