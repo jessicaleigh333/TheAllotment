@@ -86,3 +86,9 @@
 - Built a staging shell, modular framing, stair visuals, continuous collision transitions and guardrails.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/751654235fa7f523d93247e10778d441831ca80e)
+
+## [2026-12-12T06:21:26Z · Garden of Eden gameplay preview and isolated restart checks](events/eden-playable-dec12.json)
+
+- [Checklist, controls, build and limitations](../EDEN_PLAYABLE.md) for ad7bf19 through ae1854f0 cover camera tracking, avatar filtering, mouse movement, planting, care, moving, night lighting and woody portraits.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)

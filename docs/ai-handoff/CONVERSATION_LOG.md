@@ -32,3 +32,10 @@
 - Codex verified the existing launcher with fixtures and recorded what still needs native evidence.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/53d77101e0b2170c75a71464f2fdc0029774384b)
+
+## [2026-12-12T06:21:26Z · Garden of Eden gameplay preview and isolated restart checks](events/eden-playable-dec12.json)
+
+- The creator requested playable corrections from the December playtest and protection of existing gardens.
+- Codex implemented and checked the early gameplay increments and built a preview with separate save storage.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
