@@ -2,6 +2,8 @@
 
 Audit date: 2026-12-12. This document records existing implementation and a bounded next step; no new plant generator, geometry or research promotion was implemented in this audit.
 
+Follow-up: the [procedural growth appearance resolver](PROCEDURAL_GROWTH_STAGE.md) adds the owner's proposed helper to the existing woody renderer while preserving species dimensions and the shared age clock. The audit below remains historical context; #61's complete vertical slice is still open.
+
 ## Item Creator integration completed
 
 [PR #70](https://github.com/jessicaleigh333/TheAllotment/pull/70) is merged into its target **`codex/68-playtest`** at `ac9b0c82251d30dad5d6e82df8c2e8a3e7d3a890`. GitHub reported both AI handoff and Master item catalog checks successful on reviewed head `71cacbe`. The fetched development merge has the same file tree as that tested head. This is a development integration, not a main-branch merge or release. Native Windows/Godot 4.7 graphical acceptance remains unverified.

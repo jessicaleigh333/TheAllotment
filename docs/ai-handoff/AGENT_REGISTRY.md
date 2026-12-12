@@ -66,3 +66,7 @@ The primary Codex session extended the existing creator to write the [official a
 ## 2026-12-12 · Development integration and issue #61 audit
 
 The primary session verified green checks and integrated PR #70 into its development target `codex/68-playtest` at `ac9b0c8`, then inspected live #61/#60, PR #59 and existing rendering/profile foundations. Findings and boundaries are in the [#61 audit](../BOTANICAL_GENERATOR_AUDIT_61.md). No agents were delegated, no botanical generator was implemented, and no new runtime/performance evidence is claimed.
+
+## 2026-12-12 · Owner growth-helper implementation
+
+The primary session adapted the supplied helper into [ProceduralGrowthStage](../PROCEDURAL_GROWTH_STAGE.md), wired it into existing woody art/cache/model paths, and added dormancy/foliage controls to the existing showcase. No subagents were delegated. Tests exercise resolver inputs, geometry/cache behavior, scale, shared simulation/save state and preview controls. Visual/native Windows acceptance remains open.

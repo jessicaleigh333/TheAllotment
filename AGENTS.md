@@ -38,6 +38,7 @@
 ## Development reporting
 
 - Before botanical generator work, read `docs/BOTANICAL_GENERATOR_AUDIT_61.md` and live #61/#60/#59. Reuse the existing procedural meshes, LODs, caching and real-age state. The 1,000-record research catalog is not 1,000 generated models; require reviewed visual profiles and the tree/flower/fern slice before expanding.
+- The owner's growth helper is implemented as the appearance-only `ProceduralGrowthStage`; see `docs/PROCEDURAL_GROWTH_STAGE.md`. Pass current species-resolved dimensions, keep artistic settings separate from botanical facts, and do not introduce a second clock or universal size curve. Preview dormancy in the existing woody showcase.
 - Before item/generator work, read `docs/ITEM_CREATOR_OFFICIAL_CATALOG.md`, the historical `docs/ITEM_CREATOR_AUDIT.md` and live issues #68/#69. The existing Backpack creator writes `data/items/catalog.authored.v1.json` as the official layer over the base catalog. Preserve unrestricted development access and category-extensible authoring. Do not rebuild this or replace official saves with a personal design store. Recheck local edits and development branches before implementing.
 - Read `docs/ai-handoff/LATEST.md` and `docs/ai-handoff/BACKLOG.md` when resuming work.
 - Record material milestones using `docs/ai-handoff/HANDOFF_GUIDE.md` and publish the records with the task's branch and pull request. Use reviewed development summaries in the public repository.
