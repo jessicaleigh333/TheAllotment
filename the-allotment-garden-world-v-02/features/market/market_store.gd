@@ -79,6 +79,8 @@ func _validate_snapshot(value: Variant) -> bool:
 	for id in value.owned:
 		if Catalog.by_id(id).is_empty() or not _whole(value.owned[id],0,999): return false
 	if not value.get("adopted",{}) is Dictionary: return false
+	for uid in value.get("adopted",{}):
+		if not uid is String or uid.length()!=24 or not uid.is_valid_hex_number(): return false
 	var seen := {}
 	for id in value.favorites:
 		if not id is String or Catalog.by_id(id).is_empty() or seen.has(id): return false
@@ -86,7 +88,10 @@ func _validate_snapshot(value: Variant) -> bool:
 	for placement in value.placed:
 		if not placement is Dictionary or not Catalog.placeable(Catalog.by_id(str(placement.get("id","")))): return false
 		if placement.get("area","garden") not in ["garden","courtyard"]: return false
+		if placement.has("soil_y") and Growth.species(placement.id).is_empty(): return false
 		if placement.has("growth") and (Growth.species(placement.id).is_empty() or not Growth.valid_record(placement.growth)): return false
+		if not placement.get("indoor",false) is bool: return false
+		if placement.has("tint") and (not placement.tint is String or not Color.html_is_valid(placement.tint)): return false
 		if not _whole(placement.get("moisture",50),0,100): return false
 		if placement.has("last_watered_at"):
 			if Growth.species(placement.id).is_empty() or not _whole(placement.last_watered_at, 1, 253402300799): return false
@@ -100,6 +105,15 @@ func _validate_snapshot(value: Variant) -> bool:
 		for key in ["x","z","angle"]:
 			var n = placement.get(key)
 			if not (n is int or n is float) or not is_finite(float(n)) or absf(float(n)) > 1000: return false
+	var pots := {}
+	for record in value.placed:
+		if Designs.source(record.id)=="planter" and record.has("uid"): pots[record.uid] = record
+	for record in value.placed:
+		if not record.has("pot"): continue
+		if not record.pot is String or not pots.has(record.pot) or not record.has("soil_y"): return false
+		var pot: Dictionary = pots[record.pot]
+		if record.get("area","garden")!=pot.get("area","garden") or Vector2(record.x-pot.x,record.z-pot.z).length()>.161: return false
+		pots.erase(record.pot)
 	return Stack.valid_graph(value.placed)
 
 func _whole(value: Variant, low: int, high: int) -> bool:
@@ -122,6 +136,11 @@ func save_design(recipe: Dictionary, id: String = "") -> String:
 		next.owned[id] = 1
 	elif Catalog.by_id(id).is_empty() or Designs.source(id)!=recipe.get("template"): return ""
 	next.designs[id] = recipe.duplicate(true)
+	if recipe.get("template")=="planter" and recipe.has("height") and (recipe.height is int or recipe.height is float):
+		for pot in next.placed:
+			if pot.id!=id or not pot.has("uid"): continue
+			for child in next.placed:
+				if child.get("pot","")==pot.uid: child.soil_y = Stack.bottom_y(pot)+recipe.height*.86
 	return id if _commit(next) else ""
 
 func craft(id: String) -> bool:
@@ -192,6 +211,7 @@ func place(id: String, point: Vector2, angle: float, area: String = "garden", el
 	next.owned[id] = maxi(0,count(id)-1)
 	var placement := {"id":id,"x":point.x,"z":point.y,"angle":angle,"area":area,"uid":Crypto.new().generate_random_bytes(12).hex_encode(),"ground_y":ground_y}
 	placement.merge(soil)
+	if Designs.source(id)=="planter": placement.open_pot = true
 	if elevation > 0:
 		placement.elevation = elevation
 		placement.supports = supports.duplicate()
@@ -263,6 +283,15 @@ func _observe(next: Dictionary, kind: String, plant: String, timestamp: int) -> 
 		observations.pop_front()
 	observations.append({"kind": kind, "plant": plant, "at": timestamp})
 	next.observations = observations
+
+func root_basil_cutting() -> bool:
+	if data.get("harvest_stock",{}).get("basil",0)<1: return _fail("Harvest a basil sprig first.")
+	var id := "basil@seedling"
+	if count(id)>=999: return _fail("Make space in the Backpack.")
+	var next := data.duplicate(true)
+	next.harvest_stock.basil -= 1
+	next.owned[id] = count(id)+1
+	return _commit(next)
 
 func sell_harvest(species: String) -> bool:
 	if not readable: return false

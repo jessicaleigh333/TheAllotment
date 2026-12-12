@@ -16,6 +16,7 @@ func open(owner_screen, id: String) -> void:
 	add_theme_constant_override("separation",9)
 	add_child(screen._text("Create New Item" if id.is_empty() else "Edit Item",23))
 	choices.merge(Catalog.SUPPLIES)
+	choices["candle"] = "Pillar candle"
 	for item in Catalog.ITEMS: choices[item.id] = item.name
 	for key in screen.store.data.get("designs",{}): choices[key] = Catalog.by_id(key).name
 	if id.is_empty():

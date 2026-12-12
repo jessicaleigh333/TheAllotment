@@ -101,6 +101,10 @@ func _register_starters(scope: String) -> void:
 func _soil(id: String, point: Vector2, scope: String) -> Dictionary:
 	var species := Growth.species(id)
 	if species.is_empty(): return {}
+	if scope=="courtyard" and species in ["cosmos","basil","daisy"]:
+		for starter in starters.values():
+			if not starter.has("pot") and starter.area=="courtyard" and point.distance_to(Vector2(starter.x,starter.z))<.14:
+				return {"soil_y":starter.soil_y}
 	if scope == "garden":
 		var offset := (point-glasshouse).abs()
 		if offset.x < 1.45 and offset.y < 1.9 and BASE_RADII.has(species):
@@ -148,6 +152,17 @@ func reload_items() -> void:
 		for child in root.get_children():
 			root.remove_child(child)
 			child.queue_free()
+	# Earlier planter meshes included flowers. Keep a selectable mature
+	# specimen until it is moved or picked up. Never rewrite a save on load.
+	for uid in starters.keys():
+		if starters[uid].has("pot"): starters.erase(uid)
+	for pot in store.data.placed:
+		if pot.id!="planter" or not pot.has("uid") or pot.get("open_pot",false): continue
+		var uid: String = ("flower:"+pot.uid).sha256_text().left(24)
+		starters[uid] = {"id":"daisy","uid":uid,"area":pot.get("area","garden"),"pot":pot.uid,
+			"x":pot.x,"z":pot.z,"angle":0,"ground_y":pot.get("ground_y",0),
+			"soil_y":Stack.bottom_y(pot)+Stack.size(pot.id).y*.86,
+			"growth":Growth.new_record("daisy",Time.get_unix_time_from_system())}
 	var records: Array = store.data.placed.duplicate()
 	for uid in starters:
 		if not store.data.get("adopted",{}).has(uid): records.append(starters[uid])
@@ -155,7 +170,9 @@ func reload_items() -> void:
 		var scope: String = placement.get("area","garden")
 		var point := Vector2(placement.x,placement.z)
 		var item := Catalog.by_id(placement.id)
-		if not placement.has("soil_y") and not _terrain_allowed(item,point,scope): continue
+		if not placement.has("soil_y") and not _terrain_allowed(item,point,scope):
+			# An edited footprint must not make an existing saved item disappear.
+			if not item.has("template") or not is_finite(terrains[scope].sample_height(point)): continue
 		var model := _model(placement.id)
 		if not Growth.species(placement.id).is_empty():
 			model.growth_age_days = Growth.age_days(placement,Time.get_unix_time_from_system())
@@ -352,6 +369,7 @@ static func separation(a: Dictionary, b: Dictionary) -> float:
 
 func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array = []) -> bool:
 	var item := Catalog.by_id(id)
+	if item.is_empty(): return false
 	if area=="garden" and is_instance_valid(hive) and point.distance_to(Vector2(hive.position.x,hive.position.z))<item.radius+.45: return false
 	if area=="courtyard" and is_instance_valid(stall) and point.distance_to(Vector2(STALL.x,STALL.z))<item.radius+2.1: return false
 	var soil := _soil(id,point,area)
@@ -378,7 +396,7 @@ func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array
 			var prospective := {"id":id,"x":point.x,"z":point.y,"angle":angle,"ground_y":bottom,"area":area,"uid":"candidate"}
 			if not Vines.attachment(placement,[prospective]).is_empty(): continue
 		var other := Catalog.by_id(placement.id)
-		var other_bottom: float = terrain.sample_height(Vector2(placement.x,placement.z))+Stack.elevation(placement)
+		var other_bottom: float = placement.get("soil_y",terrain.sample_height(Vector2(placement.x,placement.z))+Stack.elevation(placement))
 		if bottom >= other_bottom+Stack.size(placement.id).y-Stack.EPS or other_bottom >= bottom+Stack.size(id).y-Stack.EPS: continue
 		if elevation > 0 or Stack.elevation(placement) > 0:
 			if Stack.volume_overlap(id,point,angle,placement.id,Vector2(placement.x,placement.z),placement.angle): return false
@@ -388,10 +406,14 @@ func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array
 	return true
 
 func place_at(point: Vector2, elevation: float = 0.0, supports: Array = []) -> bool:
-	if not active or not allowed(item_id,point,elevation,supports): return false
+	if not active: return false
+	store = Store.new()
+	if not store.readable or not allowed(item_id,point,elevation,supports): return false
 	if moving_uid != "": return _move_plant(point,angle)
 	var ground: float = terrain.sample_height(point)
-	if not store.place(item_id,point,angle,area,elevation,supports,ground,_soil(item_id,point,area)): return false
+	if not store.place(item_id,point,angle,area,elevation,supports,ground,_soil(item_id,point,area)):
+		hint.text = store.last_error
+		return false
 	var model := _model(item_id)
 	if not Growth.species(item_id).is_empty():
 		var record: Dictionary = store.data.placed[-1]
@@ -423,6 +445,33 @@ func _tint_ghost(valid: bool) -> void:
 	for material in ghost_materials:
 		material.albedo_color = Color(.4,.85,.5,.5) if valid else Color(.95,.3,.25,.5)
 
+# Intersect the cursor ray with soil, not the floor behind an elevated rim.
+func soil_cursor(screen: Vector2, ground: Variant) -> Variant:
+	var species := Growth.species(item_id)
+	if species.is_empty(): return ground
+	var camera: Camera3D = world.camera
+	var origin := garden.to_local(camera.project_ray_origin(screen))
+	var ray := garden.global_basis.inverse()*camera.project_ray_normal(screen)
+	if ray.y>=-.0001: return ground
+	var levels: Array = [1.06,.38] if area=="garden" else [.85,.94]
+	for record in store.data.placed:
+		if record.get("area","garden")==area and Store.Designs.source(record.id)=="planter":
+			var level := Stack.bottom_y(record)+Stack.size(record.id).y*.86
+			if not levels.has(level): levels.append(level)
+	levels.sort()
+	levels.reverse()
+	for level in levels:
+		if origin.y<=level: continue
+		var hit: Vector3 = origin+ray*((level-origin.y)/ray.y)
+		var point := Vector2(hit.x,hit.z)
+		var soil := _soil(item_id,point,area)
+		if soil.is_empty() or not is_equal_approx(soil.soil_y,level): continue
+		if soil.has("pot"):
+			for record in store.data.placed:
+				if record.get("uid","")==soil.pot: return Vector2(record.x,record.z)
+		return point
+	return ground
+
 func _process(delta: float) -> void:
 	growth_timer += delta
 	if growth_timer >= 60:
@@ -440,7 +489,9 @@ func _process(delta: float) -> void:
 		candidate_elevation = picked.elevation
 		candidate_supports = picked.supports
 		angle = picked.angle
-	else: candidate = terrain.pick(world.camera,get_viewport().get_mouse_position())
+	else:
+		var screen := get_viewport().get_mouse_position()
+		candidate = soil_cursor(screen,terrain.pick(world.camera,screen))
 	if candidate != null and candidate_elevation == 0 and item_id in Boundary.IDS: candidate = Boundary.snap(item_id,candidate,angle,store.data.placed,area)
 	if grid_snap and candidate != null and candidate_elevation == 0 and item_id not in Boundary.IDS:
 		candidate = candidate.snapped(Vector2(.1,.1))

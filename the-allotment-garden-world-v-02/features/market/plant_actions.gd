@@ -63,6 +63,8 @@ func display() -> void:
 	var now := int(Time.get_unix_time_from_system())
 	var state := Growth.state(species,Growth.age_days(selected,now))
 	message = Label.new()
+	message.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	message.custom_minimum_size.x = 340
 	message.text = "%s · %s\n%s · Water needs: %s" % [item.name,state.name,item.get("sun",""),item.get("water","See guide")]
 	if selected.has("growth"):
 		message.text += "\nPlanted %s UTC" % Time.get_date_string_from_unix_time(int(selected.growth.started_at))
@@ -73,7 +75,7 @@ func display() -> void:
 	button("Water",apply_care.bind(false))
 	if Store.Harvest.CROPS.has(species):
 		var reason := Store.Harvest.status(selected,now)
-		if reason.is_empty(): button("Harvest",apply_care.bind(true))
+		if reason.is_empty(): button("Prune & harvest sprigs" if species=="basil" else "Harvest",apply_care.bind(true))
 		else: message.text += "\n" + reason
 	if selected.has("uid"):
 		button("Transplant",transplant)
@@ -85,7 +87,7 @@ func display() -> void:
 
 func inspect() -> void:
 	clear_column()
-	var item := Store.Catalog.by_id(Growth.species(selected.id))
+	var item := Store.Catalog.by_id(selected.id)
 	var caption := Label.new()
 	caption.text = item.name + "\n" + str(item.get("latin",""))
 	column.add_child(caption)

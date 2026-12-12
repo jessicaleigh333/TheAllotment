@@ -310,7 +310,7 @@ func _refresh_grid() -> void:
 		image.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		image.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		contents.add_child(image)
-		if item.has("plant") and (int(item.growth_stage) < 4 or Growth.Woody.PROFILES.has(item.plant)):
+		if item.has("template") or item.id=="candle" or item.has("plant") and (int(item.growth_stage) < 4 or Growth.Woody.PROFILES.has(item.plant)):
 			image.hide()
 			contents.add_child(preload("res://features/market/plant_portrait.gd").build(item.id,_display_age(item.id)))
 		var name := _text(item.name,14)
@@ -382,6 +382,7 @@ func _refresh_details() -> void:
 	if item.has("season"):
 		details.add_child(_text("%s · %s\nWater: %s" % [item.season,item.sun,item.water],14,Color("5a664a")))
 	details.add_child(_text("In backpack: %d" % store.count(item.id),16,Color("334632")))
+	if item.id=="planter": details.add_child(_text("Click soil to plant basil, daisies or cosmos.",12,Color("334632")))
 	if mode != "backpack" and item.id not in ["honey","candle"]:
 		var buy := _button("Buy · %d Runes" % item.price if item.has("template") else "Add to backpack · Free",_buy.bind(item.id),true)
 		buy.name = "Buy"
@@ -391,7 +392,7 @@ func _refresh_details() -> void:
 		for scope in ["courtyard","garden"]:
 			var place := _button("Decorate inner circle" if scope == "courtyard" else "Place in Garden 01",func() -> void: placement_requested.emit(item.id,scope),true)
 			place.name = "Place" if scope == "courtyard" else "PlaceGarden"
-			place.disabled = not store.readable or world == null
+			place.disabled = not store.readable or world == null or ((item.has("template") or item.id=="candle") and store.count(item.id)<1)
 			details.add_child(place)
 			if scope == "courtyard": details.move_child(place,2 if item.has("latin") else 1)
 	elif Store.Designs.source(item.id) == "straw_hat":
@@ -422,16 +423,19 @@ func _craft(id: String) -> void:
 	status.text = "Crafted "+Catalog.by_id(id).name if success else store.last_error
 
 func _buy(id: String) -> void:
+	store = Store.new()
 	var success: bool = store.buy(id)
 	refresh()
 	status.text = "%s added to your backpack." % Catalog.by_id(id).name if success else store.last_error
 
 func _pin(id: String) -> void:
+	store = Store.new()
 	var success: bool = store.favorite(id)
 	refresh()
 	if not success: status.text = store.last_error
 
 func _retrieve(index: int) -> void:
+	store = Store.new()
 	if store.retrieve(index):
 		if world != null: world.market_garden.reload_items()
 		refresh()
@@ -446,6 +450,8 @@ func _show_placed() -> void:
 		if int(stock.get(species, 0)) == 0: continue
 		var crop: Dictionary = Store.Harvest.CROPS[species]
 		details.add_child(_button("%s ×%d · Sell one for %d Runes" % [crop.name, stock[species], crop.runes], _sell_harvest.bind(species)))
+	if stock.get("basil",0)>0:
+		details.add_child(_button("Root a basil sprig · 1 seedling",_root_cutting))
 	if stock.values().any(func(count) -> bool: return int(count) > 0):
 		details.add_child(_text("Purse · %d Runes" % store.data.runes, 14, Color("425b3c")))
 	if store.data.placed.is_empty():
@@ -458,7 +464,7 @@ func _show_placed() -> void:
 		var plant := Growth.species(item.id)
 		var display_name: String = item.name
 		if not plant.is_empty():
-			display_name = Catalog.by_id(plant).name
+			if not item.has("template"): display_name = Catalog.by_id(plant).name
 			var state := Growth.state(plant,Growth.age_days(placement,Time.get_unix_time_from_system()))
 			details.add_child(_text("%s · %s · %.2f m" % [display_name,state.name,state.height],14,Color("425b3c")))
 			var watered_at := int(placement.get("last_watered_at", 0))
@@ -478,6 +484,7 @@ func _show_placed() -> void:
 		details.add_child(_button("Return %s · %.2f m up" % [display_name,Store.Stack.elevation(placement)],_retrieve.bind(index)))
 
 func _water(index: int) -> void:
+	store = Store.new()
 	if store.water(index):
 		_show_placed()
 		status.text = "Watering recorded for this planting."
@@ -485,13 +492,23 @@ func _water(index: int) -> void:
 		status.text = store.last_error
 
 func _harvest(index: int) -> void:
+	store = Store.new()
 	if store.harvest(index):
 		_show_placed()
 		status.text = "Harvest added to your backpack."
 	else:
 		status.text = store.last_error
 
+func _root_cutting() -> void:
+	store = Store.new()
+	if store.root_basil_cutting():
+		refresh()
+		_show_placed()
+		status.text = "Basil seedling added to the Backpack."
+	else: status.text = store.last_error
+
 func _sell_harvest(species: String) -> void:
+	store = Store.new()
 	if store.sell_harvest(species):
 		_show_placed()
 		status.text = "Sold one %s · %d Runes in your purse." % [Store.Harvest.CROPS[species].name.to_lower(), store.data.runes]
