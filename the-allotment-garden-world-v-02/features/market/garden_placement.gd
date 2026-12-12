@@ -40,6 +40,47 @@ var stack_button: Button
 var candidate_elevation := 0.0
 var candidate_supports: Array = []
 
+var starters := {}
+var starter_roots := {}
+var beds: Array[Vector2] = []
+var glasshouse := Vector2.INF
+
+func _register_starters(scope: String) -> void:
+	for child in areas[scope].get_children():
+		if not child is Node3D: continue
+		var point := Vector2(child.position.x,child.position.z)
+		match child.get_meta("garden_asset",""):
+			"bed": beds.append(point)
+			"greenhouse": glasshouse = point
+		if not child.has_meta("starter"): continue
+		var uid := ("%s:%.3f:%.3f" % [scope,point.x,point.y]).sha256_text().left(24)
+		starters[uid] = {"id":child.item_id,"uid":uid,"area":scope,"x":point.x,"z":point.y,
+			"angle":0,"soil_y":child.position.y,"tint":child.blossom_tint.to_html(),
+			"ground_y":terrains[scope].sample_height(point),"indoor":scope=="garden" and child.position.y>1,
+			"growth":Growth.new_record(child.item_id,Time.get_unix_time_from_system())}
+		areas[scope].remove_child(child)
+		child.queue_free()
+
+func _soil(id: String, point: Vector2, scope: String) -> Dictionary:
+	var species := Growth.species(id)
+	if species.is_empty(): return {}
+	if scope == "garden":
+		var offset := (point-glasshouse).abs()
+		if offset.x < 1.45 and offset.y < 1.9 and BASE_RADII.has(species):
+			if offset.y < 1.32: return {"soil_y":terrains.garden.sample_height(point),"indoor":true}
+			for i in 3:
+				if point.distance_to(glasshouse+Vector2((i-1)*.8,-1.7)) < .12:
+					return {"soil_y":1.06,"indoor":true}
+		for center in beds:
+			var local := (point-center).abs()
+			if local.x < 1.38 and local.y < 1.52 and (BASE_RADII.has(species) or species in ["rose","lavender"]):
+				return {"soil_y":.38}
+	if species in ["basil","daisy","cosmos"]:
+		for pot in store.data.placed:
+			if pot.id == "planter" and pot.has("uid") and pot.get("area","garden")==scope and point.distance_to(Vector2(pot.x,pot.z)) < .16:
+				return {"soil_y":Stack.bottom_y(pot)+.37,"pot":pot.uid}
+	return {}
+
 func configure(target_world: Node3D) -> void:
 	world = target_world
 	areas = {"garden":world.get_node("Garden_01"),"courtyard":world.get_node("CircularCourtyard")}
@@ -51,6 +92,9 @@ func configure(target_world: Node3D) -> void:
 		root.name = "PurchasedItems"
 		areas[scope].add_child(root)
 		roots[scope] = root
+		starter_roots[scope] = Node3D.new()
+		areas[scope].add_child(starter_roots[scope])
+		_register_starters(scope)
 	_select_area("courtyard")
 	reload_items()
 
@@ -62,23 +106,28 @@ func _select_area(scope: String) -> void:
 
 func reload_items() -> void:
 	store = Store.new()
-	for root in roots.values():
+	for root in roots.values()+starter_roots.values():
 		for child in root.get_children():
 			root.remove_child(child)
 			child.queue_free()
-	for placement in store.data.placed:
+	var records: Array = store.data.placed.duplicate()
+	for uid in starters:
+		if not store.data.get("adopted",{}).has(uid): records.append(starters[uid])
+	for placement in records:
 		var scope: String = placement.get("area","garden")
 		var point := Vector2(placement.x,placement.z)
 		var item := Catalog.by_id(placement.id)
-		if not _terrain_allowed(item,point,scope): continue
+		if not placement.has("soil_y") and not _terrain_allowed(item,point,scope): continue
 		var model := _model(placement.id)
 		if not Growth.species(placement.id).is_empty():
 			model.growth_age_days = Growth.age_days(placement,Time.get_unix_time_from_system())
 			model.set_meta("growth_record",placement)
-		model.position = Vector3(point.x,terrains[scope].sample_height(point)+Stack.elevation(placement),point.y)
+		model.position = Vector3(point.x,placement.get("soil_y",terrains[scope].sample_height(point)+Stack.elevation(placement)),point.y)
+		if placement.has("tint"): model.blossom_tint = Color(placement.tint)
 		model.rotation.y = placement.angle
 		model.set_meta("placement_record",placement)
-		roots[scope].add_child(model)
+		var parent: Node3D = starter_roots[scope] if starters.has(placement.get("uid","")) else roots[scope]
+		parent.add_child(model)
 		preload("res://features/avatar/world_collisions.gd").install(model)
 
 	refresh_vines()
@@ -180,6 +229,8 @@ func _move_plant(point: Vector2, rotation: float, target: int = -1) -> bool:
 		record.z = point.y
 		record.ground_y = terrain.sample_height(point)
 		record.angle = rotation
+		for key in ["soil_y","indoor","pot"]: record.erase(key)
+		record.merge(_soil(item_id,point,area))
 		if not store._commit(next): return false
 		if target < 0:
 			move_history.resize(move_cursor+1)
@@ -263,8 +314,12 @@ static func separation(a: Dictionary, b: Dictionary) -> float:
 
 func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array = []) -> bool:
 	var item := Catalog.by_id(id)
-	if not _terrain_allowed(item,point) or not is_finite(elevation) or elevation < 0 or elevation+Stack.size(id).y > Stack.MAX_HEIGHT: return false
-	var bottom: float = terrain.sample_height(point)+elevation
+	var soil := _soil(id,point,area)
+	if (soil.is_empty() and not _terrain_allowed(item,point)) or not is_finite(elevation) or elevation < 0 or elevation+Stack.size(id).y > Stack.MAX_HEIGHT: return false
+	var bottom: float = soil.get("soil_y",terrain.sample_height(point)+elevation)
+	for uid in starters:
+		var starter: Dictionary = starters[uid]
+		if starter.area == area and not store.data.get("adopted",{}).has(uid) and point.distance_to(Vector2(starter.x,starter.z)) < .18: return false
 	if elevation > 0:
 		var required := Stack.supports_for(id,point,angle,bottom,store.data.placed,area)
 		var provided: Array = supports.duplicate()
@@ -275,7 +330,9 @@ func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array
 	var training := Vines.nearby_support(id,point,bottom,store.data.placed,area) if elevation == 0 else {}
 	for placement in store.data.placed:
 		if placement.get("area","garden") != area: continue
+		if soil.has("pot") and placement.get("uid","")==soil.pot: continue
 		if moving_uid != "" and placement.get("uid","") == moving_uid: continue
+		if soil.has("pot") and placement.get("pot","")==soil.pot: return false
 		if not training.is_empty() and training.uid == placement.get("uid",""): continue
 		if Vines.is_vine(placement.id) and elevation == 0:
 			var prospective := {"id":id,"x":point.x,"z":point.y,"angle":angle,"ground_y":bottom,"area":area,"uid":"candidate"}
@@ -294,13 +351,13 @@ func place_at(point: Vector2, elevation: float = 0.0, supports: Array = []) -> b
 	if not active or not allowed(item_id,point,elevation,supports): return false
 	if moving_uid != "": return _move_plant(point,angle)
 	var ground: float = terrain.sample_height(point)
-	if not store.place(item_id,point,angle,area,elevation,supports,ground): return false
+	if not store.place(item_id,point,angle,area,elevation,supports,ground,_soil(item_id,point,area)): return false
 	var model := _model(item_id)
 	if not Growth.species(item_id).is_empty():
 		var record: Dictionary = store.data.placed[-1]
 		model.growth_age_days = Growth.age_days(record,Time.get_unix_time_from_system())
 		model.set_meta("growth_record",record)
-	model.position = Vector3(point.x,ground+elevation,point.y)
+	model.position = Vector3(point.x,store.data.placed[-1].get("soil_y",ground+elevation),point.y)
 	model.rotation.y = angle
 	model.set_meta("placement_record",store.data.placed[-1])
 	placed_root.add_child(model)
@@ -351,7 +408,7 @@ func _process(delta: float) -> void:
 	var valid := candidate != null and allowed(item_id,candidate,candidate_elevation,candidate_supports)
 	if valid != ghost_valid: _tint_ghost(valid)
 	if candidate != null:
-		ghost.position = Vector3(candidate.x,terrain.sample_height(candidate)+candidate_elevation,candidate.y)
+		ghost.position = Vector3(candidate.x,_soil(item_id,candidate,area).get("soil_y",terrain.sample_height(candidate)+candidate_elevation),candidate.y)
 		ghost.rotation.y = angle
 	var destination := "the inner circle" if area == "courtyard" else "Garden 01"
 	hint.text = "%s · %s · %.2f m above ground\n%s · WASD: pan · Wheel: zoom" % [Catalog.by_id(item_id).name,"Stack" if stack_mode else "Ground",candidate_elevation,"Click to place in "+destination if valid else "Choose a supported top or open ground; keep routes clear"]
@@ -393,7 +450,7 @@ func finish() -> void:
 func refresh_growth(now: float = -1.0) -> void:
 	var real_clock := now < 0
 	if now < 0: now = Time.get_unix_time_from_system()
-	for root in roots.values():
+	for root in roots.values()+starter_roots.values():
 		for model in root.get_children():
 			if not model.has_meta("growth_record"): continue
 			var record: Dictionary = model.get_meta("growth_record")
@@ -412,7 +469,7 @@ func save_growth_progress() -> bool:
 	var changed := false
 	var now := Time.get_unix_time_from_system()
 	var observed := {}
-	for root in roots.values():
+	for root in roots.values()+starter_roots.values():
 		if not is_instance_valid(root): continue
 		for model in root.get_children():
 			if not model.has_meta("growth_record"): continue

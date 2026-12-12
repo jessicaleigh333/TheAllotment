@@ -75,3 +75,17 @@ static func validate_profiles() -> bool:
 		if id in Woody.LEGACY_IDS: continue
 		if not Woody.valid_profile(PLANTS[id]): return false
 	return true
+
+# A reversible moisture estimate. No offline damage or changes to species age knots.
+static func conditions(record: Dictionary, now: int, weather: Dictionary) -> Dictionary:
+	var inside: bool = record.get("indoor",false)
+	var ventilation := .35 if inside else 1.0
+	var transmission := .8 if inside else 1.0
+	var humidity := .7 if inside else .5
+	var temperature := float(weather.get("temperature_c",18))+4*(1-ventilation)
+	var drying := maxf(2,temperature)*transmission*(1-humidity)*(1+ventilation)
+	var days := maxf(0,now-float(record.get("last_watered_at",record.get("growth",{}).get("started_at",now))))/86400
+	var moisture := maxf(0,float(record.get("moisture",50))-days*drying)
+	if not inside and weather.get("condition_index",-1) in [3,4]: moisture = maxf(65,moisture)
+	var threshold := 20 if species(record.id)=="lavender" else 35
+	return {"moisture":roundi(moisture),"status":"Needs water" if moisture<threshold else "Hydrated"}

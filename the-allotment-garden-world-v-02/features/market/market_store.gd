@@ -48,6 +48,7 @@ func _valid(value: Variant) -> bool:
 			if not (age is int or age is float) or not is_finite(float(age)) or age < 0 or age >= 100000: return false
 	for id in value.owned:
 		if Catalog.by_id(id).is_empty() or not _whole(value.owned[id],0,999): return false
+	if not value.get("adopted",{}) is Dictionary: return false
 	var seen := {}
 	for id in value.favorites:
 		if not id is String or Catalog.by_id(id).is_empty() or seen.has(id): return false
@@ -56,12 +57,13 @@ func _valid(value: Variant) -> bool:
 		if not placement is Dictionary or not Catalog.placeable(Catalog.by_id(str(placement.get("id","")))): return false
 		if placement.get("area","garden") not in ["garden","courtyard"]: return false
 		if placement.has("growth") and (Growth.species(placement.id).is_empty() or not Growth.valid_record(placement.growth)): return false
+		if not _whole(placement.get("moisture",50),0,100): return false
 		if placement.has("last_watered_at"):
 			if Growth.species(placement.id).is_empty() or not _whole(placement.last_watered_at, 1, 253402300799): return false
 		if placement.has("last_harvested_at"):
 			if not placement.has("growth") or not Harvest.CROPS.has(Growth.species(placement.id)): return false
 			if not _whole(placement.last_harvested_at, 1, 253402300799): return false
-		for key in ["elevation","ground_y"]:
+		for key in ["elevation","ground_y","soil_y"]:
 			if placement.has(key):
 				var value_at_key = placement[key]
 				if not (value_at_key is int or value_at_key is float) or not is_finite(float(value_at_key)): return false
@@ -98,12 +100,13 @@ func favorite(id: String) -> bool:
 	else: return _fail("Your six common-item slots are full. Unpin one first.")
 	return _commit(next)
 
-func place(id: String, point: Vector2, angle: float, area: String = "garden", elevation: float = 0.0, supports: Array = [], ground_y: float = 0.0) -> bool:
+func place(id: String, point: Vector2, angle: float, area: String = "garden", elevation: float = 0.0, supports: Array = [], ground_y: float = 0.0, soil: Dictionary = {}) -> bool:
 	if not Catalog.placeable(Catalog.by_id(id)): return _fail("Choose a plant or decoration.")
 	if data.placed.size() >= 500: return _fail("This local garden has reached its item limit.")
 	var next := data.duplicate(true)
 	next.owned[id] = maxi(0,count(id)-1)
 	var placement := {"id":id,"x":point.x,"z":point.y,"angle":angle,"area":area,"uid":Crypto.new().generate_random_bytes(12).hex_encode(),"ground_y":ground_y}
+	placement.merge(soil)
 	if elevation > 0:
 		placement.elevation = elevation
 		placement.supports = supports.duplicate()
@@ -129,6 +132,14 @@ func ensure_placement_ids(sample_ground: Callable) -> bool:
 			changed = true
 	return _commit(next) if changed else readable
 
+func adopt(record: Dictionary) -> bool:
+	var next := data.duplicate(true)
+	if not next.has("adopted"): next.adopted = {}
+	if next.adopted.has(record.uid): return false
+	next.adopted[record.uid] = true
+	next.placed.append(record.duplicate(true))
+	return _commit(next)
+
 func water(index: int) -> bool:
 	if not readable: return false
 	if index < 0 or index >= data.placed.size() or Growth.species(data.placed[index].id).is_empty():
@@ -138,6 +149,7 @@ func water(index: int) -> bool:
 		return _fail("Watering is already recorded at a later or equal time.")
 	var next := data.duplicate(true)
 	next.placed[index].last_watered_at = now
+	next.placed[index].moisture = 100
 	_observe(next, "water", Growth.species(next.placed[index].id), now)
 	return _commit(next)
 
@@ -183,7 +195,7 @@ func retrieve(index: int) -> bool:
 	if index < 0 or index >= data.placed.size(): return false
 	var uid: String = data.placed[index].get("uid","")
 	for record in data.placed:
-		if not uid.is_empty() and record.get("supports",[]).has(uid):
+		if not uid.is_empty() and (record.get("supports",[]).has(uid) or record.get("pot","")==uid):
 			return _fail("Remove the pieces above this support first.")
 	var id: String = data.placed[index].id
 	var plant := Growth.species(id)

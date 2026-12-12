@@ -30,8 +30,9 @@ func rebuild(age: float = -1.0) -> void:
    set_meta("woody_growth_id",plant)
   Art.attach(self,plant+"@growing" if Growth.Woody.PROFILES.has(plant) else plant,current_stage,blossom_tint,state if Growth.Woody.PROFILES.has(plant) else {})
  else:
-  Art.attach(self,item_id)
+  Art.attach(self,"open_pot" if item_id == "planter" else item_id)
   dimensions = Art.Woodland.SIZES.get(item_id,Art.Rustic.SIZES.get(item_id,Art.Enchanted.SIZES.get(item_id,Art.Roman.SIZES.get(item_id,Art.French.SIZES.get(item_id,Art.Boundary.SIZES.get(item_id,Art.SIZES.get(item_id,Vector3.ONE)))))))
+ if item_id == "planter": dimensions.y = .43
  _fit_dimensions(dimensions)
  if Art.Enchanted.SIZES.has(item_id) or item_id == "fairy_light_arbor" or Art.Woodland.GLOW.has(item_id):
   var effect := preload("res://assets/garden_art/enchanted_glow.gd").new()

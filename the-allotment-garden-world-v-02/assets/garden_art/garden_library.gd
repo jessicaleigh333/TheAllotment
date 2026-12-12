@@ -45,7 +45,7 @@ static func attach(root: Node3D, id: String, stage: int = 4, tint: Color = Color
 		node.visibility_range_begin = [0,18,45][lod]
 		node.visibility_range_end = [18,45,0][lod]
 		root.add_child(node)
-	root.set_meta("garden_asset",id)
+	root.set_meta("garden_asset","planter" if id == "open_pot" else id)
 	if id in ["garden_gate","timber_gate"] or French.GATES.has(id) or Rustic.GATES.has(id):
 		var gate_type: String = Rustic.GATES.get(id,French.GATES.get(id,id))
 		root.set_meta("gate_timber",gate_type == "timber_gate")
@@ -228,6 +228,7 @@ static func _object(b: RefCounted, id: String, tint: Color) -> void:
 		"bench": _bench(b)
 		"rose_arch", "trellis": _trellis(b,id == "rose_arch",tint)
 		"fountain": _fountain(b)
+		"open_pot": _planter(b,false,tint,false)
 		"planter", "central_planter": _planter(b,id == "central_planter",tint)
 		"lantern": _lantern(b)
 		"watering_can": _watering_can(b)
@@ -325,7 +326,7 @@ static func _fountain(b: RefCounted) -> void:
 		var p := Vector3(cos(a)*1.04,.4,sin(a)*1.04)
 		_disk(b,p,Vector3(cos(a),0,sin(a)),.04,STONE.darkened(.08),.012)
 
-static func _planter(b: RefCounted, large: bool, tint: Color) -> void:
+static func _planter(b: RefCounted, large: bool, tint: Color, planted := true) -> void:
 	var radius := 3.2 if large else .28
 	var height := .65 if large else .43
 	var color := STONE if large else Color("b77e59")
@@ -336,7 +337,7 @@ static func _planter(b: RefCounted, large: bool, tint: Color) -> void:
 		var a := float(i)*TAU/_count(16 if large else 12,b)
 		var p := Vector3(cos(a)*radius*.78,height*.6,sin(a)*radius*.78)
 		_disk(b,p,Vector3(cos(a),0,sin(a)),.05 if large else .018,color.lightened(.06),.012)
-	if not large:
+	if not large and planted:
 		for i in range(6):
 			var a := float(i)*2.4
 			var p := Vector3(cos(a)*.13,height*.9,sin(a)*.13)
@@ -475,7 +476,7 @@ static func _building(b: RefCounted, id: String, tint: Color) -> void:
 		b.box(Vector3(0,.8,-1.7),Vector3(2.6,.1,.5),.02,3,WOOD)
 		for i in range(3):
 			b.lathe(PackedVector2Array([Vector2(.1,0),Vector2(.15,.2),Vector2(.15,.22)]),Vector3(-.8+i*.8,.85,-1.7),4,Color("b47e59"),16)
-			for j in range(5): b.leaf(Vector3(-.8+i*.8,1.04,-1.7),Vector3(cos(j*2.4),.8,sin(j*2.4)),.2,.08,GREEN)
+			b.lathe(PackedVector2Array([Vector2(0,.21),Vector2(.145,.21)]),Vector3(-.8+i*.8,.85,-1.7),4,Color("514130"),16)
 	var roof_role := 4 if id == "shed" else 10
 	for side in [-1.0,1.0]:
 		b.grid(PackedVector3Array([Vector3(0,3.3,-d-.15),Vector3(0,3.3,d+.15),Vector3(side*(w+.18),2.4,-d-.15),Vector3(side*(w+.18),2.4,d+.15)]),2,2,roof_role,Color("687466"))
