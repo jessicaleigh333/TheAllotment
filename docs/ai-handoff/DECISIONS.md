@@ -45,3 +45,11 @@
 - Watering is recorded as care for the current planting. No weather, moisture or pest inference modifies growth or yield.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/557dede47225180eab0b75d1eb8e5416bceb19aa)
+
+## [2026-12-12T03:50:40Z · Botanical Exchange provenance, local portal and signed offline updates tested](events/botanical-exchange-local-tested.json)
+
+- Knowledge publication cannot activate biological parameters or alter existing plants; future #60/#61 adapters require explicit version/migration acceptance.
+- Automatic numeric observations/reference leads retain unverified evidence labels; free prose and consequential/conflicting claims require human review. Scientifically verified publication is refused until independent evidence verification exists.
+- Use mountable local routes with trusted Principal injection; do not duplicate the pending central authority or import its financial stack. No scheduled research agent was modified or rescheduled.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/aacdd7822d7e712c79b2f9418a9273baa0a5e78c)
