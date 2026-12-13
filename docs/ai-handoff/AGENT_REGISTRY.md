@@ -54,3 +54,7 @@ Codex primary session completed the [playable increments and verification](../ED
 ## 2026-12-12 · Owner-authorized growth resolver integration into main
 
 The primary session reviewed the existing #71 implementation, prepared a focused main-based integration and verified the growth/scale/preview regressions. The helper, visual settings and preview are described in [the resolver guide](../PROCEDURAL_GROWTH_STAGE.md). No subagents were delegated. The broader Item Creator/workshop development history is outside this integration; native Windows/Godot 4.7 graphical acceptance remains open.
+
+## 2026-12-13 · Owner organ-visibility and mesh-validation helpers
+
+The primary session adapted the supplied helpers, added explicit grouped-model visibility with species-state overrides, and wired mesh checks into existing generation before caching. Tests cover actual nodes, malformed raw surfaces, real meshes and existing renderer regressions. See [the helper contracts](../PROCEDURAL_ORGAN_MESH_HELPERS.md). No subagents were delegated; no native graphical acceptance is claimed.

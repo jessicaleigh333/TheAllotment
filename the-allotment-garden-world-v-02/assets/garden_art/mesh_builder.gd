@@ -1,5 +1,9 @@
 extends RefCounted
 ## Indexed, UV-mapped, vertex-colored surfaces batched by material role.
+const Validator := preload("res://assets/garden_art/procedural_mesh_validator.gd")
+## Technical generation guard before model fitting; not a botanical size coefficient.
+const MAX_RAW_EXTENT_M := 4096.0
+var validation_errors := PackedStringArray()
 var surfaces := {}
 var detail := 0
 static var materials := {}
@@ -159,6 +163,8 @@ func _flip_surface(role: int, first_vertex: int, first_index: int) -> void:
 
 func mesh() -> ArrayMesh:
 	var result := ArrayMesh.new()
+	validation_errors.clear()
+	var prepared := {}
 	for role in surfaces:
 		var data: Dictionary = surfaces[role]
 		var arrays := []
@@ -168,8 +174,16 @@ func mesh() -> ArrayMesh:
 		arrays[Mesh.ARRAY_TEX_UV] = data.uv
 		arrays[Mesh.ARRAY_COLOR] = data.c
 		arrays[Mesh.ARRAY_INDEX] = data.i
+		for error in Validator.validate_surface(arrays,MAX_RAW_EXTENT_M): validation_errors.append("Role %s: %s" % [role,error])
+		prepared[role] = arrays
+	if not validation_errors.is_empty(): return result
+	for role in prepared:
+		var arrays: Array = prepared[role]
 		result.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES,arrays)
 		result.surface_set_material(result.get_surface_count()-1,material(role))
+	if result.get_surface_count()>0:
+		validation_errors.append_array(Validator.validate_bounds(result.get_aabb(),MAX_RAW_EXTENT_M))
+		if not validation_errors.is_empty(): result.clear_surfaces()
 	return result
 
 

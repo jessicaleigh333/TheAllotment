@@ -38,6 +38,7 @@
 ## Development reporting
 
 - `ProceduralGrowthStage` is an appearance resolver, not a replacement growth clock or size model. Read `docs/PROCEDURAL_GROWTH_STAGE.md` before changing it; preserve current species dimensions, keep artistic settings separate from biological facts and reuse the existing woody showcase for preview.
+- Before changing organ visibility or mesh generation, read `docs/PROCEDURAL_ORGAN_MESH_HELPERS.md`. Organ phases must be explicit and grouped assets opt in; do not infer phenology from age labels or pretend legacy batches have separate organs. Preserve the mesh-builder validation gate and its diagnostics before caching.
 - Read `docs/ai-handoff/LATEST.md` and `docs/ai-handoff/BACKLOG.md` when resuming work.
 - Record material milestones using `docs/ai-handoff/HANDOFF_GUIDE.md` and publish the records with the task's branch and pull request. Use reviewed development summaries in the public repository.
 - Maintain `docs/ai-handoff/AGENT_REGISTRY.md` for actual delegated agents and their assignments, deliverables, status and verification. Update it alongside milestone reports, preserve history, and explicitly disclose unavailable agent information rather than guessing.
