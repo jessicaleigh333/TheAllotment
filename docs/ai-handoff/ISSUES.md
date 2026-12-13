@@ -133,3 +133,11 @@
 - Dispatch currently maps only #29/#30; newer owner priorities need concrete task routing, and stale open PR/issue metadata needs review.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f77a1a9c53b592d7f4bf9b5bb47a74138727e1bd)
+
+## [2026-12-13T12:04:53Z · Existing official creator and care combined with current main; species scale protected](events/creator-care-main-integration-tested.json)
+
+- PR #78 awaits final current-head CI/merge at recording time; live PR state supersedes this historical milestone.
+- Winter pots/substrate/root temperatures/real germination and conserved water/soil #60/#74 remain the next playable priority.
+- Native graphical approval, material/size/studio/builder extensions, botanical visual acceptance, onboarding/Dino/pets and security/release gates remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1fd531a9f26d7b0cb488e587139cfd1387ffad8d)

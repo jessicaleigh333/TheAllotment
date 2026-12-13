@@ -94,3 +94,10 @@
 - Codex: audited live GitHub and fetched branches, inspected existing worktrees and active code/handoffs, reconciled newer #68 comments and #74, and documented completed development work separately from main and remaining acceptance.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f77a1a9c53b592d7f4bf9b5bb47a74138727e1bd)
+
+## [2026-12-13T12:04:53Z · Existing official creator and care combined with current main; species scale protected](events/creator-care-main-integration-tested.json)
+
+- Owner: approved proceeding with the audited priorities after all branches and remaining work were reconciled.
+- Codex: merged the green documentation audit #77, reused the existing #68/#70 implementation in a current-main integration, corrected the living-scale mismatch and verified combined behavior rather than rebuilding the tool.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1fd531a9f26d7b0cb488e587139cfd1387ffad8d)

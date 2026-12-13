@@ -163,3 +163,13 @@
 - Identified a concrete reconciliation gap: current creator dimensions apply across templates; living-plant/wildlife arbitrary resizing must be disallowed while retaining unrestricted developer access.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f77a1a9c53b592d7f4bf9b5bb47a74138727e1bd)
+
+## [2026-12-13T12:04:53Z · Existing official creator and care combined with current main; species scale protected](events/creator-care-main-integration-tested.json)
+
+- Integration merge 98975a6 plus source 1fd531a restore official creator, care/site targeting, simplified local apiary/candle/stall, lantern/fountain effects alongside main's growth/organ/mesh helpers.
+- All event files from both histories were preserved; generated handoff reports were regenerated from the union. AGENTS, creator guide and docs/CREATOR_CARE_INTEGRATION.md describe current access and domain boundaries.
+- Shared Stack.can_resize rule keeps living dimensions species-driven and the existing hat fitted; editor, direct official writer, model/collision-scale reset, master metadata and mature footprint paths follow it.
+- Legacy recipe bytes remain readable and preserved; ignored arbitrary living scale is normalized only in an opened editor draft. Nonliving dimension controls remain available.
+- New verify_creator_scale test runs in the disposable official-writer fixture and is covered by CI triggers; no scene/terrain redesign or new living species was added.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1fd531a9f26d7b0cb488e587139cfd1387ffad8d)

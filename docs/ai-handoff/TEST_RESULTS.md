@@ -193,3 +193,15 @@
 - No fresh gameplay, rendered performance, security certification, physical-device or owner-machine checks were performed.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f77a1a9c53b592d7f4bf9b5bb47a74138727e1bd)
+
+## [2026-12-13T12:04:53Z · Existing official creator and care combined with current main; species scale protected](events/creator-care-main-integration-tested.json)
+
+- PASS — final python -m tools.item_catalog.check_creator: actual HUD create/edit/duplicate, separate-process write/read, tracked diff with base/unrelated records preserved, second profile, stale/locked/corrupt/missing-checkout guards and real exported-PCK write refusal.
+- PASS — all 16 existing growth profiles at five age knots through actual models, immutable living controls, direct-write rejection, effective physical metadata, original mature footprints, preserved legacy recipe values and cleared reused-preview collision scale.
+- PASS — composed existing catalog regression coverage: 15 initial suites plus corrected catalog rerun; additional vertical-building, vines, plant care/harvest, guides, layouts and avatar suites. Across catalog/extra/creator runners, 28 unique Godot suites and three official write/read/export checks passed.
+- FIXED — initial catalog test caught float32 rounding introduced in nonliving metadata; preserved original numeric values and reran the catalog successfully. CI will rerun the complete combined suite.
+- PASS — all 48 Python item-catalog/botanical tests after installing the already-declared CairoSVG dependency into an isolated environment; initial missing-dependency failure was environmental.
+- PASS — handoff check, staged whitespace checks, unchanged main.tscn and unchanged imported base/authored catalog files after acceptance tests. Tests used isolated profile directories/disposable catalogs, not player saves.
+- LIMIT — current verification is Linux Godot 4.6.3; no fresh graphical/native Windows or physical-device acceptance. Desktop-control tools/display were unavailable in this chat.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1fd531a9f26d7b0cb488e587139cfd1387ffad8d)

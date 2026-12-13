@@ -128,3 +128,13 @@
 - Separate private/offline prototypes from authoritative shared economy and production security approval; no feature merges, deployment, purchases or destructive cleanup are authorized by this audit itself.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f77a1a9c53b592d7f4bf9b5bb47a74138727e1bd)
+
+## [2026-12-13T12:04:53Z · Existing official creator and care combined with current main; species scale protected](events/creator-care-main-integration-tested.json)
+
+- Retain one official item framework for future merchandise, stable IDs and catalog writer safeguards; development access remains unrestricted.
+- Unrestricted authoring access does not imply arbitrary biological scaling. Species age/dimensions, saved growth and mature clearance stay authoritative across all effective paths.
+- Preserve raw legacy recipe data without applying unsupported living scale; fitted wearables are separate from placed-object resizing. New wildlife/garment-fit systems remain separate work.
+- Do not merge the older #66 candidate over this integration; estate/harvest/atrium changes need deliberate follow-on reconciliation.
+- Do not describe starter moisture/indoor estimates or local production as complete #60/#74 science, finished studios, full #61 generator, authoritative shared economy or production security.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1fd531a9f26d7b0cb488e587139cfd1387ffad8d)
