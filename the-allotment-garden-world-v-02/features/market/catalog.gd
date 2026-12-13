@@ -46,7 +46,7 @@ static func by_id(id: String) -> Dictionary:
 		var recipe: Dictionary = Designs.active[id]
 		item.merge(recipe,true)
 		item.id = id
-		if item.radius>0:
+		if item.radius>0 and preload("res://features/market/stack_rules.gd").can_resize(recipe.template):
 			item.radius = maxf(recipe.width,recipe.depth)*.5+.05
 	return item.duplicate(true)
 

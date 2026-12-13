@@ -57,6 +57,7 @@ func number(key: String,title: String,low: float,high: float,step: float) -> voi
 	field.max_value = high
 	field.step = step
 	field.value = draft[key]
+	field.set_meta("recipe_field",key)
 	field.value_changed.connect(func(value):
 		draft[key] = value
 		if key!="price": preview())
@@ -70,6 +71,10 @@ func load_template(id: String) -> void:
 		"description":item.description,"price":item.get("price",0) if item.has("template") else 0,"flavor":"","width":size_m.x,"height":size_m.y,
 		"depth":size_m.z,"material":"Original","color":"ffffff","brightness":1,"volume":.14,"ingredients":item.get("ingredients",{}).duplicate(true)}
 	draft.merge(Designs.active.get(id,{}).duplicate(true),true)
+	var resize := Store.Stack.can_resize(draft.template)
+	if not resize:
+		var fixed := Store.Stack.original_size(draft.template)
+		draft.merge({"width":fixed.x,"height":fixed.y,"depth":fixed.z},true)
 	for key in ["name","description","flavor","category"]:
 		var field := LineEdit.new()
 		field.max_length = 1024
@@ -77,7 +82,10 @@ func load_template(id: String) -> void:
 		field.text_changed.connect(func(value): draft[key] = value)
 		row("Flavor text" if key=="flavor" else key.capitalize(),field)
 	number("price","Price · Runes",0,10000000,1)
-	for key in ["width","height","depth"]: number(key,key.capitalize()+" · m",.01,50,.001)
+	if resize:
+		for key in ["width","height","depth"]: number(key,key.capitalize()+" · m",.01,50,.001)
+	else:
+		form.add_child(screen._text("Plant size follows its species and real-time growth." if not Store.Growth.species(draft.template).is_empty() else "This wearable fits the avatar; object resizing is unavailable.",14))
 	var color := ColorPickerButton.new()
 	color.edit_alpha = false
 	color.color = Color(draft.color)

@@ -69,7 +69,7 @@ func _initialize():
         godot("export-save-limitation", "--main-pack", str(pack), "--script", str(export_check))
         # Existing creator test runs against an independent profile and catalog fixture.
         authored.write_text(json.dumps(baseline))
-        for suite in ["verify_item_editor", "verify_workshop", "verify_water_light", "verify_living_sites"]:
+        for suite in ["verify_item_editor", "verify_creator_scale", "verify_workshop", "verify_water_light", "verify_living_sites"]:
             for key, folder in [("XDG_DATA_HOME", "data"), ("XDG_CONFIG_HOME", "config"), ("XDG_CACHE_HOME", "cache")]:
                 path = root / (suite + "-" + folder)
                 path.mkdir()

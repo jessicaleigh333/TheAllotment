@@ -12,8 +12,14 @@ const MAX_HEIGHT := 24.0
 const EPS := .018
 
 static func size(id: String) -> Vector3:
- if Designs.active.has(id): return Designs.dimensions(Designs.active[id])
- return original_size(id)
+ var source := Designs.source(id)
+ if can_resize(source) and Designs.active.has(id): return Designs.dimensions(Designs.active[id])
+ return original_size(source)
+
+## Access to authoring stays free. Living dimensions belong to growth data;
+## the existing hat fits the avatar and is not a scalable placed object.
+static func can_resize(id: String) -> bool:
+ return Growth.species(id).is_empty() and Designs.source(id) != "straw_hat"
 
 static func original_size(id: String) -> Vector3:
  if id=="planter": return Vector3(.55,.43,.55)

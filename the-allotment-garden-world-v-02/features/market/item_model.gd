@@ -1,5 +1,6 @@
 extends Node3D
 const Designs := preload("res://features/market/designs.gd")
+const Stack := preload("res://features/market/stack_rules.gd")
 ## Shared UV-mapped art meshes; size and growth are independent of mesh detail.
 @export var item_id := "rose"
 @export var growth_age_days := -1.0
@@ -18,7 +19,7 @@ func _ready() -> void:
 
 func rebuild(age: float = -1.0) -> void:
  for child in get_children(): child.free()
- for key in ["woody_growth_state","woody_growth_id"]:
+ for key in ["woody_growth_state","woody_growth_id","design_scale"]:
   if has_meta(key): remove_meta(key)
  current_growth_state = {}
  var recipe: Dictionary = draft if not draft.is_empty() else Designs.active.get(item_id,{})
@@ -46,8 +47,10 @@ func rebuild(age: float = -1.0) -> void:
  if source in ["honey","wick","wax"]: dimensions = Vector3(.08,.1,.08)
  if source == "candle": dimensions = Vector3(.09,.2,.09)
  if not recipe.is_empty():
-  set_meta("design_scale",Designs.dimensions(recipe)/preload("res://features/market/stack_rules.gd").original_size(source))
-  dimensions *= Designs.dimensions(recipe)/preload("res://features/market/stack_rules.gd").original_size(source)
+  if Stack.can_resize(source):
+   var factor := Designs.dimensions(recipe)/Stack.original_size(source)
+   set_meta("design_scale",factor)
+   dimensions *= factor
   Designs.finish(self,recipe)
  if not plant.is_empty(): current_growth_state.height = dimensions.y
  _fit_dimensions(dimensions)

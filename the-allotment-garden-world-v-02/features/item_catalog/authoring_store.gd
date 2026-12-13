@@ -1,6 +1,7 @@
 extends RefCounted
 ## Official, Git-tracked authoring layer over catalog.v1.json. No player saves here.
 const Designs := preload("res://features/market/designs.gd")
+const Stack := preload("res://features/market/stack_rules.gd")
 const PATH := "res://data/items/catalog.authored.v1.json"
 var items := {}
 var error := ""
@@ -87,6 +88,9 @@ func save_locked(recipe: Dictionary, id: String, expected_revision: String, sour
 	next[id] = recipe.duplicate(true)
 	if not valid(next,sources):
 		error = "Check name, category, dimensions, template and ingredients. Recipes must not contain cycles."
+		return ""
+	if not Stack.can_resize(recipe.template) and not Designs.dimensions(recipe).is_equal_approx(Stack.original_size(recipe.template)):
+		error = "Living plants use species dimensions and wearables fit the avatar. Reopen the item to use its supported dimensions. Your draft has been kept."
 		return ""
 	document.items = next
 	var serialized := JSON.stringify(document,"  ")+"\n"

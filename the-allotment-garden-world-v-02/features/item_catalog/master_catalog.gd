@@ -3,6 +3,7 @@ extends RefCounted
 const VERSION := "1.0.0"
 const DEFAULT_PATH := "res://data/items/catalog.v1.json"
 const Authoring := preload("res://features/item_catalog/authoring_store.gd")
+const Stack := preload("res://features/market/stack_rules.gd")
 var items := {}
 var assets := {}
 var behaviors := {}
@@ -31,9 +32,14 @@ func load_authored() -> void:
 		var listing: Dictionary = source.get("legacy_shop_data",{"id":recipe.template,"name":recipe.name,"description":recipe.description,"category":recipe.category,"price":0,"icon":11,"radius":.12 if recipe.template=="candle" else 0}).duplicate(true)
 		listing.merge(recipe,true)
 		listing.id = id
-		if listing.radius>0: listing.radius = maxf(recipe.width,recipe.depth)*.5+.05
+		var resize := Stack.can_resize(recipe.template)
+		var dimensions: Array = [recipe.width,recipe.height,recipe.depth]
+		if not resize:
+			var fixed := Stack.original_size(recipe.template)
+			dimensions = [fixed.x,fixed.y,fixed.z]
+		if listing.radius>0 and resize: listing.radius = maxf(recipe.width,recipe.depth)*.5+.05
 		var actions: Array = source.get("behavior_ids",["market.acquire","inventory.retrieve","placement.world"] if recipe.template=="candle" else ["market.acquire"])
-		item.merge({"item_id":id,"name":recipe.name,"description":recipe.description,"domain":"shop","category_id":"shop:"+recipe.category,"source_path":"data/items/catalog.authored.v1.json","revision":Authoring.revision(recipe),"implementation_status":"functional_local_authored_item","asset_bindings":source.get("asset_bindings",[]),"behavior_ids":actions,"legacy_shop_data":listing,"variant_parameters":recipe.duplicate(true),"physical":{"dimensions_m":[recipe.width,recipe.height,recipe.depth]},"shop_listing":{"effective_price":recipe.price,"currency":"Runes"}},true)
+		item.merge({"item_id":id,"name":recipe.name,"description":recipe.description,"domain":"shop","category_id":"shop:"+recipe.category,"source_path":"data/items/catalog.authored.v1.json","revision":Authoring.revision(recipe),"implementation_status":"functional_local_authored_item","asset_bindings":source.get("asset_bindings",[]),"behavior_ids":actions,"legacy_shop_data":listing,"variant_parameters":recipe.duplicate(true),"physical":{"dimensions_m":dimensions},"shop_listing":{"effective_price":recipe.price,"currency":"Runes"}},true)
 		if id!=recipe.template and items.has(recipe.template): item.parent_id = recipe.template
 		items[id] = item
 	categories.clear()

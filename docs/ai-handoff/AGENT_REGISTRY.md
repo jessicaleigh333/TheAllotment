@@ -73,3 +73,7 @@ Codex primary session audited existing branches and the available clean checkout
 ## 2026-12-12 · Issue #69 implementation follow-up
 
 The primary Codex session extended the existing creator to write the [official authored catalog](../ITEM_CREATOR_OFFICIAL_CATALOG.md), preserving legacy designs and the existing base catalog. Verification uses isolated Godot processes and a disposable Git checkout. No subagents were delegated. Native Windows/Godot 4.7 visual acceptance remains open.
+
+## 2026-12-13 · Current-main creator/care integration
+
+The primary session combined existing #68/#70 code with current main and its growth/organ/mesh helpers, retained both event histories, and corrected living-size controls across editor, save, model and metadata/placement paths. See [the integration handoff](../CREATOR_CARE_INTEGRATION.md) and its live PR for verification/merge state. No subagents were delegated; native graphical acceptance and the larger #60/#74/studio backlog remain separate.
