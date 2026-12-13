@@ -1,0 +1,45 @@
+{
+  "items": {
+    "design_4dcce3d65aab889f73c5cb12": {
+      "brightness": 0.8,
+      "category": "Decor",
+      "color": "edcd87",
+      "depth": 0.085,
+      "description": "A warm honey-colored beeswax pillar for quiet garden evenings.",
+      "flavor": "",
+      "height": 0.24,
+      "ingredients": {
+        "wax": 1,
+        "wick": 1
+      },
+      "material": "Wax",
+      "name": "Honey pillar candle",
+      "price": 18.0,
+      "template": "candle",
+      "version": 1.0,
+      "volume": 0.14,
+      "width": 0.085
+    },
+    "design_b366b9552b8f7f9c0a88907c": {
+      "brightness": 0.8,
+      "category": "Decor",
+      "color": "c9848e",
+      "depth": 0.085,
+      "description": "A warm honey-colored beeswax pillar for quiet garden evenings.",
+      "flavor": "",
+      "height": 0.24,
+      "ingredients": {
+        "wax": 1.0,
+        "wick": 1.0
+      },
+      "material": "Wax",
+      "name": "Rose pillar candle",
+      "price": 18.0,
+      "template": "candle",
+      "version": 1.0,
+      "volume": 0.14,
+      "width": 0.085
+    }
+  },
+  "schema_version": 1.0
+}

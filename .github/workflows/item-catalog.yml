@@ -8,6 +8,12 @@ on:
       - 'the-allotment-garden-world-v-02/assets/**'
       - 'the-allotment-garden-world-v-02/data/items/**'
       - 'the-allotment-garden-world-v-02/tests/verify_item_catalog.gd'
+      - 'the-allotment-garden-world-v-02/tests/verify_item_editor.gd'
+      - 'the-allotment-garden-world-v-02/tests/verify_creator_scale.gd'
+      - 'the-allotment-garden-world-v-02/tests/verify_official_creator.gd'
+      - 'the-allotment-garden-world-v-02/tests/verify_living_sites.gd'
+      - 'the-allotment-garden-world-v-02/tests/verify_workshop.gd'
+      - 'the-allotment-garden-world-v-02/tests/verify_water_light.gd'
       - 'the-allotment-garden-world-v-02/tests/verify_procedural_growth_stage.gd'
       - 'the-allotment-garden-world-v-02/tests/verify_procedural_validation.gd'
       - '.github/workflows/item-catalog.yml'
@@ -36,6 +42,7 @@ jobs:
           echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
       - run: godot --headless --path the-allotment-garden-world-v-02 --editor --import --quit
       - run: python -m tools.item_catalog.check_godot --out .item-build/godot-tests
+      - run: python -m tools.item_catalog.check_creator --out .item-build/official-creator
       - uses: actions/upload-artifact@v4
         if: always()
         with:

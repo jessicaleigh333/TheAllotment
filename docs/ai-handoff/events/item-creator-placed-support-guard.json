@@ -1,0 +1,31 @@
+{
+  "title": "Official catalog edits protect existing placed-item supports",
+  "status": "tested",
+  "pr": 70,
+  "summary": "Added a pre-write guard for edits that would invalidate the current garden's placed-item support graph. Official create/edit/duplicate, process restart, exported-pack limitations and existing focused regressions passed again with the guard enabled.",
+  "changes": [
+    "Validate an existing-item recipe before using its dimensions, then check the current inventory/placement snapshot against the proposed definition before changing the official catalog. Reject invalid existing-item payloads and oversized placed-item edits without changing the tracked file."
+  ],
+  "tests": [
+    "PASS — python -m tools.item_catalog.check_creator --out /tmp/official-creator-release-check: full UI create/edit/duplicate/restart, second profile, legacy promotion, conflict/corruption/cycle guards, malformed existing-item edit, placed-item size guard, exported PCK and four existing focused suites.",
+    "Published CI after the export-marker audit fix passed Python, build/workbook, Godot import and all 14 Godot regressions; its new authoring acceptance step was still running when this source revision was recorded."
+  ],
+  "decisions": [
+    "Do not persist a catalog edit that would make the current garden's placement snapshot unreadable. Keep the draft and report the constraint before writing."
+  ],
+  "next": [
+    "Confirm latest-head CI and review PR #70. Native Windows/Godot 4.7 and graphical acceptance remain open; broader #68 remains unfinished."
+  ],
+  "backlog": {
+    "item-creator-official-catalog": "P0 · #69 implemented and runtime/restart/export tested in PR #70, including current-garden support preservation · awaiting final CI/review/native acceptance"
+  },
+  "id": "item-creator-placed-support-guard",
+  "timestamp": "2026-12-12T13:56:48Z",
+  "branch": "docs/item-creator-audit",
+  "commit": "de8c699da11497a8722bed79014349867954a2ef",
+  "files": [
+    "docs/ITEM_CREATOR_OFFICIAL_CATALOG.md",
+    "the-allotment-garden-world-v-02/features/market/market_store.gd",
+    "the-allotment-garden-world-v-02/tests/verify_official_creator.gd"
+  ]
+}

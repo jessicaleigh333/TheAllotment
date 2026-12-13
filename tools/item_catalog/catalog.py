@@ -62,6 +62,12 @@ def scan_repository(db,repo,project):
             for target in sorted(set(re.findall(r'''res://([^"'`\s\)\],]+)''',text))):
                 target=target.rstrip(":.;")
                 if target.startswith("data/items/"):continue  # Generated output is not an input dependency.
+                if target == "project.binary":
+                    # Godot creates this packed-project marker during export. Runtime
+                    # code probes for it to refuse catalog writes in packed games;
+                    # its absence in a source checkout is expected, not a broken asset.
+                    db.execute("INSERT OR IGNORE INTO asset_reference VALUES(?,?,?,?)",(key,target,"generated_export_marker",0))
+                    continue
                 # A dynamic directory/string prefix is not a missing file.
                 if not Path(target).suffix or target.endswith(("/","+")):continue
                 try:exists=checked_file(project,target).is_file()

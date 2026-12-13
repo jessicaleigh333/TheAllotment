@@ -63,7 +63,7 @@ static func attach(root: Node3D, id: String, stage: int = 4, tint: Color = Color
 		node.visibility_range_begin = [0,18,45][lod]
 		node.visibility_range_end = [18,45,0][lod]
 		root.add_child(node)
-	root.set_meta("garden_asset",id)
+	root.set_meta("garden_asset","planter" if id == "open_pot" else id)
 	if id in ["garden_gate","timber_gate"] or French.GATES.has(id) or Rustic.GATES.has(id):
 		var gate_type: String = Rustic.GATES.get(id,French.GATES.get(id,id))
 		root.set_meta("gate_timber",gate_type == "timber_gate")
@@ -246,8 +246,15 @@ static func _object(b: RefCounted, id: String, tint: Color) -> void:
 		"bench": _bench(b)
 		"rose_arch", "trellis": _trellis(b,id == "rose_arch",tint)
 		"fountain": _fountain(b)
+		"open_pot": _planter(b,false,tint,false)
 		"planter", "central_planter": _planter(b,id == "central_planter",tint)
 		"lantern": _lantern(b)
+		"honey","wax","wick":
+			b.lathe(PackedVector2Array([Vector2.ZERO,Vector2(.04,0),Vector2(.04,.08),Vector2(.033,.09),Vector2(.033,.1),Vector2(0,.1)]),Vector3.ZERO,4,Color("e79e32") if id=="honey" else Color("edcd87"),20)
+		"candle":
+			b.lathe(PackedVector2Array([Vector2(0,0),Vector2(.045,0),Vector2(.045,.16),Vector2(.039,.162),Vector2(.01,.154),Vector2(0,.154)]),Vector3.ZERO,4,Color("ffe4a9"),32)
+			b.beam(Vector3.UP*.152,Vector3.UP*.17,.002,3,Color("432619"))
+			b.lathe(PackedVector2Array([Vector2(0,.166),Vector2(.009,.176),Vector2(.006,.188),Vector2(0,.2)]),Vector3.ZERO,8,Color("ffc552"),12)
 		"watering_can": _watering_can(b)
 		"straw_hat": _hat(b)
 		"tree", "cypress", "hedge", "shrub": _foliage(b,id)
@@ -334,16 +341,21 @@ static func _fountain(b: RefCounted) -> void:
 		if tier > 0:
 			for i in range(_count(12,b)):
 				var a := float(i)*TAU/_count(12,b)
-				var start := Vector3(cos(a)*radius*.94,y+.24,sin(a)*radius*.94)
-				var end := Vector3(cos(a)*radius*1.35,y-.55,sin(a)*radius*1.35)
-				b.tube(PackedVector3Array([start,start+Vector3(cos(a)*.10,-.12,sin(a)*.10),end]),PackedFloat32Array([.009,.006,.003]),9,Color("90c9c2"),5)
+				var path := PackedVector3Array()
+				var widths := PackedFloat32Array()
+				for step in 9:
+					var t := step/8.0
+					var reach := lerpf(radius,[0.0,.87,.49][tier],t)
+					path.append(Vector3(cos(a)*reach,lerpf(y+.30,[0.0,.425,1.305][tier],t*t),sin(a)*reach))
+					widths.append(lerpf(.014,.007,t))
+				b.tube(path,widths,14,Color("a5dfeb"),5)
 	b.lathe(PackedVector2Array([Vector2(.1,0),Vector2(.13,.06),Vector2(.08,.14),Vector2(0,.20)]),Vector3(0,1.88,0),4,STONE,20)
 	for i in range(_count(16,b)):
 		var a := float(i)*TAU/_count(16,b)
 		var p := Vector3(cos(a)*1.04,.4,sin(a)*1.04)
 		_disk(b,p,Vector3(cos(a),0,sin(a)),.04,STONE.darkened(.08),.012)
 
-static func _planter(b: RefCounted, large: bool, tint: Color) -> void:
+static func _planter(b: RefCounted, large: bool, tint: Color, planted := true) -> void:
 	var radius := 3.2 if large else .28
 	var height := .65 if large else .43
 	var color := STONE if large else Color("b77e59")
@@ -354,7 +366,7 @@ static func _planter(b: RefCounted, large: bool, tint: Color) -> void:
 		var a := float(i)*TAU/_count(16 if large else 12,b)
 		var p := Vector3(cos(a)*radius*.78,height*.6,sin(a)*radius*.78)
 		_disk(b,p,Vector3(cos(a),0,sin(a)),.05 if large else .018,color.lightened(.06),.012)
-	if not large:
+	if not large and planted:
 		for i in range(6):
 			var a := float(i)*2.4
 			var p := Vector3(cos(a)*.13,height*.9,sin(a)*.13)
@@ -493,7 +505,7 @@ static func _building(b: RefCounted, id: String, tint: Color) -> void:
 		b.box(Vector3(0,.8,-1.7),Vector3(2.6,.1,.5),.02,3,WOOD)
 		for i in range(3):
 			b.lathe(PackedVector2Array([Vector2(.1,0),Vector2(.15,.2),Vector2(.15,.22)]),Vector3(-.8+i*.8,.85,-1.7),4,Color("b47e59"),16)
-			for j in range(5): b.leaf(Vector3(-.8+i*.8,1.04,-1.7),Vector3(cos(j*2.4),.8,sin(j*2.4)),.2,.08,GREEN)
+			b.lathe(PackedVector2Array([Vector2(0,.21),Vector2(.145,.21)]),Vector3(-.8+i*.8,.85,-1.7),4,Color("514130"),16)
 	var roof_role := 4 if id == "shed" else 10
 	for side in [-1.0,1.0]:
 		b.grid(PackedVector3Array([Vector3(0,3.3,-d-.15),Vector3(0,3.3,d+.15),Vector3(side*(w+.18),2.4,-d-.15),Vector3(side*(w+.18),2.4,d+.15)]),2,2,roof_role,Color("687466"))
@@ -539,6 +551,7 @@ static func add_collision(root: Node3D) -> int:
 		"fountain": recipes = [[Vector3(0,.24,0),Vector3(2.2,.48,2.2),"cylinder"],[Vector3(0,1.15,0),Vector3(.35,1.7,.35),"cylinder"]]
 		"planter": recipes = [[Vector3(0,.22,0),Vector3(.5,.44,.5),"cylinder"]]
 		"central_planter": recipes = [[Vector3(0,.33,0),Vector3(6.4,.66,6.4),"cylinder"]]
+		"candle": recipes = [[Vector3(0,.08,0),Vector3(.09,.16,.09),"cylinder"]]
 		"lantern": recipes = [[Vector3(0,.18,0),Vector3(.20,.36,.20),"box"]]
 		"watering_can": recipes = [[Vector3(0,.16,0),Vector3(.30,.32,.30),"cylinder"]]
 		"tree", "cypress": recipes = [[Vector3(0,1.25,0),Vector3(.34,2.5,.34),"cylinder"]]
@@ -573,11 +586,12 @@ static func add_collision(root: Node3D) -> int:
 	if (Woodland.SIZES.has(source_id) or source_id in ["branch_gate","rustic_arbor","fairy_light_arbor","garden_chess_set","backyard_bowling_lane","formal_parterre"] or source_id in ["vine_pergola","iron_pavilion","espalier_screen","wall_fountain","stone_alcove","moon_arch","fairy_ring","enchanted_tree","moon_lantern","star_mobile"]) and root.has_node("Geometry"):
 		collision_parent = root.get_node("Geometry")
 	collision_parent.add_child(body)
+	var ratio: Vector3 = root.get_meta("design_scale",Vector3.ONE) if collision_parent==root else Vector3.ONE
 	for recipe in recipes:
 		var collision := CollisionShape3D.new()
 		if recipe[2] == "box":
 			var shape := BoxShape3D.new()
-			shape.size = recipe[1]
+			shape.size = recipe[1]*ratio
 			collision.shape = shape
 		elif recipe[2] == "ramp":
 			var shape := ConvexPolygonShape3D.new()
@@ -586,10 +600,10 @@ static func add_collision(root: Node3D) -> int:
 			collision.shape = shape
 		else:
 			var shape := CylinderShape3D.new()
-			shape.radius = recipe[1].x*.5
-			shape.height = recipe[1].y
+			shape.radius = recipe[1].x*.5*maxf(ratio.x,ratio.z)
+			shape.height = recipe[1].y*ratio.y
 			collision.shape = shape
-		collision.position = recipe[0]
+		collision.position = recipe[0]*ratio
 		if recipe.size() > 3: collision.rotation = recipe[3]
 		body.add_child(collision)
 	return recipes.size()

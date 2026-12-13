@@ -107,6 +107,45 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
 
+## [2026-12-12T08:34:34Z · Garden care, Backpack designs and local workshop playtest](events/issue-68-garden-workshop.json)
+
+- Linux Godot 4.6.3 ran godot --headless --editor --import and all 33 single-run headless tests with isolated HOME directories using godot --headless --script tests/verify_NAME.gd. Godot reported socket warnings during import. All 33 tests passed. Eight affected tests passed again after final changes.
+- PASS — godot --headless --script tests/verify_eden_restart.gd -- write followed by -- read in the same temporary home.
+- PASS — godot --audio-driver Dummy --script tests/verify_ground_cover_rendering.gd on a virtual display with Mesa OpenGL. Separate runtime captures showed a lit grass patch, changing water highlights and a live candle preview. The headless test measured changes in ripple scale and lamp energy and checked playback state.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9abf229aaa7ed70984b3f6e8f46d243950742f5c)
+
+## [2026-12-12T13:09:17Z · Item Creator audited; official catalog saving remains unfinished](events/item-creator-official-catalog-audit.json)
+
+- PASS — Godot 4.6.3 headless import and verify_item_editor.gd, verify_workshop.gd and verify_water_light.gd on implementation 0e24a4a, each suite in an isolated temporary HOME. All exited 0 with PASS messages. These do not prove official catalog writes or native visual acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/8f35d6651673f0e8505613a2121956efb9aaa86d)
+
+## [2026-12-12T13:50:52Z · Item Creator official catalog saving implemented and runtime verified](events/item-creator-official-catalog-implemented.json)
+
+- PASS — python -m tools.item_catalog.check_creator --out /tmp/official-creator-acceptance: Godot import; UI create, description edit, duplicate; second-process reload; dimensions/light/recipes/placement; second-profile acquisition; legacy promotion; stale-edit/cycle/lock/corruption/missing-checkout guards; actual PCK export and explicit save refusal; four existing creator/workshop/light-water/living-site suites. Unrelated authored records and original catalog bytes preserved.
+- PASS — existing 14-suite Godot catalog regression set, with targeted verify_market.gd rerun after updating its fixed pre-authoring item-count assertion. Master metadata test now includes authored items and normalizes JSON numeric types on both sides. No gameplay behavior failure remained.
+- PASS — 48 Python catalog/botanical tests using the repository requirements in a temporary virtual environment. Initial missing CairoSVG dependency was installed; complete suite then passed.
+- PASS — git diff --check. Runtime logs and actual tracked-catalog diff are retained under docs/ai-handoff/evidence/item-creator. Import/export reported the environment's socket-listener warnings; runtime assertions and export completed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)
+
+## [2026-12-12T13:54:11Z · Official creator clean regressions passed; generated export marker classified](events/item-creator-clean-regressions.json)
+
+- PASS — python -m tools.item_catalog.check_godot --out /tmp/official-published-godot: fresh import and all 14 existing Godot suites in one run, including Market and all collection tests.
+- PASS — 48 Python catalog/botanical tests rerun after the scanner correction, using /tmp/allotment-verify-venv/bin/python.
+- Initial published catalog CI failed only test_asset_reuse_and_paths because the newly added packed-game guard probes project.binary, which Godot generates during export. This was reproduced from CI logs and corrected; the workflow will be checked again on the new head.
+- An overlapping superseded local regression run was disrupted by removal of audit-generated import sidecars. The subsequent clean import/full 14-suite run passed; no gameplay change was needed for those import errors.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6445f8d881fbe1c1b7a4e17a6760849a912a7385)
+
+## [2026-12-12T13:56:48Z · Official catalog edits protect existing placed-item supports](events/item-creator-placed-support-guard.json)
+
+- PASS — python -m tools.item_catalog.check_creator --out /tmp/official-creator-release-check: full UI create/edit/duplicate/restart, second profile, legacy promotion, conflict/corruption/cycle guards, malformed existing-item edit, placed-item size guard, exported PCK and four existing focused suites.
+- Published CI after the export-marker audit fix passed Python, build/workbook, Godot import and all 14 Godot regressions; its new authoring acceptance step was still running when this source revision was recorded.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/de8c699da11497a8722bed79014349867954a2ef)
+
 ## [2026-12-12T23:59:11Z · Growth appearance resolver reviewed and tested on current main](events/procedural-growth-main-integration.json)
 
 - PASS — python -m tools.item_catalog.check_godot --out /tmp/growth-main-final-godot: all 15 Godot suites, including resolver input/geometry/cache/preview checks, existing plant/woody growth, real scale, saves, placement and collection tests.
@@ -154,3 +193,15 @@
 - No fresh gameplay, rendered performance, security certification, physical-device or owner-machine checks were performed.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f77a1a9c53b592d7f4bf9b5bb47a74138727e1bd)
+
+## [2026-12-13T12:04:53Z · Existing official creator and care combined with current main; species scale protected](events/creator-care-main-integration-tested.json)
+
+- PASS — final python -m tools.item_catalog.check_creator: actual HUD create/edit/duplicate, separate-process write/read, tracked diff with base/unrelated records preserved, second profile, stale/locked/corrupt/missing-checkout guards and real exported-PCK write refusal.
+- PASS — all 16 existing growth profiles at five age knots through actual models, immutable living controls, direct-write rejection, effective physical metadata, original mature footprints, preserved legacy recipe values and cleared reused-preview collision scale.
+- PASS — composed existing catalog regression coverage: 15 initial suites plus corrected catalog rerun; additional vertical-building, vines, plant care/harvest, guides, layouts and avatar suites. Across catalog/extra/creator runners, 28 unique Godot suites and three official write/read/export checks passed.
+- FIXED — initial catalog test caught float32 rounding introduced in nonliving metadata; preserved original numeric values and reran the catalog successfully. CI will rerun the complete combined suite.
+- PASS — all 48 Python item-catalog/botanical tests after installing the already-declared CairoSVG dependency into an isolated environment; initial missing-dependency failure was environmental.
+- PASS — handoff check, staged whitespace checks, unchanged main.tscn and unchanged imported base/authored catalog files after acceptance tests. Tests used isolated profile directories/disposable catalogs, not player saves.
+- LIMIT — current verification is Linux Godot 4.6.3; no fresh graphical/native Windows or physical-device acceptance. Desktop-control tools/display were unavailable in this chat.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1fd531a9f26d7b0cb488e587139cfd1387ffad8d)

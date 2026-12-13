@@ -40,6 +40,27 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
 
+## [2026-12-12T08:34:34Z · Garden care, Backpack designs and local workshop playtest](events/issue-68-garden-workshop.json)
+
+- The owner requested living garden plants, lighting, fountain animation and production, then unrestricted creation and editing inside the existing inventory.
+- Codex implemented and tested a local playable slice on the Eden mainline.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9abf229aaa7ed70984b3f6e8f46d243950742f5c)
+
+## [2026-12-12T13:09:17Z · Item Creator audited; official catalog saving remains unfinished](events/item-creator-official-catalog-audit.json)
+
+- Owner requested an audit of #68/#69 and existing local/branch work before any new development, with persistent decisions for future sessions.
+- Codex preserved the original clean Cloud checkout, inspected the existing development branch in a separate worktree and documented the gap between profile-local saves and official catalog authoring.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/8f35d6651673f0e8505613a2121956efb9aaa86d)
+
+## [2026-12-12T13:50:52Z · Item Creator official catalog saving implemented and runtime verified](events/item-creator-official-catalog-implemented.json)
+
+- Owner: finish the audited Item Creator work.
+- Codex: reused the existing UI, models, recipes, inventory and master catalog, implemented official saving and verified it through real Godot processes in a disposable Git checkout.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/cdd5a5ee679cae7e8f8469e9a22431d7ac0edf85)
+
 ## [2026-12-12T23:59:11Z · Growth appearance resolver reviewed and tested on current main](events/procedural-growth-main-integration.json)
 
 - Owner: if it is good, merge it into main.
@@ -73,3 +94,10 @@
 - Codex: audited live GitHub and fetched branches, inspected existing worktrees and active code/handoffs, reconciled newer #68 comments and #74, and documented completed development work separately from main and remaining acceptance.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f77a1a9c53b592d7f4bf9b5bb47a74138727e1bd)
+
+## [2026-12-13T12:04:53Z · Existing official creator and care combined with current main; species scale protected](events/creator-care-main-integration-tested.json)
+
+- Owner: approved proceeding with the audited priorities after all branches and remaining work were reconciled.
+- Codex: merged the green documentation audit #77, reused the existing #68/#70 implementation in a current-main integration, corrected the living-scale mismatch and verified combined behavior rather than rebuilding the tool.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1fd531a9f26d7b0cb488e587139cfd1387ffad8d)

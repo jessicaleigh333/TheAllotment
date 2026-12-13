@@ -1,0 +1,72 @@
+{
+  "title": "Existing official creator and care combined with current main; species scale protected",
+  "status": "tested",
+  "summary": "Combined codex/68-playtest ac9b0c8 with main 4edb426 on a focused integration branch, preserving existing implementation and both handoff histories. Added living-size protections throughout editor/writer/model/metadata/footprints while retaining unrestricted developer metadata authoring. PR #78 targets main. The broader #60/#74/studio/builder/botanical/pet/native backlog remains open.",
+  "pr": 78,
+  "conversation": [
+    "Owner: approved proceeding with the audited priorities after all branches and remaining work were reconciled.",
+    "Codex: merged the green documentation audit #77, reused the existing #68/#70 implementation in a current-main integration, corrected the living-scale mismatch and verified combined behavior rather than rebuilding the tool."
+  ],
+  "changes": [
+    "Integration merge 98975a6 plus source 1fd531a restore official creator, care/site targeting, simplified local apiary/candle/stall, lantern/fountain effects alongside main's growth/organ/mesh helpers.",
+    "All event files from both histories were preserved; generated handoff reports were regenerated from the union. AGENTS, creator guide and docs/CREATOR_CARE_INTEGRATION.md describe current access and domain boundaries.",
+    "Shared Stack.can_resize rule keeps living dimensions species-driven and the existing hat fitted; editor, direct official writer, model/collision-scale reset, master metadata and mature footprint paths follow it.",
+    "Legacy recipe bytes remain readable and preserved; ignored arbitrary living scale is normalized only in an opened editor draft. Nonliving dimension controls remain available.",
+    "New verify_creator_scale test runs in the disposable official-writer fixture and is covered by CI triggers; no scene/terrain redesign or new living species was added."
+  ],
+  "tests": [
+    "PASS — final python -m tools.item_catalog.check_creator: actual HUD create/edit/duplicate, separate-process write/read, tracked diff with base/unrelated records preserved, second profile, stale/locked/corrupt/missing-checkout guards and real exported-PCK write refusal.",
+    "PASS — all 16 existing growth profiles at five age knots through actual models, immutable living controls, direct-write rejection, effective physical metadata, original mature footprints, preserved legacy recipe values and cleared reused-preview collision scale.",
+    "PASS — composed existing catalog regression coverage: 15 initial suites plus corrected catalog rerun; additional vertical-building, vines, plant care/harvest, guides, layouts and avatar suites. Across catalog/extra/creator runners, 28 unique Godot suites and three official write/read/export checks passed.",
+    "FIXED — initial catalog test caught float32 rounding introduced in nonliving metadata; preserved original numeric values and reran the catalog successfully. CI will rerun the complete combined suite.",
+    "PASS — all 48 Python item-catalog/botanical tests after installing the already-declared CairoSVG dependency into an isolated environment; initial missing-dependency failure was environmental.",
+    "PASS — handoff check, staged whitespace checks, unchanged main.tscn and unchanged imported base/authored catalog files after acceptance tests. Tests used isolated profile directories/disposable catalogs, not player saves.",
+    "LIMIT — current verification is Linux Godot 4.6.3; no fresh graphical/native Windows or physical-device acceptance. Desktop-control tools/display were unavailable in this chat."
+  ],
+  "decisions": [
+    "Retain one official item framework for future merchandise, stable IDs and catalog writer safeguards; development access remains unrestricted.",
+    "Unrestricted authoring access does not imply arbitrary biological scaling. Species age/dimensions, saved growth and mature clearance stay authoritative across all effective paths.",
+    "Preserve raw legacy recipe data without applying unsupported living scale; fitted wearables are separate from placed-object resizing. New wildlife/garment-fit systems remain separate work.",
+    "Do not merge the older #66 candidate over this integration; estate/harvest/atrium changes need deliberate follow-on reconciliation.",
+    "Do not describe starter moisture/indoor estimates or local production as complete #60/#74 science, finished studios, full #61 generator, authoritative shared economy or production security."
+  ],
+  "issues": [
+    "PR #78 awaits final current-head CI/merge at recording time; live PR state supersedes this historical milestone.",
+    "Winter pots/substrate/root temperatures/real germination and conserved water/soil #60/#74 remain the next playable priority.",
+    "Native graphical approval, material/size/studio/builder extensions, botanical visual acceptance, onboarding/Dino/pets and security/release gates remain open."
+  ],
+  "next": [
+    "Check both CI workflows on PR #78's final head, merge the tested integration into main, and verify main contains both ac9b0c8 and the recent rendering helpers.",
+    "Continue #60 conserved water/soil and #74 affordable winter pot/root-temperature/propagation slice using the restored care and container code.",
+    "Use the integration guide and live PR before relying on the audit's historical claim that main lacks the creator."
+  ],
+  "backlog": {
+    "development-integration": "P1 · #78 combines current main with existing #68/#70 creator/care; living-scale controls reconciled, local regressions pass; verify final CI and merge",
+    "item-creator-official-catalog": "P1 · existing official create/edit/duplicate/save restored in #78 current-main integration; species/hat size guards and legacy preservation tested; unrestricted developer access retained",
+    "eden-playtest": "P0 · #78 restores #68 care, local workshop and water/light effects alongside current growth/mesh helpers; expanded #68/#74 scope and native review remain",
+    "botanical-model-generator": "P1 · #72/#75 helpers retained and pass alongside creator; all 16 profiles keep species dimensions at five ages; full #61 scientific/visual/performance slice remains",
+    "water-soil": "P0 · next #60 numerical conserved evidence-aware water/soil implementation; current starter conditions are still estimates",
+    "winter-propagation": "P1 · next #74 affordable freely placed pot/substrate/root-temperature/heater-or-mat/germination loop; integration is a prerequisite, not completion",
+    "architecture-audit": "P0 · full development audit #77 merged at 4edb426; original #32 audit also merged; recheck current integration #78 before treating dated main/development split as current"
+  },
+  "id": "creator-care-main-integration-tested",
+  "timestamp": "2026-12-13T12:04:53Z",
+  "branch": "feat/integrate-creator-care",
+  "commit": "1fd531a9f26d7b0cb488e587139cfd1387ffad8d",
+  "files": [
+    ".github/workflows/item-catalog.yml",
+    "AGENTS.md",
+    "docs/CREATOR_CARE_INTEGRATION.md",
+    "docs/ITEM_CREATOR_OFFICIAL_CATALOG.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "the-allotment-garden-world-v-02/features/item_catalog/authoring_store.gd",
+    "the-allotment-garden-world-v-02/features/item_catalog/master_catalog.gd",
+    "the-allotment-garden-world-v-02/features/market/catalog.gd",
+    "the-allotment-garden-world-v-02/features/market/item_editor.gd",
+    "the-allotment-garden-world-v-02/features/market/item_model.gd",
+    "the-allotment-garden-world-v-02/features/market/stack_rules.gd",
+    "the-allotment-garden-world-v-02/tests/verify_creator_scale.gd",
+    "the-allotment-garden-world-v-02/tests/verify_creator_scale.gd.uid",
+    "tools/item_catalog/check_creator.py"
+  ]
+}
