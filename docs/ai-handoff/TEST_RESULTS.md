@@ -217,3 +217,18 @@
 - No new runtime work was introduced by this merge record; native graphical/physical acceptance remains outstanding.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-13T12:57:05Z · Issue #60 soil-water foundation implemented and numerically tested](events/issue-60-water-soil-foundation-tested.json)
+
+- PASS — final focused Godot numerical/runtime/restart suites, plus Market, plant care and local vault after the stale-write guard; actual final logs retained.
+- PASS — numerical reference TAW=60 mm, RAW=30, Dr=45, Ks=.5, potential ET=4 and initial ETa=2 mm/day; isolated one-day 2 m2 finite step loses 4 L. Supplied-input Penman-Monteith fixture matches independent calculation.
+- PASS — 400 deterministic varied water balances with mass checks, dry/saturated/frozen/rain/infiltration/drainage/capillary cases, shallow/shared roots, soil differences, mulch separation and unknown/unreviewed/unsupported inputs.
+- PASS — canonical online/offline equality, queued versus online-appended irrigation, duplicate events, repeated reads, rollback, partial-hour projection, gaps, explicit stage/daylight boundaries, resumed budgets and bounded ten-year catch-up.
+- PASS — actual MarketStore atomic persistence/default-off behavior, unchanged plant growth/inventory, legacy watering distinction, real care-UI fallback, stale-instance protection and separate-process write/read with the flag off after restart.
+- PASS — local expanded 19-suite catalog runner and isolated official-creator acceptance; final targeted checks cover subsequent stale-guard/root-depth refinements. Current-head CI reruns the complete suite and official writer.
+- PASS — all 48 Python catalog/botanical tests, final full Godot source import/parse, handoff check and whitespace checks.
+- MEASURE — retained final kernel log: 64 one-day numerical cell replays / 1536 integration steps in 35 ms on Linux Godot 4.6.3; no rendered many-pot performance claim.
+- PASS — original item/botanical data, main scene and plant_growth.gd unchanged versus main. No owner save was used; test profiles/official-writer fixtures were isolated.
+- LIMIT — no fresh graphical screenshot, native Windows/Godot 4.7 or physical-device acceptance. CI/review status must be read from live PR #80.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c80ee77a4c608fd384882e02401508cca11e5bb6)

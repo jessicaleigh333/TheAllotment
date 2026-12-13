@@ -1,0 +1,91 @@
+{
+  "title": "Issue #60 soil-water foundation implemented and numerically tested",
+  "status": "tested",
+  "summary": "PR #80 starts the winter-growing dependency with a default-off development shadow ledger: typed/evidence-aware SI inputs, conserved shared layers, deterministic bounded UTC replay, optional atomic MarketStore storage and explicit care-UI fallback. Existing Water, growth, harvest, plants, terrain and official catalog remain in their current paths. This is the first P0 increment, not complete #60/#74 or approved biological simulation.",
+  "pr": 80,
+  "conversation": [
+    "Owner: begin the next soil/water and affordable winter-propagation priority after the creator/care integration.",
+    "Codex: fetched current main/issues/PRs, read #60/#74 and the proposed scientific contract on #59 without merging research, reused existing care/save/weather systems and implemented a focused P0 foundation. #60 requires P0 review before thermal/light and later biology work."
+  ],
+  "changes": [
+    "Source c80ee77 adds features/soil water_inputs, water_balance, water_replay and water_runtime, plus numerical fixtures and real runtime/two-process tests.",
+    "Shared absolute layer volumes track rain, capillary supply, gross irrigation, delivery losses, runoff, bottom drainage and ET. Root expansion exposes existing deep water; overlapping roots share one reservoir and reached depth; dual mulch modifies evaporation only.",
+    "Replay uses UTC-hour/input/event boundaries, separate partial projections, duplicate/rollback guards, missing-history pauses and a maximum 256 integration/event steps per call; checkpoints retain unprocessed real time.",
+    "Optional soil_water cells use the existing atomic MarketStore snapshot. New development APIs refuse existing-cell reinitialization, invalid replacement and stale loaded saves after completed inventory/care writes.",
+    "Default-off project/CLI preview exposes care diagnostics. The existing weather provider has no quantitative rain/ET0, so unknown values remain null and legacy care is explicitly labelled as an estimate.",
+    "docs/WATER_SOIL_P0.md, AGENTS and the registry record contracts, implementation limits, preview/API access, numerical assumptions and follow-on dependencies. Actual reviewed logs are retained under evidence/water-soil-p0."
+  ],
+  "tests": [
+    "PASS — final focused Godot numerical/runtime/restart suites, plus Market, plant care and local vault after the stale-write guard; actual final logs retained.",
+    "PASS — numerical reference TAW=60 mm, RAW=30, Dr=45, Ks=.5, potential ET=4 and initial ETa=2 mm/day; isolated one-day 2 m2 finite step loses 4 L. Supplied-input Penman-Monteith fixture matches independent calculation.",
+    "PASS — 400 deterministic varied water balances with mass checks, dry/saturated/frozen/rain/infiltration/drainage/capillary cases, shallow/shared roots, soil differences, mulch separation and unknown/unreviewed/unsupported inputs.",
+    "PASS — canonical online/offline equality, queued versus online-appended irrigation, duplicate events, repeated reads, rollback, partial-hour projection, gaps, explicit stage/daylight boundaries, resumed budgets and bounded ten-year catch-up.",
+    "PASS — actual MarketStore atomic persistence/default-off behavior, unchanged plant growth/inventory, legacy watering distinction, real care-UI fallback, stale-instance protection and separate-process write/read with the flag off after restart.",
+    "PASS — local expanded 19-suite catalog runner and isolated official-creator acceptance; final targeted checks cover subsequent stale-guard/root-depth refinements. Current-head CI reruns the complete suite and official writer.",
+    "PASS — all 48 Python catalog/botanical tests, final full Godot source import/parse, handoff check and whitespace checks.",
+    "MEASURE — retained final kernel log: 64 one-day numerical cell replays / 1536 integration steps in 35 ms on Linux Godot 4.6.3; no rendered many-pot performance claim.",
+    "PASS — original item/botanical data, main scene and plant_growth.gd unchanged versus main. No owner save was used; test profiles/official-writer fixtures were isolated.",
+    "LIMIT — no fresh graphical screenshot, native Windows/Godot 4.7 or physical-device acceptance. CI/review status must be read from live PR #80."
+  ],
+  "decisions": [
+    "Keep this increment off by default and as a development shadow ledger; exported builds cannot enable its development write APIs. Existing care/growth is unchanged.",
+    "Never convert rainfall probability/icons or qualitative preferences into quantitative rain/ET0/Kc. Missing means unknown, with a documented fallback reason.",
+    "Fixture coefficients are illustrative and development-only; no species/soil profile is runtime-approved or promoted from research. Preserve science identities, real elapsed age, realistic plant size, stable IDs, terrain and catalog authoring.",
+    "Use fixed canonical integration checkpoints for replay consistency. Preserve partial projections separately; bound catch-up without discarding real time.",
+    "Document finite-bucket approximations explicitly: well-mixed layers, conservative allocation, ET limited above WP, impulse hand watering and frozen-input handling. These are not a calibrated hydraulic or ice/thermal model.",
+    "Respect #60's explicit requirement: P1 thermal time/light and P2 stress/yield follow only after P0 review. Full #74 pot/climate/germination integration remains a separate phase."
+  ],
+  "issues": [
+    "No approved site/species/soil coefficient sets or quantitative weather recording currently exist; no automatic live plant/root-zone binding is added.",
+    "Remaining #60 acceptance includes profile/calibration review, live weather recording and care/binding transactions, broader in-game and performance acceptance. Current normal Water remains legacy care rather than an invented litre conversion.",
+    "#74 prepared/custom mixes, pH/volume conservation, free pot workflows and multi-seed identities, thermal/climate/equipment/germination, move/repot/reopen/harvest and screenshots remain open.",
+    "PR #80 is a focused reviewable first increment. No automatic merge, research merge or release was performed."
+  ],
+  "next": [
+    "Verify the final-head CI workflows and review PR #80's numerical/input/replay assumptions; retain this foundation rather than rebuilding it.",
+    "After P0 review, add approved quantitative weather/profile adapters and transactional live container/root-zone membership, then the affordable #74 pot/mix/root-temperature/heater-or-mat sowing slice.",
+    "Continue to distinguish model fixtures, source evidence and approved biology; preserve legacy saves and the developer Item Creator's official catalog workflow."
+  ],
+  "backlog": {
+    "water-soil": "P0 · first foundation tested in #80: default-off shadow ledger, typed/provenance inputs, conserved shared layers, bounded deterministic UTC replay and atomic persistence; P0 review/calibration/live adapters remain before full #60 acceptance",
+    "winter-propagation": "P1 · #74 remains next playable goal; #80 begins its #60 dependency. Pot/mix/multi-seed/climate/heating/germination/move/repot integration remains; thermal/light follow P0 review",
+    "offline-simulation": "P1 · existing age/offline clock retained; #80 adds tested canonical UTC soil replay with projection/idempotency/rollback/gap/budget fixtures behind a default-off preview; live weather recording remains",
+    "plant-health": "P1 · existing legacy care retained; #80 adds evidence-aware shadow water diagnostics, not approved stress/damage/germination responses"
+  },
+  "id": "issue-60-water-soil-foundation-tested",
+  "timestamp": "2026-12-13T12:57:05Z",
+  "branch": "feat/60-water-soil-foundation",
+  "commit": "c80ee77a4c608fd384882e02401508cca11e5bb6",
+  "files": [
+    ".github/workflows/item-catalog.yml",
+    "AGENTS.md",
+    "docs/WATER_SOIL_P0.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/evidence/water-soil-p0/verify_local_vault.log",
+    "docs/ai-handoff/evidence/water-soil-p0/verify_market.log",
+    "docs/ai-handoff/evidence/water-soil-p0/verify_plant_care.log",
+    "docs/ai-handoff/evidence/water-soil-p0/verify_soil_restart-read.log",
+    "docs/ai-handoff/evidence/water-soil-p0/verify_soil_restart-write.log",
+    "docs/ai-handoff/evidence/water-soil-p0/verify_soil_runtime.log",
+    "docs/ai-handoff/evidence/water-soil-p0/verify_water_balance.log",
+    "the-allotment-garden-world-v-02/features/market/market_store.gd",
+    "the-allotment-garden-world-v-02/features/market/plant_actions.gd",
+    "the-allotment-garden-world-v-02/features/soil/water_balance.gd",
+    "the-allotment-garden-world-v-02/features/soil/water_balance.gd.uid",
+    "the-allotment-garden-world-v-02/features/soil/water_inputs.gd",
+    "the-allotment-garden-world-v-02/features/soil/water_inputs.gd.uid",
+    "the-allotment-garden-world-v-02/features/soil/water_replay.gd",
+    "the-allotment-garden-world-v-02/features/soil/water_replay.gd.uid",
+    "the-allotment-garden-world-v-02/features/soil/water_runtime.gd",
+    "the-allotment-garden-world-v-02/features/soil/water_runtime.gd.uid",
+    "the-allotment-garden-world-v-02/project.godot",
+    "the-allotment-garden-world-v-02/tests/fixtures/water_balance.v1.json",
+    "the-allotment-garden-world-v-02/tests/verify_soil_restart.gd",
+    "the-allotment-garden-world-v-02/tests/verify_soil_restart.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_soil_runtime.gd",
+    "the-allotment-garden-world-v-02/tests/verify_soil_runtime.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_water_balance.gd",
+    "the-allotment-garden-world-v-02/tests/verify_water_balance.gd.uid",
+    "tools/item_catalog/check_godot.py"
+  ]
+}
