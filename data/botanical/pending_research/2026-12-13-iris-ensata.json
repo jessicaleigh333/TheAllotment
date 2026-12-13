@@ -1,0 +1,180 @@
+{
+  "scientific_name": "Iris ensata",
+  "verification": "source_supported",
+  "integration_status": "pending_unmatched",
+  "modeled_values": {},
+  "fields": {
+    "common_names": {
+      "value": [
+        "Japanese iris",
+        "Japanese flag",
+        "Japanese water iris",
+        "Sword-leaved iris"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "life_cycle": {
+      "value": "herbaceous perennial",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "mature_height_cm": {
+      "value": [
+        60.96,
+        121.92
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "mature_spread_cm": {
+      "value": [
+        45.72,
+        60.96
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "underground_structure": {
+      "value": "rhizome",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "leaf_shape": {
+      "value": "sword-shaped",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "leaf_margin": {
+      "value": "entire",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "leaf_hairs_present": {
+      "value": false,
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "fruit_type": {
+      "value": "capsule",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "fruit_width_cm_upper_exclusive": {
+      "value": 2.54,
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "soil_ph_upper_exclusive": {
+      "value": 6,
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "summer_standing_water_tolerance": {
+      "value": true,
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "winter_standing_water_tolerance": {
+      "value": false,
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "propagation": {
+      "value": "division",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "planting_depth_cm": {
+      "value": [
+        2.54,
+        5.08
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "rhizome_planting_orientation": {
+      "value": "vertical",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "flower_beard_present": {
+      "value": false,
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "deer_resistance": {
+      "value": true,
+      "source": "https://plants.ces.ncsu.edu/plants/iris-ensata/common-name/japanese-iris/"
+    },
+    "cultivated_flower_diameter_max_cm": {
+      "value": 25.4,
+      "source": "https://yardandgarden.extension.iastate.edu/how-to/irises-home-landscape"
+    },
+    "flowering_stalk_height_cm": {
+      "value": [
+        76.2,
+        91.44
+      ],
+      "source": "https://yardandgarden.extension.iastate.edu/how-to/irises-home-landscape"
+    },
+    "leaf_length_approx_cm": {
+      "value": 60.96,
+      "source": "https://yardandgarden.extension.iastate.edu/how-to/irises-home-landscape"
+    },
+    "leaf_color": {
+      "value": "dark green",
+      "source": "https://yardandgarden.extension.iastate.edu/how-to/irises-home-landscape"
+    },
+    "outer_tepal_count": {
+      "value": 3,
+      "source": "https://yardandgarden.extension.iastate.edu/how-to/irises-home-landscape"
+    },
+    "inner_tepal_count": {
+      "value": 3,
+      "source": "https://yardandgarden.extension.iastate.edu/how-to/irises-home-landscape"
+    },
+    "flower_form": {
+      "value": "flat, broad horizontal falls and short spreading standards",
+      "source": "https://yardandgarden.extension.iastate.edu/how-to/irises-home-landscape"
+    },
+    "cultivated_flower_colors": {
+      "value": [
+        "white",
+        "blue",
+        "purple",
+        "reddish-purple",
+        "lavender-pink"
+      ],
+      "source": "https://yardandgarden.extension.iastate.edu/how-to/irises-home-landscape"
+    },
+    "flowering_months_iowa": {
+      "value": [
+        6,
+        7
+      ],
+      "source": "https://yardandgarden.extension.iastate.edu/how-to/irises-home-landscape"
+    },
+    "preferred_light": {
+      "value": [
+        "full sun",
+        "partial shade"
+      ],
+      "source": "https://yardandgarden.extension.iastate.edu/how-to/irises-home-landscape"
+    },
+    "soil_preference": {
+      "value": "moist acidic organic-rich soil",
+      "source": "https://yardandgarden.extension.iastate.edu/how-to/irises-home-landscape"
+    },
+    "usda_hardiness": {
+      "value": [
+        4,
+        9
+      ],
+      "source": "https://yardandgarden.extension.iastate.edu/how-to/irises-home-landscape"
+    },
+    "foliage_persistence": {
+      "value": "deciduous",
+      "source": "https://dlc.cce.cornell.edu/pluginfile.php/377105/mod_resource/content/1/Finding%20Alternatives%20to%20Invasive%20Ornamental%20Plants%20in%20NY.pdf#page=73"
+    },
+    "growth_rate": {
+      "value": "medium",
+      "source": "https://dlc.cce.cornell.edu/pluginfile.php/377105/mod_resource/content/1/Finding%20Alternatives%20to%20Invasive%20Ornamental%20Plants%20in%20NY.pdf#page=73"
+    },
+    "growth_habit": {
+      "value": "clumping",
+      "source": "https://dlc.cce.cornell.edu/pluginfile.php/377105/mod_resource/content/1/Finding%20Alternatives%20to%20Invasive%20Ornamental%20Plants%20in%20NY.pdf#page=73"
+    },
+    "winter_root_rot_risk": {
+      "value": true,
+      "source": "https://dlc.cce.cornell.edu/pluginfile.php/377105/mod_resource/content/1/Finding%20Alternatives%20to%20Invasive%20Ornamental%20Plants%20in%20NY.pdf#page=73"
+    }
+  }
+}
