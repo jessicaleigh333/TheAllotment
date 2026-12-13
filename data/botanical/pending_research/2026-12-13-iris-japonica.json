@@ -1,0 +1,345 @@
+{
+  "scientific_name": "Iris japonica",
+  "accessed": "2026-12-13",
+  "integration_status": "archived_pending_unmatched",
+  "canonical_id": null,
+  "modeled_values": {},
+  "notes": [
+    "Garden dimensions and botanical flowering stem lengths are distinct.",
+    "Seed fertility varies or is uncertain: Japanese triploid populations reported sterile by FFPRI; do not assign universal seed fertility.",
+    "No numerical irrigation or branch counts inferred."
+  ],
+  "fields": {
+    "common_names": {
+      "value": [
+        "Fringed iris",
+        "Butterfly flower",
+        "Shaga"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "garden_height_cm": {
+      "value": [
+        25.4,
+        30.48
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "garden_spread_cm": {
+      "value": [
+        30.48,
+        45.72
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "growth_rate": {
+      "value": "medium",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "growth_habit": {
+      "value": [
+        "arching",
+        "clumping",
+        "spreading"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "leaf_margin": {
+      "value": "entire",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "leaf_type": {
+      "value": "simple",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "leaf_hairs_present": {
+      "value": false,
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "light": {
+      "value": [
+        "dappled light",
+        "partial shade"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "soil_texture": {
+      "value": [
+        "clay",
+        "loam",
+        "sand"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "soil_ph_categories": {
+      "value": [
+        "acid",
+        "neutral",
+        "alkaline"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "soil_drainage": {
+      "value": "well drained",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "soil_moisture": {
+      "value": [
+        "moist",
+        "occasionally dry"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "drought_tolerance": {
+      "value": true,
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "winter_wet_soil_risk": {
+      "value": "root rot",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "usda_zones": {
+      "value": [
+        "7a",
+        "8a",
+        "8b",
+        "9a",
+        "9b"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "pollinator_visitors": {
+      "value": [
+        "bees",
+        "butterflies"
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "flowering_months_nc": {
+      "value": [
+        4,
+        5
+      ],
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "stem_color": {
+      "value": "green",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "stem_surface": {
+      "value": "smooth",
+      "source": "https://plants.ces.ncsu.edu/plants/iris-japonica/common-name/fringed-iris/",
+      "verification": "source_supported"
+    },
+    "life_cycle": {
+      "value": "perennial",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "rhizome_habit": {
+      "value": "creeping above ground, rooting at intervals",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "foliage_persistence": {
+      "value": "evergreen",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "leaf_shape": {
+      "value": "sword-shaped",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "leaf_arrangement": {
+      "value": "broad fan",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "leaf_length_cm": {
+      "value": [
+        30,
+        80
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "leaf_width_cm": {
+      "value": [
+        2.5,
+        5
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "leaf_surface": {
+      "value": "glossy upper side, duller lower side",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "flowering_stem_length_cm": {
+      "value": [
+        30,
+        80
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "stem_orientation": {
+      "value": "erect",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "stem_branching": {
+      "value": "branched",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "flower_colors": {
+      "value": [
+        "white",
+        "pale blue",
+        "purple"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "flower_diameter_cm": {
+      "value": 5,
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "outer_tepal_count": {
+      "value": 3,
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "perianth_segment_count": {
+      "value": 6,
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "outer_tepal_margin": {
+      "value": "fringed",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "crest_color": {
+      "value": "yellow-orange",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "flowering_months": {
+      "value": [
+        3,
+        4,
+        5
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "fruit_type": {
+      "value": "capsule",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "fruiting_months": {
+      "value": [
+        5,
+        6
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "late_frost_flower_sensitivity": {
+      "value": true,
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438741-1/general-information",
+      "verification": "source_supported"
+    },
+    "taxonomic_author": {
+      "value": "Thunb.",
+      "source": "https://powo.science.kew.org/taxon/438741-1",
+      "verification": "source_supported"
+    },
+    "taxonomic_status": {
+      "value": "accepted",
+      "source": "https://powo.science.kew.org/taxon/438741-1",
+      "verification": "source_supported"
+    },
+    "native_range": {
+      "value": "China to Myanmar, central and southern Japan",
+      "source": "https://powo.science.kew.org/taxon/438741-1",
+      "verification": "source_supported"
+    },
+    "biome": {
+      "value": "temperate",
+      "source": "https://powo.science.kew.org/taxon/438741-1",
+      "verification": "source_supported"
+    },
+    "time_to_maturity_years": {
+      "value": [
+        2,
+        5
+      ],
+      "source": "https://www.rhs.org.uk/plants/9281/iris-japonica/details",
+      "verification": "source_supported",
+      "unit": "years"
+    },
+    "preferred_soil": {
+      "value": "humus-rich",
+      "source": "https://www.rhs.org.uk/plants/9281/iris-japonica/details",
+      "verification": "source_supported"
+    },
+    "exposure": {
+      "value": "sheltered",
+      "source": "https://www.rhs.org.uk/plants/9281/iris-japonica/details",
+      "verification": "source_supported"
+    },
+    "division_season": {
+      "value": "midsummer to early autumn",
+      "source": "https://www.rhs.org.uk/plants/9281/iris-japonica/details",
+      "verification": "source_supported"
+    },
+    "individual_flower_lifespan_days": {
+      "value": 1,
+      "source": "https://www.ffpri.go.jp/tmk/en/visit/garden-highlights/wildplants/ringed-iris.html",
+      "verification": "source_supported",
+      "unit": "days"
+    },
+    "japanese_population_ploidy": {
+      "value": "triploid",
+      "source": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/plt/iris/iris/jap.html",
+      "verification": "source_supported"
+    }
+  }
+}
