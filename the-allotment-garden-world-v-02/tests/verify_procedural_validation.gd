@@ -98,5 +98,12 @@ func verify() -> void:
 	assert(legacy.get_node("NearDetail").visible)
 	assert(Art.last_generation_errors.is_empty())
 	legacy.free()
+	# An invalid generated LOD never becomes a reusable library cache entry.
+	var state := Art.WoodyArt.Data.state(Art.WoodyArt.Data.PROFILES.tree,Art.WoodyArt.Data.PROFILES.tree.days[4])
+	state.height = Builder.MAX_RAW_EXTENT_M*3
+	var cached_count := Art.cache.size()
+	assert(Art.meshes("tree@growing",4,Color.WHITE,state).is_empty())
+	assert(not Art.last_generation_errors.is_empty() and Art.cache.size()==cached_count)
+	assert(not Art.meshes("sunflower").is_empty() and Art.last_generation_errors.is_empty())
 	print("PASS organ phases/overrides/bindings/atomic visibility and finite mesh/surface/index/extent validation with builder integration")
 	quit()
