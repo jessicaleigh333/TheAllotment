@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
+  "checkpoint": {
+    "last_batch": "2026-12-13-001",
+    "completed_spec_ids": [
+      "rose-rosa-mundi"
+    ],
+    "next_action": "Select next existing registry ID not already queued; inspect research and geometry branches first"
+  },
+  "defaults": {
+    "output_root": "catalog_art",
+    "master_format": "png",
+    "delivery_format": "webp",
+    "lighting": "large diffuse key and fill, neutral white balance",
+    "background": "transparent master; parchment applied by UI",
+    "zoom": "load original or tiled detail on demand; no baked text",
+    "publication": "owner approval required"
+  },
+  "jobs": [
+    {
+      "plant_record_id": "rose-rosa-mundi",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Rosa Mundi",
+      "scientific_name": "Rosa gallica 'Versicolor'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/97997/rosa-gallica-versicolor-g/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://plants.ces.ncsu.edu/plants/rosa-gallica-mundi/common-name/versicolor/",
+          "provider": "NC State Extension",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Compact bushy shrub; dull grey-green foliage; semi-double rose-red flowers irregularly striped white; occasional solid red blooms; small oval orange-red hips after once-only early summer flowering",
+          "source": "https://www.rhs.org.uk/plants/97997/rosa-gallica-versicolor-g/details"
+        },
+        {
+          "value": "Compound serrated leaves, five leaflets reported; yellow stamens, 9–16 petals reported; green canes with few prickles",
+          "source": "https://plants.ces.ncsu.edu/plants/rosa-gallica-mundi/common-name/versicolor/"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            0.5,
+            1
+          ],
+          "spread_m": [
+            0.5,
+            1
+          ],
+          "flower_diameter_m_max": 0.07,
+          "scope": "RHS UK profile",
+          "source": "https://www.rhs.org.uk/plants/97997/rosa-gallica-versicolor-g/details"
+        },
+        {
+          "height_m_max": 1.2192,
+          "spread_m_max": 1.2192,
+          "flower_diameter_m": [
+            0.0762,
+            0.1016
+          ],
+          "scope": "NC State descriptive profile; converted from feet/inches",
+          "source": "https://plants.ces.ncsu.edu/plants/rosa-gallica-mundi/common-name/versicolor/"
+        }
+      ],
+      "dimension_note": "Keep source-specific values; no universal maximum inferred. Preview target 0.9 m is an artistic choice within RHS description.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter, whole shrub, scale bar separate",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-rosa-mundi/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front-facing macro, open center and irregular petal striping",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-rosa-mundi/flower.png"
+        },
+        {
+          "id": "leaf",
+          "camera": "orthographic macro, upper and lower surfaces, serration and veins",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-rosa-mundi/leaf.png"
+        },
+        {
+          "id": "hip",
+          "camera": "macro, separate post-flowering seasonal specimen",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-rosa-mundi/hip.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "branched shrub architecture",
+        "semi-double petal mesh with nonrepeating stripe material",
+        "visible stamens",
+        "compound serrated leaflet mesh with vein texture",
+        "sparse prickles",
+        "oval hip mesh"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    }
+  ],
+  "community_contract": {
+    "plant_record_id": "required existing ID",
+    "submission_id": "client-generated UUID; idempotent retry",
+    "fields": [
+      "category",
+      "proposed_text",
+      "source_urls",
+      "optional_contributor_name",
+      "consented_attachments"
+    ],
+    "states": [
+      "local_pending",
+      "submitted",
+      "under_review",
+      "approved",
+      "rejected"
+    ],
+    "privacy": "private owner inbox; no public repository submission payloads; server authentication and authorization required",
+    "publication": "approved edits via existing revision-checked overlay, never direct automatic publication",
+    "delivery_status": "not_implemented"
+  }
+}
