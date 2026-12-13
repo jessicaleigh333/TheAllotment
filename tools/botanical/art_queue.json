@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-13-005",
+    "last_batch": "2026-12-13-006",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -12,7 +12,9 @@
       "rose-lady-of-shalott",
       "rose-mary-rose",
       "rose-fantin-latour",
-      "rose-louise-odier"
+      "rose-louise-odier",
+      "rose-gertrude",
+      "rose-graham"
     ],
     "next_action": "Locate procedural geometry checkpoint; reconcile render requirements before rendering."
   },
@@ -39,7 +41,8 @@
       "verify master pixel dimensions and content hash",
       "compare macro detail against cultivar sources before approval",
       "never label interpolated pixels as newly resolved anatomy",
-      "Keep botanical scale metadata separate from image pixel dimensions; display scale only when calibrated against model units."
+      "Keep botanical scale metadata separate from image pixel dimensions; display scale only when calibrated against model units.",
+      "Show a labeled unavailable state when a macro asset is missing; never substitute another cultivar silently."
     ]
   },
   "jobs": [
@@ -780,6 +783,157 @@
         "cup-to-flat petal stages",
         "pink-lilac material",
         "cluster pedicels and dense foliage"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-gertrude",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Gertrude Jekyll",
+      "scientific_name": "Rosa 'Ausbord'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/92094/rosa-gertrude-jekyll-ausbord-s/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Grey-green foliage; vivid pink double flowers develop from rolled buds into flattened rosettes; recurrent flowering from early summer until frost; introduced 1986.",
+          "source": "https://www.rhs.org.uk/plants/92094/rosa-gertrude-jekyll-ausbord-s/details"
+        },
+        {
+          "value": "Deciduous; sun or partial shade; moist well-drained soil; maturity estimate 2–5 years; softwood or hardwood cuttings or chip budding.",
+          "source": "https://www.rhs.org.uk/plants/92094/rosa-gertrude-jekyll-ausbord-s/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            0.5,
+            1
+          ],
+          "scope": "RHS shrub profile; trained climbing form excluded",
+          "source": "https://www.rhs.org.uk/plants/92094/rosa-gertrude-jekyll-ausbord-s/details"
+        }
+      ],
+      "dimension_note": "Flower diameter, exact petal count and leaflet dimensions unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole untrained shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-gertrude/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro of flat rosette",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-gertrude/flower.png"
+        },
+        {
+          "id": "profile",
+          "camera": "oblique macro of rolled opening bud",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-gertrude/profile.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "rolled bud geometry",
+        "flat double rosette petal mesh",
+        "grey-green foliage material"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-graham",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Graham Thomas",
+      "scientific_name": "Rosa 'Ausmas'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/90507/rosa-graham-thomas-ausmas-s/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Upright vigorous shrub with smooth green foliage and rich yellow double cupped blooms; recurrent from early summer into late autumn; introduced 1983.",
+          "source": "https://www.rhs.org.uk/plants/90507/rosa-graham-thomas-ausmas-s/details"
+        },
+        {
+          "value": "Deciduous; sun or partial shade; moist well-drained soil; maturity estimate 2–5 years; softwood or hardwood cuttings or chip budding.",
+          "source": "https://www.rhs.org.uk/plants/90507/rosa-graham-thomas-ausmas-s/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            1,
+            1.5
+          ],
+          "scope": "RHS shrub profile; trained climbing form excluded",
+          "source": "https://www.rhs.org.uk/plants/90507/rosa-graham-thomas-ausmas-s/details"
+        }
+      ],
+      "dimension_note": "Flower diameter, exact petal count and leaflet dimensions unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole untrained shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-graham/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro of yellow double cup",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-graham/flower.png"
+        },
+        {
+          "id": "profile",
+          "camera": "side macro showing cup depth and attachment",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-graham/profile.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "upright branching",
+        "double cupped petal mesh",
+        "rich yellow petal material",
+        "smooth green foliage"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
