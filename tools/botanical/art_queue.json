@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-13-004",
+    "last_batch": "2026-12-13-005",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -10,7 +10,9 @@
       "rose-charles-de-mills",
       "rose-celsiana",
       "rose-lady-of-shalott",
-      "rose-mary-rose"
+      "rose-mary-rose",
+      "rose-fantin-latour",
+      "rose-louise-odier"
     ],
     "next_action": "Locate procedural geometry checkpoint; reconcile render requirements before rendering."
   },
@@ -36,7 +38,8 @@
     "zoom_review_checks": [
       "verify master pixel dimensions and content hash",
       "compare macro detail against cultivar sources before approval",
-      "never label interpolated pixels as newly resolved anatomy"
+      "never label interpolated pixels as newly resolved anatomy",
+      "Keep botanical scale metadata separate from image pixel dimensions; display scale only when calibrated against model units."
     ]
   },
   "jobs": [
@@ -626,6 +629,157 @@
         "fine twig branching",
         "loose cupped double petal mesh",
         "rose-pink petal material"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-fantin-latour",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Fantin-Latour",
+      "scientific_name": "Rosa × centifolia 'Fantin Latour'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/225268/rosa-%C3%97-centifolia-fantin-latour/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Vigorous bush with broad dark foliage; flattened densely double blush-pink flowers with green eye; single summer flush.",
+          "source": "https://www.rhs.org.uk/plants/225268/rosa-%C3%97-centifolia-fantin-latour/details"
+        },
+        {
+          "value": "Full sun, moist well-drained soil, deciduous; autumn hardwood cuttings; RHS maturity estimate 2–5 years.",
+          "source": "https://www.rhs.org.uk/plants/225268/rosa-%C3%97-centifolia-fantin-latour/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            1,
+            1.5
+          ],
+          "flower_diameter_m_max": 0.1,
+          "scope": "RHS UK profile",
+          "source": "https://www.rhs.org.uk/plants/225268/rosa-%C3%97-centifolia-fantin-latour/details"
+        }
+      ],
+      "dimension_note": "Exact petal count and leaf dimensions unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-fantin-latour/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro showing flat petal arrangement and green eye",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-fantin-latour/flower.png"
+        },
+        {
+          "id": "leaf",
+          "camera": "macro of broad dark foliage",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-fantin-latour/leaf.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "dense flattened petal mesh",
+        "green central eye",
+        "broad dark leaflet geometry and veins"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-louise-odier",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Louise Odier",
+      "scientific_name": "Rosa × borboniana 'Louise Odier'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/225262/rosa-%C3%97-borboniana-louise-odier/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Vigorous leafy bush; clustered bright pink double flowers with lilac shading, initially cupped and later flatter but rounded; summer through autumn.",
+          "source": "https://www.rhs.org.uk/plants/225262/rosa-%C3%97-borboniana-louise-odier/details"
+        },
+        {
+          "value": "Full sun, moist well-drained soil, deciduous; autumn hardwood cuttings; RHS maturity estimate 2–5 years.",
+          "source": "https://www.rhs.org.uk/plants/225262/rosa-%C3%97-borboniana-louise-odier/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            1,
+            1.5
+          ],
+          "scope": "RHS UK profile",
+          "source": "https://www.rhs.org.uk/plants/225262/rosa-%C3%97-borboniana-louise-odier/details"
+        }
+      ],
+      "dimension_note": "Exact petal count and leaf dimensions unverified. Flower diameter unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-louise-odier/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "oblique macro of cupped young bloom",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-louise-odier/flower.png"
+        },
+        {
+          "id": "mature_cluster",
+          "camera": "macro of flattened older blooms and cluster attachment",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-louise-odier/mature_cluster.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "cup-to-flat petal stages",
+        "pink-lilac material",
+        "cluster pedicels and dense foliage"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
