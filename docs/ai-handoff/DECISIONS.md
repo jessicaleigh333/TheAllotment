@@ -138,3 +138,12 @@
 - Do not describe starter moisture/indoor estimates or local production as complete #60/#74 science, finished studios, full #61 generator, authoritative shared economy or production security.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1fd531a9f26d7b0cb488e587139cfd1387ffad8d)
+
+## [2026-12-13T12:09:40Z · Official Item Creator and care integration verified merged into main](events/creator-care-integration-merged.json)
+
+- Current main is the access point for the existing official creator/care work; audit-era statements that main lacks it are historical and now explicitly annotated.
+- Keep developer access unrestricted and category-extensible. Preserve official tracked catalog writer safeguards, stable identities, old saves and all handoff events.
+- Keep living sizes species-driven across editor, direct saves, models, collision state, effective metadata and mature footprints; preserve raw legacy recipe fields without applying arbitrary biological scale.
+- Continue #60/#74 next; starter moisture/greenhouse estimates and the local production loop are not a completed scientific simulation or full manufacturing/studio implementation.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
