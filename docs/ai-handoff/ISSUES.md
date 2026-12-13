@@ -76,3 +76,9 @@
 - Native Windows execution, creator confirmation of flicker and obstacle pathfinding remain open. Short title shutdown reported four leaked objects.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-12T23:59:11Z · Growth appearance resolver reviewed and tested on current main](events/procedural-growth-main-integration.json)
+
+- Fresh graphical/native Windows/Godot 4.7 acceptance remains unverified. Owner authorized the source merge after review; no final artwork approval or release is claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6f491c65214f7fc444ff83af3ec7f4f82b731e27)

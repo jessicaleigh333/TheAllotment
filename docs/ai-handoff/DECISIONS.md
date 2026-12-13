@@ -51,3 +51,11 @@
 - Use a revision-specific directory in the preview only. Keep existing save formats and the regular launcher unchanged.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-12T23:59:11Z · Growth appearance resolver reviewed and tested on current main](events/procedural-growth-main-integration.json)
+
+- Preserve current species-resolved dimensions and the existing real-age clock; branch/foliage curves are artistic calibration. Dormancy/retention remain supplied visual inputs and do not enter saves or biological state.
+- Keep #61 open: the full canonical visual adapter, tree/flower/fern slice and performance/visual acceptance are not completed by this helper.
+- Keep the separate official Item Creator/workshop work on codex/68-playtest. Its existing version-controlled catalog decisions remain recorded on that development branch; do not rebuild it.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6f491c65214f7fc444ff83af3ec7f4f82b731e27)

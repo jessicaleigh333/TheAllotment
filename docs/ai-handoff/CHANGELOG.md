@@ -92,3 +92,10 @@
 - [Checklist, controls, build and limitations](../EDEN_PLAYABLE.md) for ad7bf19 through ae1854f0 cover camera tracking, avatar filtering, mouse movement, planting, care, moving, night lighting and woody portraits.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-12T23:59:11Z · Growth appearance resolver reviewed and tested on current main](events/procedural-growth-main-integration.json)
+
+- Reused the existing ProceduralGrowthStage implementation, woody appearance adapter, foliage-aware mesh cache, transient model context, preview controls, regression test and documentation. Only the item_model patch context was adapted to main's pre-workshop version.
+- Added the new test path to the existing catalog workflow trigger and added the main handoff/AGENTS pointer. No commerce, apiary, Item Creator or research-intake changes were included.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6f491c65214f7fc444ff83af3ec7f4f82b731e27)

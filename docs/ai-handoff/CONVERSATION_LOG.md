@@ -39,3 +39,10 @@
 - Codex implemented and checked the early gameplay increments and built a preview with separate save storage.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-12T23:59:11Z · Growth appearance resolver reviewed and tested on current main](events/procedural-growth-main-integration.json)
+
+- Owner: if it is good, merge it into main.
+- Codex: reviewed #71's green checks and discovered its development ancestry includes the separate Item Creator/workshop prototype. Prepared the resolver/preview changes on current main so the authorized merge stays focused.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6f491c65214f7fc444ff83af3ec7f4f82b731e27)

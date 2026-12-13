@@ -50,3 +50,7 @@ Append one entry per material assignment or status transition. Preserve prior en
 ## 2026-12-12 Garden of Eden preview
 
 Codex primary session completed the [playable increments and verification](../EDEN_PLAYABLE.md) from ad7bf19 through ae1854f0. No subagents were delegated. Native Windows playtesting remains open.
+
+## 2026-12-12 · Owner-authorized growth resolver integration into main
+
+The primary session reviewed the existing #71 implementation, prepared a focused main-based integration and verified the growth/scale/preview regressions. The helper, visual settings and preview are described in [the resolver guide](../PROCEDURAL_GROWTH_STAGE.md). No subagents were delegated. The broader Item Creator/workshop development history is outside this integration; native Windows/Godot 4.7 graphical acceptance remains open.
