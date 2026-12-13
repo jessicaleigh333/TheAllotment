@@ -1,0 +1,59 @@
+{
+  "title": "Organ visibility and mesh validation helpers merged into main",
+  "status": "merged",
+  "pr": 75,
+  "summary": "PR #75 merged into main at e324016062f8ac63ea97a98c2604fb2efba32eb5 after both CI checks passed. The fetched merge tree exactly matches checked head 897b6d9. Mesh validation gates existing generation/cache writes; organ visibility is an explicit grouped-model API with documented biological-state boundaries.",
+  "conversation": [
+    "Owner asked to add the scheduled-work helpers if useful and suitable. Codex adapted and verified them, following the previously authorized checked main-merge workflow."
+  ],
+  "changes": [
+    "Added ProceduralOrganVisibility and ProceduralMeshValidator, integrated raw mesh and assembled-bound checks into existing generation, protected cache admission, added diagnostics/regressions and preserved legacy batched rendering.",
+    "Contracts, usage, technical limits and opt-in boundaries are in docs/PROCEDURAL_ORGAN_MESH_HELPERS.md. Existing growth/scale/save paths and botanical records were preserved."
+  ],
+  "tests": [
+    "PASS — all 16 Godot regression suites and 48 Python catalog/botanical tests. Focused final validation also exercised simultaneous flowers/fruit, evergreen/deciduous dormancy, relative binding rejection, malformed arrays, custom bounds, builder recovery and invalid LOD cache rejection.",
+    "PASS — PR #75 Master item catalog run 49045943508 and AI handoff run 49045943529 at exact head 897b6d95fc177e1869b89da00ddb7d76c94cadf5.",
+    "PASS — GitHub confirmed main merge e324016; fetched origin/main and git diff --quiet 897b6d9 origin/main verified identical file trees. No repeated game suite was needed for the identical merge tree."
+  ],
+  "decisions": [
+    "Organ visibility operates on explicitly grouped assets and caller-supplied phases/overrides. Do not infer phenology from age labels, strip all dormant fruit by universal rule, or pretend legacy batched meshes contain independent organ nodes.",
+    "Raw geometry validation occurs at construction/cache admission, not every frame. Largest local AABB axis defines extent; the raw generation ceiling is technical rather than biological. Preserve diagnostics and existing scale tests."
+  ],
+  "issues": [
+    "#61 remains open for its full scientific adapter, tree/flower/fern slice, native graphical and large-garden performance acceptance. These geometry/node checks do not establish scientifically verified phenology or final visual approval."
+  ],
+  "next": [
+    "Use the documented APIs for explicit grouped assets and new generation paths. Reuse the existing helpers and shared growth state; verify new scientific or visual data separately."
+  ],
+  "backlog": {
+    "botanical-model-generator": "P1 · growth resolver plus organ visibility/mesh validation helpers merged into main (#72/#75), green CI · full #61 scientific/visual/performance slice remains open"
+  },
+  "id": "procedural-organ-mesh-helpers-merged",
+  "timestamp": "2026-12-13T00:33:04Z",
+  "branch": "docs/61-organ-mesh-merged",
+  "commit": "e324016062f8ac63ea97a98c2604fb2efba32eb5",
+  "files": [
+    ".github/workflows/item-catalog.yml",
+    "AGENTS.md",
+    "docs/PROCEDURAL_ORGAN_MESH_HELPERS.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/BACKLOG.md",
+    "docs/ai-handoff/CHANGELOG.md",
+    "docs/ai-handoff/CONVERSATION_LOG.md",
+    "docs/ai-handoff/DECISIONS.md",
+    "docs/ai-handoff/ISSUES.md",
+    "docs/ai-handoff/LATEST.md",
+    "docs/ai-handoff/TEST_RESULTS.md",
+    "docs/ai-handoff/events/procedural-organ-mesh-helpers-tested.json",
+    "docs/ai-handoff/evidence/organ-mesh-helpers/validation.log",
+    "the-allotment-garden-world-v-02/assets/garden_art/garden_library.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/mesh_builder.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/procedural_mesh_validator.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/procedural_mesh_validator.gd.uid",
+    "the-allotment-garden-world-v-02/assets/garden_art/procedural_organ_visibility.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/procedural_organ_visibility.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_procedural_validation.gd",
+    "the-allotment-garden-world-v-02/tests/verify_procedural_validation.gd.uid",
+    "tools/item_catalog/check_godot.py"
+  ]
+}

@@ -60,3 +60,9 @@
 - Codex reviewed current architecture, adapted organ phases for grouped assets rather than inventing missing nodes or phenology, strengthened mesh validation and followed the existing checked main-merge workflow.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/278b9f805260ed192b0cf28aacce4440d8e4d4fd)
+
+## [2026-12-13T00:33:04Z · Organ visibility and mesh validation helpers merged into main](events/procedural-organ-mesh-helpers-merged.json)
+
+- Owner asked to add the scheduled-work helpers if useful and suitable. Codex adapted and verified them, following the previously authorized checked main-merge workflow.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e324016062f8ac63ea97a98c2604fb2efba32eb5)

@@ -94,3 +94,9 @@
 - Native Windows/Godot 4.7 graphical acceptance and large-garden performance remain unverified. This does not complete #61's species adapter, tree/flower/fern slice or biological seasonal simulation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/278b9f805260ed192b0cf28aacce4440d8e4d4fd)
+
+## [2026-12-13T00:33:04Z · Organ visibility and mesh validation helpers merged into main](events/procedural-organ-mesh-helpers-merged.json)
+
+- #61 remains open for its full scientific adapter, tree/flower/fern slice, native graphical and large-garden performance acceptance. These geometry/node checks do not establish scientifically verified phenology or final visual approval.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e324016062f8ac63ea97a98c2604fb2efba32eb5)
