@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-13-006",
+    "last_batch": "2026-12-13-007",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -14,7 +14,9 @@
       "rose-fantin-latour",
       "rose-louise-odier",
       "rose-gertrude",
-      "rose-graham"
+      "rose-graham",
+      "rose-heritage",
+      "rose-munstead-wood"
     ],
     "next_action": "Locate procedural geometry checkpoint; reconcile render requirements before rendering."
   },
@@ -42,7 +44,8 @@
       "compare macro detail against cultivar sources before approval",
       "never label interpolated pixels as newly resolved anatomy",
       "Keep botanical scale metadata separate from image pixel dimensions; display scale only when calibrated against model units.",
-      "Show a labeled unavailable state when a macro asset is missing; never substitute another cultivar silently."
+      "Show a labeled unavailable state when a macro asset is missing; never substitute another cultivar silently.",
+      "Keep bud and mature bloom images explicitly labeled by developmental stage; do not imply simultaneous color variation on a single flower."
     ]
   },
   "jobs": [
@@ -934,6 +937,149 @@
         "double cupped petal mesh",
         "rich yellow petal material",
         "smooth green foliage"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-heritage",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Heritage",
+      "scientific_name": "Rosa 'Ausblush'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/99653/rosa-heritage-ausblush-s/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Rounded shrub, lustrous deep-green leaves, clustered pale shell-pink double cups; recurrent summer and autumn bloom.",
+          "source": "https://www.rhs.org.uk/plants/99653/rosa-heritage-ausblush-s/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            1,
+            1.5
+          ],
+          "scope": "RHS UK structured profile",
+          "source": "https://www.rhs.org.uk/plants/99653/rosa-heritage-ausblush-s/details"
+        }
+      ],
+      "dimension_note": "Flower diameter, exact petal count and leaflet dimensions unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-heritage/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro of mature cupped bloom",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-heritage/flower.png"
+        },
+        {
+          "id": "cluster",
+          "camera": "oblique macro of clustered cups and glossy leaves",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-heritage/cluster.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "rounded branching",
+        "glossy dark-green foliage",
+        "clustered double cup petals",
+        "shell-pink material"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-munstead-wood",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Munstead Wood",
+      "scientific_name": "Rosa 'Ausbernard'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/258239/rosa-munstead-wood-ausbernard-s/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Broad compact shrub; red unopened buds develop into deep purple-red cupped blooms; summer to autumn flowering; introduced 2007.",
+          "source": "https://www.rhs.org.uk/plants/258239/rosa-munstead-wood-ausbernard-s/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            0.5,
+            1
+          ],
+          "scope": "RHS UK structured profile",
+          "source": "https://www.rhs.org.uk/plants/258239/rosa-munstead-wood-ausbernard-s/details"
+        }
+      ],
+      "dimension_note": "Flower diameter, exact petal count and leaflet dimensions unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-munstead-wood/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro of mature cupped bloom",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-munstead-wood/flower.png"
+        },
+        {
+          "id": "bud",
+          "camera": "oblique macro of crimson unopened bud",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-munstead-wood/bud.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "compact branching",
+        "closed bud and open cup geometry",
+        "stage-specific crimson and blackcurrant petal materials"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
