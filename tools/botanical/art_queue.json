@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-13-009",
+    "last_batch": "2026-12-13-010",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -18,9 +18,12 @@
       "rose-heritage",
       "rose-munstead-wood",
       "rose-abraham-darby",
-      "rose-jude-the-obscure"
+      "rose-jude-the-obscure",
+      "rose-golden",
+      "rose-the-pilgrim",
+      "rose-reine-des-violettes"
     ],
-    "next_action": "Finish remaining recovered rose records; issue #61 consolidated handoff is untested and does not establish rose geometry support."
+    "next_action": "Recovered rose collection covered; inspect other scientific record families and latest issue #61 handoff before selecting next batch."
   },
   "defaults": {
     "output_root": "catalog_art",
@@ -48,7 +51,8 @@
       "Keep botanical scale metadata separate from image pixel dimensions; display scale only when calibrated against model units.",
       "Show a labeled unavailable state when a macro asset is missing; never substitute another cultivar silently.",
       "Keep bud and mature bloom images explicitly labeled by developmental stage; do not imply simultaneous color variation on a single flower.",
-      "When comparing age-dependent flower colors, preserve identical neutral lighting and label each stage; do not treat color differences from lighting as botanical change."
+      "When comparing age-dependent flower colors, preserve identical neutral lighting and label each stage; do not treat color differences from lighting as botanical change.",
+      "Label trained and untrained plant forms separately; do not use climbing height as shrub scale."
     ]
   },
   "jobs": [
@@ -1228,6 +1232,237 @@
         "deep chalice petal mesh",
         "yellow with peach blush material",
         "solitary bloom and adjacent buds"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-golden",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Golden Celebration",
+      "scientific_name": "Rosa 'Ausgold'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/90821/rosa-golden-celebration-ausgold-s/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Rounded shrub with glossy deep-green foliage and clusters of large rich-yellow double cups; repeat summer to autumn; introduced 1992.",
+          "source": "https://www.rhs.org.uk/plants/90821/rosa-golden-celebration-ausgold-s/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            0.5,
+            1
+          ],
+          "scope": "RHS structured profile",
+          "source": "https://www.rhs.org.uk/plants/90821/rosa-golden-celebration-ausgold-s/details"
+        }
+      ],
+      "dimension_note": "Source-specific dimensions retained; exact petal counts and leaflet dimensions unverified. Flower diameter omitted unless sourced.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-golden/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro of double yellow cup",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-golden/flower.png"
+        },
+        {
+          "id": "cluster",
+          "camera": "oblique macro of flower cluster and glossy foliage",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-golden/cluster.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "rounded branching",
+        "deep cup petal mesh",
+        "rich yellow material",
+        "glossy leaf material"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-the-pilgrim",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "The Pilgrim",
+      "scientific_name": "Rosa 'Auswalker'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/129935/rosa-the-pilgrim/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Flat rosette blooms with soft yellow centers and pale lemon-white outer petals; summer to autumn; introduced 1991; shrub or trained climber.",
+          "source": "https://www.rhs.org.uk/plants/129935/rosa-the-pilgrim/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": 1.2,
+          "scope": "RHS narrative shrub",
+          "source": "https://www.rhs.org.uk/plants/129935/rosa-the-pilgrim/details"
+        },
+        {
+          "height_m": 3.5,
+          "scope": "RHS narrative trained climber",
+          "source": "https://www.rhs.org.uk/plants/129935/rosa-the-pilgrim/details"
+        },
+        {
+          "height_m": [
+            1.5,
+            2.5
+          ],
+          "spread_m": [
+            0.5,
+            1
+          ],
+          "scope": "RHS structured profile, form unspecified",
+          "source": "https://www.rhs.org.uk/plants/129935/rosa-the-pilgrim/details"
+        }
+      ],
+      "dimension_note": "Source-specific dimensions retained; exact petal counts and leaflet dimensions unverified. Flower diameter omitted unless sourced.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter untrained shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-the-pilgrim/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro showing radial color transition",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-the-pilgrim/flower.png"
+        },
+        {
+          "id": "trained_habit",
+          "camera": "orthographic whole trained climber with support, separately labeled",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-the-pilgrim/trained_habit.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "flat rosette mesh",
+        "radial yellow to lemon-white material",
+        "separate trained cane architecture"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-reine-des-violettes",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Reine des Violettes",
+      "scientific_name": "Rosa 'Reine des Violettes'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/58887/rosa-reine-des-violettes-hp/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Spreading vigorous shrub with few prickles, grey-green leaves and double quartered rosettes in pale purple and lilac; recurrent summer to autumn.",
+          "source": "https://www.rhs.org.uk/plants/58887/rosa-reine-des-violettes-hp/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1.5,
+            2.5
+          ],
+          "spread_m": [
+            1.5,
+            2.5
+          ],
+          "scope": "RHS structured profile",
+          "source": "https://www.rhs.org.uk/plants/58887/rosa-reine-des-violettes-hp/details"
+        },
+        {
+          "height_m": 1.5,
+          "flower_diameter_m_max": 0.08,
+          "scope": "RHS narrative",
+          "source": "https://www.rhs.org.uk/plants/58887/rosa-reine-des-violettes-hp/details"
+        }
+      ],
+      "dimension_note": "Source-specific dimensions retained; exact petal counts and leaflet dimensions unverified. Flower diameter omitted unless sourced.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter spreading shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-reine-des-violettes/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro showing quartered rosette",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-reine-des-violettes/flower.png"
+        },
+        {
+          "id": "cane",
+          "camera": "macro of cane and grey-green foliage",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-reine-des-violettes/cane.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "quartered petal mesh",
+        "lilac-purple material",
+        "sparse prickles",
+        "grey-green foliage"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
