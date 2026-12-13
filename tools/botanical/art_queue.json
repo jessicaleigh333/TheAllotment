@@ -2,13 +2,15 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-13-003",
+    "last_batch": "2026-12-13-004",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
       "rose-malmaison",
       "rose-charles-de-mills",
-      "rose-celsiana"
+      "rose-celsiana",
+      "rose-lady-of-shalott",
+      "rose-mary-rose"
     ],
     "next_action": "Locate procedural geometry checkpoint; reconcile render requirements before rendering."
   },
@@ -30,6 +32,11 @@
       "pixel_dimensions",
       "content_hash",
       "owner_review_status"
+    ],
+    "zoom_review_checks": [
+      "verify master pixel dimensions and content hash",
+      "compare macro detail against cultivar sources before approval",
+      "never label interpolated pixels as newly resolved anatomy"
     ]
   },
   "jobs": [
@@ -464,6 +471,161 @@
         "semi-double petal geometry",
         "pink-to-pale material variation",
         "grey-green foliage texture"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-lady-of-shalott",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Lady of Shalott",
+      "scientific_name": "Rosa 'Ausnyson'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/284464/rosa-lady-of-shalott-ausnyson-s/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Arching deciduous shrub; double flowers with salmon-pink upper petal surfaces and golden-yellow undersides; bronze-green spring foliage; blooms summer to early autumn.",
+          "source": "https://www.rhs.org.uk/plants/284464/rosa-lady-of-shalott-ausnyson-s/details"
+        },
+        {
+          "value": "Moist well-drained soil; RHS maturity estimate 2–5 years; hardwood cuttings or chip budding.",
+          "source": "https://www.rhs.org.uk/plants/284464/rosa-lady-of-shalott-ausnyson-s/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            0.5,
+            1
+          ],
+          "scope": "RHS UK profile",
+          "source": "https://www.rhs.org.uk/plants/284464/rosa-lady-of-shalott-ausnyson-s/details"
+        }
+      ],
+      "dimension_note": "Source-specific ranges; exact petal count and leaf dimensions unverified. Flower diameter unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole arching shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-lady-of-shalott/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro showing apricot overall effect",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-lady-of-shalott/flower.png"
+        },
+        {
+          "id": "petal_reverse",
+          "camera": "oblique macro showing both petal surfaces",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-lady-of-shalott/petal_reverse.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "arching canes",
+        "double petal geometry",
+        "two-sided petal shader",
+        "bronze spring foliage material"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-mary-rose",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Mary Rose",
+      "scientific_name": "Rosa 'Ausmary'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/90968/rosa-mary-rose-ausmary-s/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Twiggy deciduous shrub with loosely arranged double rose-pink cupped flowers; repeats in summer and autumn; introduced by D. Austin in 1983.",
+          "source": "https://www.rhs.org.uk/plants/90968/rosa-mary-rose-ausmary-s/details"
+        },
+        {
+          "value": "Moist well-drained soil; RHS maturity estimate 2–5 years; hardwood cuttings or chip budding.",
+          "source": "https://www.rhs.org.uk/plants/90968/rosa-mary-rose-ausmary-s/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            0.5,
+            1
+          ],
+          "flower_diameter_m": [
+            0.08,
+            0.09
+          ],
+          "scope": "RHS UK profile",
+          "source": "https://www.rhs.org.uk/plants/90968/rosa-mary-rose-ausmary-s/details"
+        }
+      ],
+      "dimension_note": "Source-specific ranges; exact petal count and leaf dimensions unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole twiggy shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-mary-rose/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro of loose double petals",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-mary-rose/flower.png"
+        },
+        {
+          "id": "profile",
+          "camera": "side macro showing cup depth and flower attachment",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-mary-rose/profile.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "fine twig branching",
+        "loose cupped double petal mesh",
+        "rose-pink petal material"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
