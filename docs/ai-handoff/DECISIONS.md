@@ -59,3 +59,11 @@
 - Keep the separate official Item Creator/workshop work on codex/68-playtest. Its existing version-controlled catalog decisions remain recorded on that development branch; do not rebuild it.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6f491c65214f7fc444ff83af3ec7f4f82b731e27)
+
+## [2026-12-13T00:02:49Z · Growth appearance resolver merged into main under owner authorization](events/procedural-growth-main-merged.json)
+
+- Preserve current species dimensions, real elapsed age, stage-specific construction and existing save identities. Branch/foliage settings remain artistic calibration; dormancy and retention are transient rendering inputs.
+- This main merge is scoped to the owner-approved growth helper and preview. Official Item Creator/catalog work remains integrated on the development branch, with its prior decisions preserved there.
+- Keep #61 open for the full tree/flower/fern slice, canonical visual adapter, seeded variation, performance and visual acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/31f3d74b3d8b847f72f91246fb6d60e4f7c3e9d3)

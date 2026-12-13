@@ -46,3 +46,10 @@
 - Codex: reviewed #71's green checks and discovered its development ancestry includes the separate Item Creator/workshop prototype. Prepared the resolver/preview changes on current main so the authorized merge stays focused.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6f491c65214f7fc444ff83af3ec7f4f82b731e27)
+
+## [2026-12-13T00:02:49Z · Growth appearance resolver merged into main under owner authorization](events/procedural-growth-main-merged.json)
+
+- Owner explicitly authorized merging the growth helper into main if it passed review.
+- Codex reviewed and isolated the existing #71 implementation on main, verified tests and CI, merged #72 with an expected-head guard, fetched main and verified the exact resulting tree.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/31f3d74b3d8b847f72f91246fb6d60e4f7c3e9d3)

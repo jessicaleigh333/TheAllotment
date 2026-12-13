@@ -82,3 +82,9 @@
 - Fresh graphical/native Windows/Godot 4.7 acceptance remains unverified. Owner authorized the source merge after review; no final artwork approval or release is claimed.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6f491c65214f7fc444ff83af3ec7f4f82b731e27)
+
+## [2026-12-13T00:02:49Z · Growth appearance resolver merged into main under owner authorization](events/procedural-growth-main-merged.json)
+
+- Native Windows/Godot 4.7 and fresh graphical approval remain unverified; no production release or completed scientific seasonal model is claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/31f3d74b3d8b847f72f91246fb6d60e4f7c3e9d3)
