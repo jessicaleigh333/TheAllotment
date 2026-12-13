@@ -6,7 +6,7 @@ import subprocess
 import tempfile
 from .catalog import PROJECT,ROOT
 
-SUITES=["verify_item_catalog","verify_plant_growth","verify_woody_growth","verify_procedural_growth_stage","verify_procedural_validation","verify_market","verify_local_vault",
+SUITES=["verify_water_balance","verify_soil_runtime","verify_soil_restart","verify_item_catalog","verify_plant_growth","verify_woody_growth","verify_procedural_growth_stage","verify_procedural_validation","verify_market","verify_local_vault",
         "verify_local_profiles","verify_weather","verify_courtyard_decor","verify_real_scale","verify_french_collection",
         "verify_enchanted_collection","verify_rustic_collection","verify_woodland_collection","verify_garden_boundaries"]
 
@@ -29,17 +29,23 @@ def run(out):
             base=Path(temp)
             for path in (base/"data",base/"config",base/"cache"):path.mkdir()
             env=dict(os.environ,XDG_DATA_HOME=str(base/"data"),XDG_CONFIG_HOME=str(base/"config"),XDG_CACHE_HOME=str(base/"cache"))
-            log=out/(name+".log")
-            with log.open("w") as file:
-                try:
-                    result=subprocess.run(["godot","--headless","--path",str(PROJECT),"--script","res://tests/"+name+".gd"],
-                        env=env,stdout=file,stderr=subprocess.STDOUT,timeout=60)
-                    code=result.returncode
-                except subprocess.TimeoutExpired:code=-1
-            text=log.read_text()
-            passed=code==0 and "SCRIPT ERROR" not in text and "PASS" in text
-            print(name,"PASS" if passed else "FAIL",flush=True)
-            if not passed:failures.append(name)
+            # A restart case shares only its temporary profile, never engine statics.
+            for mode in ["write","read"] if name=="verify_soil_restart" else [None]:
+                label=name+("-"+mode if mode else "")
+                log=out/(label+".log")
+                command=["godot","--headless","--path",str(PROJECT),"--script","res://tests/"+name+".gd"]
+                if mode:command.extend(["--",mode])
+                with log.open("w") as file:
+                    try:
+                        result=subprocess.run(command,env=env,stdout=file,stderr=subprocess.STDOUT,timeout=60)
+                        code=result.returncode
+                    except subprocess.TimeoutExpired:code=-1
+                text=log.read_text()
+                passed=code==0 and "SCRIPT ERROR" not in text and "PASS" in text
+                print(label,"PASS" if passed else "FAIL",flush=True)
+                if not passed:
+                    failures.append(label)
+                    break
     return failures
 
 

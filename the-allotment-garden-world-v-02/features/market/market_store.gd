@@ -6,6 +6,7 @@ const Growth := preload("res://features/market/plant_growth.gd")
 const Catalog := preload("res://features/market/catalog.gd")
 const Profiles := preload("res://features/profiles/local_profiles.gd")
 const Harvest := preload("res://features/market/plant_harvest.gd")
+const Soil := preload("res://features/soil/water_runtime.gd")
 const STARTING_RUNES := 1250
 const MAX_OBSERVATIONS := 200
 var path: String
@@ -13,12 +14,15 @@ var data := {"version":1,"runes":STARTING_RUNES,"owned":{},"favorites":[],"place
 var last_error := ""
 var readable := true
 var official_snapshot := {}
+var soil_result := {}
+var _snapshot_revision := ""
 
 func _init(save_path: String = "") -> void:
 	path = Profiles.save_root()+"market.json" if save_path.is_empty() else save_path
 	Catalog.refresh_designs({})
 	official_snapshot = Catalog.official.duplicate(true)
 	if not FileAccess.file_exists(path): return
+	_snapshot_revision = FileAccess.get_sha256(path)
 	var file := FileAccess.open(path,FileAccess.READ)
 	var parser := JSON.new()
 	if file == null or file.get_length() > 2000000:
@@ -42,6 +46,7 @@ func _valid(value: Variant, pending_id: String = "", pending_recipe: Dictionary 
 
 func _validate_snapshot(value: Variant) -> bool:
 	if not value is Dictionary or value.get("version") != 1: return false
+	if value.has("soil_water") and not Soil.valid(value.soil_water): return false
 	var recipes = value.get("designs",{})
 	if not recipes is Dictionary: return false
 	if not _whole(value.get("foraging",0),0,60): return false
@@ -288,6 +293,53 @@ func water(index: int) -> bool:
 	_observe(next, "water", Growth.species(next.placed[index].id), now)
 	return _commit(next)
 
+## P0 review API. Quantified development cells share this save's atomic writer,
+## but legacy Water and growth remain unchanged until approved integration.
+func add_soil_cell(cell: Dictionary) -> bool:
+	if not _soil_ready(): return false
+	var replay := Soil.Replay.new(true)
+	if not replay.validate(cell): return _fail(replay.error)
+	var next := data.duplicate(true)
+	var ledger: Dictionary = next.get("soil_water",{"version":1,"cells":{}})
+	if ledger.cells.has(cell.cell_id): return _fail("This soil reservoir already exists; its water was kept.")
+	if ledger.cells.size()>=Soil.MAX_CELLS: return _fail("Development soil-reservoir limit reached.")
+	ledger.cells[cell.cell_id] = cell.duplicate(true)
+	next.soil_water = ledger
+	return _commit_soil(next)
+
+func advance_soil_cell(id: String, until_utc: int, budget: int = Soil.Replay.MAX_STEPS) -> bool:
+	if not _soil_ready(): return false
+	var cell: Dictionary = data.get("soil_water",{}).get("cells",{}).get(id,{})
+	if cell.is_empty(): return _fail("Choose an existing soil reservoir.")
+	soil_result = Soil.Replay.new(true).advance(cell,until_utc,budget)
+	if not soil_result.ok: return _fail(soil_result.reason)
+	var next := data.duplicate(true)
+	next.soil_water.cells[id] = soil_result.state
+	return _commit_soil(next)
+
+func irrigate_soil_cell(id: String, at_utc: int, gross_l: float, efficiency: float) -> bool:
+	if not _soil_ready(): return false
+	var cell: Dictionary = data.get("soil_water",{}).get("cells",{}).get(id,{})
+	if cell.is_empty(): return _fail("Choose an existing soil reservoir.")
+	soil_result = Soil.Replay.new(true).irrigate(cell,at_utc,gross_l,efficiency)
+	if not soil_result.ok: return _fail(soil_result.reason)
+	var next := data.duplicate(true)
+	next.soil_water.cells[id] = soil_result.state
+	return _commit_soil(next)
+
+func _soil_ready() -> bool:
+	if not Soil.enabled(): return _fail("Soil-water development preview is disabled.")
+	if not readable: return _fail("The existing garden save is unreadable and has been kept.")
+	var current := FileAccess.get_sha256(path) if FileAccess.file_exists(path) else ""
+	if current!=_snapshot_revision: return _fail("The garden changed since this water model was opened. Reload before updating its ledger.")
+	return true
+
+func _commit_soil(next: Dictionary) -> bool:
+	# Recheck after computation so a stale diagnostic session cannot overwrite a
+	# completed inventory/care write. This uses the existing single-writer store;
+	# it is not a cross-process transaction or multiplayer authority boundary.
+	return _commit(next) if _soil_ready() else false
+
 func harvest(index: int) -> bool:
 	if not readable: return false
 	if index < 0 or index >= data.placed.size():
@@ -380,6 +432,7 @@ func _commit(next: Dictionary) -> bool:
 	if error != OK or DirAccess.rename_absolute(ProjectSettings.globalize_path(path+".tmp"),ProjectSettings.globalize_path(path)) != OK:
 		return _fail("The change could not be saved. Your previous save is unchanged.")
 	data = next
+	_snapshot_revision = FileAccess.get_sha256(path)
 	Designs.active = data.get("designs",{}).duplicate(true)
 	Designs.active.merge(Catalog.official,true)
 	last_error = ""
