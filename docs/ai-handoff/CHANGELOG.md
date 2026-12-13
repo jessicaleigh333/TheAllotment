@@ -106,3 +106,12 @@
 - The superseded development review #71 is closed with a pointer to #72; its historical audit/implementation branch is preserved. No branch was deleted and no other feature/research PR was merged.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/31f3d74b3d8b847f72f91246fb6d60e4f7c3e9d3)
+
+## [2026-12-13T00:28:39Z · Owner organ visibility and mesh validation helpers added and tested](events/procedural-organ-mesh-helpers-tested.json)
+
+- Added ProceduralOrganVisibility with explicit phase validation, relative nested bindings, atomic validation, duplicate-target rejection and per-organ visibility overrides for simultaneous reproductive organs or retained fruit.
+- Added ProceduralMeshValidator for raw arrays and inspectable real meshes: finite limits/vertices/attributes/bounds, array lengths/types, index ranges, primitive counts, collapse and largest-axis extent. Actual combined vertex bounds prevent a custom AABB from concealing size.
+- Wired raw surface checks into existing MeshBuilder before upload, assembled bounds before return, and library rejection/diagnostics before caching. Validation runs on construction, not every cached frame.
+- Added regression coverage, CI routing, helper documentation and AGENTS/registry pointers. No subagents were delegated, no scientific records were promoted and no new biological clock or automatic flowering model was added.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/278b9f805260ed192b0cf28aacce4440d8e4d4fd)

@@ -1,0 +1,56 @@
+{
+  "title": "Owner organ visibility and mesh validation helpers added and tested",
+  "status": "tested",
+  "summary": "Adapted the two owner-supplied scheduled-work helpers. Explicit grouped-model organ visibility supports species-state overrides, and mesh validation now gates existing procedural mesh generation before caching. Current batched plant rendering and shared growth/save state are preserved. See docs/PROCEDURAL_ORGAN_MESH_HELPERS.md.",
+  "conversation": [
+    "Owner asked to add ProceduralOrganVisibility and ProceduralMeshValidator if they add value and are suitable for functionality.",
+    "Codex reviewed current architecture, adapted organ phases for grouped assets rather than inventing missing nodes or phenology, strengthened mesh validation and followed the existing checked main-merge workflow."
+  ],
+  "changes": [
+    "Added ProceduralOrganVisibility with explicit phase validation, relative nested bindings, atomic validation, duplicate-target rejection and per-organ visibility overrides for simultaneous reproductive organs or retained fruit.",
+    "Added ProceduralMeshValidator for raw arrays and inspectable real meshes: finite limits/vertices/attributes/bounds, array lengths/types, index ranges, primitive counts, collapse and largest-axis extent. Actual combined vertex bounds prevent a custom AABB from concealing size.",
+    "Wired raw surface checks into existing MeshBuilder before upload, assembled bounds before return, and library rejection/diagnostics before caching. Validation runs on construction, not every cached frame.",
+    "Added regression coverage, CI routing, helper documentation and AGENTS/registry pointers. No subagents were delegated, no scientific records were promoted and no new biological clock or automatic flowering model was added."
+  ],
+  "tests": [
+    "PASS — Godot 4.6.3 headless editor import; no script parse errors. The environment emitted its socket-listener warnings.",
+    "PASS — all 16 suites through python -m tools.item_catalog.check_godot --out /tmp/organ-helpers-godot, including growth/scale/save/placement and all collection regressions.",
+    "PASS — focused final verify_procedural_validation.gd recheck after adding combined actual bounds and duplicate-target guards. Tests use actual grouped MeshInstance3D nodes, raw malformed arrays, ArrayMesh/BoxMesh resources, custom bounds and builder failure/recovery.",
+    "PASS — all 48 Python catalog/botanical tests using the existing repository requirements environment, plus git diff --check.",
+    "An initial focused test caught that PrimitiveMesh does not expose ArrayMesh.surface_get_primitive_type. The validator now distinguishes ArrayMesh topology from built-in primitive topology, and the corrected tests passed. Evidence is retained under docs/ai-handoff/evidence/organ-mesh-helpers."
+  ],
+  "decisions": [
+    "Organ visibility is opt-in for explicit groups. Legacy batched meshes remain on their existing renderer; missing default groups are a safe no-op. Age labels such as Mature plant are not treated as flowering/fruiting phases.",
+    "Allow explicit organ-state overrides. Dormancy alone is not a universal fruit-loss rule, and species can have flowers and fruit together. Do not infer verified biological state from this visual helper.",
+    "Maximum extent means the largest local-space AABB axis, not the diagonal. The builder's 4096 m raw ceiling is a technical guard, not a botanical size coefficient. Existing real-scale tests remain authoritative for model fitting."
+  ],
+  "issues": [
+    "Native Windows/Godot 4.7 graphical acceptance and large-garden performance remain unverified. This does not complete #61's species adapter, tree/flower/fern slice or biological seasonal simulation."
+  ],
+  "next": [
+    "Confirm focused PR CI and complete the checked merge workflow. Keep future grouped-organ models and species phase sources explicit; reuse these helpers rather than adding duplicate validators."
+  ],
+  "backlog": {
+    "botanical-model-generator": "P1 · growth resolver on main; organ visibility/mesh validation helpers implemented and tested · full #61 scientific/visual slice remains open"
+  },
+  "id": "procedural-organ-mesh-helpers-tested",
+  "timestamp": "2026-12-13T00:28:39Z",
+  "branch": "codex/61-organ-mesh-helpers",
+  "commit": "278b9f805260ed192b0cf28aacce4440d8e4d4fd",
+  "files": [
+    ".github/workflows/item-catalog.yml",
+    "AGENTS.md",
+    "docs/PROCEDURAL_ORGAN_MESH_HELPERS.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/evidence/organ-mesh-helpers/validation.log",
+    "the-allotment-garden-world-v-02/assets/garden_art/garden_library.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/mesh_builder.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/procedural_mesh_validator.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/procedural_mesh_validator.gd.uid",
+    "the-allotment-garden-world-v-02/assets/garden_art/procedural_organ_visibility.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/procedural_organ_visibility.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_procedural_validation.gd",
+    "the-allotment-garden-world-v-02/tests/verify_procedural_validation.gd.uid",
+    "tools/item_catalog/check_godot.py"
+  ]
+}

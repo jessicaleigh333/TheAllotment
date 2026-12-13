@@ -13,8 +13,10 @@ const STONE := Color("c2b394")
 const BRONZE := Color("8f713f")
 const SIZES := {"bench":Vector3(1.8,.9,.65),"rose_arch":Vector3(2.4,2.5,.7),"fountain":Vector3(2.2,2,2.2),"lantern":Vector3(.22,.45,.22),"trellis":Vector3(1.6,2,.25),"planter":Vector3(.55,.75,.55),"watering_can":Vector3(.65,.4,.28),"straw_hat":Vector3(.42,.16,.42)}
 static var cache := {}
+static var last_generation_errors := PackedStringArray()
 
 static func meshes(id: String, stage: int = 4, tint: Color = Color.WHITE, growth_state: Dictionary = {}) -> Array[ArrayMesh]:
+	last_generation_errors.clear()
 	var key := "%s:%d:%s" % [id,stage,tint.to_html()]
 	if not growth_state.is_empty():
 		var dimensions := []
@@ -38,7 +40,11 @@ static func meshes(id: String, stage: int = 4, tint: Color = Color.WHITE, growth
 			_plant(builder,id,stage,tint)
 		else:
 			_object(builder,id,tint)
-		result.append(builder.mesh())
+		var generated := builder.mesh()
+		if not builder.validation_errors.is_empty():
+			last_generation_errors = builder.validation_errors.duplicate()
+			return []
+		result.append(generated)
 	cache[key] = result
 	return result
 

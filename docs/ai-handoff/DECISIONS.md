@@ -67,3 +67,11 @@
 - Keep #61 open for the full tree/flower/fern slice, canonical visual adapter, seeded variation, performance and visual acceptance.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/31f3d74b3d8b847f72f91246fb6d60e4f7c3e9d3)
+
+## [2026-12-13T00:28:39Z · Owner organ visibility and mesh validation helpers added and tested](events/procedural-organ-mesh-helpers-tested.json)
+
+- Organ visibility is opt-in for explicit groups. Legacy batched meshes remain on their existing renderer; missing default groups are a safe no-op. Age labels such as Mature plant are not treated as flowering/fruiting phases.
+- Allow explicit organ-state overrides. Dormancy alone is not a universal fruit-loss rule, and species can have flowers and fruit together. Do not infer verified biological state from this visual helper.
+- Maximum extent means the largest local-space AABB axis, not the diagonal. The builder's 4096 m raw ceiling is a technical guard, not a botanical size coefficient. Existing real-scale tests remain authoritative for model fitting.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/278b9f805260ed192b0cf28aacce4440d8e4d4fd)
