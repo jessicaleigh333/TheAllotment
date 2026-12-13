@@ -122,3 +122,11 @@
 - Contracts, usage, technical limits and opt-in boundaries are in docs/PROCEDURAL_ORGAN_MESH_HELPERS.md. Existing growth/scale/save paths and botanical records were preserved.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e324016062f8ac63ea97a98c2604fb2efba32eb5)
+
+## [2026-12-13T11:28:07Z · All development fetched; main/development gaps and owner priorities reconciled](events/all-development-audit-2026-12-13.json)
+
+- Source range 73cab76..f77a1a9 adds docs/DEVELOPMENT_STATUS_2026-12-13.md, the complete branch/PR inventory and a reviewed minimized JSON snapshot, plus AGENTS/agent-registry pointers.
+- Documented existing creator access: development branch Inventory/Backpack -> + Create New Item; select item -> Edit Item -> Save Changes or Save as New Item. Official catalog writes are developer-checkout functionality; exported builds refuse writes explicitly.
+- Identified a concrete reconciliation gap: current creator dimensions apply across templates; living-plant/wildlife arbitrary resizing must be disallowed while retaining unrestricted developer access.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f77a1a9c53b592d7f4bf9b5bb47a74138727e1bd)

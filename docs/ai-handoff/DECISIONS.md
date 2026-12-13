@@ -82,3 +82,14 @@
 - Raw geometry validation occurs at construction/cache admission, not every frame. Largest local AABB axis defines extent; the raw generation ceiling is technical rather than biological. Preserve diagnostics and existing scale tests.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e324016062f8ac63ea97a98c2604fb2efba32eb5)
+
+## [2026-12-13T11:28:07Z · All development fetched; main/development gaps and owner priorities reconciled](events/all-development-audit-2026-12-13.json)
+
+- Reuse existing functional code, catalog IDs, saves, terrain, scientific profiles and rendering helpers. An open PR does not mean its code is missing: #1-#16 heads already exist in main.
+- Development/owner access remains unrestricted. Official authoring persists in the version-controlled catalog; shared studio and future merchandise extensions reuse this framework.
+- Keep living sizes species-driven; nonliving scale/variants and wearable fit use appropriate domain controls. Expand the existing shovel menu rather than adding a duplicate builder entry.
+- Prioritize affordable winter pot/soil/root-temperature propagation with conserved evidence-aware water/soil; a luxury atrium must not be a prerequisite.
+- Preserve newer shared-material/studio, first-run Louise, gentle Dino, no-punishment/no-plant-damage and stable pet-item custody requirements recorded in #68 comments.
+- Separate private/offline prototypes from authoritative shared economy and production security approval; no feature merges, deployment, purchases or destructive cleanup are authorized by this audit itself.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f77a1a9c53b592d7f4bf9b5bb47a74138727e1bd)

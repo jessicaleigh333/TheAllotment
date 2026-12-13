@@ -100,3 +100,14 @@
 - #61 remains open for its full scientific adapter, tree/flower/fern slice, native graphical and large-garden performance acceptance. These geometry/node checks do not establish scientifically verified phenology or final visual approval.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e324016062f8ac63ea97a98c2604fb2efba32eb5)
+
+## [2026-12-13T11:28:07Z · All development fetched; main/development gaps and owner priorities reconciled](events/all-development-audit-2026-12-13.json)
+
+- Current main lacks the existing #70 official creator and later #68 care increment; integration and combined acceptance are needed, not replacements.
+- Older #66 combined candidate does not contain latest #68 or main helpers and has overlapping source conflicts with #68.
+- #74/#60 winter growing, freely arranged pots, climate/root-zone behavior and scientific numerical foundation remain unfinished.
+- Full #61 scientific visual slice, studio/material/builder expansion and onboarding/Dino/pet work remain open; research records are not finished models.
+- Unpublished owner-machine edits and external sessions were unavailable; counts describe the snapshot before this audit PR.
+- Dispatch currently maps only #29/#30; newer owner priorities need concrete task routing, and stale open PR/issue metadata needs review.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f77a1a9c53b592d7f4bf9b5bb47a74138727e1bd)

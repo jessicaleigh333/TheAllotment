@@ -1,0 +1,75 @@
+{
+  "title": "All development fetched; main/development gaps and owner priorities reconciled",
+  "status": "tested",
+  "summary": "Fetched and verified all 79 live remote heads and reviewed 11 open issues with comments, 43 open PRs and five clean existing Cloud checkouts. Sixteen open PR heads are already contained in main. Existing official Item Creator/care work is on codex/68-playtest, while recent growth/organ/mesh helpers are on main. Published a complete dated status, branch/PR inventory and minimized machine snapshot in PR #77; no gameplay implementation or feature merges.",
+  "pr": 77,
+  "conversation": [
+    "Owner: pull everything and determine what still needs doing; earlier directions require inspecting existing implementations rather than rebuilding them, unrestricted developer authoring into the official tracked catalog, and persistent handoff decisions.",
+    "Codex: audited live GitHub and fetched branches, inspected existing worktrees and active code/handoffs, reconciled newer #68 comments and #74, and documented completed development work separately from main and remaining acceptance."
+  ],
+  "changes": [
+    "Source range 73cab76..f77a1a9 adds docs/DEVELOPMENT_STATUS_2026-12-13.md, the complete branch/PR inventory and a reviewed minimized JSON snapshot, plus AGENTS/agent-registry pointers.",
+    "Documented existing creator access: development branch Inventory/Backpack -> + Create New Item; select item -> Edit Item -> Save Changes or Save as New Item. Official catalog writes are developer-checkout functionality; exported builds refuse writes explicitly.",
+    "Identified a concrete reconciliation gap: current creator dimensions apply across templates; living-plant/wildlife arbitrary resizing must be disallowed while retaining unrestricted developer access."
+  ],
+  "tests": [
+    "PASS — live git ls-remote heads matched all 79 fetched remote branches; branch ancestry classified 38 contained and 41 not contained in snapshot main.",
+    "PASS — snapshot assertions checked counts, unique branch/PR/issue identities, PR ancestry and reviewed metadata; git diff --check and handoff check passed.",
+    "PASS — inspected all five pre-existing worktrees including untracked files; all clean and preserved.",
+    "PASS — six non-checkout git merge-tree previews recorded; main versus active work mostly reporting conflicts, but #68 versus older #66 has real market/placement/model/store/test conflicts.",
+    "PASS — current main game/tool/item-catalog-workflow paths equal previously tested helper source 897b6d9. Prior 16-suite Godot/48-test Python/CI evidence was not rerun for this reporting-only change.",
+    "PASS — independently read successful native Windows run 47601149543 at source 14e0167; not current-source interactive/physical acceptance.",
+    "No fresh gameplay, rendered performance, security certification, physical-device or owner-machine checks were performed."
+  ],
+  "decisions": [
+    "Reuse existing functional code, catalog IDs, saves, terrain, scientific profiles and rendering helpers. An open PR does not mean its code is missing: #1-#16 heads already exist in main.",
+    "Development/owner access remains unrestricted. Official authoring persists in the version-controlled catalog; shared studio and future merchandise extensions reuse this framework.",
+    "Keep living sizes species-driven; nonliving scale/variants and wearable fit use appropriate domain controls. Expand the existing shovel menu rather than adding a duplicate builder entry.",
+    "Prioritize affordable winter pot/soil/root-temperature propagation with conserved evidence-aware water/soil; a luxury atrium must not be a prerequisite.",
+    "Preserve newer shared-material/studio, first-run Louise, gentle Dino, no-punishment/no-plant-damage and stable pet-item custody requirements recorded in #68 comments.",
+    "Separate private/offline prototypes from authoritative shared economy and production security approval; no feature merges, deployment, purchases or destructive cleanup are authorized by this audit itself."
+  ],
+  "issues": [
+    "Current main lacks the existing #70 official creator and later #68 care increment; integration and combined acceptance are needed, not replacements.",
+    "Older #66 combined candidate does not contain latest #68 or main helpers and has overlapping source conflicts with #68.",
+    "#74/#60 winter growing, freely arranged pots, climate/root-zone behavior and scientific numerical foundation remain unfinished.",
+    "Full #61 scientific visual slice, studio/material/builder expansion and onboarding/Dino/pet work remain open; research records are not finished models.",
+    "Unpublished owner-machine edits and external sessions were unavailable; counts describe the snapshot before this audit PR.",
+    "Dispatch currently maps only #29/#30; newer owner priorities need concrete task routing, and stale open PR/issue metadata needs review."
+  ],
+  "next": [
+    "Review and integrate existing #68 creator/care work with current main, correct living-size controls, preserve event unions and run combined old-save/catalog/scale/helper regressions.",
+    "Build #60 P0 conserved water/soil together with #74 affordable winter pot/root-temperature/propagation slice using existing care and container components.",
+    "Extend shared materials/nonliving variants and existing shovel containers, then complete tailor/chandler studios, botanical visual slice and functional onboarding/Dino/pets.",
+    "Continue current-source native release verification in parallel; review research, estate, progression and security prototypes in their documented dependency order.",
+    "See the complete dated status and inventory linked from AGENTS; recheck live PR state before starting new work."
+  ],
+  "backlog": {
+    "architecture-audit": "P0 · original #32 audit merged; full 79-head/43-PR audit published in #77; #29 historical acceptance/housekeeping remains",
+    "windows-release": "P0 · native disposable-key Windows CI exists (#53/run 47601149543); current-source interactive, two-build update/recovery, physical media and approved production channel remain",
+    "eden-playtest": "P0 · functional newer creator/care/local production on codex/68-playtest, absent from main; expanded #68/#74 owner requirements remain",
+    "item-creator-official-catalog": "P1 · create/edit/duplicate/official save tested in #70 on development; integrate with main, correct living-size controls and complete native acceptance; keep development access unrestricted",
+    "water-soil": "P0 · #60 conserved deterministic evidence-aware water/soil numerical foundation remains; coordinate winter pots and offline equivalence",
+    "winter-propagation": "P1 · #74 immediate owner slice: affordable free-placed pot/soil/heater-or-mat/root-temperature/germination/move/repot/reopen loop; luxury atrium not required",
+    "creator-studios": "P1 · reuse official creator/catalog for shared materials/custom textures/glow/nonliving scale and cottage studios; complete tailor/chandler first",
+    "garden-builder": "P1 · expand existing shovel surface menu; free containers/beds first, then terrain undo/persistence and stream/water slice",
+    "onboarding-dino-pets": "P2 · #68 newer owner requirements: first-run Louise/tour; gentle adult Dino care/rest/navigation, stable toy custody/fetch and The Hound & Home studio; no punishment or plant damage",
+    "botanical-model-generator": "P1 · helpers #72/#75 merged and tested on main; full #61 canonical species/tree/flower/fern seasonal/scale/performance slice remains",
+    "botanical-library": "P1 · 833 research IDs on main, 1000 on #59 at e5f4add; approval/runtime integration separate; #65 Exchange review/auth/Field Guide gaps remain",
+    "greenhouse-atrium": "P2 · main staging plus #45/#66 existing playable acquisition/traversal/save; integrate/review art/native evidence, separate 40000 production target and explicit 450 editor flag",
+    "harvesting": "P1 · basil/cosmos care/harvest on main; #44 guidance and #56 lavender/daisy increments exist unmerged; reconcile store overlaps",
+    "game-guides": "P2 · original Louise/Guide/Diary work merged; new first-run resumable per-profile onboarding and functional tour remain",
+    "founding-nine": "P2 · #48-#63 software prototypes/evidence exist; production authority/auth/witness/security/native/physical gates remain; no private wealth minting or live deployment",
+    "development-integration": "P1 · #68 plus current main first; #66 older candidate overlaps source and excludes latest helpers/creator; preserve all source/events and test combined saves/catalog",
+    "backlog-dispatch": "P1 · current map routes only #29/#30; define concrete newer #60/#61/#68/#69/#74 tasks and reconcile stale metadata without reimplementing merged code",
+    "hud-regression": "P0 · original HUD/Settings regressions and #35-#41 increments merged; combined newer gameplay integration still needs regression acceptance",
+    "lawn-and-paths": "P1 · original courtyard/surface work merged; preserve during builder extension; owner visual approval separate"
+  },
+  "id": "all-development-audit-2026-12-13",
+  "timestamp": "2026-12-13T11:28:07Z",
+  "branch": "docs/all-development-audit",
+  "commit": "f77a1a9c53b592d7f4bf9b5bb47a74138727e1bd",
+  "files": [
+    "docs/DEVELOPMENT_STATUS_2026-12-13.md"
+  ]
+}
