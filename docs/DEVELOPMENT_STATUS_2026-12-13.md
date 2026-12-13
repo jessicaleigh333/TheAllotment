@@ -18,6 +18,8 @@ The older **`dev/tonight-unified-2026-12-12`** / #66 combines estate selection, 
 
 Do not start replacements for any of these systems. Integration, current-owner requirement reconciliation and combined acceptance are the immediate gaps.
 
+To access the existing Item Creator, run the game project from **`codex/68-playtest`** in the development checkout, open **Inventory/Backpack**, and choose **+ Create New Item**. Select an existing item and choose **Edit Item** to revise it; **Save Changes** updates that record and **Save as New Item** duplicates it with a new identity. Development access is unrestricted. These controls write the official tracked `data/items/catalog.authored.v1.json`; they are not present in main, and exported builds explicitly refuse official-catalog writes rather than silently saving a private substitute.
+
 ## Feature state
 
 | Area | In main now | Existing elsewhere | Still needed |
