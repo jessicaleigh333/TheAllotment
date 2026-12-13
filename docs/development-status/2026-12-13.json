@@ -1,0 +1,1824 @@
+{
+  "captured_at_utc": "2026-12-13T11:19:52.166091+00:00",
+  "main_sha": "73cab7688fd61ca9ed2f3767c4d9a3c22a6fcfc8",
+  "scope": "Snapshot before publication of this audit PR; live issue/PR state supersedes this file. Branch ancestry and text merges are not functional acceptance.",
+  "counts": {
+    "remote_heads": 79,
+    "heads_contained_in_main": 38,
+    "heads_not_contained_in_main": 41,
+    "open_issues": 11,
+    "open_prs": 43,
+    "open_pr_heads_already_in_main": 16,
+    "pre_existing_cloud_checkouts": 5,
+    "all_pre_existing_cloud_checkouts_clean": true
+  },
+  "issues": [
+    {
+      "number": 74,
+      "title": "Owner priority: functional greenhouses, free container placement, soil mixing and year-round seed propagation",
+      "url": "https://github.com/jessicaleigh333/TheAllotment/issues/74",
+      "updated_at": "2026-12-13T00:04:32Z"
+    },
+    {
+      "number": 69,
+      "title": "Item Creator: save directly to official version-controlled catalog",
+      "url": "https://github.com/jessicaleigh333/TheAllotment/issues/69",
+      "updated_at": "2026-12-12T08:20:34Z"
+    },
+    {
+      "number": 68,
+      "title": "Owner playtest handoff: Village Market, bees, artisan professions and procedural shop inventory",
+      "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68",
+      "updated_at": "2026-12-12T17:15:17Z"
+    },
+    {
+      "number": 61,
+      "title": "Backlog: procedural botanical 3D model generator and reusable asset library",
+      "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61",
+      "updated_at": "2026-12-06T05:03:00Z"
+    },
+    {
+      "number": 60,
+      "title": "Implement evidence-aware botanical simulation: P0 water and soil balance",
+      "url": "https://github.com/jessicaleigh333/TheAllotment/issues/60",
+      "updated_at": "2026-12-06T04:55:20Z"
+    },
+    {
+      "number": 47,
+      "title": "The Founding Nine — dedicated neighborhood, Garden Keys and secure offline-first architecture",
+      "url": "https://github.com/jessicaleigh333/TheAllotment/issues/47",
+      "updated_at": "2026-12-08T05:18:14Z"
+    },
+    {
+      "number": 46,
+      "title": "Economy master handoff — owner decisions Rounds 1–7, realistic pricing and secure commerce",
+      "url": "https://github.com/jessicaleigh333/TheAllotment/issues/46",
+      "updated_at": "2026-12-08T05:18:40Z"
+    },
+    {
+      "number": 42,
+      "title": "Publish the approved greenhouse atrium as a playable Market item",
+      "url": "https://github.com/jessicaleigh333/TheAllotment/issues/42",
+      "updated_at": "2026-11-28T06:20:04Z"
+    },
+    {
+      "number": 34,
+      "title": "Codex execution queue — post-audit stabilization and playable garden progression (Nov 27)",
+      "url": "https://github.com/jessicaleigh333/TheAllotment/issues/34",
+      "updated_at": "2026-12-08T05:18:38Z"
+    },
+    {
+      "number": 30,
+      "title": "P0 · Windows release and updater verification",
+      "url": "https://github.com/jessicaleigh333/TheAllotment/issues/30",
+      "updated_at": "2026-12-08T05:18:35Z"
+    },
+    {
+      "number": 29,
+      "title": "P0 · Architecture audit and regression inventory",
+      "url": "https://github.com/jessicaleigh333/TheAllotment/issues/29",
+      "updated_at": "2026-11-27T20:10:00Z"
+    }
+  ],
+  "issue_comment_index": [
+    {
+      "issue": 74,
+      "comments": []
+    },
+    {
+      "issue": 69,
+      "comments": []
+    },
+    {
+      "issue": 68,
+      "comments": [
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7647852020",
+          "title": "## Additional owner playtest feedback — animated fountain water"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7647865545",
+          "title": "## Additional owner playtest requirement — greenhouse plant parity"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7652765213",
+          "title": "## Owner update — walk-in cottage manufacturing studios (Dec 12)"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7652836102",
+          "title": "## Owner update — universal whimsical finishes, neon and glow-in-the-dark"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7652918987",
+          "title": "## Owner update — universal object size controls and fountain scale"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7652956052",
+          "title": "## Owner update — Garden Builder, functional pots/raised beds, terrain and streams"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7652958812",
+          "title": "Owner clarification: the existing side toolbar already has a shovel button for changing ground patterns. Reuse and expand that existing shovel menu as the Garden Builder entry poin"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7653018134",
+          "title": "## Owner update — first-time welcome, Louise, cinematic arrival and onboarding"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7653051353",
+          "title": "## Owner update — introduce Dino the dog during Louise's tutorial"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7653076282",
+          "title": "## Owner art direction — Dino is a giant gentle German Shepherd"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7653111028",
+          "title": "## Owner update — Dino's mature companion behavior and rest"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7653189601",
+          "title": "## Owner update — Dino's playful personality, fetch and persistent pet toys"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/68#issuecomment-7653245538",
+          "title": "## Owner update — dedicated pet manufacturing cottage, full functional creator menu"
+        }
+      ]
+    },
+    {
+      "issue": 61,
+      "comments": []
+    },
+    {
+      "issue": 60,
+      "comments": []
+    },
+    {
+      "issue": 47,
+      "comments": [
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/47#issuecomment-7266823825",
+          "title": "Architecture checkpoint: ADR, threat model and phased compatibility plan are committed locally at `509d433`, before starting the software prototype. Separate agents are resuming ex"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/47#issuecomment-7266939623",
+          "title": "Development checkpoint (2026-11-30):"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/47#issuecomment-7294828435",
+          "title": "Owner requested next execution round Nov 30. Build on reported checkpoint #48/#49 (21 tests), do not duplicate or merge automatically. Ordered assignments: (1) review architecture "
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/47#issuecomment-7436192947",
+          "title": "Execution round published after explicit owner approval for GitHub code/development reports:"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/47#issuecomment-7506868978",
+          "title": "Round three published for review; no main merge, release or deployment."
+        }
+      ]
+    },
+    {
+      "issue": 46,
+      "comments": [
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/46#issuecomment-7266940616",
+          "title": "The Founding Nine reconciliation is ready in architecture #48 and dependent local prototype #49; consolidated evidence/next assignments are in #47. Existing PR #45 now uses canonic"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/46#issuecomment-7506877102",
+          "title": "Economy/security prototypes for this execution round are published: #55 separate-witness coordinator/restore fencing; dependent #58 conserved asset custody and atomic Rune sales; #"
+        }
+      ]
+    },
+    {
+      "issue": 42,
+      "comments": [
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/42#issuecomment-7228351241",
+          "title": "Owner confirmed a Rune purchase. The staging prototype remains reviewable in #41. The current Market grants items for free and the placement store permits free placement, so the pa"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/42#issuecomment-7228551085",
+          "title": "Draft #45 implements the Rune acquisition, stable catalog ID, artwork preview, level-ground placement, live avatar traversal, retrieval and saved reopen. The provisional price is 4"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/42#issuecomment-7235228425",
+          "title": "Owner has set the grand greenhouse atrium acquisition price target to 40,000 Runes in #46. Use existing stable item ID and catalog pipeline; preserve local free sandbox mode and ex"
+        }
+      ]
+    },
+    {
+      "issue": 34,
+      "comments": [
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/34#issuecomment-7227598036",
+          "title": "P0 progress is available for review in #35 (HUD/Settings) and #36 (report reconciliation, registry and atomic claims). All 16 old PR tips are already reachable from main at `861f68"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/34#issuecomment-7227912575",
+          "title": "Queue handoff for owner and ChatGPT review is published on [`codex/34-integration-check`](https://github.com/jessicaleigh333/TheAllotment/blob/codex/34-integration-check/docs/ai-ha"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/34#issuecomment-7228190011",
+          "title": "Owner has authorized proceeding with integration and next work. ChatGPT independently checked GitHub Actions on #36–#41: all returned successful runs; #37–#41 are drafts, #40 stack"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/34#issuecomment-7228552050",
+          "title": "Reviewed integration is complete. #36, #35, #38, #39, #40, #41 and #37 merged in that order. #39 merged before #40 was retargeted, and the #40 diff contained no duplicate care loop"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/34#issuecomment-7235227967",
+          "title": "Owner-directed economy master handoff is now tracked in #46. Read it alongside this queue; it adds economic requirements and dependencies but does not replace existing P0 prioritie"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/34#issuecomment-7235406899",
+          "title": "Owner-approved architecture update in #46 (Nov 28): portable USB Windows Garden Key feasibility, offline-first local gameplay, self-hostable website/API and authoritative ledger wi"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/34#issuecomment-7265394813",
+          "title": "## Codex work summary"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/34#issuecomment-7506876338",
+          "title": "Playable progression follow-up published in draft #56 (head77b0691), stacked on #44. Existing lavender/Shasta daisy IDs/models now participate in harvest/sale; basil/cosmos behavio"
+        }
+      ]
+    },
+    {
+      "issue": 30,
+      "comments": [
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/30#issuecomment-7227215307",
+          "title": "Taking the verification assignment following the #29 audit. Main `861f686` already contains PR #16’s implementation at `473e2ab`, so verification uses current main and refers back "
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/30#issuecomment-7227280672",
+          "title": "Published the Linux verification milestone in draft #33 at `a6dc05a`. Both updater suites passed with disposable keys, install roots and profiles. Both Windows-preset PCKs started "
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/30#issuecomment-7227880376",
+          "title": "Queue #34 follow-up on `861f686`: the public manifest still returns HTTP 404. The Godot game descriptor says 4.7 while the approved Windows beta workflow pins official 4.6.3. Linux"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/30#issuecomment-7228353972",
+          "title": "PR #43 aligns the game descriptor with the existing official Godot 4.6.3 pin. Linux Godot imported the project, exported the Windows Desktop PCK, and booted that pack. The public u"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/30#issuecomment-7266941498",
+          "title": "P0 follow-up is on existing draft #43 at `414a163`: engine marker reconciled to official Godot 4.6.3; existing manual Windows workflow now defaults to verification-only disposable "
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/30#issuecomment-7506875506",
+          "title": "Native Windows progress published in draft #53 (head97230a3). Verification-only run47601149543 succeeded at exact source14e0167 using a disposable signing key: signed updater proto"
+        }
+      ]
+    },
+    {
+      "issue": 29,
+      "comments": [
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/29#issuecomment-7119463358",
+          "title": "Started the audit in draft PR #32 from GitHub main at `861f686`. The draft contains the initial architecture map, regression inventory and open-PR triage. The [start milestone](htt"
+        },
+        {
+          "url": "https://github.com/jessicaleigh333/TheAllotment/issues/29#issuecomment-7227238549",
+          "title": "The architecture audit is complete and ready for acceptance review in draft #32 at `fadef49`. The [audit](https://github.com/jessicaleigh333/TheAllotment/blob/fadef49/docs/ARCHITEC"
+        }
+      ]
+    }
+  ],
+  "open_prs": [
+    {
+      "number": 66,
+      "title": "Unified playable development branch for tonight: private estate, harvests and atrium",
+      "headRefName": "dev/tonight-unified-2026-12-12",
+      "headRefOid": "d82ccbbd03ddbfca1f6222f02968597848089bb8",
+      "baseRefName": "main",
+      "isDraft": true,
+      "updatedAt": "2026-12-12T04:23:23Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/66",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/48930452271/job/150491162225"
+        },
+        {
+          "name": "integrity",
+          "workflow": "Botanical foundation",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/48930452282/job/150491162718"
+        },
+        {
+          "name": "validate",
+          "workflow": "Master item catalog",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/48930452273/job/150491162354"
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "title": "Add Botanical Exchange provenance, local review portal and signed knowledge updates",
+      "headRefName": "codex/botanical-exchange",
+      "headRefOid": "f8a69112e7140bb63a3d5f4b3d2006ccc7840c15",
+      "baseRefName": "main",
+      "isDraft": true,
+      "updatedAt": "2026-12-12T03:52:08Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/65",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/48927399421/job/150481121363"
+        },
+        {
+          "name": "integrity",
+          "workflow": "Botanical foundation",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/48927399430/job/150481120981"
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "title": "Add private expandable estates while preserving the nine-wedge world",
+      "headRefName": "codex/personal-expandable-estate",
+      "headRefOid": "57314453b95d32b9fabf78a3f2aef9c48b41990d",
+      "baseRefName": "main",
+      "isDraft": true,
+      "updatedAt": "2026-12-11T16:01:16Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/64",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/48820106138/job/150106314536"
+        },
+        {
+          "name": "validate",
+          "workflow": "Master item catalog",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/48820105863/job/150106313915"
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "title": "Add opt-in encrypted active working saves and independent credential recovery",
+      "headRefName": "codex/47-active-encryption",
+      "headRefOid": "9de70a1f267d920b186fbfeaa0f13fa7f3c682b1",
+      "baseRefName": "codex/portable-encrypted-generations",
+      "isDraft": true,
+      "updatedAt": "2026-12-08T05:13:32Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/63",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/47992588573/job/147228145632"
+        },
+        {
+          "name": "validate",
+          "workflow": "Master item catalog",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/47992588568/job/147228145452"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "title": "Consolidate round three tested prototypes, integration evidence and gates",
+      "headRefName": "codex/47-round3-handoff",
+      "headRefOid": "7e796a3c7cd5c1aabaf0c7a4cce941b23856395b",
+      "baseRefName": "codex/issue47-execution-handoff",
+      "isDraft": true,
+      "updatedAt": "2026-12-08T05:17:32Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/62",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/47993119209/job/147229884935"
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "title": "Expand botanical research intake to 1,000 plant IDs",
+      "headRefName": "chatgpt/botanical-1000-intake",
+      "headRefOid": "e5f4addf3eb3ee49e7edc698110e4ab1c993148b",
+      "baseRefName": "main",
+      "isDraft": true,
+      "updatedAt": "2026-12-12T19:59:52Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/59",
+      "checks": [
+        {
+          "name": "integrity",
+          "workflow": "Botanical foundation",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/49019496562/job/150777484241"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "title": "Prototype conserved shared assets and atomic peer sales",
+      "headRefName": "codex/47-shared-inventory",
+      "headRefOid": "ef5733c45d05b62882f1f912680ee7ce6bb10d2a",
+      "baseRefName": "codex/47-coordinator-fencing",
+      "isDraft": true,
+      "updatedAt": "2026-12-06T03:08:10Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/58",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/47601698677/job/145931145010"
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "title": "Add scoped private Steward reports and neighborhood dashboard",
+      "headRefName": "codex/47-steward-scopes",
+      "headRefOid": "2854ce4ee396ab01cbd71dbb1381ad4bf887629c",
+      "baseRefName": "codex/47-scoped-enrollment",
+      "isDraft": true,
+      "updatedAt": "2026-12-08T05:07:43Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/57",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/47991757577/job/147225418504"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "title": "Extend private seed-to-sale play to Shasta daisy and lavender",
+      "headRefName": "codex/47-plant-varieties",
+      "headRefOid": "77b0691805eeada284aed59f4182b32247738f28",
+      "baseRefName": "codex/34-starter-observations",
+      "isDraft": true,
+      "updatedAt": "2026-12-06T03:05:37Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/56",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/47601484330/job/145930461750"
+        },
+        {
+          "name": "validate",
+          "workflow": "Master item catalog",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/47601484298/job/145930461502"
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "title": "Prototype independent witness fencing for restored coordinators",
+      "headRefName": "codex/47-coordinator-fencing",
+      "headRefOid": "2c1f4b188b95b0386a2fadb029933749b07b4c06",
+      "baseRefName": "codex/47-scoped-enrollment",
+      "isDraft": true,
+      "updatedAt": "2026-12-06T03:05:16Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/55",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/47601451854/job/145930361304"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "title": "Prototype standards-based Garden Key WebAuthn verification",
+      "headRefName": "codex/47-garden-key-webauthn",
+      "headRefOid": "d2a1492b4bcf8b63d3018c0131b888f29a368596",
+      "baseRefName": "codex/47-scoped-enrollment",
+      "isDraft": true,
+      "updatedAt": "2026-12-06T03:05:26Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/54",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/47601431740/job/145930305600"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "title": "Fix Windows verification transcript gate and record native acceptance",
+      "headRefName": "codex/30-native-round3",
+      "headRefOid": "97230a306047a125eb87bcd0f52c446937eacdae",
+      "baseRefName": "codex/30-godot-pin",
+      "isDraft": true,
+      "updatedAt": "2026-12-06T03:05:10Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/53",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/47601418271/job/145930268339"
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "title": "Prototype scoped garden enrollment and central migration fencing",
+      "headRefName": "codex/47-scoped-enrollment",
+      "headRefOid": "acd39cd080894b47eb96c0d780464031f497645f",
+      "baseRefName": "codex/portable-encrypted-generations",
+      "isDraft": true,
+      "updatedAt": "2026-12-05T10:04:38Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/52",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/47507493651/job/145635003475"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "title": "Add authenticated portable vault generations and native snapshot boundary (#47)",
+      "headRefName": "codex/portable-encrypted-generations",
+      "headRefOid": "4492725005c0539aeb11df2548a714d0fe738516",
+      "baseRefName": "codex/founding-nine-software",
+      "isDraft": true,
+      "updatedAt": "2026-11-30T23:25:57Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/51",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/46536479724/job/142263636394"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "title": "Consolidate issue 47 execution, review and publication evidence",
+      "headRefName": "codex/issue47-execution-handoff",
+      "headRefOid": "eb4ab0bb89a9a370120edc75bc06dd2322b2ec64",
+      "baseRefName": "codex/founding-nine-software",
+      "isDraft": true,
+      "updatedAt": "2026-12-05T10:05:16Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/50",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/47507509635/job/145635055525"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "title": "Prototype Founding Nine identity, Rune invariants, reports and encrypted export (#47)",
+      "headRefName": "codex/founding-nine-software",
+      "headRefOid": "7d883a9282953907a24bfde072683e4f9345cd9a",
+      "baseRefName": "codex/founding-nine-architecture",
+      "isDraft": true,
+      "updatedAt": "2026-11-30T02:21:12Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/49",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/46340344188/job/141590257144"
+        },
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/46340344385/job/141590257834"
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "title": "The Founding Nine: architecture, threat model and integration plan (#47)",
+      "headRefName": "codex/founding-nine-architecture",
+      "headRefOid": "7d8a8850348e65c37a20c13aad62f9906316feb6",
+      "baseRefName": "main",
+      "isDraft": true,
+      "updatedAt": "2026-11-30T02:21:11Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/48",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/46340346912/job/141590267002"
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "title": "Add the playable atrium with a 40,000 Rune target and explicit test pricing (#42)",
+      "headRefName": "codex/42-atrium-market",
+      "headRefOid": "b4cf162326e065c3cb55c513f18106c9358b0ea8",
+      "baseRefName": "main",
+      "isDraft": true,
+      "updatedAt": "2026-11-30T02:17:24Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/45",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/46339951167/job/141588998204"
+        },
+        {
+          "name": "validate",
+          "workflow": "Master item catalog",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/46339951268/job/141588998635"
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "title": "Make the private seed-to-sale gardening loop discoverable and verifiable (#47)",
+      "headRefName": "codex/34-starter-observations",
+      "headRefOid": "d114a01f94a48c23a1bc2c8a972af9ef215053ec",
+      "baseRefName": "main",
+      "isDraft": true,
+      "updatedAt": "2026-11-30T23:23:48Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/44",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/46536180307/job/142262601890"
+        },
+        {
+          "name": "validate",
+          "workflow": "Master item catalog",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/46536180514/job/142262603816"
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "title": "Reconcile Godot pin and prepare disposable Windows acceptance evidence (#30)",
+      "headRefName": "codex/30-godot-pin",
+      "headRefOid": "18accbdec535ee96533e787a63293def56a92805",
+      "baseRefName": "main",
+      "isDraft": true,
+      "updatedAt": "2026-11-30T23:19:46Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/43",
+      "checks": [
+        {
+          "name": "validate",
+          "workflow": "AI handoff",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/jessicaleigh333/TheAllotment/actions/runs/46535590009/job/142260550595"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "title": "Design: Vintage A-frame brick greenhouse",
+      "headRefName": "feature/vintage-aframe-brick-greenhouse-design",
+      "headRefOid": "a54820390ae5e54c5df34964ab2c097c26966f99",
+      "baseRefName": "main",
+      "isDraft": false,
+      "updatedAt": "2026-11-17T07:17:04Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/27",
+      "checks": []
+    },
+    {
+      "number": 26,
+      "title": "Design: Victorian glass rotunda conservatory",
+      "headRefName": "feature/victorian-glass-rotunda-design",
+      "headRefOid": "d486c58ff0be753867eebb4bef6d492a974bc6b7",
+      "baseRefName": "main",
+      "isDraft": false,
+      "updatedAt": "2026-11-17T07:12:46Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/26",
+      "checks": []
+    },
+    {
+      "number": 25,
+      "title": "Design: Victorian lantern conservatory (two art references)",
+      "headRefName": "feature/victorian-lantern-conservatory-design",
+      "headRefOid": "5b39d69f1ee0ce0ad7ada3c65f2526798f64848f",
+      "baseRefName": "main",
+      "isDraft": false,
+      "updatedAt": "2026-11-17T07:07:19Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/25",
+      "checks": []
+    },
+    {
+      "number": 24,
+      "title": "Design: Curved glass library conservatory",
+      "headRefName": "feature/curved-library-conservatory-design",
+      "headRefOid": "3f5061f426917b219b48d39e9886321395399da2",
+      "baseRefName": "main",
+      "isDraft": false,
+      "updatedAt": "2026-11-17T07:03:35Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/24",
+      "checks": []
+    },
+    {
+      "number": 23,
+      "title": "Design handoff: Glass-roof lookout fire tower",
+      "headRefName": "feature/lookout-fire-tower-design",
+      "headRefOid": "b2912cf49dcbc1f1040a3d84519d02fbaf588f95",
+      "baseRefName": "main",
+      "isDraft": false,
+      "updatedAt": "2026-11-17T06:59:48Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/23",
+      "checks": []
+    },
+    {
+      "number": 22,
+      "title": "Document approved multi-level greenhouse atrium for 3D modeling",
+      "headRefName": "feature/greenhouse-atrium-concept",
+      "headRefOid": "16356ff16af695fa39d0da30d87dec4d6392afcf",
+      "baseRefName": "main",
+      "isDraft": false,
+      "updatedAt": "2026-11-17T06:49:51Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/22",
+      "checks": []
+    },
+    {
+      "number": 18,
+      "title": "Build foundational botanical knowledge library for all existing plants",
+      "headRefName": "feature/botanical-knowledge-library-v1",
+      "headRefOid": "e871372324c4a8780cff45e45dde0b5f334a4844",
+      "baseRefName": "main",
+      "isDraft": true,
+      "updatedAt": "2026-11-17T03:55:14Z",
+      "head_contained_in_main": false,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/18",
+      "checks": []
+    },
+    {
+      "number": 16,
+      "title": "Add signed Windows launcher, offline USB package and game updates",
+      "headRefName": "codex/windows-launcher-updater",
+      "headRefOid": "473e2ab0130b7abe72c477f539ca0451c5eb1538",
+      "baseRefName": "codex/real-time-vines-local-vault",
+      "isDraft": true,
+      "updatedAt": "2026-11-27T20:12:31Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/16",
+      "checks": []
+    },
+    {
+      "number": 15,
+      "title": "Add real-time climbing plants and a local progress vault",
+      "headRefName": "codex/real-time-vines-local-vault",
+      "headRefOid": "5fd61289187c7ab8b91388ed440732c09577edb2",
+      "baseRefName": "codex/woodland-gathering-play-scenery",
+      "isDraft": true,
+      "updatedAt": "2026-11-11T04:29:32Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/15",
+      "checks": []
+    },
+    {
+      "number": 14,
+      "title": "Add woodland gathering furniture, lantern picnic setting and walkable structures",
+      "headRefName": "codex/woodland-gathering-play-scenery",
+      "headRefOid": "52cb1ca762e03a345ca2e0963319141d36210241",
+      "baseRefName": "codex/rustic-board-inspired-gardens",
+      "isDraft": true,
+      "updatedAt": "2026-11-11T03:29:06Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/14",
+      "checks": []
+    },
+    {
+      "number": 13,
+      "title": "Add rustic garden structures inspired by the owner's board screenshots",
+      "headRefName": "codex/rustic-board-inspired-gardens",
+      "headRefOid": "64942567231e4ecb0c4dbb86b6ba06bf6c3e4a05",
+      "baseRefName": "codex/witchy-fairy-night-garden",
+      "isDraft": true,
+      "updatedAt": "2026-11-11T02:32:42Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/13",
+      "checks": []
+    },
+    {
+      "number": 12,
+      "title": "Add 18 witchy fairy decorations with automatic neon night glow",
+      "headRefName": "codex/witchy-fairy-night-garden",
+      "headRefOid": "f0bfe64cccf62d7a61d543c889fda963de43eec4",
+      "baseRefName": "codex/roman-columns-vertical-building",
+      "isDraft": true,
+      "updatedAt": "2026-11-10T23:39:51Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/12",
+      "checks": []
+    },
+    {
+      "number": 11,
+      "title": "Add Roman columns and supported vertical garden building",
+      "headRefName": "codex/roman-columns-vertical-building",
+      "headRefOid": "f18afb413d6dd5c93682d0196143a3a83fb64bcd",
+      "baseRefName": "codex/french-garden-structures-collection",
+      "isDraft": true,
+      "updatedAt": "2026-11-10T23:13:22Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/11",
+      "checks": []
+    },
+    {
+      "number": 10,
+      "title": "Expand the free shop with 22 French garden designs",
+      "headRefName": "codex/french-garden-structures-collection",
+      "headRefOid": "c8ab5d2f0948d3185bdd5735c0a95817a2ec6f73",
+      "baseRefName": "codex/garden-gates-rock-walls",
+      "isDraft": true,
+      "updatedAt": "2026-11-10T22:43:28Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/10",
+      "checks": []
+    },
+    {
+      "number": 9,
+      "title": "Add working garden gates and modular rock walls to the free shop",
+      "headRefName": "codex/garden-gates-rock-walls",
+      "headRefOid": "bb64cd14df37b0ac237c642f0757a45921bc2058",
+      "baseRefName": "codex/detailed-garden-assets",
+      "isDraft": true,
+      "updatedAt": "2026-11-10T22:21:14Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/9",
+      "checks": []
+    },
+    {
+      "number": 8,
+      "title": "Replace primitive garden assets with a shared detailed 3D collection",
+      "headRefName": "codex/detailed-garden-assets",
+      "headRefOid": "4188beb24e8247c7877dfd54900569679ef077bf",
+      "baseRefName": "codex/real-time-plant-growth-scale",
+      "isDraft": true,
+      "updatedAt": "2026-11-10T22:04:52Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/8",
+      "checks": []
+    },
+    {
+      "number": 7,
+      "title": "Add real-time plant growth, shop stages and a measured scale audit",
+      "headRefName": "codex/real-time-plant-growth-scale",
+      "headRefOid": "6b92fb59726dd9d0e627802ebbc886ef2a077bee",
+      "baseRefName": "codex/free-inner-circle-decorating",
+      "isDraft": false,
+      "updatedAt": "2026-11-10T21:35:23Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/7",
+      "checks": []
+    },
+    {
+      "number": 6,
+      "title": "Enable free decorating on the inner circle, paths and grass",
+      "headRefName": "codex/free-inner-circle-decorating",
+      "headRefOid": "921df0588f9d411cc37571010d4783243db8b513",
+      "baseRefName": "codex/garden-market-backpack",
+      "isDraft": false,
+      "updatedAt": "2026-11-10T02:42:03Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/6",
+      "checks": []
+    },
+    {
+      "number": 5,
+      "title": "Build a playable garden market, backpack and starter botanical catalog",
+      "headRefName": "codex/garden-market-backpack",
+      "headRefOid": "e689c578e56dabd79d3142bd53d8c6c5a1694d27",
+      "baseRefName": "codex/title-night-glow",
+      "isDraft": false,
+      "updatedAt": "2026-11-10T02:32:04Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/5",
+      "checks": []
+    },
+    {
+      "number": 4,
+      "title": "Add glowing nighttime elements to the seasonal title screen",
+      "headRefName": "codex/title-night-glow",
+      "headRefOid": "d2594608e1c9574921a29254932cb1a43ad60705",
+      "baseRefName": "codex/seasonal-title-local-profiles",
+      "isDraft": false,
+      "updatedAt": "2026-11-10T02:12:23Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/4",
+      "checks": []
+    },
+    {
+      "number": 3,
+      "title": "Match the title to local season and time, and use saved local profiles",
+      "headRefName": "codex/seasonal-title-local-profiles",
+      "headRefOid": "204b269816f4a8d63baecf6b2c1cf30629e2b4fd",
+      "baseRefName": "codex/animated-garden-title",
+      "isDraft": false,
+      "updatedAt": "2026-11-10T02:09:46Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/3",
+      "checks": []
+    },
+    {
+      "number": 2,
+      "title": "Add illustrated garden title screen with gentle motion and ambient sound",
+      "headRefName": "codex/animated-garden-title",
+      "headRefOid": "881b79b5a0c4ea0b7a60721f4b60e67c343aa332",
+      "baseRefName": "codex/sidewalk-ramps-plant-catalog",
+      "isDraft": false,
+      "updatedAt": "2026-11-10T01:54:44Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/2",
+      "checks": []
+    },
+    {
+      "number": 1,
+      "title": "Allow walking onto sidewalks and add a 3D flower and shrub catalog",
+      "headRefName": "codex/sidewalk-ramps-plant-catalog",
+      "headRefOid": "3e25092b2e2633c0837ecc5755ba23dff3b35ab1",
+      "baseRefName": "download/updated-garden-preview",
+      "isDraft": false,
+      "updatedAt": "2026-11-10T01:35:57Z",
+      "head_contained_in_main": true,
+      "url": "https://github.com/jessicaleigh333/TheAllotment/pull/1",
+      "checks": []
+    }
+  ],
+  "branches": [
+    {
+      "branch": "chatgpt/botanical-1000-intake",
+      "sha": "e5f4addf3eb3ee49e7edc698110e4ab1c993148b",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 52,
+      "open_prs": [
+        59
+      ]
+    },
+    {
+      "branch": "codex/29-architecture-audit",
+      "sha": "fadef491a340888e10ead770e3e49f5708a0b90a",
+      "contained_in_main": true,
+      "behind_main": 60,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/30-godot-pin",
+      "sha": "18accbdec535ee96533e787a63293def56a92805",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 8,
+      "open_prs": [
+        43
+      ]
+    },
+    {
+      "branch": "codex/30-native-round3",
+      "sha": "97230a306047a125eb87bcd0f52c446937eacdae",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 11,
+      "open_prs": [
+        53
+      ]
+    },
+    {
+      "branch": "codex/30-windows-verification",
+      "sha": "a6dc05a196e1068e8b41450aca9ba0d55660976c",
+      "contained_in_main": true,
+      "behind_main": 64,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/34-courtyard-surfaces",
+      "sha": "f5766ba639e1adedeb7ad4f0637eb06c0998426a",
+      "contained_in_main": true,
+      "behind_main": 23,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/34-garden-guides",
+      "sha": "f0afc03f309beb4a4aafa257872dd6895b20910e",
+      "contained_in_main": true,
+      "behind_main": 32,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/34-greenhouse-atrium",
+      "sha": "2052eeda86c980e0459e970927f3769e197b3876",
+      "contained_in_main": true,
+      "behind_main": 28,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/34-handoff-reconciliation",
+      "sha": "0996c467120c57b1b86fd8bb8659d4af994296f5",
+      "contained_in_main": true,
+      "behind_main": 51,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/34-hud",
+      "sha": "3bfb05a0462ceefd8041568fa7c2c961562172d2",
+      "contained_in_main": true,
+      "behind_main": 47,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/34-integration-check",
+      "sha": "7626bcb40e23c73091c89f2f021a60aa57c88d6c",
+      "contained_in_main": false,
+      "behind_main": 35,
+      "ahead_of_main": 10,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/34-plant-care",
+      "sha": "af74b295475725e9efc890de640d5f88996ba006",
+      "contained_in_main": true,
+      "behind_main": 37,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/34-plant-verification",
+      "sha": "ed611717960fa45081100c40556425805c467267",
+      "contained_in_main": true,
+      "behind_main": 43,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/34-starter-observations",
+      "sha": "d114a01f94a48c23a1bc2c8a972af9ef215053ec",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 14,
+      "open_prs": [
+        44
+      ]
+    },
+    {
+      "branch": "codex/34-tested-candidate",
+      "sha": "0c322350eb75293f14f119f5b205726ac23d8e93",
+      "contained_in_main": false,
+      "behind_main": 38,
+      "ahead_of_main": 6,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/42-atrium-market",
+      "sha": "b4cf162326e065c3cb55c513f18106c9358b0ea8",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 6,
+      "open_prs": [
+        45
+      ]
+    },
+    {
+      "branch": "codex/47-active-encryption",
+      "sha": "9de70a1f267d920b186fbfeaa0f13fa7f3c682b1",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 14,
+      "open_prs": [
+        63
+      ]
+    },
+    {
+      "branch": "codex/47-active-encryption-review",
+      "sha": "6a6b160cbe1586912e661b3d3302a24b7d9140da",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 15,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/47-coordinator-fencing",
+      "sha": "2c1f4b188b95b0386a2fadb029933749b07b4c06",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 20,
+      "open_prs": [
+        55
+      ]
+    },
+    {
+      "branch": "codex/47-garden-key-webauthn",
+      "sha": "d2a1492b4bcf8b63d3018c0131b888f29a368596",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 21,
+      "open_prs": [
+        54
+      ]
+    },
+    {
+      "branch": "codex/47-integration-verification",
+      "sha": "fc323f1108d9e3067e5eb1a7cecdca4cd4fa5d89",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 41,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/47-inventory-security-review",
+      "sha": "b00e974bbcaa48f984c9fad63dfb872b32c9d006",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 20,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/47-plant-varieties",
+      "sha": "77b0691805eeada284aed59f4182b32247738f28",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 16,
+      "open_prs": [
+        56
+      ]
+    },
+    {
+      "branch": "codex/47-round3-combined",
+      "sha": "1df67176c8ecd0c7946d686bf1a67d8501f8b5d4",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 107,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/47-round3-handoff",
+      "sha": "7e796a3c7cd5c1aabaf0c7a4cce941b23856395b",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 43,
+      "open_prs": [
+        62
+      ]
+    },
+    {
+      "branch": "codex/47-round3-integration",
+      "sha": "75e3cd29c055008b179abb1cd4d753d75d55cdab",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 72,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/47-scoped-enrollment",
+      "sha": "acd39cd080894b47eb96c0d780464031f497645f",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 18,
+      "open_prs": [
+        52
+      ]
+    },
+    {
+      "branch": "codex/47-shared-inventory",
+      "sha": "ef5733c45d05b62882f1f912680ee7ce6bb10d2a",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 24,
+      "open_prs": [
+        58
+      ]
+    },
+    {
+      "branch": "codex/47-steward-scopes",
+      "sha": "2854ce4ee396ab01cbd71dbb1381ad4bf887629c",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 22,
+      "open_prs": [
+        57
+      ]
+    },
+    {
+      "branch": "codex/61-growth-resolver-main",
+      "sha": "72027082e3cab80fa2b08d3ded24711551729f1e",
+      "contained_in_main": true,
+      "behind_main": 9,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/61-organ-mesh-helpers",
+      "sha": "897b6d95fc177e1869b89da00ddb7d76c94cadf5",
+      "contained_in_main": true,
+      "behind_main": 3,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/68-playtest",
+      "sha": "ac9b0c82251d30dad5d6e82df8c2e8a3e7d3a890",
+      "contained_in_main": false,
+      "behind_main": 11,
+      "ahead_of_main": 15,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/ai-handoff",
+      "sha": "2b052db5e286cae953d39c3e220b2e49695296f4",
+      "contained_in_main": true,
+      "behind_main": 68,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/animated-garden-title",
+      "sha": "881b79b5a0c4ea0b7a60721f4b60e67c343aa332",
+      "contained_in_main": true,
+      "behind_main": 95,
+      "ahead_of_main": 0,
+      "open_prs": [
+        2
+      ]
+    },
+    {
+      "branch": "codex/botanical-database-foundation",
+      "sha": "dff9542293db6510def91703d6cc36ed102f7f12",
+      "contained_in_main": true,
+      "behind_main": 76,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/botanical-exchange",
+      "sha": "f8a69112e7140bb63a3d5f4b3d2006ccc7840c15",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 2,
+      "open_prs": [
+        65
+      ]
+    },
+    {
+      "branch": "codex/cobblestone-garden-paths",
+      "sha": "d5e3ea820d4b73d5554b4c08c8ab1a0c6982dc28",
+      "contained_in_main": false,
+      "behind_main": 100,
+      "ahead_of_main": 3,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/detailed-garden-assets",
+      "sha": "4188beb24e8247c7877dfd54900569679ef077bf",
+      "contained_in_main": true,
+      "behind_main": 89,
+      "ahead_of_main": 0,
+      "open_prs": [
+        8
+      ]
+    },
+    {
+      "branch": "codex/founding-nine-architecture",
+      "sha": "7d8a8850348e65c37a20c13aad62f9906316feb6",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 5,
+      "open_prs": [
+        48
+      ]
+    },
+    {
+      "branch": "codex/founding-nine-review-round2",
+      "sha": "30de8ad61d2a138672286f0fab8f159ddc3661c9",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 16,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/founding-nine-software",
+      "sha": "7d883a9282953907a24bfde072683e4f9345cd9a",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 9,
+      "open_prs": [
+        49
+      ]
+    },
+    {
+      "branch": "codex/free-inner-circle-decorating",
+      "sha": "921df0588f9d411cc37571010d4783243db8b513",
+      "contained_in_main": true,
+      "behind_main": 91,
+      "ahead_of_main": 0,
+      "open_prs": [
+        6
+      ]
+    },
+    {
+      "branch": "codex/french-garden-structures-collection",
+      "sha": "c8ab5d2f0948d3185bdd5735c0a95817a2ec6f73",
+      "contained_in_main": true,
+      "behind_main": 87,
+      "ahead_of_main": 0,
+      "open_prs": [
+        10
+      ]
+    },
+    {
+      "branch": "codex/garden-gates-rock-walls",
+      "sha": "bb64cd14df37b0ac237c642f0757a45921bc2058",
+      "contained_in_main": true,
+      "behind_main": 88,
+      "ahead_of_main": 0,
+      "open_prs": [
+        9
+      ]
+    },
+    {
+      "branch": "codex/garden-market-backpack",
+      "sha": "e689c578e56dabd79d3142bd53d8c6c5a1694d27",
+      "contained_in_main": true,
+      "behind_main": 92,
+      "ahead_of_main": 0,
+      "open_prs": [
+        5
+      ]
+    },
+    {
+      "branch": "codex/issue47-execution-handoff",
+      "sha": "eb4ab0bb89a9a370120edc75bc06dd2322b2ec64",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 30,
+      "open_prs": [
+        50
+      ]
+    },
+    {
+      "branch": "codex/master-item-catalog",
+      "sha": "e5138bcf372969239f8b3e95f9a5b84528d3125c",
+      "contained_in_main": true,
+      "behind_main": 74,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/personal-expandable-estate",
+      "sha": "57314453b95d32b9fabf78a3f2aef9c48b41990d",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 2,
+      "open_prs": [
+        64
+      ]
+    },
+    {
+      "branch": "codex/portable-encrypted-generations",
+      "sha": "4492725005c0539aeb11df2548a714d0fe738516",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 11,
+      "open_prs": [
+        51
+      ]
+    },
+    {
+      "branch": "codex/real-time-plant-growth-scale",
+      "sha": "6b92fb59726dd9d0e627802ebbc886ef2a077bee",
+      "contained_in_main": true,
+      "behind_main": 90,
+      "ahead_of_main": 0,
+      "open_prs": [
+        7
+      ]
+    },
+    {
+      "branch": "codex/real-time-vines-local-vault",
+      "sha": "5fd61289187c7ab8b91388ed440732c09577edb2",
+      "contained_in_main": true,
+      "behind_main": 82,
+      "ahead_of_main": 0,
+      "open_prs": [
+        15
+      ]
+    },
+    {
+      "branch": "codex/roman-columns-vertical-building",
+      "sha": "f18afb413d6dd5c93682d0196143a3a83fb64bcd",
+      "contained_in_main": true,
+      "behind_main": 86,
+      "ahead_of_main": 0,
+      "open_prs": [
+        11
+      ]
+    },
+    {
+      "branch": "codex/rustic-board-inspired-gardens",
+      "sha": "64942567231e4ecb0c4dbb86b6ba06bf6c3e4a05",
+      "contained_in_main": true,
+      "behind_main": 84,
+      "ahead_of_main": 0,
+      "open_prs": [
+        13
+      ]
+    },
+    {
+      "branch": "codex/seasonal-title-local-profiles",
+      "sha": "204b269816f4a8d63baecf6b2c1cf30629e2b4fd",
+      "contained_in_main": true,
+      "behind_main": 94,
+      "ahead_of_main": 0,
+      "open_prs": [
+        3
+      ]
+    },
+    {
+      "branch": "codex/sidewalk-ramps-plant-catalog",
+      "sha": "3e25092b2e2633c0837ecc5755ba23dff3b35ab1",
+      "contained_in_main": true,
+      "behind_main": 96,
+      "ahead_of_main": 0,
+      "open_prs": [
+        1
+      ]
+    },
+    {
+      "branch": "codex/soft-grass-ground",
+      "sha": "1eebec6264eddd9e676a387d672a8f438d76fd4d",
+      "contained_in_main": false,
+      "behind_main": 100,
+      "ahead_of_main": 1,
+      "open_prs": []
+    },
+    {
+      "branch": "codex/title-night-glow",
+      "sha": "d2594608e1c9574921a29254932cb1a43ad60705",
+      "contained_in_main": true,
+      "behind_main": 93,
+      "ahead_of_main": 0,
+      "open_prs": [
+        4
+      ]
+    },
+    {
+      "branch": "codex/windows-launcher-updater",
+      "sha": "473e2ab0130b7abe72c477f539ca0451c5eb1538",
+      "contained_in_main": true,
+      "behind_main": 81,
+      "ahead_of_main": 0,
+      "open_prs": [
+        16
+      ]
+    },
+    {
+      "branch": "codex/witchy-fairy-night-garden",
+      "sha": "f0bfe64cccf62d7a61d543c889fda963de43eec4",
+      "contained_in_main": true,
+      "behind_main": 85,
+      "ahead_of_main": 0,
+      "open_prs": [
+        12
+      ]
+    },
+    {
+      "branch": "codex/woodland-gathering-play-scenery",
+      "sha": "52cb1ca762e03a345ca2e0963319141d36210241",
+      "contained_in_main": true,
+      "behind_main": 83,
+      "ahead_of_main": 0,
+      "open_prs": [
+        14
+      ]
+    },
+    {
+      "branch": "codex/woody-real-life-growth",
+      "sha": "a1dff5d8ab929c1c2f2d2ac4bd3d733e66a570cc",
+      "contained_in_main": true,
+      "behind_main": 78,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "dev/tonight-unified-2026-12-12",
+      "sha": "d82ccbbd03ddbfca1f6222f02968597848089bb8",
+      "contained_in_main": false,
+      "behind_main": 22,
+      "ahead_of_main": 82,
+      "open_prs": [
+        66
+      ]
+    },
+    {
+      "branch": "docs/61-botanical-generator-audit",
+      "sha": "f7bab056465194fef65a3ec3e5eb9f9642b40848",
+      "contained_in_main": false,
+      "behind_main": 11,
+      "ahead_of_main": 19,
+      "open_prs": []
+    },
+    {
+      "branch": "docs/61-growth-main-merged",
+      "sha": "332648327cf63cceb76af8534ec18e936a51cd0f",
+      "contained_in_main": true,
+      "behind_main": 7,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "docs/61-organ-mesh-merged",
+      "sha": "1d06d17342d9209ad49e90fa9106335ecbf213ba",
+      "contained_in_main": true,
+      "behind_main": 1,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "docs/backlog-dispatch",
+      "sha": "741e6f5f44d2264b8865f31a12ee76b1fa20d258",
+      "contained_in_main": true,
+      "behind_main": 66,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "docs/codex-backlog-nov-2026",
+      "sha": "2d05b7d6b4800706c6954b58387035120c5446e3",
+      "contained_in_main": false,
+      "behind_main": 98,
+      "ahead_of_main": 2,
+      "open_prs": []
+    },
+    {
+      "branch": "docs/item-creator-audit",
+      "sha": "71cacbeda59d4eaa2cb78062d5745c2779db3b62",
+      "contained_in_main": false,
+      "behind_main": 11,
+      "ahead_of_main": 14,
+      "open_prs": []
+    },
+    {
+      "branch": "download/updated-garden-preview",
+      "sha": "22411ece4b91da6eb9f53f913e478fc7895f0399",
+      "contained_in_main": true,
+      "behind_main": 97,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "eden-playable",
+      "sha": "9c7513667b479d6b5491e33f5962d3a8d74239d4",
+      "contained_in_main": true,
+      "behind_main": 12,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "feature/botanical-knowledge-library-v1",
+      "sha": "e871372324c4a8780cff45e45dde0b5f334a4844",
+      "contained_in_main": false,
+      "behind_main": 79,
+      "ahead_of_main": 33,
+      "open_prs": [
+        18
+      ]
+    },
+    {
+      "branch": "feature/curved-library-conservatory-design",
+      "sha": "3f5061f426917b219b48d39e9886321395399da2",
+      "contained_in_main": false,
+      "behind_main": 73,
+      "ahead_of_main": 1,
+      "open_prs": [
+        24
+      ]
+    },
+    {
+      "branch": "feature/greenhouse-atrium-concept",
+      "sha": "16356ff16af695fa39d0da30d87dec4d6392afcf",
+      "contained_in_main": false,
+      "behind_main": 73,
+      "ahead_of_main": 3,
+      "open_prs": [
+        22
+      ]
+    },
+    {
+      "branch": "feature/lookout-fire-tower-design",
+      "sha": "b2912cf49dcbc1f1040a3d84519d02fbaf588f95",
+      "contained_in_main": false,
+      "behind_main": 73,
+      "ahead_of_main": 1,
+      "open_prs": [
+        23
+      ]
+    },
+    {
+      "branch": "feature/victorian-glass-rotunda-design",
+      "sha": "d486c58ff0be753867eebb4bef6d492a974bc6b7",
+      "contained_in_main": false,
+      "behind_main": 73,
+      "ahead_of_main": 1,
+      "open_prs": [
+        26
+      ]
+    },
+    {
+      "branch": "feature/victorian-lantern-conservatory-design",
+      "sha": "5b39d69f1ee0ce0ad7ada3c65f2526798f64848f",
+      "contained_in_main": false,
+      "behind_main": 73,
+      "ahead_of_main": 1,
+      "open_prs": [
+        25
+      ]
+    },
+    {
+      "branch": "feature/vintage-aframe-brick-greenhouse-design",
+      "sha": "a54820390ae5e54c5df34964ab2c097c26966f99",
+      "contained_in_main": false,
+      "behind_main": 73,
+      "ahead_of_main": 1,
+      "open_prs": [
+        27
+      ]
+    },
+    {
+      "branch": "integration/nov-2026-game-review",
+      "sha": "7e3e6c4d3b9d336bd5f1eff694dfade4996cafe4",
+      "contained_in_main": true,
+      "behind_main": 80,
+      "ahead_of_main": 0,
+      "open_prs": []
+    },
+    {
+      "branch": "main",
+      "sha": "73cab7688fd61ca9ed2f3767c4d9a3c22a6fcfc8",
+      "contained_in_main": true,
+      "behind_main": 0,
+      "ahead_of_main": 0,
+      "open_prs": []
+    }
+  ],
+  "text_merge_previews": [
+    {
+      "branch": "codex/68-playtest",
+      "return_code": 1,
+      "conflict_paths": [
+        "AGENTS.md",
+        "docs/ai-handoff/AGENT_REGISTRY.md",
+        "docs/ai-handoff/BACKLOG.md",
+        "docs/ai-handoff/CHANGELOG.md",
+        "docs/ai-handoff/CONVERSATION_LOG.md",
+        "docs/ai-handoff/DECISIONS.md",
+        "docs/ai-handoff/ISSUES.md",
+        "docs/ai-handoff/LATEST.md",
+        "docs/ai-handoff/TEST_RESULTS.md"
+      ],
+      "stderr": ""
+    },
+    {
+      "branch": "dev/tonight-unified-2026-12-12",
+      "return_code": 1,
+      "conflict_paths": [
+        "docs/ai-handoff/AGENT_REGISTRY.md",
+        "docs/ai-handoff/BACKLOG.md",
+        "docs/ai-handoff/CHANGELOG.md",
+        "docs/ai-handoff/CONVERSATION_LOG.md",
+        "docs/ai-handoff/DECISIONS.md",
+        "docs/ai-handoff/ISSUES.md",
+        "docs/ai-handoff/LATEST.md",
+        "docs/ai-handoff/SCREENSHOTS.md",
+        "docs/ai-handoff/TEST_RESULTS.md"
+      ],
+      "stderr": ""
+    },
+    {
+      "branch": "chatgpt/botanical-1000-intake",
+      "return_code": 0,
+      "conflict_paths": [],
+      "stderr": ""
+    },
+    {
+      "branch": "codex/botanical-exchange",
+      "return_code": 1,
+      "conflict_paths": [
+        "docs/ai-handoff/AGENT_REGISTRY.md",
+        "docs/ai-handoff/CHANGELOG.md",
+        "docs/ai-handoff/CONVERSATION_LOG.md",
+        "docs/ai-handoff/DECISIONS.md",
+        "docs/ai-handoff/ISSUES.md",
+        "docs/ai-handoff/LATEST.md",
+        "docs/ai-handoff/SCREENSHOTS.md",
+        "docs/ai-handoff/TEST_RESULTS.md"
+      ],
+      "stderr": ""
+    },
+    {
+      "branch": "codex/personal-expandable-estate",
+      "return_code": 1,
+      "conflict_paths": [
+        "docs/ai-handoff/AGENT_REGISTRY.md",
+        "docs/ai-handoff/BACKLOG.md",
+        "docs/ai-handoff/CHANGELOG.md",
+        "docs/ai-handoff/CONVERSATION_LOG.md",
+        "docs/ai-handoff/DECISIONS.md",
+        "docs/ai-handoff/ISSUES.md",
+        "docs/ai-handoff/LATEST.md",
+        "docs/ai-handoff/SCREENSHOTS.md",
+        "docs/ai-handoff/TEST_RESULTS.md"
+      ],
+      "stderr": ""
+    },
+    {
+      "branch": "codex/68-playtest + dev/tonight-unified-2026-12-12",
+      "return_code": 1,
+      "conflict_paths": [
+        "docs/ai-handoff/AGENT_REGISTRY.md",
+        "docs/ai-handoff/BACKLOG.md",
+        "docs/ai-handoff/CHANGELOG.md",
+        "docs/ai-handoff/CONVERSATION_LOG.md",
+        "docs/ai-handoff/DECISIONS.md",
+        "docs/ai-handoff/ISSUES.md",
+        "docs/ai-handoff/LATEST.md",
+        "docs/ai-handoff/SCREENSHOTS.md",
+        "docs/ai-handoff/TEST_RESULTS.md",
+        "the-allotment-garden-world-v-02/features/market/catalog.gd",
+        "the-allotment-garden-world-v-02/features/market/garden_placement.gd",
+        "the-allotment-garden-world-v-02/features/market/item_model.gd",
+        "the-allotment-garden-world-v-02/features/market/market_screen.gd",
+        "the-allotment-garden-world-v-02/features/market/market_store.gd",
+        "the-allotment-garden-world-v-02/features/market/stack_rules.gd",
+        "the-allotment-garden-world-v-02/tests/verify_item_catalog.gd"
+      ],
+      "stderr": ""
+    }
+  ],
+  "limits": [
+    "Owner-machine uncommitted changes and unrelated external sessions unavailable.",
+    "No gameplay suite rerun for this documentation-only audit; inspected prior exact-source CI evidence.",
+    "No branches merged or deleted and no issue/PR closed by the audit.",
+    "External scheduled research/automation and unpublished local branches were not inventoried."
+  ]
+}

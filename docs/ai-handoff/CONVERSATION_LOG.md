@@ -66,3 +66,10 @@
 - Owner asked to add the scheduled-work helpers if useful and suitable. Codex adapted and verified them, following the previously authorized checked main-merge workflow.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e324016062f8ac63ea97a98c2604fb2efba32eb5)
+
+## [2026-12-13T11:28:07Z · All development fetched; main/development gaps and owner priorities reconciled](events/all-development-audit-2026-12-13.json)
+
+- Owner: pull everything and determine what still needs doing; earlier directions require inspecting existing implementations rather than rebuilding them, unrestricted developer authoring into the official tracked catalog, and persistent handoff decisions.
+- Codex: audited live GitHub and fetched branches, inspected existing worktrees and active code/handoffs, reconciled newer #68 comments and #74, and documented completed development work separately from main and remaining acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f77a1a9c53b592d7f4bf9b5bb47a74138727e1bd)

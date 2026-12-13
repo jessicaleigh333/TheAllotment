@@ -37,6 +37,7 @@
 
 ## Development reporting
 
+- For whole-project status, read `docs/DEVELOPMENT_STATUS_2026-12-13.md` and its linked branch/PR inventory before rebuilding features or treating an open PR as missing code. Recheck live state: the audit is a dated snapshot, and #68's newer comments plus #74 expand owner priorities beyond the older generated backlog.
 - `ProceduralGrowthStage` is an appearance resolver, not a replacement growth clock or size model. Read `docs/PROCEDURAL_GROWTH_STAGE.md` before changing it; preserve current species dimensions, keep artistic settings separate from biological facts and reuse the existing woody showcase for preview.
 - Before changing organ visibility or mesh generation, read `docs/PROCEDURAL_ORGAN_MESH_HELPERS.md`. Organ phases must be explicit and grouped assets opt in; do not infer phenology from age labels or pretend legacy batches have separate organs. Preserve the mesh-builder validation gate and its diagnostics before caching.
 - Read `docs/ai-handoff/LATEST.md` and `docs/ai-handoff/BACKLOG.md` when resuming work.
