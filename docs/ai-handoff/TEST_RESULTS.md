@@ -124,3 +124,13 @@
 - PASS — GitHub confirmed merge into main, fetched origin/main at 31f3d74 and git diff --quiet 7202708 origin/main confirmed identical file trees. No repeated gameplay suite was needed for an identical merge tree.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/31f3d74b3d8b847f72f91246fb6d60e4f7c3e9d3)
+
+## [2026-12-13T00:28:39Z · Owner organ visibility and mesh validation helpers added and tested](events/procedural-organ-mesh-helpers-tested.json)
+
+- PASS — Godot 4.6.3 headless editor import; no script parse errors. The environment emitted its socket-listener warnings.
+- PASS — all 16 suites through python -m tools.item_catalog.check_godot --out /tmp/organ-helpers-godot, including growth/scale/save/placement and all collection regressions.
+- PASS — focused final verify_procedural_validation.gd recheck after adding combined actual bounds and duplicate-target guards. Tests use actual grouped MeshInstance3D nodes, raw malformed arrays, ArrayMesh/BoxMesh resources, custom bounds and builder failure/recovery.
+- PASS — all 48 Python catalog/botanical tests using the existing repository requirements environment, plus git diff --check.
+- An initial focused test caught that PrimitiveMesh does not expose ArrayMesh.surface_get_primitive_type. The validator now distinguishes ArrayMesh topology from built-in primitive topology, and the corrected tests passed. Evidence is retained under docs/ai-handoff/evidence/organ-mesh-helpers.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/278b9f805260ed192b0cf28aacce4440d8e4d4fd)

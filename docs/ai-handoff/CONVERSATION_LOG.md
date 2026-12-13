@@ -53,3 +53,10 @@
 - Codex reviewed and isolated the existing #71 implementation on main, verified tests and CI, merged #72 with an expected-head guard, fetched main and verified the exact resulting tree.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/31f3d74b3d8b847f72f91246fb6d60e4f7c3e9d3)
+
+## [2026-12-13T00:28:39Z · Owner organ visibility and mesh validation helpers added and tested](events/procedural-organ-mesh-helpers-tested.json)
+
+- Owner asked to add ProceduralOrganVisibility and ProceduralMeshValidator if they add value and are suitable for functionality.
+- Codex reviewed current architecture, adapted organ phases for grouped assets rather than inventing missing nodes or phenology, strengthened mesh validation and followed the existing checked main-merge workflow.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/278b9f805260ed192b0cf28aacce4440d8e4d4fd)
