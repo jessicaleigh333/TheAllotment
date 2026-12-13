@@ -115,3 +115,12 @@
 - A baseline run started before the focused patch was applied and was stopped; the subsequent complete 15-suite run is the integration evidence. Runtime assertions are headless Godot 4.6.3, not native graphical acceptance.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6f491c65214f7fc444ff83af3ec7f4f82b731e27)
+
+## [2026-12-13T00:02:49Z · Growth appearance resolver merged into main under owner authorization](events/procedural-growth-main-merged.json)
+
+- PASS — all 15 Godot suites on the main-based implementation, including plant/woody growth, scale, placement/save, resolver geometry/cache/preview and collection tests.
+- PASS — 48 Python catalog/botanical tests on the final main-based source.
+- PASS — PR #72 AI handoff run 49043135332 and Master item catalog run 49043135343, both successful at exact head 72027082e3cab80fa2b08d3ded24711551729f1e.
+- PASS — GitHub confirmed merge into main, fetched origin/main at 31f3d74 and git diff --quiet 7202708 origin/main confirmed identical file trees. No repeated gameplay suite was needed for an identical merge tree.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/31f3d74b3d8b847f72f91246fb6d60e4f7c3e9d3)

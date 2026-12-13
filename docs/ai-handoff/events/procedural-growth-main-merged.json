@@ -1,0 +1,62 @@
+{
+  "title": "Growth appearance resolver merged into main under owner authorization",
+  "status": "merged",
+  "pr": 72,
+  "summary": "PR #72 is merged into main at 31f3d74b3d8b847f72f91246fb6d60e4f7c3e9d3. Both CI checks passed, and the fetched merge tree exactly matches tested head 7202708. This focused integration brings the growth resolver and existing woody showcase controls into main; separate workshop/Item Creator development remains on codex/68-playtest.",
+  "conversation": [
+    "Owner explicitly authorized merging the growth helper into main if it passed review.",
+    "Codex reviewed and isolated the existing #71 implementation on main, verified tests and CI, merged #72 with an expected-head guard, fetched main and verified the exact resulting tree."
+  ],
+  "changes": [
+    "Main now includes the pure ProceduralGrowthStage resolver, species-dimension-preserving woody adapter, foliage-aware cache, transient rendering context, existing showcase dormancy/retention controls, regression test and guide.",
+    "The superseded development review #71 is closed with a pointer to #72; its historical audit/implementation branch is preserved. No branch was deleted and no other feature/research PR was merged."
+  ],
+  "tests": [
+    "PASS — all 15 Godot suites on the main-based implementation, including plant/woody growth, scale, placement/save, resolver geometry/cache/preview and collection tests.",
+    "PASS — 48 Python catalog/botanical tests on the final main-based source.",
+    "PASS — PR #72 AI handoff run 49043135332 and Master item catalog run 49043135343, both successful at exact head 72027082e3cab80fa2b08d3ded24711551729f1e.",
+    "PASS — GitHub confirmed merge into main, fetched origin/main at 31f3d74 and git diff --quiet 7202708 origin/main confirmed identical file trees. No repeated gameplay suite was needed for an identical merge tree."
+  ],
+  "decisions": [
+    "Preserve current species dimensions, real elapsed age, stage-specific construction and existing save identities. Branch/foliage settings remain artistic calibration; dormancy and retention are transient rendering inputs.",
+    "This main merge is scoped to the owner-approved growth helper and preview. Official Item Creator/catalog work remains integrated on the development branch, with its prior decisions preserved there.",
+    "Keep #61 open for the full tree/flower/fern slice, canonical visual adapter, seeded variation, performance and visual acceptance."
+  ],
+  "issues": [
+    "Native Windows/Godot 4.7 and fresh graphical approval remain unverified; no production release or completed scientific seasonal model is claimed."
+  ],
+  "next": [
+    "Pull main and use staging/woody_growth_showcase.tscn with F6 to preview dormancy and leaf retention. Continue #61 only after checking existing branches and research approval boundaries."
+  ],
+  "backlog": {
+    "botanical-model-generator": "P1 · growth appearance resolver merged into main via #72 at 31f3d74 with green CI · full #61 slice and native/visual/performance acceptance remain open"
+  },
+  "id": "procedural-growth-main-merged",
+  "timestamp": "2026-12-13T00:02:49Z",
+  "branch": "docs/61-growth-main-merged",
+  "commit": "31f3d74b3d8b847f72f91246fb6d60e4f7c3e9d3",
+  "files": [
+    ".github/workflows/item-catalog.yml",
+    "AGENTS.md",
+    "docs/PROCEDURAL_GROWTH_STAGE.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/BACKLOG.md",
+    "docs/ai-handoff/CHANGELOG.md",
+    "docs/ai-handoff/CONVERSATION_LOG.md",
+    "docs/ai-handoff/DECISIONS.md",
+    "docs/ai-handoff/ISSUES.md",
+    "docs/ai-handoff/LATEST.md",
+    "docs/ai-handoff/TEST_RESULTS.md",
+    "docs/ai-handoff/events/procedural-growth-main-integration.json",
+    "docs/ai-handoff/evidence/growth-appearance/resolver.log",
+    "the-allotment-garden-world-v-02/assets/garden_art/garden_library.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/procedural_growth_stage.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/procedural_growth_stage.gd.uid",
+    "the-allotment-garden-world-v-02/assets/garden_art/woody_art.gd",
+    "the-allotment-garden-world-v-02/features/market/item_model.gd",
+    "the-allotment-garden-world-v-02/staging/woody_growth_showcase.gd",
+    "the-allotment-garden-world-v-02/tests/verify_procedural_growth_stage.gd",
+    "the-allotment-garden-world-v-02/tests/verify_procedural_growth_stage.gd.uid",
+    "tools/item_catalog/check_godot.py"
+  ]
+}

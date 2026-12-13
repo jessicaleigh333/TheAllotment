@@ -99,3 +99,10 @@
 - Added the new test path to the existing catalog workflow trigger and added the main handoff/AGENTS pointer. No commerce, apiary, Item Creator or research-intake changes were included.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6f491c65214f7fc444ff83af3ec7f4f82b731e27)
+
+## [2026-12-13T00:02:49Z · Growth appearance resolver merged into main under owner authorization](events/procedural-growth-main-merged.json)
+
+- Main now includes the pure ProceduralGrowthStage resolver, species-dimension-preserving woody adapter, foliage-aware cache, transient rendering context, existing showcase dormancy/retention controls, regression test and guide.
+- The superseded development review #71 is closed with a pointer to #72; its historical audit/implementation branch is preserved. No branch was deleted and no other feature/research PR was merged.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/31f3d74b3d8b847f72f91246fb6d60e4f7c3e9d3)
