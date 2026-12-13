@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-13-007",
+    "last_batch": "2026-12-13-009",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -16,9 +16,11 @@
       "rose-gertrude",
       "rose-graham",
       "rose-heritage",
-      "rose-munstead-wood"
+      "rose-munstead-wood",
+      "rose-abraham-darby",
+      "rose-jude-the-obscure"
     ],
-    "next_action": "Locate procedural geometry checkpoint; reconcile render requirements before rendering."
+    "next_action": "Finish remaining recovered rose records; issue #61 consolidated handoff is untested and does not establish rose geometry support."
   },
   "defaults": {
     "output_root": "catalog_art",
@@ -45,7 +47,8 @@
       "never label interpolated pixels as newly resolved anatomy",
       "Keep botanical scale metadata separate from image pixel dimensions; display scale only when calibrated against model units.",
       "Show a labeled unavailable state when a macro asset is missing; never substitute another cultivar silently.",
-      "Keep bud and mature bloom images explicitly labeled by developmental stage; do not imply simultaneous color variation on a single flower."
+      "Keep bud and mature bloom images explicitly labeled by developmental stage; do not imply simultaneous color variation on a single flower.",
+      "When comparing age-dependent flower colors, preserve identical neutral lighting and label each stage; do not treat color differences from lighting as botanical change."
     ]
   },
   "jobs": [
@@ -1080,6 +1083,151 @@
         "compact branching",
         "closed bud and open cup geometry",
         "stage-specific crimson and blackcurrant petal materials"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-abraham-darby",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Abraham Darby",
+      "scientific_name": "Rosa 'Auscot'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/225067/rosa-abraham-darby/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Robust bushy deciduous shrub; glossy dark-green leaves; fully double apricot-yellow flowers aging coral pink; repeat summer to autumn.",
+          "source": "https://www.rhs.org.uk/plants/225067/rosa-abraham-darby/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            1,
+            1.5
+          ],
+          "flower_diameter_m": 0.11,
+          "scope": "RHS UK structured dimensions; flower diameter from narrative if supplied",
+          "source": "https://www.rhs.org.uk/plants/225067/rosa-abraham-darby/details"
+        }
+      ],
+      "dimension_note": "Exact petal count not verified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-abraham-darby/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro of newly open apricot-yellow bloom",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-abraham-darby/flower.png"
+        },
+        {
+          "id": "aged_flower",
+          "camera": "front macro of older coral-pink bloom",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-abraham-darby/aged_flower.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "dense double petal mesh",
+        "age-dependent apricot/yellow to coral material",
+        "glossy foliage",
+        "bushy branching"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-jude-the-obscure",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Jude the Obscure",
+      "scientific_name": "Rosa 'Ausjo'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/115717/rosa-jude-the-obscure-ausjo-s/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Arching deciduous shrub with medium-green leaves; deep chalice-shaped double yellow flowers with peach-apricot blush, usually solitary with adjacent buds; repeat summer to autumn.",
+          "source": "https://www.rhs.org.uk/plants/115717/rosa-jude-the-obscure-ausjo-s/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            1,
+            1.5
+          ],
+          "scope": "RHS UK structured dimensions; flower diameter from narrative if supplied",
+          "source": "https://www.rhs.org.uk/plants/115717/rosa-jude-the-obscure-ausjo-s/details"
+        }
+      ],
+      "dimension_note": "RHS narrative describes 1.2 m height; exact flower diameter and petal count not verified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-jude-the-obscure/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "oblique macro looking into chalice",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-jude-the-obscure/flower.png"
+        },
+        {
+          "id": "profile",
+          "camera": "side macro showing cup depth and adjacent buds",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-jude-the-obscure/profile.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "arching cane architecture",
+        "deep chalice petal mesh",
+        "yellow with peach blush material",
+        "solitary bloom and adjacent buds"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
