@@ -205,3 +205,15 @@
 - LIMIT — current verification is Linux Godot 4.6.3; no fresh graphical/native Windows or physical-device acceptance. Desktop-control tools/display were unavailable in this chat.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1fd531a9f26d7b0cb488e587139cfd1387ffad8d)
+
+## [2026-12-13T12:09:40Z · Official Item Creator and care integration verified merged into main](events/creator-care-integration-merged.json)
+
+- PASS — Master item catalog CI run 49107329388 at ddc9c95831f455a2b4ec1fdd7262bef3bb4b0c10: 48 Python tests, catalog/workbook build, Godot import, complete 16-suite catalog runner and isolated official-writer acceptance.
+- PASS — AI handoff CI run 49107329156 on the same final head.
+- PASS — git diff --quiet ddc9c95 origin/main after fetch; main ancestry contains both ac9b0c8 and 897b6d9.
+- PASS — local final creator run and extra existing regressions; all 16 plant profiles at five ages, species metadata/footprints, preserved legacy recipes and unsupported direct save rejection.
+- PASS — separate-process existing Eden planted-seed write/read test preserved watering, profile and session state after engine import. A first local retry followed premature generated-sidecar cleanup; reimport restored resources, with no source fix required.
+- PASS — selected acceptance logs reviewed for actual success/no script errors and absence of local/private paths before retention.
+- No new runtime work was introduced by this merge record; native graphical/physical acceptance remains outstanding.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)

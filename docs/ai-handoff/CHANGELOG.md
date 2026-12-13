@@ -173,3 +173,11 @@
 - New verify_creator_scale test runs in the disposable official-writer fixture and is covered by CI triggers; no scene/terrain redesign or new living species was added.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1fd531a9f26d7b0cb488e587139cfd1387ffad8d)
+
+## [2026-12-13T12:09:40Z · Official Item Creator and care integration verified merged into main](events/creator-care-integration-merged.json)
+
+- PR #78 includes merge 98975a6, size protections 1fd531a and tested handoff ddc9c95. All original source/event histories were retained.
+- Documentation follow-up 42c3d74 updates creator access to current main, annotates the historical audit, and retains nine reviewed actual official-writer, scale, care/workshop/effects and planted-seed restart logs.
+- Access on main: Inventory/Backpack -> + Create New Item; select listing -> Edit Item -> Save Changes or Save as New Item. The writer targets tracked data/items/catalog.authored.v1.json with stable IDs, safe-update guards and explicit exported-build limitation.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)

@@ -1,5 +1,7 @@
 # The Allotment — consolidated development status, 13 December 2026
 
+**Subsequent integration:** [PR #78](https://github.com/jessicaleigh333/TheAllotment/pull/78) merged the existing creator/care branch into main at `3a55bb2`, with living-size corrections and green combined CI. See [the current integration handoff](CREATOR_CARE_INTEGRATION.md). The main/development split below describes the earlier audit snapshot, not current main after #78.
+
 This audit answers what exists, where it exists and what remains. It is a repository/issue audit, not new gameplay development or a release certification. Snapshot main: `73cab7688fd61ca9ed2f3767c4d9a3c22a6fcfc8`. Live PR state supersedes this dated report.
 
 ## What was pulled and checked

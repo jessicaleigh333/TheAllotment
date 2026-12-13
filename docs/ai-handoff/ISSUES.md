@@ -141,3 +141,11 @@
 - Native graphical approval, material/size/studio/builder extensions, botanical visual acceptance, onboarding/Dino/pets and security/release gates remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1fd531a9f26d7b0cb488e587139cfd1387ffad8d)
+
+## [2026-12-13T12:09:40Z · Official Item Creator and care integration verified merged into main](events/creator-care-integration-merged.json)
+
+- Full conserved water/soil #60 and affordable winter pot/root-temperature/propagation #74 remain open.
+- Shared cottage studios/custom materials/nonliving size policy, shovel containers/terrain/streams, complete #61 visuals, onboarding/Dino/pets, estate/atrium/progression integration and production/native gates remain in the established backlog.
+- Linux Godot 4.6.3 is the verified runtime; native Windows/Godot 4.7 visual approval and physical-device verification were unavailable here. Umbrella issues remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)

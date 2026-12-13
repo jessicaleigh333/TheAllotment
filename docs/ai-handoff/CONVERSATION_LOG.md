@@ -101,3 +101,10 @@
 - Codex: merged the green documentation audit #77, reused the existing #68/#70 implementation in a current-main integration, corrected the living-scale mismatch and verified combined behavior rather than rebuilding the tool.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1fd531a9f26d7b0cb488e587139cfd1387ffad8d)
+
+## [2026-12-13T12:09:40Z · Official Item Creator and care integration verified merged into main](events/creator-care-integration-merged.json)
+
+- Owner: approved acting on the full development audit and its integration priority; earlier directions require preserving existing work, official version-controlled item saves and unrestricted developer access.
+- Codex: reused the existing creator/care branch, fixed living-plant dimensions throughout effective paths, passed combined acceptance and merged #78 into main. Recorded the confirmed state and remaining priorities.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
