@@ -2,11 +2,13 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-13-001",
+    "last_batch": "2026-12-13-002",
     "completed_spec_ids": [
-      "rose-rosa-mundi"
+      "rose-rosa-mundi",
+      "rose-old-blush",
+      "rose-malmaison"
     ],
-    "next_action": "Select next existing registry ID not already queued; inspect research and geometry branches first"
+    "next_action": "Locate research and geometry checkpoints before next registry batch; geometry coverage not confirmed for batch 002"
   },
   "defaults": {
     "output_root": "catalog_art",
@@ -14,8 +16,19 @@
     "delivery_format": "webp",
     "lighting": "large diffuse key and fill, neutral white balance",
     "background": "transparent master; parchment applied by UI",
-    "zoom": "load original or tiled detail on demand; no baked text",
-    "publication": "owner approval required"
+    "zoom": "load original or tiled detail on demand; no baked text; preserve aspect ratio and clamp pan; release full-resolution texture on close",
+    "publication": "owner approval required",
+    "asset_metadata_required": [
+      "plant_record_id",
+      "shot_id",
+      "source_urls",
+      "generator_version",
+      "model_revision",
+      "license",
+      "pixel_dimensions",
+      "content_hash",
+      "owner_review_status"
+    ]
   },
   "jobs": [
     {
@@ -116,6 +129,187 @@
         "compound serrated leaflet mesh with vein texture",
         "sparse prickles",
         "oval hip mesh"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-old-blush",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Old Blush",
+      "scientific_name": "Rosa chinensis 'Old Blush'",
+      "sources": [
+        {
+          "url": "https://plants.ces.ncsu.edu/plants/rosa-old-blush/common-name/parsons-pink-china/",
+          "provider": "NC State Extension",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Arching shrub, nearly without prickles; recurrent pink semi-double flowers",
+          "source": "https://plants.ces.ncsu.edu/plants/rosa-old-blush/common-name/parsons-pink-china/"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m_max": 1.524,
+          "spread_m_max": 1.2192,
+          "scope": "NC State narrative, converted from feet",
+          "source": "https://plants.ces.ncsu.edu/plants/rosa-old-blush/common-name/parsons-pink-china/"
+        }
+      ],
+      "dimension_note": "Flower diameter not verified; do not assign a scientific value.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter, arching shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-old-blush/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front and oblique macro of semi-double pink flower",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-old-blush/flower.png"
+        },
+        {
+          "id": "cane",
+          "camera": "macro of sparse prickles and branching",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-old-blush/cane.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "arching cane geometry",
+        "semi-double pink petals",
+        "sparse prickle distribution; leaf and flower dimensions need further verification"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-malmaison",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Souvenir de la Malmaison",
+      "scientific_name": "Rosa 'Souvenir de la Malmaison'",
+      "sources": [
+        {
+          "url": "https://plants.ces.ncsu.edu/plants/rosa-souvenir-de-la-malmaison/common-name/souvenir-de-la-malmaison/",
+          "provider": "NC State Extension",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://www.rhs.org.uk/plants/97684/rosa-souvenir-de-la-malmaison-1-bb/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Pale pink and white densely layered flowers open from cups to flattened quartered rosettes; glossy pale-green compound serrated foliage; few prickles",
+          "source": "https://plants.ces.ncsu.edu/plants/rosa-souvenir-de-la-malmaison/common-name/souvenir-de-la-malmaison/"
+        },
+        {
+          "value": "Bushy habit with blush-white flowers and grey-green foliage; recurrent flowering",
+          "source": "https://www.rhs.org.uk/plants/97684/rosa-souvenir-de-la-malmaison-1-bb/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            0.6096,
+            1.8288
+          ],
+          "spread_m": [
+            0.9144,
+            1.8288
+          ],
+          "flower_diameter_m_max": 0.127,
+          "scope": "NC State narrative",
+          "source": "https://plants.ces.ncsu.edu/plants/rosa-souvenir-de-la-malmaison/common-name/souvenir-de-la-malmaison/"
+        },
+        {
+          "height_m": [
+            0.6096,
+            0.9144
+          ],
+          "spread_m": [
+            0.9144,
+            1.8288
+          ],
+          "scope": "NC State structured dimensions",
+          "source": "https://plants.ces.ncsu.edu/plants/rosa-souvenir-de-la-malmaison/common-name/souvenir-de-la-malmaison/"
+        },
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            1,
+            1.5
+          ],
+          "scope": "RHS structured dimensions",
+          "source": "https://www.rhs.org.uk/plants/97684/rosa-souvenir-de-la-malmaison-1-bb/details"
+        }
+      ],
+      "dimension_note": "Source sections disagree on height; RHS narrative also reports 1.5–2 m. Preserve ranges separately; preview size is not a simulation constant.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter, bush form not climbing sport",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-malmaison/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro of quartered mature flower",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-malmaison/flower.png"
+        },
+        {
+          "id": "bud",
+          "camera": "oblique macro of cupped opening flower",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-malmaison/bud.png"
+        },
+        {
+          "id": "leaf",
+          "camera": "orthographic macro of compound serrated glossy foliage",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-malmaison/leaf.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "dense quartered petal geometry",
+        "pale pink to white material gradient",
+        "cupped-to-flat flower stages",
+        "compound serrated leaves with veins",
+        "sparse prickles"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
