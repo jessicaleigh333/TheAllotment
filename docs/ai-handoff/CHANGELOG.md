@@ -115,3 +115,10 @@
 - Added regression coverage, CI routing, helper documentation and AGENTS/registry pointers. No subagents were delegated, no scientific records were promoted and no new biological clock or automatic flowering model was added.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/278b9f805260ed192b0cf28aacce4440d8e4d4fd)
+
+## [2026-12-13T00:33:04Z · Organ visibility and mesh validation helpers merged into main](events/procedural-organ-mesh-helpers-merged.json)
+
+- Added ProceduralOrganVisibility and ProceduralMeshValidator, integrated raw mesh and assembled-bound checks into existing generation, protected cache admission, added diagnostics/regressions and preserved legacy batched rendering.
+- Contracts, usage, technical limits and opt-in boundaries are in docs/PROCEDURAL_ORGAN_MESH_HELPERS.md. Existing growth/scale/save paths and botanical records were preserved.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e324016062f8ac63ea97a98c2604fb2efba32eb5)

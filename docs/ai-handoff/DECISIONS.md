@@ -75,3 +75,10 @@
 - Maximum extent means the largest local-space AABB axis, not the diagonal. The builder's 4096 m raw ceiling is a technical guard, not a botanical size coefficient. Existing real-scale tests remain authoritative for model fitting.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/278b9f805260ed192b0cf28aacce4440d8e4d4fd)
+
+## [2026-12-13T00:33:04Z · Organ visibility and mesh validation helpers merged into main](events/procedural-organ-mesh-helpers-merged.json)
+
+- Organ visibility operates on explicitly grouped assets and caller-supplied phases/overrides. Do not infer phenology from age labels, strip all dormant fruit by universal rule, or pretend legacy batched meshes contain independent organ nodes.
+- Raw geometry validation occurs at construction/cache admission, not every frame. Largest local AABB axis defines extent; the raw generation ceiling is technical rather than biological. Preserve diagnostics and existing scale tests.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e324016062f8ac63ea97a98c2604fb2efba32eb5)

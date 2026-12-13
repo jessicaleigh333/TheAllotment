@@ -134,3 +134,11 @@
 - An initial focused test caught that PrimitiveMesh does not expose ArrayMesh.surface_get_primitive_type. The validator now distinguishes ArrayMesh topology from built-in primitive topology, and the corrected tests passed. Evidence is retained under docs/ai-handoff/evidence/organ-mesh-helpers.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/278b9f805260ed192b0cf28aacce4440d8e4d4fd)
+
+## [2026-12-13T00:33:04Z · Organ visibility and mesh validation helpers merged into main](events/procedural-organ-mesh-helpers-merged.json)
+
+- PASS — all 16 Godot regression suites and 48 Python catalog/botanical tests. Focused final validation also exercised simultaneous flowers/fruit, evergreen/deciduous dormancy, relative binding rejection, malformed arrays, custom bounds, builder recovery and invalid LOD cache rejection.
+- PASS — PR #75 Master item catalog run 49045943508 and AI handoff run 49045943529 at exact head 897b6d95fc177e1869b89da00ddb7d76c94cadf5.
+- PASS — GitHub confirmed main merge e324016; fetched origin/main and git diff --quiet 897b6d9 origin/main verified identical file trees. No repeated game suite was needed for the identical merge tree.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e324016062f8ac63ea97a98c2604fb2efba32eb5)
