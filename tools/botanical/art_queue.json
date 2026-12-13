@@ -2,13 +2,15 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-13-002",
+    "last_batch": "2026-12-13-003",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
-      "rose-malmaison"
+      "rose-malmaison",
+      "rose-charles-de-mills",
+      "rose-celsiana"
     ],
-    "next_action": "Locate research and geometry checkpoints before next registry batch; geometry coverage not confirmed for batch 002"
+    "next_action": "Locate procedural geometry checkpoint; reconcile render requirements before rendering."
   },
   "defaults": {
     "output_root": "catalog_art",
@@ -310,6 +312,158 @@
         "cupped-to-flat flower stages",
         "compound serrated leaves with veins",
         "sparse prickles"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-charles-de-mills",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Charles de Mills",
+      "scientific_name": "Rosa 'Charles de Mills'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/91446/rosa-charles-de-mills-g/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Upright vigorous shrub with abundant medium-green leaves; densely double crimson-purple flowers arranged in quarters, occasionally showing a green center; one summer flowering flush.",
+          "source": "https://www.rhs.org.uk/plants/91446/rosa-charles-de-mills-g/details"
+        },
+        {
+          "value": "Deciduous; moist well-drained soil; hardwood cuttings in autumn; RHS maturity estimate 2–5 years.",
+          "source": "https://www.rhs.org.uk/plants/91446/rosa-charles-de-mills-g/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            1,
+            1.5
+          ],
+          "flower_diameter_m": 0.1,
+          "scope": "RHS UK profile",
+          "source": "https://www.rhs.org.uk/plants/91446/rosa-charles-de-mills-g/details"
+        }
+      ],
+      "dimension_note": "Ranges are source-specific; exact petal count and leaf dimensions not verified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-charles-de-mills/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro showing cultivar-specific petal arrangement",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-charles-de-mills/flower.png"
+        },
+        {
+          "id": "cluster",
+          "camera": "oblique macro showing flower attachment and foliage",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-charles-de-mills/cluster.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "quartered petal mesh",
+        "optional green center variant",
+        "medium-green foliage texture"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "rose-celsiana",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/roses/recovered_rose_cultivars.json",
+      "display_name": "Celsiana",
+      "scientific_name": "Rosa 'Celsiana'",
+      "sources": [
+        {
+          "url": "https://www.rhs.org.uk/plants/75212/rosa-celsiana-d/details",
+          "provider": "RHS",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Spreading shrub with grey-green foliage; hanging clusters of open semi-double pink flowers fading toward pink-white in strong sun; one summer flowering flush.",
+          "source": "https://www.rhs.org.uk/plants/75212/rosa-celsiana-d/details"
+        },
+        {
+          "value": "Deciduous; moist well-drained soil; hardwood cuttings in autumn; RHS maturity estimate 2–5 years.",
+          "source": "https://www.rhs.org.uk/plants/75212/rosa-celsiana-d/details"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            1,
+            1.5
+          ],
+          "spread_m": [
+            1,
+            1.5
+          ],
+          "scope": "RHS UK profile",
+          "source": "https://www.rhs.org.uk/plants/75212/rosa-celsiana-d/details"
+        }
+      ],
+      "dimension_note": "Ranges are source-specific; exact petal count and leaf dimensions not verified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "orthographic three-quarter whole shrub",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-celsiana/habit.png"
+        },
+        {
+          "id": "flower",
+          "camera": "front macro showing cultivar-specific petal arrangement",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-celsiana/flower.png"
+        },
+        {
+          "id": "cluster",
+          "camera": "oblique macro showing flower attachment and foliage",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "rose-celsiana/cluster.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "nodding pedicels and clustered flowers",
+        "semi-double petal geometry",
+        "pink-to-pale material variation",
+        "grey-green foliage texture"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
