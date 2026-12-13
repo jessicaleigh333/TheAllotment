@@ -26,6 +26,9 @@ var preview_camera: Camera3D
 var card_buttons: Dictionary = {}
 var shop_stage := 4
 var stage_choice: OptionButton
+var editor
+var create_button: Button
+var workshop: Button
 var planted_items_button: Button
 
 func _ready() -> void:
@@ -109,6 +112,8 @@ func _build() -> void:
 	planted_items_button = _button("Plants and harvest", _show_placed)
 	planted_items_button.name = "PlantsAndHarvest"
 	tabs.add_child(planted_items_button)
+	workshop = _button("Workshop & shop",_workshop)
+	tabs.add_child(workshop)
 	var toolbar := HBoxContainer.new()
 	layout.add_child(toolbar)
 	var search := LineEdit.new()
@@ -160,6 +165,8 @@ func _build() -> void:
 	var spacer := Control.new()
 	spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	categories.add_child(spacer)
+	create_button = _button("+ Create New Item",_edit.bind(""),true)
+	categories.add_child(create_button)
 	var center := PanelContainer.new()
 	center.add_theme_stylebox_override("panel",_style(Color(.12,.09,.06,.92)))
 	center.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -208,11 +215,13 @@ func _set_mode(value: String) -> void:
 	refresh()
 
 func refresh() -> void:
-	balance.text = "Free decorating"
+	create_button.visible = mode=="backpack"
+	workshop.visible = mode=="backpack" and world!=null
+	balance.text = "%d Runes" % store.data.runes
 	stage_choice.disabled = mode == "backpack"
 	planted_items_button.visible = mode == "backpack"
 	heading.text = "The Allotment · "+{"market":"MARKET","backpack":"BACKPACK","catalog":"BOTANICAL CATALOG"}[mode]
-	status.text = store.last_error if not store.readable else ("Everything is free to use. Choose an item and Decorate inner circle." if mode == "market" else "Choose an owned item to place, equip or pin." if mode == "backpack" else "Discover · Grow · Learn — browse the starter plant collection.")
+	status.text = store.last_error if not store.readable else ("Choose an item to see its price and placement options." if mode == "market" else "Choose an owned item to place, equip or pin." if mode == "backpack" else "Discover · Grow · Learn — browse the starter plant collection.")
 	_refresh_grid()
 	_refresh_details()
 	_clear(quickbar)
@@ -229,7 +238,26 @@ func refresh() -> void:
 	if store.data.favorites.is_empty(): quickbar.add_child(_text("Pin up to six favorites here.",14))
 	_resize_cards()
 
+func _edit(id: String) -> void:
+	_close_editor()
+	grid.hide()
+	editor = preload("res://features/market/item_editor.gd").new()
+	grid.get_parent().add_child(editor)
+	grid.get_parent().scroll_vertical = 0
+	details.get_parent().scroll_vertical = 0
+	editor.open(self,id)
+
+func _close_editor() -> void:
+	if is_instance_valid(editor):
+		editor.hide()
+		editor.queue_free()
+		editor = null
+		grid.show()
+
 func _refresh_grid() -> void:
+	if is_instance_valid(editor):
+		_close_editor()
+		_refresh_details()
 	_clear(grid)
 	card_buttons.clear()
 	var matches := 0
@@ -245,6 +273,8 @@ func _refresh_grid() -> void:
 			var id: String = source.id
 			if source.category == "Plants": id = Catalog.stage_id(id,0 if category == "Seeds" else shop_stage)
 			entries.append(Catalog.by_id(id))
+		for id in Store.Designs.active:
+			if id.begins_with("design_"): entries.append(Catalog.by_id(id))
 	for item in entries:
 		if item.is_empty(): continue
 		if mode == "catalog" and item.category not in ["Plants","Seeds"]: continue
@@ -280,7 +310,7 @@ func _refresh_grid() -> void:
 		image.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		image.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		contents.add_child(image)
-		if item.has("plant") and (int(item.growth_stage) < 4 or Growth.Woody.PROFILES.has(item.plant)):
+		if item.has("template") or item.id=="candle" or item.has("plant") and (int(item.growth_stage) < 4 or Growth.Woody.PROFILES.has(item.plant)):
 			image.hide()
 			contents.add_child(preload("res://features/market/plant_portrait.gd").build(item.id,_display_age(item.id)))
 		var name := _text(item.name,14)
@@ -288,6 +318,7 @@ func _refresh_grid() -> void:
 		name.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		contents.add_child(name)
 		var tag_text: String = "Free · "+(Growth.Woody.PROFILES[item.plant].names[int(item.growth_stage)] if Growth.Woody.PROFILES.has(item.plant) else Growth.STAGES[int(item.growth_stage)]) if item.has("plant") else "Free · ×%d in bag" % store.count(item.id)
+		if item.has("template"): tag_text = "%d Runes · ×%d in bag" % [item.price,store.count(item.id)]
 		var tag := _text(tag_text,12)
 		tag.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		contents.add_child(tag)
@@ -297,6 +328,7 @@ func _refresh_grid() -> void:
 		grid.add_child(empty)
 
 func _select(id: String) -> void:
+	_close_editor()
 	selected = id
 	_refresh_details()
 
@@ -308,6 +340,15 @@ func _refresh_details() -> void:
 	var name := _text(item.name,23,Color("334632"))
 	name.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	details.add_child(name)
+	details.add_child(_button("Edit Item",_edit.bind(item.id)))
+	if item.get("flavor","")!="":
+		var flavor := _text(item.flavor,14,Color("657058"))
+		flavor.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		details.add_child(flavor)
+	if not item.get("ingredients",{}).is_empty():
+		for input in item.ingredients:
+			details.add_child(_text("%s ×%d" % [Catalog.by_id(input).name,item.ingredients[input]],14,Color("334632")))
+		details.add_child(_button("Craft one",_craft.bind(item.id)))
 	if item.has("latin"): details.add_child(_text(item.latin,14,Color("657058")))
 	var image := TextureRect.new()
 	image.texture = Catalog.icon(item)
@@ -341,8 +382,9 @@ func _refresh_details() -> void:
 	if item.has("season"):
 		details.add_child(_text("%s · %s\nWater: %s" % [item.season,item.sun,item.water],14,Color("5a664a")))
 	details.add_child(_text("In backpack: %d" % store.count(item.id),16,Color("334632")))
-	if mode != "backpack":
-		var buy := _button("Add to backpack · Free",_buy.bind(item.id),true)
+	if item.id=="planter": details.add_child(_text("Click soil to plant basil, daisies or cosmos.",12,Color("334632")))
+	if mode != "backpack" and item.id not in ["honey","candle"]:
+		var buy := _button("Buy · %d Runes" % item.price if item.has("template") else "Add to backpack · Free",_buy.bind(item.id),true)
 		buy.name = "Buy"
 		buy.disabled = not store.readable or not item.get("available",true)
 		details.add_child(buy)
@@ -350,10 +392,10 @@ func _refresh_details() -> void:
 		for scope in ["courtyard","garden"]:
 			var place := _button("Decorate inner circle" if scope == "courtyard" else "Place in Garden 01",func() -> void: placement_requested.emit(item.id,scope),true)
 			place.name = "Place" if scope == "courtyard" else "PlaceGarden"
-			place.disabled = not store.readable or world == null
+			place.disabled = not store.readable or world == null or ((item.has("template") or item.id=="candle") and store.count(item.id)<1)
 			details.add_child(place)
 			if scope == "courtyard": details.move_child(place,2 if item.has("latin") else 1)
-	elif item.id == "straw_hat":
+	elif Store.Designs.source(item.id) == "straw_hat":
 		var equip := _button("Equip hat",_equip_hat,true)
 		equip.disabled = not store.readable or store.count(item.id) <= 0
 		details.add_child(equip)
@@ -372,25 +414,35 @@ func _refresh_details() -> void:
 		var placed_count: int = store.data.placed.size()
 		if placed_count > 0:
 			details.add_child(_text("Placed in garden: %d" % placed_count,13,Color("5a664a")))
-	if item.has("plant"): _preview(item.id)
+	if item.has("plant") or item.has("template") or item.id=="candle": _preview(item.id)
+
+func _craft(id: String) -> void:
+	store = Store.new()
+	var success: bool = store.craft(id)
+	refresh()
+	status.text = "Crafted "+Catalog.by_id(id).name if success else store.last_error
 
 func _buy(id: String) -> void:
+	store = Store.new()
 	var success: bool = store.buy(id)
 	refresh()
 	status.text = "%s added to your backpack." % Catalog.by_id(id).name if success else store.last_error
 
 func _pin(id: String) -> void:
+	store = Store.new()
 	var success: bool = store.favorite(id)
 	refresh()
 	if not success: status.text = store.last_error
 
 func _retrieve(index: int) -> void:
+	store = Store.new()
 	if store.retrieve(index):
 		if world != null: world.market_garden.reload_items()
 		refresh()
 	else: status.text = store.last_error
 
 func _show_placed() -> void:
+	_close_editor()
 	_clear(details)
 	details.add_child(_text("Plants and harvest", 19, Color("334632")))
 	var stock: Dictionary = store.data.get("harvest_stock", {})
@@ -398,6 +450,8 @@ func _show_placed() -> void:
 		if int(stock.get(species, 0)) == 0: continue
 		var crop: Dictionary = Store.Harvest.CROPS[species]
 		details.add_child(_button("%s ×%d · Sell one for %d Runes" % [crop.name, stock[species], crop.runes], _sell_harvest.bind(species)))
+	if stock.get("basil",0)>0:
+		details.add_child(_button("Root a basil sprig · 1 seedling",_root_cutting))
 	if stock.values().any(func(count) -> bool: return int(count) > 0):
 		details.add_child(_text("Purse · %d Runes" % store.data.runes, 14, Color("425b3c")))
 	if store.data.placed.is_empty():
@@ -410,7 +464,7 @@ func _show_placed() -> void:
 		var plant := Growth.species(item.id)
 		var display_name: String = item.name
 		if not plant.is_empty():
-			display_name = Catalog.by_id(plant).name
+			if not item.has("template"): display_name = Catalog.by_id(plant).name
 			var state := Growth.state(plant,Growth.age_days(placement,Time.get_unix_time_from_system()))
 			details.add_child(_text("%s · %s · %.2f m" % [display_name,state.name,state.height],14,Color("425b3c")))
 			var watered_at := int(placement.get("last_watered_at", 0))
@@ -430,6 +484,7 @@ func _show_placed() -> void:
 		details.add_child(_button("Return %s · %.2f m up" % [display_name,Store.Stack.elevation(placement)],_retrieve.bind(index)))
 
 func _water(index: int) -> void:
+	store = Store.new()
 	if store.water(index):
 		_show_placed()
 		status.text = "Watering recorded for this planting."
@@ -437,13 +492,23 @@ func _water(index: int) -> void:
 		status.text = store.last_error
 
 func _harvest(index: int) -> void:
+	store = Store.new()
 	if store.harvest(index):
 		_show_placed()
 		status.text = "Harvest added to your backpack."
 	else:
 		status.text = store.last_error
 
+func _root_cutting() -> void:
+	store = Store.new()
+	if store.root_basil_cutting():
+		refresh()
+		_show_placed()
+		status.text = "Basil seedling added to the Backpack."
+	else: status.text = store.last_error
+
 func _sell_harvest(species: String) -> void:
+	store = Store.new()
 	if store.sell_harvest(species):
 		_show_placed()
 		status.text = "Sold one %s · %d Runes in your purse." % [Store.Harvest.CROPS[species].name.to_lower(), store.data.runes]
@@ -460,8 +525,8 @@ func _equip_hat() -> void:
 		status.text = "Your flower-trimmed hat is equipped."
 	else: status.text = "The outfit could not be saved."
 
-func _preview(id: String) -> void:
-	if is_instance_valid(viewport):
+func _preview(id: String, draft: Dictionary = {}) -> void:
+	if is_instance_valid(viewport) and viewport.is_inside_tree():
 		viewport.get_parent().queue_free()
 	var container := SubViewportContainer.new()
 	container.custom_minimum_size = Vector2(250,200)
@@ -485,6 +550,7 @@ func _preview(id: String) -> void:
 	viewport.add_child(sun)
 	preview_model = Model.instantiate()
 	preview_model.item_id = id
+	preview_model.draft = draft
 	if not Growth.species(id).is_empty(): preview_model.growth_age_days = _display_age(id)
 	viewport.add_child(preview_model)
 	preview_camera = Camera3D.new()
@@ -504,3 +570,57 @@ func _display_age(id: String) -> float:
 
 func _process(delta: float) -> void:
 	if is_instance_valid(preview_model): preview_model.rotation.y += delta*.35
+
+func _note(text: String) -> void:
+	var note := _text(text,15,Color("334632"))
+	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	details.add_child(note)
+
+func _workshop() -> void:
+	_close_editor()
+	_clear(details)
+	store = Store.new()
+	var session = world.market_garden
+	_note("Garden 01 · Apiary")
+	if not store.data.get("apiary",false):
+		details.add_child(_button("Start hive near garden stall",_trade.bind("apiary")))
+	else:
+		_note("%s · %d / 60 seconds" % [session.hive.status,store.data.get("foraging",0)])
+		details.add_child(_button("Collect honey & wax",_trade.bind("collect")))
+	_note("Workshop · %d wax · %d wicks" % [store.count("wax"),store.count("wick")])
+	for id in ["wax","wick"]:
+		details.add_child(_button("Local supply · "+Catalog.SUPPLIES[id],_trade.bind(id)))
+	details.add_child(_button("Pour candle · 1 wax + 1 wick",_trade.bind("pour")))
+	for record in [["batches","Beekeeper"],["pours","Chandler"],["sales","Shopkeeper"]]:
+		var total := int(store.data.get(record[0],0))
+		if total>0: _note("✓ %s · %d" % [record[1],total])
+	if not store.data.get("stall",false):
+		details.add_child(_button("Open my middle-ring stall",_trade.bind("stall")))
+	else:
+		_note("My garden shop · Sell one to a local customer")
+		for id in store.data.owned:
+			if store.count(id)<1 or (id not in ["honey","candle"] and not id.begins_with("design_")): continue
+			var item := Catalog.by_id(id)
+			var price := int(item.price) if item.has("template") else (4 if id=="honey" else 8)
+			if price>0: details.add_child(_button("%s · %d Runes" % [item.name,price],_trade.bind("sale",id)))
+		var receipts: Array = store.data.get("receipts",[])
+		if not receipts.is_empty(): _note(receipts[-1])
+
+func _trade(action: String,id: String = "") -> void:
+	var latest := Store.new()
+	var session = world.market_garden
+	var ok := false
+	match action:
+		"stall","apiary":
+			ok = session.open_business(action)
+			latest = session.store
+		"wax","wick": ok = latest.buy(action)
+		"collect":
+			ok = latest.harvest_hive()
+			if ok: session.hive.seconds = 0
+		"pour": ok = latest.craft("candle")
+		"sale": ok = latest.sell_local(id)
+	store = latest
+	refresh()
+	_workshop()
+	status.text = "Workshop updated" if ok else latest.last_error

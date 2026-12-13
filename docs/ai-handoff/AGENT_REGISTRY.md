@@ -62,3 +62,14 @@ The primary session adapted the supplied helpers, added explicit grouped-model v
 ## 2026-12-13 · Whole-repository development audit
 
 The primary session fetched and verified all 79 remote heads, inspected all 11 open issues/comments and 43 open PRs, compared branch ancestry/source paths, checked five clean pre-existing Cloud checkouts and recorded non-checkout merge previews. The [consolidated status](../DEVELOPMENT_STATUS_2026-12-13.md) distinguishes main, existing development work, prototypes and unfinished owner requirements. No subagents were delegated. No gameplay work or feature merge was performed; historical test evidence is distinguished from this audit's read-only checks.
+## 2026-12-12 · Issue #68
+
+Codex primary session implemented the [garden, Backpack and workshop playtest](events/issue-68-garden-workshop.json). No subagents were delegated. Linux Godot tests passed. Native Windows and Godot 4.7 review remain open.
+
+## 2026-12-12 · Item Creator audit and #69 owner decisions
+
+Codex primary session audited existing branches and the available clean checkout, reran three focused Godot suites, and recorded the [Item Creator audit](../ITEM_CREATOR_AUDIT.md). No subagents were delegated. Owner-machine uncommitted work was unavailable. Official catalog saving remains unfinished; this session changed documentation only.
+
+## 2026-12-12 · Issue #69 implementation follow-up
+
+The primary Codex session extended the existing creator to write the [official authored catalog](../ITEM_CREATOR_OFFICIAL_CATALOG.md), preserving legacy designs and the existing base catalog. Verification uses isolated Godot processes and a disposable Git checkout. No subagents were delegated. Native Windows/Godot 4.7 visual acceptance remains open.

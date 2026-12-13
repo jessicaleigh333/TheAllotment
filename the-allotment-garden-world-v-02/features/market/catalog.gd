@@ -1,6 +1,11 @@
 extends RefCounted
+const Designs := preload("res://features/market/designs.gd")
 const Growth := preload("res://features/market/plant_growth.gd")
 const MasterIndex := preload("res://features/item_catalog/master_catalog.gd")
+const Authoring := preload("res://features/item_catalog/authoring_store.gd")
+static var official := {}
+static var official_error := ""
+static var _designs_loaded := false
 static var _source_index := {}
 const ATLAS := preload("res://features/market/item_atlas.png")
 const BASE_ITEMS := [
@@ -22,7 +27,7 @@ const BASE_ITEMS := [
 	{"id":"fountain","name":"Stone garden fountain","category":"Decor","price":350,"icon":10,"radius":1.35,"featured":true,"description":"A tiered stone centerpiece with flowing streams and rippling water."},
 	{"id":"lantern","name":"Garden lantern","category":"Decor","price":60,"icon":11,"radius":.35,"description":"A small brass garden lantern with a warm glowing center."},
 	{"id":"trellis","name":"Flower trellis","category":"Decor","price":45,"icon":12,"radius":1.0,"featured":true,"description":"A timber lattice with climbing flowers for an informal garden backdrop."},
-	{"id":"planter","name":"Terracotta planter","category":"Decor","price":28,"icon":13,"radius":.7,"description":"A warm terracotta pot filled with colorful flowers."},
+	{"id":"planter","name":"Terracotta planter","category":"Decor","price":28,"icon":13,"radius":.7,"description":"Plant basil, daisies or cosmos in this terracotta pot."},
 	{"id":"straw_hat","name":"Flower-trimmed straw hat","category":"Avatar","price":120,"icon":14,"radius":0,"description":"Equip the gardener's existing straw hat and flower band."},
 	{"id":"watering_can","name":"Watering can","category":"Tools","price":20,"icon":15,"radius":.5,"description":"A decorative metal watering can. Plant watering gameplay is not connected yet."},
 	{"id":"basil","name":"Sweet basil","latin":"Ocimum basilicum","category":"Plants","price":0,"icon":7,"radius":.3,"season":"Summer","sun":"Full sun","water":"Moderate","description":"A leafy culinary herb with branching stems and paired green leaves."},
@@ -35,6 +40,41 @@ const WOODY_ITEMS := [{"id": "tree", "name": "English oak", "latin": "Quercus ro
 const ITEMS := BASE_ITEMS+CLIMBING_ITEMS+WOODY_ITEMS+preload("res://assets/garden_art/french_collection.gd").CATALOG+preload("res://assets/garden_art/roman_collection.gd").CATALOG+preload("res://assets/garden_art/enchanted_collection.gd").CATALOG+preload("res://assets/garden_art/rustic_collection.gd").CATALOG+preload("res://assets/garden_art/woodland_collection.gd").CATALOG
 
 static func by_id(id: String) -> Dictionary:
+	if not _designs_loaded: refresh_designs({})
+	var item := original(Designs.source(id))
+	if not item.is_empty() and Designs.active.has(id):
+		var recipe: Dictionary = Designs.active[id]
+		item.merge(recipe,true)
+		item.id = id
+		if item.radius>0:
+			item.radius = maxf(recipe.width,recipe.depth)*.5+.05
+	return item.duplicate(true)
+
+static func source_ids() -> Dictionary:
+	var result := {"candle":true}
+	result.merge(SUPPLIES)
+	for item in ITEMS:
+		result[item.id] = true
+		if item.category=="Plants":
+			for suffix in ["@seed","@seedling","@young"]: result[item.id+suffix] = true
+	return result
+
+static func refresh_designs(legacy: Dictionary) -> void:
+	_designs_loaded = true
+	var authored := Authoring.new()
+	if authored.read(source_ids()): official = authored.items
+	official_error = authored.error
+	# Existing personal designs remain readable. Official records take precedence.
+	Designs.active = legacy.duplicate(true)
+	Designs.active.merge(official,true)
+	MasterIndex._default = null
+
+const SUPPLIES := {"wick":"Cotton wick","wax":"Beeswax","honey":"Honey"}
+
+static func original(id: String) -> Dictionary:
+	if SUPPLIES.has(id):
+		return {"id":id,"name":SUPPLIES[id],"category":"Tools","price":0,"icon":11,"radius":0,"description":"Local workshop ingredient."}
+	if id=="candle": return {"id":"candle","name":"Pillar candle","description":"A hand-poured candle.","ingredients":{"wax":1,"wick":1},"category":"Decor","price":0,"icon":11,"radius":.12}
 	if id.count("@") > 1: return {}
 	var base := id.get_slice("@",0)
 	var suffix := id.get_slice("@",1)
@@ -62,11 +102,13 @@ static func master_record(id: String) -> Dictionary:
 	return MasterIndex.shared().by_id(id)
 
 static func stage_id(id: String, stage: int) -> String:
+	if id.begins_with("design_"): return id
 	var plant := Growth.species(id)
 	if plant.is_empty(): return id
 	return plant+{0:"@seed",2:"@seedling",3:"@young",4:""}.get(stage,"")
 
 static func icon(item: Dictionary) -> Texture2D:
+	if item.has("template"): item = original(item.template)
 	if Growth.Woody.PROFILES.has(item.get("plant",item.id)):
 		return load("res://assets/garden_art/icons/"+str(item.get("plant",item.id))+"_growing.svg")
 	if item.get("plant",item.id) in ["climbing_rose","clematis","honeysuckle","ivy","wisteria"]:

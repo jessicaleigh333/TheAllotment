@@ -47,6 +47,10 @@ func _ready() -> void:
  lamp.light_color = color
  lamp.omni_range = 2.8 if item_id in ["enchanted_tree","moon_arch","fairy_well","fairy_light_arbor","lantern_picnic_canopy"] else 1.8
  lamp.omni_attenuation = 1.8
+ if item_id == "lantern":
+  lamp.light_color = Color("ffb663")
+  lamp.omni_range = 4.2
+  lamp.omni_attenuation = 1.25
  lamp.shadow_enabled = false
  add_child(lamp)
  set_phase(Builder.night_amount,false)
@@ -62,3 +66,12 @@ func set_phase(value: float, illuminate: bool = false) -> void:
  if is_instance_valid(lamp):
   lamp.light_energy = phase*.8 if illuminate else 0.0
   lamp.visible = illuminate and phase > .01
+  set_process(lamp.visible and item_id=="lantern")
+  if is_processing(): _process(0)
+
+var flicker_offset := randf()*100.0
+var intensity := 1.0
+
+func _process(_delta: float) -> void:
+ var t := Time.get_ticks_msec()*.001+flicker_offset
+ lamp.light_energy = intensity*phase*(2.2+.08*sin(7.21*t)+.05*sin(12.7*t)+.04*sin(3.1*t))

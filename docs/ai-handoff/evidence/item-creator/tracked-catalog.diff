@@ -1,0 +1,77 @@
+diff --git a/the-allotment-garden-world-v-02/data/items/catalog.authored.v1.json b/the-allotment-garden-world-v-02/data/items/catalog.authored.v1.json
+index 0c8e738..9cdf125 100644
+--- a/the-allotment-garden-world-v-02/data/items/catalog.authored.v1.json
++++ b/the-allotment-garden-world-v-02/data/items/catalog.authored.v1.json
+@@ -1,6 +1,45 @@
+ {
+   "items": {
++    "bench": {
++      "brightness": 1.0,
++      "category": "Decor",
++      "color": "ffffff",
++      "depth": 0.649999976158142,
++      "description": "A timber bench for a peaceful corner of the garden.",
++      "flavor": "",
++      "height": 0.899999976158142,
++      "ingredients": {
++
++      },
++      "material": "Original",
++      "name": "Garden bench",
++      "price": 0.0,
++      "template": "bench",
++      "version": 1.0,
++      "volume": 0.14,
++      "width": 1.79999995231628
++    },
+     "design_4dcce3d65aab889f73c5cb12": {
++      "brightness": 0.8,
++      "category": "Decor",
++      "color": "edcd87",
++      "depth": 0.085,
++      "description": "A warm honey-colored beeswax pillar for quiet garden evenings.",
++      "flavor": "",
++      "height": 0.24,
++      "ingredients": {
++        "wax": 1.0,
++        "wick": 1.0
++      },
++      "material": "Wax",
++      "name": "Honey pillar candle",
++      "price": 18.0,
++      "template": "candle",
++      "version": 1.0,
++      "volume": 0.14,
++      "width": 0.085
++    },
++    "design_9fb8b6edad9c8e2ebb4614ca": {
+       "brightness": 0.8,
+       "category": "Decor",
+       "color": "edcd87",
+@@ -39,6 +78,26 @@
+       "version": 1.0,
+       "volume": 0.14,
+       "width": 0.085
++    },
++    "design_f0d78edd9804dfec7a4769fd": {
++      "brightness": 0.8,
++      "category": "Decor",
++      "color": "c9848e",
++      "depth": 0.085,
++      "description": "A warm honey-colored beeswax pillar for quiet garden evenings.",
++      "flavor": "",
++      "height": 0.24,
++      "ingredients": {
++        "wax": 1.0,
++        "wick": 1.0
++      },
++      "material": "Wax",
++      "name": "Rose pillar candle",
++      "price": 18.0,
++      "template": "candle",
++      "version": 1.0,
++      "volume": 0.14,
++      "width": 0.085
+     }
+   },
+   "schema_version": 1.0

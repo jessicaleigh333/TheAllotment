@@ -53,7 +53,12 @@ func verify() -> void:
  hud._open_market("shop")
  await process_frame
  var screen = hud.market_screen
- assert(screen.card_buttons.size() == Catalog.ITEMS.size()-2)
+ var authored_count := 0
+ for id in Store.Designs.active:
+  if id.begins_with("design_"):
+   authored_count += 1
+   assert(screen.card_buttons.has(id),"Official authored item missing from Market: "+id)
+ assert(screen.card_buttons.size() == Catalog.ITEMS.size()-2+authored_count)
  screen.category = "Plants"
  screen._refresh_grid()
  assert(screen.card_buttons.size() == 16)

@@ -18,7 +18,7 @@ func pick(screen: Vector2) -> bool:
 	var camera: Camera3D = world.camera
 	var best := INF
 	var target: Node3D
-	for root in world.market_garden.roots.values():
+	for root in world.market_garden.roots.values()+world.market_garden.starter_roots.values():
 		for model in root.get_children():
 			if not model.has_meta("growth_record"): continue
 			var base: Vector3 = model.global_position
@@ -35,6 +35,9 @@ func pick(screen: Vector2) -> bool:
 	selected = target.get_meta("placement_record").duplicate(true)
 	if selected.has("uid"):
 		var latest := Store.new()
+		if world.market_garden.starters.has(selected.uid) and not latest.data.get("adopted",{}).has(selected.uid):
+			if not latest.adopt(selected): return false
+			world.market_garden.store = latest
 		for record in latest.data.placed:
 			if record.get("uid","") == selected.uid:
 				selected = record
@@ -56,19 +59,23 @@ func clear_column() -> void:
 func display() -> void:
 	clear_column()
 	var species := Growth.species(selected.id)
-	var item := Store.Catalog.by_id(species)
+	var item := Store.Catalog.by_id(selected.id)
 	var now := int(Time.get_unix_time_from_system())
 	var state := Growth.state(species,Growth.age_days(selected,now))
 	message = Label.new()
+	message.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	message.custom_minimum_size.x = 340
 	message.text = "%s · %s\n%s · Water needs: %s" % [item.name,state.name,item.get("sun",""),item.get("water","See guide")]
 	if selected.has("growth"):
 		message.text += "\nPlanted %s UTC" % Time.get_date_string_from_unix_time(int(selected.growth.started_at))
 	message.text += "\nLast watered: " + (Time.get_date_string_from_unix_time(int(selected.last_watered_at)) + " UTC" if selected.has("last_watered_at") else "no record")
+	var climate := Growth.conditions(selected,now,world.get_node("GardenWeather").current_weather())
+	message.text += "\n%s · Soil %d%% · %s" % ["Greenhouse" if selected.get("indoor",false) else "Outdoor",climate.moisture,climate.status]
 	column.add_child(message)
 	button("Water",apply_care.bind(false))
 	if Store.Harvest.CROPS.has(species):
 		var reason := Store.Harvest.status(selected,now)
-		if reason.is_empty(): button("Harvest",apply_care.bind(true))
+		if reason.is_empty(): button("Prune & harvest sprigs" if species=="basil" else "Harvest",apply_care.bind(true))
 		else: message.text += "\n" + reason
 	if selected.has("uid"):
 		button("Transplant",transplant)
@@ -80,7 +87,7 @@ func display() -> void:
 
 func inspect() -> void:
 	clear_column()
-	var item := Store.Catalog.by_id(Growth.species(selected.id))
+	var item := Store.Catalog.by_id(selected.id)
 	var caption := Label.new()
 	caption.text = item.name + "\n" + str(item.get("latin",""))
 	column.add_child(caption)

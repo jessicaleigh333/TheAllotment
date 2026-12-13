@@ -2,6 +2,7 @@ extends RefCounted
 ## Metadata-only index. Never loads meshes, scripts or player saves from data paths.
 const VERSION := "1.0.0"
 const DEFAULT_PATH := "res://data/items/catalog.v1.json"
+const Authoring := preload("res://features/item_catalog/authoring_store.gd")
 var items := {}
 var assets := {}
 var behaviors := {}
@@ -12,7 +13,33 @@ static var _default: RefCounted
 static func shared() -> RefCounted:
 	if _default == null:
 		_default = load_catalog(DEFAULT_PATH)
+		if _default.error.is_empty(): _default.load_authored()
 	return _default
+
+func load_authored() -> void:
+	var sources := {"candle":true,"wax":true,"wick":true,"honey":true}
+	for id in items:
+		if items[id].domain=="shop": sources[id] = true
+	var authored := Authoring.new()
+	if not authored.read(sources):
+		error = authored.error
+		return
+	for id in authored.items:
+		var recipe: Dictionary = authored.items[id]
+		var source: Dictionary = items.get(recipe.template,{})
+		var item := source.duplicate(true)
+		var listing: Dictionary = source.get("legacy_shop_data",{"id":recipe.template,"name":recipe.name,"description":recipe.description,"category":recipe.category,"price":0,"icon":11,"radius":.12 if recipe.template=="candle" else 0}).duplicate(true)
+		listing.merge(recipe,true)
+		listing.id = id
+		if listing.radius>0: listing.radius = maxf(recipe.width,recipe.depth)*.5+.05
+		var actions: Array = source.get("behavior_ids",["market.acquire","inventory.retrieve","placement.world"] if recipe.template=="candle" else ["market.acquire"])
+		item.merge({"item_id":id,"name":recipe.name,"description":recipe.description,"domain":"shop","category_id":"shop:"+recipe.category,"source_path":"data/items/catalog.authored.v1.json","revision":Authoring.revision(recipe),"implementation_status":"functional_local_authored_item","asset_bindings":source.get("asset_bindings",[]),"behavior_ids":actions,"legacy_shop_data":listing,"variant_parameters":recipe.duplicate(true),"physical":{"dimensions_m":[recipe.width,recipe.height,recipe.depth]},"shop_listing":{"effective_price":recipe.price,"currency":"Runes"}},true)
+		if id!=recipe.template and items.has(recipe.template): item.parent_id = recipe.template
+		items[id] = item
+	categories.clear()
+	for item in items.values():
+		if not categories.has(item.category_id): categories[item.category_id] = []
+		categories[item.category_id].append(item.item_id)
 
 static func index_sources(sources: Array) -> Dictionary:
 	var index := {}

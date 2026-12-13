@@ -230,6 +230,7 @@ func _flower(parent: Node3D, p: Vector3, color: Color, variant: int) -> void:
 	var model := preload("res://features/market/item_model.tscn").instantiate()
 	model.item_id = ["cosmos","daisy","rose"][posmod(variant,3)]
 	model.blossom_tint = color
+	model.set_meta("starter",true)
 	model.position = p
 	parent.add_child(model)
 
@@ -242,6 +243,12 @@ func _build_stall(parent: Node3D, p: Vector3, featured: bool) -> void:
 
 func _build_greenhouse(parent: Node3D, p: Vector3) -> void:
 	_garden_art(parent,"greenhouse",p)
+	for i in 3:
+		var herb := preload("res://features/market/item_model.tscn").instantiate()
+		herb.item_id = "basil"
+		herb.position = p+Vector3((i-1)*.8,1.06,-1.7)
+		herb.set_meta("starter",true)
+		parent.add_child(herb)
 
 func _build_shed(parent: Node3D, p: Vector3) -> void:
 	_garden_art(parent,"shed",p)
@@ -253,7 +260,8 @@ func _arch(parent: Node3D, p: Vector3) -> void:
 	_garden_art(parent,"rose_arch",p)
 
 func _round_planter(parent: Node3D, p: Vector3, seed_value: int) -> void:
-	_garden_art(parent,"planter",p,2.2,COLOURS[posmod(seed_value,COLOURS.size())])
+	_garden_art(parent,"open_pot",p,2.2)
+	_flower(parent,p+Vector3.UP*.82,COLOURS[posmod(seed_value,COLOURS.size())],1)
 
 func _build_common_garden() -> void:
 	for x in [-37.5, 37.5]:
