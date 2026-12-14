@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-14-roma-pepper-001",
+    "last_batch": "2026-12-14-brandywine-burgundy-001",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -26,7 +26,9 @@
       "starter_tomatoes_sungold",
       "starter_tomatoes_tiny_tim",
       "starter_tomatoes_roma_vf",
-      "starter_peppers_california_wonder"
+      "starter_peppers_california_wonder",
+      "starter_snap_beans_royal_burgundy",
+      "starter_tomatoes_brandywine"
     ],
     "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources."
   },
@@ -59,7 +61,8 @@
       "When comparing age-dependent flower colors, preserve identical neutral lighting and label each stage; do not treat color differences from lighting as botanical change.",
       "Label trained and untrained plant forms separately; do not use climbing height as shrub scale.",
       "For cut fruit, label the section as a separate specimen and do not infer internal geometry from exterior color; require source or owner verification before approval.",
-      "Label green and ripe fruit as distinct maturity stages; use matching neutral illumination and never display an uncalibrated scale bar."
+      "Label green and ripe fruit as distinct maturity stages; use matching neutral illumination and never display an uncalibrated scale bar.",
+      "For named cultivars with multiple strains, identify the documented form in the catalog; distinguish cooked color from living developmental stages."
     ]
   },
   "jobs": [
@@ -1811,6 +1814,156 @@
         "leaf venation and calyx geometry",
         "lobed fruit mesh",
         "stage-specific green and red skin materials"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_snap_beans_royal_burgundy",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Royal Burgundy",
+      "scientific_name": "Phaseolus vulgaris 'Royal Burgundy'",
+      "sources": [
+        {
+          "url": "https://www.johnnyseeds.com/vegetables/beans/bush-beans/royal-burgundy-organic-bean-seed-2944G.53.html",
+          "provider": "Johnny's Selected Seeds",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Upright bush with dark green foliage tinged purple; purple edible pods and buff seeds; pods become green when cooked.",
+          "source": "https://www.johnnyseeds.com/vegetables/beans/bush-beans/royal-burgundy-organic-bean-seed-2944G.53.html"
+        }
+      ],
+      "dimensions": [
+        {
+          "pod_length_m": [
+            0.127,
+            0.1397
+          ],
+          "scope": "Supplier harvest pod length",
+          "source": "https://www.johnnyseeds.com/vegetables/beans/bush-beans/royal-burgundy-organic-bean-seed-2944G.53.html"
+        }
+      ],
+      "dimension_note": "Height, pod diameter and leaf dimensions not verified; cooked color is not a ripening stage.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole bush, uncalibrated height",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_snap_beans_royal_burgundy/habit.png"
+        },
+        {
+          "id": "pod",
+          "camera": "Oblique macro of raw purple pod and attachment",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_snap_beans_royal_burgundy/pod.png"
+        },
+        {
+          "id": "seed",
+          "camera": "Orthographic macro of separate mature dry buff seeds, no unverified scale",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_snap_beans_royal_burgundy/seed.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "bush branching and leaf venation",
+        "pod curvature and seam geometry",
+        "purple pod and foliage materials",
+        "seed geometry and dimensions"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_tomatoes_brandywine",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Brandywine",
+      "scientific_name": "Solanum lycopersicum 'Brandywine'",
+      "sources": [
+        {
+          "url": "https://extension.rutgers.edu/tomato-varieties?Celebrity=&page=9",
+          "provider": "Rutgers Cooperative Extension",
+          "accessed": "2026-12-14"
+        },
+        {
+          "url": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1676189",
+          "provider": "USDA ARS GRIN",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Indeterminate potato-leaf plant bearing pink beefsteak fruit; multiple strains exist.",
+          "source": "https://extension.rutgers.edu/tomato-varieties?Celebrity=&page=9"
+        },
+        {
+          "value": "Pink flattened fruit with thin skin, as described for accession PI 639209.",
+          "source": "https://npgsweb.ars-grin.gov/gringlobal/accessiondetail?id=1676189"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": 2.1336,
+          "scope": "Rutgers descriptive height",
+          "source": "https://extension.rutgers.edu/tomato-varieties?Celebrity=&page=9"
+        },
+        {
+          "fruit_mass_g": [
+            283.5,
+            453.6
+          ],
+          "scope": "Rutgers 10–16 oz, rounded conversion; mass not diameter",
+          "source": "https://extension.rutgers.edu/tomato-varieties?Celebrity=&page=9"
+        }
+      ],
+      "dimension_note": "Pink form only; do not generalize to red or orange strains. Fruit diameter and exact leaf dimensions unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter supported whole vine",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_brandywine/habit.png"
+        },
+        {
+          "id": "fruit",
+          "camera": "Oblique macro of pink flattened fruit and calyx",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_brandywine/fruit.png"
+        },
+        {
+          "id": "leaf",
+          "camera": "Orthographic macro of potato-leaf form, upper and lower surfaces",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_brandywine/leaf.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "supported indeterminate branching",
+        "potato-leaf mesh and veins",
+        "flattened fruit geometry and pink skin material",
+        "calyx attachment and calibrated fruit diameter"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
