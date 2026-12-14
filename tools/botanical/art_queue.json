@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-14-tomatoes-001",
+    "last_batch": "2026-12-14-roma-pepper-001",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -24,9 +24,11 @@
       "rose-reine-des-violettes",
       "starter_tomatoes_cherokee_purple",
       "starter_tomatoes_sungold",
-      "starter_tomatoes_tiny_tim"
+      "starter_tomatoes_tiny_tim",
+      "starter_tomatoes_roma_vf",
+      "starter_peppers_california_wonder"
     ],
-    "next_action": "Continue starter_named_varieties_batch_001; skip already queued IDs and verify cultivar-specific sources."
+    "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources."
   },
   "defaults": {
     "output_root": "catalog_art",
@@ -56,7 +58,8 @@
       "Keep bud and mature bloom images explicitly labeled by developmental stage; do not imply simultaneous color variation on a single flower.",
       "When comparing age-dependent flower colors, preserve identical neutral lighting and label each stage; do not treat color differences from lighting as botanical change.",
       "Label trained and untrained plant forms separately; do not use climbing height as shrub scale.",
-      "For cut fruit, label the section as a separate specimen and do not infer internal geometry from exterior color; require source or owner verification before approval."
+      "For cut fruit, label the section as a separate specimen and do not infer internal geometry from exterior color; require source or owner verification before approval.",
+      "Label green and ripe fruit as distinct maturity stages; use matching neutral illumination and never display an uncalibrated scale bar."
     ]
   },
   "jobs": [
@@ -1664,6 +1667,150 @@
         "compact determinate branching",
         "small red fruit mesh",
         "verify height, leaf shape and attachment geometry"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_tomatoes_roma_vf",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Roma VF",
+      "scientific_name": "Solanum lycopersicum 'Roma VF'",
+      "sources": [
+        {
+          "url": "https://tomatogrowers.com/products/roma-vf",
+          "provider": "Tomato Growers Supply Company",
+          "accessed": "2026-12-14"
+        },
+        {
+          "url": "https://www.parkseed.com/collections/tomato/products/roma-vf-tomato-seeds",
+          "provider": "Park Seed",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Compact determinate habit; ripe bright red elongated pear or plum fruit, thick flesh and few seeds.",
+          "source": "https://tomatogrowers.com/products/roma-vf"
+        }
+      ],
+      "dimensions": [
+        {
+          "fruit_length_m": 0.0762,
+          "scope": "Supplier typical fruit length",
+          "source": "https://tomatogrowers.com/products/roma-vf"
+        },
+        {
+          "height_m": [
+            0.9144,
+            1.2192
+          ],
+          "scope": "Park Seed descriptive height range",
+          "source": "https://www.parkseed.com/collections/tomato/products/roma-vf-tomato-seeds"
+        }
+      ],
+      "dimension_note": "Height varies by growing conditions; leaf and internal chamber dimensions unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole plant with fruit",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_roma_vf/habit.png"
+        },
+        {
+          "id": "fruit",
+          "camera": "Oblique macro of ripe fruit and attachment",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_roma_vf/fruit.png"
+        },
+        {
+          "id": "section",
+          "camera": "Orthographic macro of separate cut specimen; verify internal anatomy before approval",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_roma_vf/section.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "determinate branching",
+        "elongated fruit mesh and red skin material",
+        "calyx attachment and leaf venation",
+        "internal chamber geometry and seed placement"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_peppers_california_wonder",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "California Wonder",
+      "scientific_name": "Capsicum annuum 'California Wonder'",
+      "sources": [
+        {
+          "url": "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=2117",
+          "provider": "Cornell Cooperative Extension",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Smooth blocky sweet bell fruit, four lobes described, firm walls; deep green before red maturity.",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=2117"
+        }
+      ],
+      "dimensions": [
+        {
+          "fruit_length_m": 0.1016,
+          "fruit_width_m": 0.1016,
+          "scope": "Cornell approximate four-inch square fruit description",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=2117"
+        }
+      ],
+      "dimension_note": "Whole plant height and leaf measurements unverified; four lobes are descriptive, not a universal constraint.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole plant, provisional uncalibrated height",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_peppers_california_wonder/habit.png"
+        },
+        {
+          "id": "green_fruit",
+          "camera": "Oblique macro of green fruit showing lobes and attachment",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_peppers_california_wonder/green_fruit.png"
+        },
+        {
+          "id": "ripe_fruit",
+          "camera": "Matching macro of separate red ripe specimen under identical lighting",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_peppers_california_wonder/ripe_fruit.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "upright branching architecture and calibrated height",
+        "leaf venation and calyx geometry",
+        "lobed fruit mesh",
+        "stage-specific green and red skin materials"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
