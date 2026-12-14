@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-13-010",
+    "last_batch": "2026-12-14-tomatoes-001",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -21,9 +21,12 @@
       "rose-jude-the-obscure",
       "rose-golden",
       "rose-the-pilgrim",
-      "rose-reine-des-violettes"
+      "rose-reine-des-violettes",
+      "starter_tomatoes_cherokee_purple",
+      "starter_tomatoes_sungold",
+      "starter_tomatoes_tiny_tim"
     ],
-    "next_action": "Recovered rose collection covered; inspect other scientific record families and latest issue #61 handoff before selecting next batch."
+    "next_action": "Continue starter_named_varieties_batch_001; skip already queued IDs and verify cultivar-specific sources."
   },
   "defaults": {
     "output_root": "catalog_art",
@@ -52,7 +55,8 @@
       "Show a labeled unavailable state when a macro asset is missing; never substitute another cultivar silently.",
       "Keep bud and mature bloom images explicitly labeled by developmental stage; do not imply simultaneous color variation on a single flower.",
       "When comparing age-dependent flower colors, preserve identical neutral lighting and label each stage; do not treat color differences from lighting as botanical change.",
-      "Label trained and untrained plant forms separately; do not use climbing height as shrub scale."
+      "Label trained and untrained plant forms separately; do not use climbing height as shrub scale.",
+      "For cut fruit, label the section as a separate specimen and do not infer internal geometry from exterior color; require source or owner verification before approval."
     ]
   },
   "jobs": [
@@ -1463,6 +1467,203 @@
         "lilac-purple material",
         "sparse prickles",
         "grey-green foliage"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_tomatoes_cherokee_purple",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Cherokee Purple",
+      "scientific_name": "Solanum lycopersicum 'Cherokee Purple'",
+      "sources": [
+        {
+          "url": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=1543",
+          "provider": "Cornell Cooperative Extension",
+          "accessed": "2026-12-14"
+        },
+        {
+          "url": "https://info.ballseed.com/PlantInfo/?phid=062002754004341",
+          "provider": "Ball Seed",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Indeterminate plant; ripe fruit dusky pink with darker purple shoulders and brick-red interior.",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=1543"
+        }
+      ],
+      "dimensions": [
+        {
+          "fruit_width_m": 0.127,
+          "fruit_height_m": 0.0889,
+          "scope": "Cornell cultivar description; inches converted",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=1543"
+        },
+        {
+          "height_m": [
+            0.91,
+            1.22
+          ],
+          "spread_m": [
+            0.61,
+            0.91
+          ],
+          "scope": "Ball Seed grower profile, not universal mature vine limit",
+          "source": "https://info.ballseed.com/PlantInfo/?phid=062002754004341"
+        }
+      ],
+      "dimension_note": "Fruit and plant dimensions are source-specific; leaf measurements not verified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole supported vine; support labeled separately",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_cherokee_purple/habit.png"
+        },
+        {
+          "id": "fruit",
+          "camera": "Oblique macro showing dark shoulders and flattened profile",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_cherokee_purple/fruit.png"
+        },
+        {
+          "id": "section",
+          "camera": "Orthographic macro of cut ripe fruit; separate specimen",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_cherokee_purple/section.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "indeterminate vine branching",
+        "flattened fruit mesh",
+        "dusky pink skin with purple shoulder gradient",
+        "brick-red interior; verify locule anatomy",
+        "leaf and stem geometry pending cultivar verification"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_tomatoes_sungold",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Sungold",
+      "scientific_name": "Solanum lycopersicum 'Sungold'",
+      "sources": [
+        {
+          "url": "https://snyderfarm.rutgers.edu/open-house/pdfs/tomato-variety-list-2025.pdf#page=3",
+          "provider": "Rutgers Snyder Research Farm",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Indeterminate hybrid with orange cherry fruit; distinguish from Sungold Select and Select II.",
+          "source": "https://snyderfarm.rutgers.edu/open-house/pdfs/tomato-variety-list-2025.pdf#page=3"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": 2.1336,
+          "fruit_mass_g": 28.3495,
+          "scope": "Rutgers 2025 variety list; seven feet and one ounce converted",
+          "source": "https://snyderfarm.rutgers.edu/open-house/pdfs/tomato-variety-list-2025.pdf#page=3"
+        }
+      ],
+      "dimension_note": "Fruit diameter and leaf dimensions not verified; mass is not a diameter.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole supported vine",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_sungold/habit.png"
+        },
+        {
+          "id": "fruit",
+          "camera": "Oblique macro of ripe orange cherry fruit on truss; verify truss architecture before render",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_sungold/fruit.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "vine branching",
+        "orange cherry fruit material",
+        "truss attachment geometry",
+        "verify fruit diameter, leaf silhouette and truss count"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_tomatoes_tiny_tim",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Tiny Tim",
+      "scientific_name": "Solanum lycopersicum 'Tiny Tim'",
+      "sources": [
+        {
+          "url": "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=&variety_id=1487",
+          "provider": "Cornell Cooperative Extension",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Determinate compact cherry tomato with red fruit.",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=&variety_id=1487"
+        }
+      ],
+      "dimensions": [
+        {
+          "fruit_diameter_m": 0.01905,
+          "footprint_m2": 0.09290304,
+          "scope": "Cornell cultivar description; 3/4 inch fruit and approximately one square foot plant footprint",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=&variety_id=1487"
+        }
+      ],
+      "dimension_note": "Height not verified; do not derive height from footprint.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter compact whole plant",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_tiny_tim/habit.png"
+        },
+        {
+          "id": "fruit",
+          "camera": "Oblique macro of red cherry fruit with attachment visible",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_tomatoes_tiny_tim/fruit.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "compact determinate branching",
+        "small red fruit mesh",
+        "verify height, leaf shape and attachment geometry"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
