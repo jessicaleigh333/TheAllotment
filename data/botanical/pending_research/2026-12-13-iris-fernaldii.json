@@ -1,0 +1,439 @@
+{
+  "scientific_name": "Iris fernaldii",
+  "date": "2026-12-13",
+  "integration_status": "archived_unmatched",
+  "canonical_id": null,
+  "modeled_values": {},
+  "notes": [
+    "FNA and USDA disagree on clumping; retain both, do not resolve automatically.",
+    "Stem height is not whole plant height."
+  ],
+  "fields": {
+    "common_name": {
+      "value": "Fernald's iris",
+      "unit": null,
+      "source": "https://grin-global.warwick.ac.uk/gringlobal/taxon/taxonomydetail?id=428709",
+      "verification": "source_supported"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "unit": null,
+      "source": "https://grin-global.warwick.ac.uk/gringlobal/taxon/taxonomydetail?id=428709",
+      "verification": "source_supported"
+    },
+    "taxonomic_author": {
+      "value": "R. C. Foster",
+      "unit": null,
+      "source": "https://grin-global.warwick.ac.uk/gringlobal/taxon/taxonomydetail?id=428709",
+      "verification": "source_supported"
+    },
+    "native_range": {
+      "value": "California, USA",
+      "unit": null,
+      "source": "https://grin-global.warwick.ac.uk/gringlobal/taxon/taxonomydetail?id=428709",
+      "verification": "source_supported"
+    },
+    "grin_taxon_id": {
+      "value": 428709,
+      "unit": null,
+      "source": "https://grin-global.warwick.ac.uk/gringlobal/taxon/taxonomydetail?id=428709",
+      "verification": "source_supported"
+    },
+    "usda_symbol": {
+      "value": "IRFE",
+      "unit": null,
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irfe.pdf#page=1",
+      "verification": "source_supported"
+    },
+    "life_cycle": {
+      "value": "perennial",
+      "unit": null,
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irfe.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "foliage_persistence": {
+      "value": "evergreen",
+      "unit": null,
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irfe.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "light_tolerance": {
+      "value": [
+        "sun",
+        "deep shade"
+      ],
+      "unit": null,
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irfe.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "soil_moisture_requirement": {
+      "value": "moderate",
+      "unit": null,
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irfe.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "habitat_elevation": {
+      "value": [
+        50,
+        2000
+      ],
+      "unit": "m",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irfe.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "natural_reseeding": {
+      "value": "dense under favorable conditions",
+      "unit": null,
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irfe.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "flowering_months_usda": {
+      "value": [
+        4,
+        5
+      ],
+      "unit": "month",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irfe.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "growth_habit_usda": {
+      "value": "not clump-forming",
+      "unit": null,
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irfe.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "growth_habit_fna": {
+      "value": "dense clumps",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "underground_structure": {
+      "value": "rhizome",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "rhizome_branching": {
+      "value": "extensive",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "rhizome_diameter_approx": {
+      "value": 6,
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "root_type": {
+      "value": "fibrous",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "stem_height": {
+      "value": [
+        20,
+        40
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "stem_branch_count": {
+      "value": 0,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "stem_solid": {
+      "value": true,
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "basal_leaf_length_max": {
+      "value": 40,
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "basal_leaf_width": {
+      "value": [
+        7,
+        8
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "leaf_color": {
+      "value": "gray-green",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "leaf_surface": {
+      "value": "often glaucous",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "leaf_vein_prominence": {
+      "value": "prominent",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "leaf_margin_thickened": {
+      "value": false,
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "stem_leaf_count_min": {
+      "value": 2,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "stem_leaf_orientation": {
+      "value": "spreading",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "stem_leaf_sheathing_fraction_approx": {
+      "value": 0.5,
+      "unit": "fraction",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "flowers_per_inflorescence": {
+      "value": 2,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "spathe_arrangement": {
+      "value": "opposite",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "spathe_shape": {
+      "value": "broadly lanceolate",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "spathe_length": {
+      "value": [
+        5,
+        9
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "spathe_width": {
+      "value": [
+        6,
+        11
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "flower_color": {
+      "value": "pale cream-yellow",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "flower_vein_colors": {
+      "value": [
+        "gold",
+        "gray"
+      ],
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "floral_tube_shape": {
+      "value": "funnel",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "floral_tube_length": {
+      "value": [
+        3,
+        6.2
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "sepal_orientation": {
+      "value": "horizontal",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "sepal_length": {
+      "value": [
+        4.5,
+        7
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "sepal_width": {
+      "value": [
+        1,
+        2
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "sepal_shape": {
+      "value": [
+        "oblanceolate",
+        "spatulate"
+      ],
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "petal_shape": {
+      "value": "narrowly oblanceolate",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "petal_length": {
+      "value": [
+        4.3,
+        6
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "petal_width": {
+      "value": [
+        0.6,
+        1.4
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "ovary_length": {
+      "value": [
+        1.5,
+        2.3
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "style_length": {
+      "value": [
+        2.2,
+        3
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "style_crest_length": {
+      "value": [
+        1,
+        1.7
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "pedicel_length_at_anthesis": {
+      "value": [
+        0.9,
+        2.2
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "fruit_type": {
+      "value": "capsule",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "fruit_length": {
+      "value": [
+        2.5,
+        3.5
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "fruit_beaked": {
+      "value": true,
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "seed_color": {
+      "value": "dark brown",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "seed_surface": {
+      "value": "wrinkled",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "chromosome_count": {
+      "value": 40,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "flowering_months_fna": {
+      "value": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "habitat": {
+      "value": "mixed evergreen woodland",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    },
+    "documented_hybrid_partners": {
+      "value": [
+        "Iris douglasiana",
+        "Iris innominata",
+        "Iris macrosiphon"
+      ],
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101700",
+      "verification": "source_supported"
+    }
+  }
+}
