@@ -41,7 +41,26 @@
       "starter_cucurbits_lemon_cucumber",
       "starter_cucurbits_black_beauty_zucchini"
     ],
-    "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources."
+    "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources.",
+    "engine_handoffs": [
+      {
+        "comment_id": "7730872515",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7730872515",
+        "date": "2026-12-15",
+        "plant_record_ids": [
+          "starter_brassicas_lacinato_kale",
+          "starter_brassicas_redbor_kale"
+        ],
+        "status": "proposal_reviewed_not_implemented_or_tested",
+        "catalog_action": "Require stationary undeformed macro masters; review tangent-space relief separately from geometry. Lacinato puckering and Redbor curled margins must be modeled at silhouette scale; normal maps only for finer relief. Compare front/back leaf lighting and mirrored UV seams before approving gameplay material.",
+        "pending": [
+          "valid tangent frames",
+          "double-sided material review",
+          "shader compilation and runtime tests",
+          "owner visual approval"
+        ]
+      }
+    ]
   },
   "defaults": {
     "output_root": "catalog_art",
@@ -80,7 +99,8 @@
       "For cabbage sections distinguish measured trial specimens from universal cultivar dimensions; require internal leaf packing review before publication.",
       "For wrinkled pepper fruit distinguish modeled relief from texture shading; label purple and red maturity stages separately and retain selection-specific dimensions.",
       "Label edible cucumber harvest stage separately from seed maturity; distinguish trained vine habit from intrinsic vine length and require calibrated spine macro scale.",
-      "For round cucumber color stages retain source-specific descriptions; distinguish harvest-size zucchini from mature fruit and do not infer plant height from spacing."
+      "For round cucumber color stages retain source-specific descriptions; distinguish harvest-size zucchini from mature fruit and do not infer plant height from spacing.",
+      "For normal-mapped leaf macros, retain undeformed master geometry and compare front/back relief under neutral lighting; reject UV seam artifacts and do not substitute normal-map shading for silhouette-scale puckering or curled margins."
     ]
   },
   "jobs": [
