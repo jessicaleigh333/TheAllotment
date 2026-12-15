@@ -59,6 +59,23 @@
           "shader compilation and runtime tests",
           "owner visual approval"
         ]
+      },
+      {
+        "comment_id": "7732603606",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7732603606",
+        "date": "2026-12-15",
+        "plant_record_ids": [
+          "starter_brassicas_lacinato_kale",
+          "starter_brassicas_redbor_kale"
+        ],
+        "status": "test_proposal_reviewed_not_executed",
+        "catalog_action": "Retain existing habit, leaf and surface masters. Require separate gameplay QA evidence for CPU finite-difference normal fixture (21 proposed cases), GPU parity and visual comparison against stationary macro master; passing CPU fixture alone cannot approve artwork. Do not use numerical tolerance as botanical measurement.",
+        "pending": [
+          "execute debug fixture",
+          "GPU shader parity",
+          "mirrored UV and double-sided leaf review",
+          "owner visual approval"
+        ]
       }
     ]
   },
@@ -100,7 +117,8 @@
       "For wrinkled pepper fruit distinguish modeled relief from texture shading; label purple and red maturity stages separately and retain selection-specific dimensions.",
       "Label edible cucumber harvest stage separately from seed maturity; distinguish trained vine habit from intrinsic vine length and require calibrated spine macro scale.",
       "For round cucumber color stages retain source-specific descriptions; distinguish harvest-size zucchini from mature fruit and do not infer plant height from spacing.",
-      "For normal-mapped leaf macros, retain undeformed master geometry and compare front/back relief under neutral lighting; reject UV seam artifacts and do not substitute normal-map shading for silhouette-scale puckering or curled margins."
+      "For normal-mapped leaf macros, retain undeformed master geometry and compare front/back relief under neutral lighting; reject UV seam artifacts and do not substitute normal-map shading for silhouette-scale puckering or curled margins.",
+      "For wind-capable foliage, compare the stationary full-resolution master against zero-wind gameplay geometry; record CPU fixture, GPU parity and visual review independently, with unexecuted checks marked pending."
     ]
   },
   "jobs": [
