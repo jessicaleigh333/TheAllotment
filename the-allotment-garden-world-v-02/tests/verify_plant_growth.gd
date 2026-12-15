@@ -68,6 +68,7 @@ func verify() -> void:
  root.add_child(world)
  await process_frame
  var session = world.market_garden
+ assert(Store.new().buy("sunflower@seed"))
  assert(session.begin("sunflower@seed","garden"))
  assert(session.place_at(Vector2(4,55)))
  session.finish()

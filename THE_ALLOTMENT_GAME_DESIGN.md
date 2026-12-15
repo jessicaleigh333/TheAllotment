@@ -238,3 +238,8 @@ The current feature branch implements moving rain/impacts, authored roof shelter
 ## Approximate rainfall direction — 2026-12-15
 
 The owner now accepts rain based on approximate past trends instead of requiring an exact live connection. Use the existing weather effects with seeded monthly humid-temperate rainfall/wet-day estimates and label them approximate. These provisional numbers are not retrieved historical observations or approved soil inputs. Preserve the optional live adapter for later; a blocked live smoke test does not prevent this offline mode. Forecast, replay and actual rain effects must share the same deterministic amounts. Exact scientific growth/soil requirements and real elapsed plant age remain unchanged.
+
+
+## Owner-requested seed, harvest and Rune loop — 2026-12-15
+
+The owner now requests verified seed-to-maturity/harvest, Rune sales and seeds bought with those earnings. Ordinary seed packets therefore cost 5 local Runes and one owned packet is consumed per planting, superseding the older all-free seed policy. Other free development acquisition and unrestricted official Item Creator access remain. Reuse the established real-day profiles and existing #44/#56 work for basil, cosmos, Shasta daisy and lavender; preserve the newer creator/container implementation. Every supported first harvest totals 6 Runes, enough for another 5-Rune packet. Prices/yields are provisional game tuning and remain local to the profile, separate from shared authority. No production growth acceleration is added. See `docs/SEED_HARVEST_RUNE_LOOP.md` and its live PR for implementation, exact tests and merge status.

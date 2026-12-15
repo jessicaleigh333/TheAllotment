@@ -20,6 +20,7 @@ func verify() -> void:
 	await process_frame
 	var session = world.market_garden
 	if writing:
+		assert(session.Store.new().buy("sunflower@seed"))
 		assert(session.begin("sunflower@seed"))
 		assert(session.place_at(Vector2(4.5,12)))
 		session.finish()
