@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-14-provider-dragon-tongue-001",
+    "last_batch": "2026-12-14-lacinato-redbor-001",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -30,7 +30,9 @@
       "starter_snap_beans_royal_burgundy",
       "starter_tomatoes_brandywine",
       "starter_snap_beans_provider",
-      "starter_snap_beans_dragon_tongue"
+      "starter_snap_beans_dragon_tongue",
+      "starter_brassicas_lacinato_kale",
+      "starter_brassicas_redbor_kale"
     ],
     "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources."
   },
@@ -65,7 +67,8 @@
       "For cut fruit, label the section as a separate specimen and do not infer internal geometry from exterior color; require source or owner verification before approval.",
       "Label green and ripe fruit as distinct maturity stages; use matching neutral illumination and never display an uncalibrated scale bar.",
       "For named cultivars with multiple strains, identify the documented form in the catalog; distinguish cooked color from living developmental stages.",
-      "Keep dry seed macros distinct from immature edible pods; preserve documented irregular markings without copying supplier photographs or implying exact pattern geometry."
+      "Keep dry seed macros distinct from immature edible pods; preserve documented irregular markings without copying supplier photographs or implying exact pattern geometry.",
+      "For leaf macros distinguish actual modeled surface relief from normal-map shading; label Lacinato as a cultivar group and avoid implying a single uniform strain."
     ]
   },
   "jobs": [
@@ -2101,6 +2104,155 @@
         "bush branching, leaf venation and attachment",
         "flattened pod mesh, irregular purple streak material and speckled seed material",
         "calibrated seed size and pod width"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_brassicas_lacinato_kale",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Lacinato kale",
+      "scientific_name": "Brassica oleracea Lacinato Kale Group",
+      "sources": [
+        {
+          "url": "https://plants.ces.ncsu.edu/plants/brassica-oleracea-lacinato-kale-group/",
+          "provider": "NC State Extension",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Erect plant with thick central stalk and elongated blue-green blades with embossed surfaces; group-level description, not a uniform named strain.",
+          "source": "https://plants.ces.ncsu.edu/plants/brassica-oleracea-lacinato-kale-group/"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            0.6096,
+            0.9144
+          ],
+          "spread_m": [
+            0.3048,
+            0.6096
+          ],
+          "leaf_length_m_max": 0.3048,
+          "scope": "Extension group profile",
+          "source": "https://plants.ces.ncsu.edu/plants/brassica-oleracea-lacinato-kale-group/"
+        }
+      ],
+      "dimension_note": "Exact blade width, vein spacing and cultivar/strain-specific microgeometry not established; scale only after calibration.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter vegetative whole plant, stalk visible",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_brassicas_lacinato_kale/habit.png"
+        },
+        {
+          "id": "leaf",
+          "camera": "Orthographic macro of mature blade with margin and midrib visible",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_brassicas_lacinato_kale/leaf.png"
+        },
+        {
+          "id": "surface",
+          "camera": "Oblique macro of blade relief with diffuse key and fill; no invented microscopic anatomy",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_brassicas_lacinato_kale/surface.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "elongated blade mesh with raised interveinal surface",
+        "central stalk and leaf attachment",
+        "blue-green material and fine vein relief"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_brassicas_redbor_kale",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Redbor kale",
+      "scientific_name": "Brassica oleracea 'Redbor'",
+      "sources": [
+        {
+          "url": "https://www.lsuagcenter.com/articles/page1586187354904",
+          "provider": "LSU AgCenter",
+          "accessed": "2026-12-14"
+        },
+        {
+          "url": "https://www.johnnyseeds.com/vegetables/kale/redbor-f1-kale-seed-2184.51.html",
+          "provider": "Johnny's Selected Seeds",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Upright plant with deeply ruffled red-purple foliage; mature leaves may express green.",
+          "source": "https://www.lsuagcenter.com/articles/page1586187354904"
+        },
+        {
+          "value": "Cool conditions intensify pigmentation and curling.",
+          "source": "https://www.johnnyseeds.com/vegetables/kale/redbor-f1-kale-seed-2184.51.html"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m_max": 0.762,
+          "spread_m": [
+            0.3048,
+            0.4064
+          ],
+          "scope": "LSU landscape profile, not universal maximum",
+          "source": "https://www.lsuagcenter.com/articles/page1586187354904"
+        }
+      ],
+      "dimension_note": "Exact blade width, vein spacing and cultivar/strain-specific microgeometry not established; scale only after calibration.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter vegetative whole plant, stalk visible",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_brassicas_redbor_kale/habit.png"
+        },
+        {
+          "id": "leaf",
+          "camera": "Orthographic macro of mature blade with margin and midrib visible",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_brassicas_redbor_kale/leaf.png"
+        },
+        {
+          "id": "surface",
+          "camera": "Oblique macro of blade relief with diffuse key and fill; no invented microscopic anatomy",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_brassicas_redbor_kale/surface.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "ruffled blade geometry with nonintersecting margins",
+        "petiole attachment and venation",
+        "temperature-dependent pigment variation without invented thresholds"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
