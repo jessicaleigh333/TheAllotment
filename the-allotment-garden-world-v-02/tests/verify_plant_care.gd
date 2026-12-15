@@ -2,6 +2,7 @@ extends SceneTree
 
 const Growth := preload("res://features/market/plant_growth.gd")
 const Profiles := preload("res://features/profiles/local_profiles.gd")
+const Store := preload("res://features/market/market_store.gd")
 
 func _initialize() -> void:
 	call_deferred("_verify")
@@ -12,6 +13,7 @@ func _verify() -> void:
 	root.add_child(world)
 	await process_frame
 	var placement = world.market_garden
+	assert(Store.new().buy("basil@seed"))
 	assert(placement.begin("basil@seed", "garden"))
 	assert(placement.place_at(Vector2(4, 55)))
 	placement.finish()

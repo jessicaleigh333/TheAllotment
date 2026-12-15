@@ -84,3 +84,8 @@ The primary session subsequently verified PR #78 merged at `3a55bb2` after both 
 ## 2026-12-15 · Rain, wind and optional regional weather
 
 The primary Codex session extended the existing weather provider, implemented and rendered rain/wind/overcast/audio, tested city/model normalization and cache/fallback paths with offline fixtures, and preserved the private device-local city choice. No subagents were delegated. Owner network consent was received; the published environment policy refused the required hosts, so a successful external response is not claimed. See [the implementation and remaining gates](../WEATHER_RAIN_WIND.md) and the weather milestone for source/PR/checks. New visuals await owner acceptance; independent soil PR #80 and native/scientific integration remain separate.
+
+
+## 2026-12-15 · Approximate rainfall and seed/harvest/Rune follow-up
+
+The primary Codex session implemented the owner's offline seasonal-rain direction on the existing weather branch and selectively reused #44/#56 to finish the four-crop earnings-funded seed loop on a dependent feature branch. Verification includes exact real-day boundaries, actual UI/terrain commands, three separate restart processes, save-failure/replay guards, full catalog/creator regressions and reviewed real-renderer screenshots. No subagents were delegated. See [the loop guide](../SEED_HARVEST_RUNE_LOOP.md), its milestone and live PR for final source/CI status. This is a local profile loop; native/scientific/shared-authority acceptance remains separate.

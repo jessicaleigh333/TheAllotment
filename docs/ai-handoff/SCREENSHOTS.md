@@ -55,3 +55,11 @@
 - [Actual scrollable weather panel](https://github.com/jessicaleigh333/TheAllotment/blob/bc569a5992d224fb3c466bb25e00d25a08c1e792/docs/ai-handoff/evidence/weather-rain-wind/weather-panel.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bc569a5992d224fb3c466bb25e00d25a08c1e792)
+
+## [2026-12-15T15:53:08Z · Four crop loops verified from paid seed to harvest sale and earnings-funded replanting](events/seed-harvest-rune-loop-tested.json)
+
+- [Actual mature basil and harvest control](https://github.com/jessicaleigh333/TheAllotment/blob/62d1f8a0f50c3a6b2df1976d258ad3946b193dc0/docs/ai-handoff/evidence/seed-harvest-rune-loop/ready-to-harvest.png)
+- [Actual harvest earnings: 6 Runes](https://github.com/jessicaleigh333/TheAllotment/blob/62d1f8a0f50c3a6b2df1976d258ad3946b193dc0/docs/ai-handoff/evidence/seed-harvest-rune-loop/harvest-earnings.png)
+- [Actual new seed and replant control: 1 Rune remaining](https://github.com/jessicaleigh333/TheAllotment/blob/62d1f8a0f50c3a6b2df1976d258ad3946b193dc0/docs/ai-handoff/evidence/seed-harvest-rune-loop/earned-seeds.png)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/62d1f8a0f50c3a6b2df1976d258ad3946b193dc0)

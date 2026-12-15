@@ -407,7 +407,7 @@ func allowed(id: String, point: Vector2, elevation: float = 0.0, supports: Array
 
 func place_at(point: Vector2, elevation: float = 0.0, supports: Array = []) -> bool:
 	if not active: return false
-	store = Store.new()
+	store = store.reopen()
 	if not store.readable or not allowed(item_id,point,elevation,supports): return false
 	if moving_uid != "": return _move_plant(point,angle)
 	var ground: float = terrain.sample_height(point)

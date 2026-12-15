@@ -238,3 +238,17 @@
 - PASS — device-local mode changed to offline; saved city and unrelated preferences preserved. No actual live weather response is claimed.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/58a17d104d0cafc7f44289a39a4f84237bb8015b)
+
+## [2026-12-15T15:53:08Z · Four crop loops verified from paid seed to harvest sale and earnings-funded replanting](events/seed-harvest-rune-loop-tested.json)
+
+- PASS — isolated Godot 4.6.3 resource import and complete 21-suite catalog runner: four-crop loop, existing care/harvest, all 16 growth profiles, realistic scale, renderer helpers, saved profiles/vault, market, collections and weather.
+- PASS — exact one-second-before/at maturity and repeat boundaries for 56/90/365/730-real-day crops, actual mature model stage, UI harvest/sale balances, initial test-purse depletion, earned Rune repurchase and actual Garden 01 planting of the new packets.
+- PASS — three separate Godot processes using the same isolated directory: initial buy/plant at 5 → reopen/grow/harvest/sell at 6 → reopen/buy/replant at 1. Saved planted timestamps are not rewritten to manufacture age.
+- PASS — seed stock exhaustion, insufficient purse, repeat/rollback harvest rejection, missing/unknown produce, failed-save preservation, stable original placement IDs, eight plantings, vault/reopen and twelve Diary entries.
+- PASS — current official Item Creator create/edit/duplicate and tracked writer/readback, export-save refusal, creator scale, workshop, light/water and living-site suites.
+- PASS — extra Eden walking/targeting/transplant, two-process watered-seed restart and garden guides. Existing official item/botanical catalogs, species growth file and main scene are unchanged relative to main.
+- PASS — actual Compatibility-renderer test run and reviewed screenshots show mature basil/Harvest 3 at 0 Runes, completed sales at 6, then one purchased seed/available replant control at 1. Captures label isolated fictional profiles and injected test dates.
+- During verification the updated fixture needed its Store import, and placement refresh initially dropped the test clock; fixed the fixture and reused fresh-store reopen with preserved path/clock, then reran the affected cycle/care checks successfully.
+- Weather parent #83 at 7f3efaf passed Master item catalog run 49578876539 and AI handoff run 49578876510. Its 40-year approximate-rain monthly-statistics and forecast/history/effects checks pass. Check #84 final-head CI before merge.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/62d1f8a0f50c3a6b2df1976d258ad3946b193dc0)

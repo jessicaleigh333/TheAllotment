@@ -198,3 +198,14 @@
 - docs/WEATHER_RAIN_WIND.md, weather README and owner-design addendum document that monthly targets are provisional tuning, not imported station records.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/58a17d104d0cafc7f44289a39a4f84237bb8015b)
+
+## [2026-12-15T15:53:08Z · Four crop loops verified from paid seed to harvest sale and earnings-funded replanting](events/seed-harvest-rune-loop-tested.json)
+
+- Shared Catalog.purchase_cost/requires_stock rules charge 5 local Runes for ordinary seeds including legacy aliases, preserve authored-item prices and existing free decorations/nursery plants, and block seed planting without inventory. Actual placement consumes exactly one packet.
+- Reused #56 daisy/lavender harvest recipes alongside existing basil/cosmos; all four first harvests sell for 6 Runes, enough to buy a fresh 5-Rune packet with one Rune remaining. Harvest/cooldown/stock validation remains in the existing atomic store.
+- Adapted #44/#56 Backpack Plants and harvest seed shortcuts and guidance, preserving the newer Item Creator/container code. Purchases/placement controls show real prices/ownership, sales update the visible balance, and shortcuts clear stale filters.
+- Per-store test clock defaults to production device UTC; fresh disk reloads retain path/clock for isolated tests. No player growth-speed control or timestamp migration is introduced.
+- New full-loop test extends the prior four-variety suite with earnings-funded purchases/terrain planting, stock exhaustion, failure guards and separate-process persistence. Existing seed fixtures now acquire a packet before planting. Catalog CI includes 21 suite types plus three restart phases.
+- docs/SEED_HARVEST_RUNE_LOOP.md, owner-design addendum, AGENTS.md and docs/ai-handoff/AGENT_REGISTRY.md preserve access, pricing, real-time and reuse decisions. Reviewed actual screenshots/logs are retained under docs/ai-handoff/evidence/seed-harvest-rune-loop. No subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/62d1f8a0f50c3a6b2df1976d258ad3946b193dc0)

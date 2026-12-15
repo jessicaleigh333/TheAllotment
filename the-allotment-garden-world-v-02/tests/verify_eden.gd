@@ -20,6 +20,7 @@ func verify() -> void:
 	assert(player.position.distance_to(goal) < .2)
 	assert(player.click_target == null)
 	var session = world.market_garden
+	assert(session.Store.new().buy("sunflower@seed"))
 	assert(session.begin("sunflower@seed"))
 	var point := Vector2(4.5,12)
 	assert(session.place_at(point))

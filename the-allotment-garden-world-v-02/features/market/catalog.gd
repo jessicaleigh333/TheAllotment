@@ -122,5 +122,18 @@ static func icon(item: Dictionary) -> Texture2D:
 	texture.filter_clip = true
 	return texture
 
+# Local development economy tuning. Existing decorations/nursery plants stay free.
+const SEED_PRICE := 5
+
+static func is_seed(item: Dictionary) -> bool:
+	return item.has("plant") and int(item.get("growth_stage",4))==0
+
+static func purchase_cost(item: Dictionary) -> int:
+	if item.has("template"): return int(item.price)
+	return SEED_PRICE if is_seed(item) else 0
+
+static func requires_stock(item: Dictionary) -> bool:
+	return item.has("template") or item.get("id","")=="candle" or is_seed(item)
+
 static func placeable(item: Dictionary) -> bool:
 	return not item.is_empty() and item.get("available",true) and float(item.get("radius",0)) > 0
