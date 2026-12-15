@@ -1,0 +1,105 @@
+{
+  "title": "Rain and wind rendered; regional weather adapter verified with live-network gate open",
+  "status": "tested",
+  "summary": "PR #83 extends the existing weather provider with rendered rain/wind, roof/ground impacts, overcast lighting, original ambience and optional city-based regional model weather. Local Godot/Python/creator checks pass. Owner network consent was received, but the published environment policy refused the required hosts; no successful external geocoder or current-weather response is claimed. The selected city exists only in device-local preferences. The branch remains open for review, with final CI and owner visual acceptance tracked separately.",
+  "pr": 83,
+  "conversation": [
+    "Owner: requested real rain and wind, clarified that both visible in-game weather and a real-world city feed are wanted, selected a city privately, and approved the requested network access.",
+    "Codex: reused the existing deterministic provider and current-main scene, implemented bounded effects and an optional model-data adapter, configured the requested city area only in local preferences, and tested offline fixtures plus actual game renders.",
+    "Codex: the environment rejected adding the approved hosts because its published configuration disallows that network access; kept the live-connection claim open and published the reviewable implementation without bypassing the restriction."
+  ],
+  "changes": [
+    "features/weather now includes a HTTPS client, response/model-grid/unit validation, explicit city selection, source/cache/fallback labels, six-hour cache expiry, bounded provenance-carrying preceding-hour rainfall history and preserved unknown values.",
+    "Main garden reuses existing art/shaders/day-night controls for moving capped rain/impacts, authored roof shelter, foliage wind, overcast lighting and deterministic original audio. Development preview and visuals/sounds preferences respect reduced motion, mute and volume.",
+    "Title-setting saves preserve weather preferences. Existing v1 weather draws, UTC garden time, biological ages, official creator/catalog, protected layout and save identities are preserved.",
+    "docs/WEATHER_RAIN_WIND.md, weather README, AGENTS.md, the owner-design addendum and docs/ai-handoff/AGENT_REGISTRY.md document access, decisions and remaining gates; no subagents were delegated.",
+    "Retained reviewed anonymous actual screenshots and fixture/effects/forecast/Python/official-writer logs under docs/ai-handoff/evidence/weather-rain-wind. The capture tool isolates all user data."
+  ],
+  "tests": [
+    "PASS — isolated Godot 4.6.3 editor import; project version marker unchanged.",
+    "PASS — python -m tools.item_catalog.check_godot --out /tmp/allotment-weather-final-full: all 18 suites, including live-weather fixtures, effects, forecast/HUD, plant growth, renderer helpers, saves, collections and realistic scale.",
+    "PASS — existing isolated official-writer create/edit/duplicate, process restart/readback, export-save restriction and creator-scale/workshop/water-light/living-site acceptance.",
+    "PASS — 48 Python catalog/botanical tests; actual Compatibility captures of clear weather, rain, changed animated rain pixels and scrollable panel.",
+    "PASS — no changes to official item/botanical catalog data, plant_growth.gd or main.tscn relative to origin/main; git diff --check and generated handoff validation.",
+    "EXPECTED — malformed JSON fixture logs a parser diagnostic while preserving the earlier cache; suite assertions pass. Fixture shutdown also reports an ObjectDB warning. No successful external request is inferred from these tests.",
+    "BLOCKED — real external geocoder/current-weather smoke test: the environment rejected the approved host additions with The published configuration does not allow this network access. Its proxy also rejected the direct HTTPS attempt.",
+    "GitHub Actions must be checked at the final PR head. Local results and source revision are recorded here independently of the final reporting commit."
+  ],
+  "decisions": [
+    "Both visible weather and an optional owner-selected real-world city feed are authorized. Keep the city/coordinates/cache device-local and out of public repository artifacts; use explicit selection rather than automatic location detection.",
+    "Use Open-Meteo regional MODEL data with attribution and primary units/provenance; distinguish live, cached forecast and simulated fallback, fetched time and weather time. Do not claim an on-site station measurement or measured garden wind.",
+    "Preserve unknown optional values and missing rainfall history. Synthetic rainfall is versioned artistic/unvalidated data. ET0, soil coefficients and biological effects are not manufactured from visuals.",
+    "Keep development previews unrestricted and appearance-only; preserve growth clocks, saved ages, terrain, original deterministic fields, official creator/catalog and existing preferences.",
+    "The owner approved network access; a second chat permission request cannot override a published Internet configuration. Environment-owner configuration must permit api.open-meteo.com and geocoding-api.open-meteo.com before external verification.",
+    "Reuse the independently existing #60 foundation in PR #80 (open at 6c84db2, default-off shadow mode) for a future reviewed adapter. Do not rebuild it or automatically merge either feature. #61/#68/#74 remain broader open scopes."
+  ],
+  "issues": [
+    "Actual city lookup and fresh live-model response remain unverified because published environment egress policy blocks both required hosts despite owner consent. No bypass attempted.",
+    "Rain/wind artwork awaits owner visual acceptance. Custom future roofs require shelter adapters; current masks are approximate. No accumulated snow, lightning, wind damage or wet-surface shader is claimed.",
+    "Independent water/soil PR #80, reviewed weather-to-soil coupling/ET0, winter pots/root temperatures/heaters/germination, complete #61 visuals/performance acceptance, shared-neighborhood authority, native Windows and production service acceptance remain open."
+  ],
+  "screenshots": [
+    "[Actual rain/wind visual preview](https://github.com/jessicaleigh333/TheAllotment/blob/bc569a5992d224fb3c466bb25e00d25a08c1e792/docs/ai-handoff/evidence/weather-rain-wind/weather-rain.png)",
+    "[Actual clear visual preview](https://github.com/jessicaleigh333/TheAllotment/blob/bc569a5992d224fb3c466bb25e00d25a08c1e792/docs/ai-handoff/evidence/weather-rain-wind/weather-clear.png)",
+    "[Actual scrollable weather panel](https://github.com/jessicaleigh333/TheAllotment/blob/bc569a5992d224fb3c466bb25e00d25a08c1e792/docs/ai-handoff/evidence/weather-rain-wind/weather-panel.png)"
+  ],
+  "next": [
+    "Verify final-head GitHub checks and review PR #83. Access: garden upper-right weather icon, scroll to Find city/live controls and Weather preview; Settings contains Weather visuals/sounds.",
+    "Add both Open-Meteo hosts to the environment source published Internet configuration, then run actual city lookup/current response, restart/cache and offline-fallback smoke checks. Do not mark this gate passed based on fixtures or preview screenshots.",
+    "Obtain owner visual acceptance, preserve review/merge boundaries, and continue the independent #80/#60 and #74 scientific growing loop rather than rebuild existing creator or soil work."
+  ],
+  "backlog": {
+    "environment": "P1 · #83 rain/wind/overcast/audio and optional regional-model adapter locally tested with actual renders; live connection blocked by published egress policy despite owner consent; visual/native acceptance and scientific coupling remain",
+    "water-soil": "P0 · existing #80 open at 6c84db2: tested default-off conserved soil-water shadow foundation; reuse for reviewed weather/provenance coupling, keep starter estimates separate; no rebuild or automatic merge"
+  },
+  "id": "weather-rain-wind-tested",
+  "timestamp": "2026-12-15T15:29:30Z",
+  "branch": "feat/weather-rain-wind",
+  "commit": "bc569a5992d224fb3c466bb25e00d25a08c1e792",
+  "files": [
+    ".github/workflows/item-catalog.yml",
+    "AGENTS.md",
+    "THE_ALLOTMENT_GAME_DESIGN.md",
+    "docs/WEATHER_RAIN_WIND.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/evidence/weather-rain-wind/README.md",
+    "docs/ai-handoff/evidence/weather-rain-wind/capture.log",
+    "docs/ai-handoff/evidence/weather-rain-wind/official-read.log",
+    "docs/ai-handoff/evidence/weather-rain-wind/official-write.log",
+    "docs/ai-handoff/evidence/weather-rain-wind/python-tests.log",
+    "docs/ai-handoff/evidence/weather-rain-wind/verify_live_weather.log",
+    "docs/ai-handoff/evidence/weather-rain-wind/verify_weather.log",
+    "docs/ai-handoff/evidence/weather-rain-wind/verify_weather_effects.log",
+    "docs/ai-handoff/evidence/weather-rain-wind/weather-clear.png",
+    "docs/ai-handoff/evidence/weather-rain-wind/weather-panel.png",
+    "docs/ai-handoff/evidence/weather-rain-wind/weather-rain.png",
+    "the-allotment-garden-world-v-02/assets/garden_art/garden_library.gd",
+    "the-allotment-garden-world-v-02/assets/garden_art/garden_surface.gdshader",
+    "the-allotment-garden-world-v-02/assets/garden_art/mesh_builder.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/day_night.gd",
+    "the-allotment-garden-world-v-02/features/settings/screen.gd",
+    "the-allotment-garden-world-v-02/features/title/title_screen.gd",
+    "the-allotment-garden-world-v-02/features/weather/README.md",
+    "the-allotment-garden-world-v-02/features/weather/live_weather_client.gd",
+    "the-allotment-garden-world-v-02/features/weather/live_weather_client.gd.uid",
+    "the-allotment-garden-world-v-02/features/weather/live_weather_data.gd",
+    "the-allotment-garden-world-v-02/features/weather/live_weather_data.gd.uid",
+    "the-allotment-garden-world-v-02/features/weather/overcast.gdshader",
+    "the-allotment-garden-world-v-02/features/weather/overcast.gdshader.uid",
+    "the-allotment-garden-world-v-02/features/weather/weather_audio.gd",
+    "the-allotment-garden-world-v-02/features/weather/weather_audio.gd.uid",
+    "the-allotment-garden-world-v-02/features/weather/weather_effects.gd",
+    "the-allotment-garden-world-v-02/features/weather/weather_effects.gd.uid",
+    "the-allotment-garden-world-v-02/features/weather/weather_panel.gd",
+    "the-allotment-garden-world-v-02/features/weather/weather_system.gd",
+    "the-allotment-garden-world-v-02/scripts/courtyard_world.gd",
+    "the-allotment-garden-world-v-02/tests/capture_weather.gd",
+    "the-allotment-garden-world-v-02/tests/capture_weather.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_live_weather.gd",
+    "the-allotment-garden-world-v-02/tests/verify_live_weather.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_weather_effects.gd",
+    "the-allotment-garden-world-v-02/tests/verify_weather_effects.gd.uid",
+    "tools/item_catalog/capture_weather.py",
+    "tools/item_catalog/check_godot.py"
+  ]
+}

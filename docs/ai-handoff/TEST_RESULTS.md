@@ -217,3 +217,16 @@
 - No new runtime work was introduced by this merge record; native graphical/physical acceptance remains outstanding.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T15:29:30Z · Rain and wind rendered; regional weather adapter verified with live-network gate open](events/weather-rain-wind-tested.json)
+
+- PASS — isolated Godot 4.6.3 editor import; project version marker unchanged.
+- PASS — python -m tools.item_catalog.check_godot --out /tmp/allotment-weather-final-full: all 18 suites, including live-weather fixtures, effects, forecast/HUD, plant growth, renderer helpers, saves, collections and realistic scale.
+- PASS — existing isolated official-writer create/edit/duplicate, process restart/readback, export-save restriction and creator-scale/workshop/water-light/living-site acceptance.
+- PASS — 48 Python catalog/botanical tests; actual Compatibility captures of clear weather, rain, changed animated rain pixels and scrollable panel.
+- PASS — no changes to official item/botanical catalog data, plant_growth.gd or main.tscn relative to origin/main; git diff --check and generated handoff validation.
+- EXPECTED — malformed JSON fixture logs a parser diagnostic while preserving the earlier cache; suite assertions pass. Fixture shutdown also reports an ObjectDB warning. No successful external request is inferred from these tests.
+- BLOCKED — real external geocoder/current-weather smoke test: the environment rejected the approved host additions with The published configuration does not allow this network access. Its proxy also rejected the direct HTTPS attempt.
+- GitHub Actions must be checked at the final PR head. Local results and source revision are recorded here independently of the final reporting commit.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bc569a5992d224fb3c466bb25e00d25a08c1e792)

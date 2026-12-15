@@ -108,3 +108,11 @@
 - Codex: reused the existing creator/care branch, fixed living-plant dimensions throughout effective paths, passed combined acceptance and merged #78 into main. Recorded the confirmed state and remaining priorities.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T15:29:30Z · Rain and wind rendered; regional weather adapter verified with live-network gate open](events/weather-rain-wind-tested.json)
+
+- Owner: requested real rain and wind, clarified that both visible in-game weather and a real-world city feed are wanted, selected a city privately, and approved the requested network access.
+- Codex: reused the existing deterministic provider and current-main scene, implemented bounded effects and an optional model-data adapter, configured the requested city area only in local preferences, and tested offline fixtures plus actual game renders.
+- Codex: the environment rejected adding the approved hosts because its published configuration disallows that network access; kept the live-connection claim open and published the reviewable implementation without bypassing the restriction.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bc569a5992d224fb3c466bb25e00d25a08c1e792)
