@@ -1,0 +1,337 @@
+{
+  "schema": 1,
+  "captured_at": "2026-12-15T16:21:25.887899Z",
+  "finished_at": "2026-12-15T16:23:51.455521Z",
+  "game": {
+    "commit": "305b0c12b6a89e32acd00cb4bc8cdd0f4d597ff5",
+    "branch": "feat/seed-harvest-rune-loop",
+    "fingerprint": "08801c43ad51e32c60e7d2524212a4b39a3530b55b422609453bdc88702b320d",
+    "dirty": false
+  },
+  "workflow": {
+    "commit": "67bb97fe19f9ebec44ac0fb09e13de86cbb9f0ea",
+    "branch": "chore/visual-playtest-workflow",
+    "fingerprint": "5dde19c8d2b1cfeea0823301ddfe011a376dfcdc2eb965b2574ff4073f87deee",
+    "dirty": false
+  },
+  "game_name": "The Allotment - Garden World v0.2",
+  "game_version": "0.2",
+  "version_origin": "application name label; not a release version",
+  "display_kind": "private Xorg/dummy",
+  "isolated_saves": true,
+  "diagnostics": [
+    "WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver."
+  ],
+  "review": {
+    "status": "reviewed",
+    "reviewer": "Codex",
+    "findings": [
+      "All 24 final PNGs were inspected at native 1920×1080. No missing-texture checkerboards or shader compilation failures were observed; the renderer reported only its unsupported VSync-setting warning.",
+      "backpack-harvest.png / workshop.png: Beeswax and Cotton wick cards visibly reuse the garden-lantern illustration. Ingredient-specific artwork would prevent misleading identification.",
+      "night-garden.png: In this default unlit night preview, the avatar and paving are difficult to distinguish while HUD controls remain bright. No placed lamp or player lantern was enabled in this fixture; assess default navigation visibility separately from illuminated scenes.",
+      "garden-editor.png: The weather preview/source overlay remains visible behind the left editor panel, leaving partially covered text. Hide or reposition the weather overlay when the editor replaces the normal HUD.",
+      "gardens-overview.png / greenhouse-interior.png: The persistent lower-right control block obscures part of the scene. An optional compact/hidden inspection HUD would improve overview and interior review.",
+      "shop-seeds.png: Different seed species share very similar soil-patch thumbnails; the species names carry most of the distinction. This is an artwork/discoverability observation, not a claim that planting is broken.",
+      "backpack-harvest.png / weather-panel.png / item-creator.png: Long guidance/forms require vertical scrolling; lower harvest/sale, city and material controls are below the initial view. Scrollbars are present and no screen-bound overflow was observed in these captures.",
+      "greenhouse-exterior.png / greenhouse-interior.png: Greenhouse glazing is very faint against the lawn and sky; structural frames remain visible. Interior inspection is a posed camera, not evidence of tested player traversal or climate behavior.",
+      "avatar-workshop.png: The actual appearance editor explicitly says main-menu access is coming later. It is captured through its standalone scene; normal avatar navigation is not claimed.",
+      "atrium-study.png: The multilevel greenhouse is a dimension/collision study with plain staging materials. Purchase/estate integration belongs to separate unmerged #45/#66 work and is not exposed by the selected development build.",
+      "title-screen.png / profile-menu.png: The illustration is pillarboxed at 16:9, preserving its original proportions. The visible profile is the fictional Visual Playtest fixture.",
+      "Full-HD software rendering and automated menu/movement/fixture-harvest checks passed. This review is not native Windows acceptance, a production performance benchmark or final owner art approval."
+    ]
+  },
+  "adapter": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "captures": [
+    {
+      "access": "F5 → title screen",
+      "file": "title-screen.png",
+      "height": 1080,
+      "id": "title-screen",
+      "kind": "playable",
+      "notes": "",
+      "title": "Title and seasonal menu",
+      "width": 1920,
+      "sha256": "c7598c788e72720bf8042980f2e59fdf462bbb3641ac5946272d2db3fecea20a"
+    },
+    {
+      "access": "Title → Login",
+      "file": "profile-menu.png",
+      "height": 1080,
+      "id": "profile-menu",
+      "kind": "playable",
+      "notes": "Fictional local profile; no account or network login.",
+      "title": "Local profile selection",
+      "width": 1920,
+      "sha256": "1b3d2dd4a6aca034b54be3c3172080750be8f8502a15a19428fa97a5c72b2d8e"
+    },
+    {
+      "access": "Enter garden",
+      "file": "garden-courtyard.png",
+      "height": 1080,
+      "id": "garden-courtyard",
+      "kind": "playable",
+      "notes": "Default neighborhood; day lighting preview; fixed fixture weather clock.",
+      "title": "Courtyard and walking avatar",
+      "width": 1920,
+      "sha256": "092b04c4e538da9508dec7e2b05cc62c9cee463b473cf3ff41352684ad89f646"
+    },
+    {
+      "access": "Garden → camera pan/zoom",
+      "file": "gardens-overview.png",
+      "height": 1080,
+      "id": "gardens-overview",
+      "kind": "inspection",
+      "notes": "Inspection camera; existing layout and acreage unchanged.",
+      "title": "Nine-garden overview",
+      "width": 1920,
+      "sha256": "e403839ef637ab348887a42dbfdb5a5ce3ab28be80819c4e8b226f126952b6ca"
+    },
+    {
+      "access": "Garden 01",
+      "file": "garden-01.png",
+      "height": 1080,
+      "id": "garden-01",
+      "kind": "inspection",
+      "notes": "Existing scenery before fixture planting; camera repositioned for coverage.",
+      "title": "Garden 01 and raised beds",
+      "width": 1920,
+      "sha256": "295e40324369b9d13ecf7414a2b0e49c4204b403d31a8b7137536130d8c3d7b3"
+    },
+    {
+      "access": "Garden 01 → outer utility area",
+      "file": "greenhouse-exterior.png",
+      "height": 1080,
+      "id": "greenhouse-exterior",
+      "kind": "playable",
+      "notes": "Existing small greenhouse, separate from the luxury atrium study.",
+      "title": "Existing garden greenhouse",
+      "width": 1920,
+      "sha256": "d3f603e42a517c01a6a51839e34e3f0998c76aa7d135a411dfce84301fa59517"
+    },
+    {
+      "access": "Existing greenhouse",
+      "file": "greenhouse-interior.png",
+      "height": 1080,
+      "id": "greenhouse-interior",
+      "kind": "inspection",
+      "notes": "Camera inspection of actual geometry; this alone does not verify walking or climate simulation.",
+      "title": "Greenhouse interior inspection",
+      "width": 1920,
+      "sha256": "13c07de1f5f0770d06c572536f5852a07861822fb74d0322a0808bf57e06f369"
+    },
+    {
+      "access": "Garden → walking mode",
+      "file": "avatar-garden.png",
+      "height": 1080,
+      "id": "avatar-garden",
+      "kind": "inspection",
+      "notes": "Camera close-up; existing avatar and fitted hat.",
+      "title": "Avatar in the game world",
+      "width": 1920,
+      "sha256": "e0ea8ad3fbf8222f6bb9cac49c355b573fe2f803b9c9ba960de36924af0e4d96"
+    },
+    {
+      "access": "Shop → Plants",
+      "file": "shop-plants.png",
+      "height": 1080,
+      "id": "shop-plants",
+      "kind": "playable",
+      "notes": "",
+      "title": "Shop and plant model preview",
+      "width": 1920,
+      "sha256": "9b7d183368eacbdae3cc5a83a8035f21258bc351ffad2928c047e36b1ce649af"
+    },
+    {
+      "access": "Shop → Seeds",
+      "file": "shop-seeds.png",
+      "height": 1080,
+      "id": "shop-seeds",
+      "kind": "playable",
+      "notes": "Prices are those implemented by the selected commit.",
+      "title": "Seed shop",
+      "width": 1920,
+      "sha256": "7c76c067fcc746b4ff2cd883c11629b79b462486ed706fe388fbaa6e52f967fb"
+    },
+    {
+      "access": "Shop/Backpack → Botanical catalog",
+      "file": "botanical-catalog.png",
+      "height": 1080,
+      "id": "botanical-catalog",
+      "kind": "playable",
+      "notes": "Runtime species catalog; research intake entries are not all playable 3D profiles.",
+      "title": "Playable botanical catalog",
+      "width": 1920,
+      "sha256": "0bbbfea0774da3a08456679878a22b0d7729be2e2b9a1b49af28ba103a0173eb"
+    },
+    {
+      "access": "Backpack → Plants and harvest",
+      "file": "backpack-harvest.png",
+      "height": 1080,
+      "id": "backpack-harvest",
+      "kind": "fixture",
+      "notes": "Fictional 60-day-old mature basil, watering record and harvested sprigs.",
+      "title": "Backpack and harvest stock",
+      "width": 1920,
+      "sha256": "13fbb2eab0231a7c0515f8bc5324c0d87954b14dce2ae1042e8d46be2ed5a6b3"
+    },
+    {
+      "access": "Backpack → + Create New Item",
+      "file": "item-creator.png",
+      "height": 1080,
+      "id": "item-creator",
+      "kind": "playable",
+      "notes": "Editor opened only; no official catalog save is performed.",
+      "title": "Developer Item Creator",
+      "width": 1920,
+      "sha256": "d28e233d6ed1c1fa438b948ebc3b1b5b6b7a037a2b96325a23e7f2719ef3b5bb"
+    },
+    {
+      "access": "Backpack → Workshop & shop",
+      "file": "workshop.png",
+      "height": 1080,
+      "id": "workshop",
+      "kind": "playable",
+      "notes": "Shows implemented controls; a screenshot is not full production-chain acceptance.",
+      "title": "Apiary, workshop and local shop controls",
+      "width": 1920,
+      "sha256": "6de979243bd07cab7ca68baf11ceb749e2bb17a59ca3f1015822be264ebe110d"
+    },
+    {
+      "access": "Weather icon",
+      "file": "weather-panel.png",
+      "height": 1080,
+      "id": "weather-panel",
+      "kind": "fixture",
+      "notes": "Fixed June fixture clock; not a fetched live-weather response.",
+      "title": "Weather and forecast",
+      "width": 1920,
+      "sha256": "cb168aa864a5dd970b533b9e4f05763441e664bb895cc28cbd25e9e5bad01473"
+    },
+    {
+      "access": "Weather → development preview",
+      "file": "rain-wind.png",
+      "height": 1080,
+      "id": "rain-wind",
+      "kind": "fixture",
+      "notes": "Explicit rain/wind visual override; not historical observations.",
+      "title": "Rain and wind effects",
+      "width": 1920,
+      "sha256": "3712d45bed9baea602f28d1d8ef8dc0649cb33cedf9ff76834ca698403991617"
+    },
+    {
+      "access": "Garden lighting → night preview",
+      "file": "night-garden.png",
+      "height": 1080,
+      "id": "night-garden",
+      "kind": "fixture",
+      "notes": "Manual night preview; no clock, plant age or normal save changes.",
+      "title": "Night lighting",
+      "width": 1920,
+      "sha256": "58c1c706ae6ea1afb7164848bd1f2f4d804cb3bdba4688ca70e8e07de58c3df6"
+    },
+    {
+      "access": "Garden → Louise and Growing Guide",
+      "file": "help-guide.png",
+      "height": 1080,
+      "id": "help-guide",
+      "kind": "playable",
+      "notes": "",
+      "title": "Louise and Growing Guide",
+      "width": 1920,
+      "sha256": "926830e3452e2d75913f069718a1362ddca65a59ee8f27d516062f4d566eb21e"
+    },
+    {
+      "access": "Garden → Garden Diary",
+      "file": "garden-diary.png",
+      "height": 1080,
+      "id": "garden-diary",
+      "kind": "playable",
+      "notes": "",
+      "title": "Garden Diary",
+      "width": 1920,
+      "sha256": "e709e8d77464bafcd057a207b0678d5cb2d3130e8d42a206b9d8bbaf599ac33f"
+    },
+    {
+      "access": "Garden → Settings and local vault",
+      "file": "settings.png",
+      "height": 1080,
+      "id": "settings",
+      "kind": "playable",
+      "notes": "",
+      "title": "Settings and local vault",
+      "width": 1920,
+      "sha256": "83689d6b11a97dc69a3e2300d9aed8037349fbb7a8f8fe057a67f873f8b90ea3"
+    },
+    {
+      "access": "Garden → World Map placeholder",
+      "file": "world-map.png",
+      "height": 1080,
+      "id": "world-map",
+      "kind": "placeholder",
+      "notes": "",
+      "title": "World Map placeholder",
+      "width": 1920,
+      "sha256": "65973702fddd17687fbd1ff2f2ab94a613416780c98b3bc3f8aa88210281fbe7"
+    },
+    {
+      "access": "Shovel/trowel → Garden Editor",
+      "file": "garden-editor.png",
+      "height": 1080,
+      "id": "garden-editor",
+      "kind": "playable",
+      "notes": "Local demo Garden 01; no paint stroke or terrain edit is applied.",
+      "title": "Surface and paths editor",
+      "width": 1920,
+      "sha256": "68167bce3455a835e539d12dec0bdeed190dafd22eb2bc5803adaca2e7f899c9"
+    },
+    {
+      "access": "F6 on features/avatar/screen.tscn",
+      "file": "avatar-workshop.png",
+      "height": 1080,
+      "id": "avatar-workshop",
+      "kind": "standalone",
+      "notes": "Not exposed by current main-game navigation; no appearance save is performed.",
+      "title": "Standalone avatar appearance workshop",
+      "width": 1920,
+      "sha256": "b695b25e4064832e3aacec7ad3e7f361b205b93606750d7a73faf5d272599f60"
+    },
+    {
+      "access": "F6 on staging/greenhouse_atrium_study.tscn",
+      "file": "atrium-study.png",
+      "height": 1080,
+      "id": "atrium-study",
+      "kind": "staging",
+      "notes": "Dimension/collision rehearsal; playable purchase/estate integration exists separately in unmerged #45/#66, not this scene.",
+      "title": "Multilevel greenhouse study",
+      "width": 1920,
+      "sha256": "b8da4e072d17b55027172252af257819ae8a9fcee56f9eea9c830b195b596c82"
+    }
+  ],
+  "checks": [
+    "Actual avatar click-to-walk command moved the player more than 0.2 m.",
+    "Fixture mature basil harvested through the actual store; no official catalog write."
+  ],
+  "display": "X11",
+  "engine": "4.6.3-stable (official)",
+  "fixture_profile": "Visual Playtest",
+  "fixture_weather_utc": "2026-06-15T12:00:00Z",
+  "renderer": "gl_compatibility",
+  "unavailable": [
+    {
+      "id": "friends",
+      "reason": "Placeholder panel: Friends is coming soon.  Your garden is waiting while we prepare this feature."
+    },
+    {
+      "id": "messages",
+      "reason": "Placeholder panel: Messages is coming soon.  Your garden is waiting while we prepare this feature."
+    },
+    {
+      "id": "events",
+      "reason": "Placeholder panel: Events is coming soon.  Your garden is waiting while we prepare this feature."
+    },
+    {
+      "id": "challenges",
+      "reason": "Placeholder panel: Challenges is coming soon.  Your garden is waiting while we prepare this feature."
+    }
+  ]
+}
