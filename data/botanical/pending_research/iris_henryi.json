@@ -1,0 +1,294 @@
+{
+  "scientific_name": "Iris henryi",
+  "research_date": "2026-12-15",
+  "registry_status": "unmatched",
+  "modeled_values": false,
+  "fields": [
+    {
+      "field": "common_name_zh",
+      "value": "长柄鸢尾",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438693-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "taxonomic_author",
+      "value": "Baker",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438693-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "publication_year",
+      "value": 1892,
+      "unit": "year",
+      "source": "https://powo.science.kew.org/taxon/438693-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "taxonomic_status",
+      "value": "Accepted",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438693-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "native_range",
+      "value": "China",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438693-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "growth_type",
+      "value": "Rhizomatous geophyte",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438693-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "biome",
+      "value": "Subtropical",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438693-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "rhizome_habit",
+      "value": "Creeping, slender",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "rhizome_color",
+      "value": "Reddish brown",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Narrow linear",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_color",
+      "value": "Pale green",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_length",
+      "value": [
+        15,
+        40
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_width_approx",
+      "value": 2,
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_vein_count",
+      "value": [
+        1,
+        2
+      ],
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_stem_height",
+      "value": [
+        9,
+        25
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "stem_leaf_count",
+      "value": [
+        1,
+        2
+      ],
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "spathe_count",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "spathe_length",
+      "value": [
+        3,
+        4
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowers_per_spathe",
+      "value": 2,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_colors",
+      "value": [
+        "White",
+        "Pale violet"
+      ],
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        2.5,
+        3
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "pedicel_length",
+      "value": [
+        2,
+        4
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "perianth_tube_length",
+      "value": [
+        3,
+        5
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "outer_perianth_shape",
+      "value": "Obovate",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "outer_perianth_marking",
+      "value": "Yellow near base",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "outer_perianth_length_approx",
+      "value": 2,
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "outer_perianth_width_approx",
+      "value": 7,
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "inner_perianth_shape",
+      "value": "Obovate",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_months_china",
+      "value": [
+        4,
+        5
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "fruiting_months_china",
+      "value": [
+        6,
+        7,
+        8
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "natural_elevation",
+      "value": [
+        1800,
+        1900
+      ],
+      "unit": "m",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "natural_habitat",
+      "value": [
+        "Woodland edges",
+        "Forest grasslands",
+        "Dry mountain slopes"
+      ],
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028177",
+      "verification": "source_checked"
+    },
+    {
+      "field": "scientific_synonyms",
+      "value": [
+        "Limniris henryi",
+        "Zhaoanthus henryi",
+        "Iris gracilipes Pamp. (not A.Gray)"
+      ],
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438693-1",
+      "verification": "source_checked"
+    }
+  ]
+}
