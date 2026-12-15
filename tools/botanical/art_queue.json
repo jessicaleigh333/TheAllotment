@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-14-brandywine-burgundy-001",
+    "last_batch": "2026-12-14-provider-dragon-tongue-001",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -28,7 +28,9 @@
       "starter_tomatoes_roma_vf",
       "starter_peppers_california_wonder",
       "starter_snap_beans_royal_burgundy",
-      "starter_tomatoes_brandywine"
+      "starter_tomatoes_brandywine",
+      "starter_snap_beans_provider",
+      "starter_snap_beans_dragon_tongue"
     ],
     "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources."
   },
@@ -62,7 +64,8 @@
       "Label trained and untrained plant forms separately; do not use climbing height as shrub scale.",
       "For cut fruit, label the section as a separate specimen and do not infer internal geometry from exterior color; require source or owner verification before approval.",
       "Label green and ripe fruit as distinct maturity stages; use matching neutral illumination and never display an uncalibrated scale bar.",
-      "For named cultivars with multiple strains, identify the documented form in the catalog; distinguish cooked color from living developmental stages."
+      "For named cultivars with multiple strains, identify the documented form in the catalog; distinguish cooked color from living developmental stages.",
+      "Keep dry seed macros distinct from immature edible pods; preserve documented irregular markings without copying supplier photographs or implying exact pattern geometry."
     ]
   },
   "jobs": [
@@ -1964,6 +1967,140 @@
         "potato-leaf mesh and veins",
         "flattened fruit geometry and pink skin material",
         "calyx attachment and calibrated fruit diameter"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_snap_beans_provider",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Provider",
+      "scientific_name": "Phaseolus vulgaris 'Provider'",
+      "sources": [
+        {
+          "url": "https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw66e8ff3e/assets/information/beans-bush-comparison-chart.pdf#page=1",
+          "provider": "Johnny's Selected Seeds",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Bush bean with light green round pods and purple dry seeds.",
+          "source": "https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw66e8ff3e/assets/information/beans-bush-comparison-chart.pdf#page=1"
+        }
+      ],
+      "dimensions": [
+        {
+          "pod_length_m": [
+            0.127,
+            0.1397
+          ],
+          "scope": "Supplier typical harvest pod length",
+          "source": "https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw66e8ff3e/assets/information/beans-bush-comparison-chart.pdf#page=1"
+        }
+      ],
+      "dimension_note": "Plant height, exact pod width and seed dimensions unverified; no scale bar for uncalibrated views.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole bush, uncalibrated height",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_snap_beans_provider/habit.png"
+        },
+        {
+          "id": "pod",
+          "camera": "Oblique macro of raw harvest-stage pod, showing seam and attachment",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_snap_beans_provider/pod.png"
+        },
+        {
+          "id": "seed",
+          "camera": "Orthographic macro of separate mature dry seeds, no unverified scale",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_snap_beans_provider/seed.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "bush branching, leaf venation and attachment",
+        "round pod cross-section and light green material; purple seed material",
+        "calibrated seed size and pod width"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_snap_beans_dragon_tongue",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Dragon Tongue",
+      "scientific_name": "Phaseolus vulgaris 'Dragon Tongue'",
+      "sources": [
+        {
+          "url": "https://www.johnnyseeds.com/vegetables/beans/bush-beans/dragons-tongue-bean-seed-3175.11.html",
+          "provider": "Johnny's Selected Seeds",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Bush bean with flattened pale yellow pods marked by purple streaks; tan dry seeds with dark speckles.",
+          "source": "https://www.johnnyseeds.com/vegetables/beans/bush-beans/dragons-tongue-bean-seed-3175.11.html"
+        }
+      ],
+      "dimensions": [
+        {
+          "pod_length_m": [
+            0.1524,
+            0.1651
+          ],
+          "scope": "Supplier typical harvest pod length",
+          "source": "https://www.johnnyseeds.com/vegetables/beans/bush-beans/dragons-tongue-bean-seed-3175.11.html"
+        }
+      ],
+      "dimension_note": "Plant height, exact pod width and seed dimensions unverified; no scale bar for uncalibrated views.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole bush, uncalibrated height",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_snap_beans_dragon_tongue/habit.png"
+        },
+        {
+          "id": "pod",
+          "camera": "Oblique macro of raw harvest-stage pod, showing seam and attachment",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_snap_beans_dragon_tongue/pod.png"
+        },
+        {
+          "id": "seed",
+          "camera": "Orthographic macro of separate mature dry seeds, no unverified scale",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_snap_beans_dragon_tongue/seed.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "bush branching, leaf venation and attachment",
+        "flattened pod mesh, irregular purple streak material and speckled seed material",
+        "calibrated seed size and pod width"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
