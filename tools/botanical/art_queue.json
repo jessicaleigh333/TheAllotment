@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-14-waltham29-001",
+    "last_batch": "2026-12-14-red-acre-001",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -33,7 +33,8 @@
       "starter_snap_beans_dragon_tongue",
       "starter_brassicas_lacinato_kale",
       "starter_brassicas_redbor_kale",
-      "starter_brassicas_waltham_29_broccoli"
+      "starter_brassicas_waltham_29_broccoli",
+      "starter_brassicas_red_acre_cabbage"
     ],
     "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources."
   },
@@ -70,7 +71,8 @@
       "For named cultivars with multiple strains, identify the documented form in the catalog; distinguish cooked color from living developmental stages.",
       "Keep dry seed macros distinct from immature edible pods; preserve documented irregular markings without copying supplier photographs or implying exact pattern geometry.",
       "For leaf macros distinguish actual modeled surface relief from normal-map shading; label Lacinato as a cultivar group and avoid implying a single uniform strain.",
-      "Label postharvest lateral shoots separately and identify source-specific strain variation; do not imply all Waltham 29 strains produce lateral shoots."
+      "Label postharvest lateral shoots separately and identify source-specific strain variation; do not imply all Waltham 29 strains produce lateral shoots.",
+      "For cabbage sections distinguish measured trial specimens from universal cultivar dimensions; require internal leaf packing review before publication."
     ]
   },
   "jobs": [
@@ -2355,6 +2357,99 @@
         "branching inflorescence and bud clustering",
         "leaf venation and stalk attachment",
         "lateral shoot geometry and cultivar strain variation"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_brassicas_red_acre_cabbage",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Red Acre cabbage",
+      "scientific_name": "Brassica oleracea 'Red Acre'",
+      "sources": [
+        {
+          "url": "https://txmg.org/hendersonmg/plant-library/cabbage-red-acre/",
+          "provider": "Henderson County Master Gardener Association",
+          "accessed": "2026-12-14"
+        },
+        {
+          "url": "https://horticulture.oregonstate.edu/sites/agscid7/files/horticulture/attachments/veg%20var%20trials%202000%20em8777.pdf#page=7",
+          "provider": "Oregon State University variety trials",
+          "accessed": "2026-12-14"
+        },
+        {
+          "url": "https://cucurbitbreeding.wordpress.ncsu.edu/2016/05/24/cabbage/",
+          "provider": "NC State cultivar descriptions",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Compact plant with spherical reddish-purple head.",
+          "source": "https://txmg.org/hendersonmg/plant-library/cabbage-red-acre/"
+        },
+        {
+          "value": "Purple exterior and light purple interior in trial specimen.",
+          "source": "https://horticulture.oregonstate.edu/sites/agscid7/files/horticulture/attachments/veg%20var%20trials%202000%20em8777.pdf#page=7"
+        },
+        {
+          "value": "Firm round head with protective wrapper leaves.",
+          "source": "https://cucurbitbreeding.wordpress.ncsu.edu/2016/05/24/cabbage/"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": 0.3048,
+          "head_diameter_m": [
+            0.1524,
+            0.1778
+          ],
+          "scope": "Master Gardener profile",
+          "source": "https://txmg.org/hendersonmg/plant-library/cabbage-red-acre/"
+        },
+        {
+          "head_diameter_m": 0.16,
+          "head_height_m": 0.16,
+          "core_length_m": 0.1,
+          "scope": "Oregon State trial specimen",
+          "source": "https://horticulture.oregonstate.edu/sites/agscid7/files/horticulture/attachments/veg%20var%20trials%202000%20em8777.pdf#page=7"
+        }
+      ],
+      "dimension_note": "Trial measurements are specimen-specific; leaf dimensions unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole mature plant with wrapper leaves",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_brassicas_red_acre_cabbage/habit.png"
+        },
+        {
+          "id": "leaf",
+          "camera": "Oblique macro of overlapping outer leaves and veins",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_brassicas_red_acre_cabbage/leaf.png"
+        },
+        {
+          "id": "section",
+          "camera": "Orthographic macro of separate bisected head; light purple interior, core geometry pending review",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_brassicas_red_acre_cabbage/section.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "nested curved leaf meshes and wrapper leaf attachment",
+        "vein relief and surface wax texture",
+        "internal leaf packing and core shape"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
