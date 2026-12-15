@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-15-cucumber-001",
+    "last_batch": "2026-12-15-cucurbits-002",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -37,7 +37,9 @@
       "starter_brassicas_red_acre_cabbage",
       "starter_peppers_purple_beauty",
       "starter_peppers_shishito",
-      "starter_cucurbits_marketmore_76_cucumber"
+      "starter_cucurbits_marketmore_76_cucumber",
+      "starter_cucurbits_lemon_cucumber",
+      "starter_cucurbits_black_beauty_zucchini"
     ],
     "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources."
   },
@@ -77,7 +79,8 @@
       "Label postharvest lateral shoots separately and identify source-specific strain variation; do not imply all Waltham 29 strains produce lateral shoots.",
       "For cabbage sections distinguish measured trial specimens from universal cultivar dimensions; require internal leaf packing review before publication.",
       "For wrinkled pepper fruit distinguish modeled relief from texture shading; label purple and red maturity stages separately and retain selection-specific dimensions.",
-      "Label edible cucumber harvest stage separately from seed maturity; distinguish trained vine habit from intrinsic vine length and require calibrated spine macro scale."
+      "Label edible cucumber harvest stage separately from seed maturity; distinguish trained vine habit from intrinsic vine length and require calibrated spine macro scale.",
+      "For round cucumber color stages retain source-specific descriptions; distinguish harvest-size zucchini from mature fruit and do not infer plant height from spacing."
     ]
   },
   "jobs": [
@@ -2698,6 +2701,176 @@
         "vine and tendril attachment topology",
         "leaf shape and dimensions",
         "spine spacing, length and surface relief"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_cucurbits_lemon_cucumber",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Lemon cucumber",
+      "scientific_name": "Cucumis sativus 'Lemon'",
+      "sources": [
+        {
+          "url": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=684",
+          "provider": "Cornell Cooperative Extension",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://cucurbit.info/wp-content/uploads/2019/01/cgc3334-2.pdf#page=1",
+          "provider": "Cucurbit Genetics Cooperative",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ucanr.edu/site/uc-master-gardeners-santa-clara-county/spring-garden-fair-global-vegetables",
+          "provider": "UC Master Gardeners",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Vining selection with rounded fruit progressing from pale to golden yellow.",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=684"
+        },
+        {
+          "value": "Earlier fruit is light green; later fruit may show orange mottling and a projecting blossom end.",
+          "source": "https://cucurbit.info/wp-content/uploads/2019/01/cgc3334-2.pdf#page=1"
+        },
+        {
+          "value": "Pale yellow fruit with golden stripes and black spines documented.",
+          "source": "https://ucanr.edu/site/uc-master-gardeners-santa-clara-county/spring-garden-fair-global-vegetables"
+        }
+      ],
+      "dimensions": [
+        {
+          "fruit_diameter_m": [
+            0.0762,
+            0.1016
+          ],
+          "scope": "Cornell nominal round fruit size",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=684"
+        }
+      ],
+      "dimension_note": "Vine length and spine dimensions unknown; color stages do not establish seed maturity.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter trained vine; support labeled, architecture provisional",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_cucurbits_lemon_cucumber/habit.png"
+        },
+        {
+          "id": "fruit",
+          "camera": "Oblique macro of rounded pale-yellow fruit",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_cucurbits_lemon_cucumber/fruit.png"
+        },
+        {
+          "id": "mature_fruit",
+          "camera": "Matching macro of deeper yellow fruit with optional documented blossom-end projection",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_cucurbits_lemon_cucumber/mature_fruit.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "tendril and leaf attachment",
+        "fruit spine density and geometry",
+        "stage-specific mottling and blossom-end variation"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_cucurbits_black_beauty_zucchini",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Black Beauty zucchini",
+      "scientific_name": "Cucurbita pepo 'Black Beauty'",
+      "sources": [
+        {
+          "url": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=2373",
+          "provider": "Cornell Cooperative Extension",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ucanr.edu/site/uc-master-gardener-program-contra-costa-county/gtps-2026-other-veggies-descriptions",
+          "provider": "UC Master Gardeners",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://extension.illinois.edu/blogs/good-growing/2020-05-07-many-different-types-cucurbits",
+          "provider": "Illinois Extension",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Upright habit, cylindrical nearly black-green fruit with sparse flecking.",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=2373"
+        },
+        {
+          "value": "Compact bush rather than trailing vine.",
+          "source": "https://ucanr.edu/site/uc-master-gardener-program-contra-costa-county/gtps-2026-other-veggies-descriptions"
+        },
+        {
+          "value": "Slender fruit with shallow ridges.",
+          "source": "https://extension.illinois.edu/blogs/good-growing/2020-05-07-many-different-types-cucurbits"
+        }
+      ],
+      "dimensions": [
+        {
+          "fruit_length_m": [
+            0.1524,
+            0.2032
+          ],
+          "scope": "Cornell descriptive harvest size; not maximum mature length",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=2373"
+        }
+      ],
+      "dimension_note": "Plant height, spread, fruit width and leaf dimensions unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole upright bush, fruit attachment visible",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_cucurbits_black_beauty_zucchini/habit.png"
+        },
+        {
+          "id": "fruit",
+          "camera": "Oblique macro of harvest-stage cylindrical fruit",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_cucurbits_black_beauty_zucchini/fruit.png"
+        },
+        {
+          "id": "skin",
+          "camera": "Raking diffuse macro of shallow ridges and sparse flecking; no invented scale",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_cucurbits_black_beauty_zucchini/skin.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "short internode and petiole topology",
+        "fruit attachment and ridge geometry",
+        "leaf venation and skin material"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
