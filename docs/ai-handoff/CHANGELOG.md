@@ -191,3 +191,10 @@
 - Retained reviewed anonymous actual screenshots and fixture/effects/forecast/Python/official-writer logs under docs/ai-handoff/evidence/weather-rain-wind. The capture tool isolates all user data.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bc569a5992d224fb3c466bb25e00d25a08c1e792)
+
+## [2026-12-15T15:39:48Z · Owner chose approximate seasonal rain without a live-feed prerequisite](events/weather-seasonal-estimates-tested.json)
+
+- seasonal_rain.gd supplies deterministic monthly wet days, 3–10-hour rain episodes and amounts. The weather provider now labels approximate seasonal simulation and keeps temperature/wind RNG draws.
+- docs/WEATHER_RAIN_WIND.md, weather README and owner-design addendum document that monthly targets are provisional tuning, not imported station records.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/58a17d104d0cafc7f44289a39a4f84237bb8015b)

@@ -1,0 +1,44 @@
+{
+  "title": "Owner chose approximate seasonal rain without a live-feed prerequisite",
+  "status": "tested",
+  "summary": "PR #83 now runs estimated seasonal rainfall offline. The owner accepted approximate past trends for now, superseding the requirement to establish an exact live connection. The optional live adapter remains available, with its external smoke test still unverified. New seed/harvest/Rune tasks are being implemented separately on a dependent branch.",
+  "pr": 83,
+  "conversation": [
+    "Owner: make rain follow approximate past trends; exact live weather is unnecessary for now. Then verify seed-to-maturity/harvest, Rune sales and seed repurchase/planting.",
+    "Codex: reused the existing effects/provider and added versioned monthly rain/wet-day estimates, set the device-local mode to simulation while preserving the saved city, and checked existing harvest branches before starting a focused loop follow-up."
+  ],
+  "changes": [
+    "seasonal_rain.gd supplies deterministic monthly wet days, 3–10-hour rain episodes and amounts. The weather provider now labels approximate seasonal simulation and keeps temperature/wind RNG draws.",
+    "docs/WEATHER_RAIN_WIND.md, weather README and owner-design addendum document that monthly targets are provisional tuning, not imported station records."
+  ],
+  "tests": [
+    "PASS — verify_weather_effects, verify_weather and verify_live_weather with isolated user data.",
+    "PASS — 40-year deterministic simulation: each monthly total/wet-day mean within 25% of configured estimates, finite/bounded rates and leap-day handling. Existing sum/history/effects/clock/save assertions pass.",
+    "PASS — device-local mode changed to offline; saved city and unrelated preferences preserved. No actual live weather response is claimed."
+  ],
+  "decisions": [
+    "The live feed is optional and its network restriction no longer blocks the requested current weather behavior. Do not ask for network permission again to complete this offline mode.",
+    "Monthly rain/wet-day estimates are provisional humid-temperate tuning, not retrieved historical observations or calibrated soil/ET0 inputs. Real elapsed plant growth remains unchanged.",
+    "Reuse #44 seed-journey UI/test-clock work and #56 existing harvest types selectively; preserve newer creator/container changes. No subagents delegated."
+  ],
+  "next": [
+    "Finish the three requested seed/harvest/Rune tasks on a focused branch based on the updated weather work, with real-day boundaries and actual UI/persistence tests.",
+    "Recheck final-head CI and owner visual review before merging either branch."
+  ],
+  "backlog": {
+    "environment": "P1 · #83 approximate seasonal rain/effects tested offline; owner waived exact live feed for now; optional external adapter smoke test, visual/native acceptance and scientific coupling remain"
+  },
+  "id": "weather-seasonal-estimates-tested",
+  "timestamp": "2026-12-15T15:39:48Z",
+  "branch": "feat/weather-rain-wind",
+  "commit": "58a17d104d0cafc7f44289a39a4f84237bb8015b",
+  "files": [
+    "THE_ALLOTMENT_GAME_DESIGN.md",
+    "docs/WEATHER_RAIN_WIND.md",
+    "the-allotment-garden-world-v-02/features/weather/README.md",
+    "the-allotment-garden-world-v-02/features/weather/seasonal_rain.gd",
+    "the-allotment-garden-world-v-02/features/weather/seasonal_rain.gd.uid",
+    "the-allotment-garden-world-v-02/features/weather/weather_system.gd",
+    "the-allotment-garden-world-v-02/tests/verify_weather_effects.gd"
+  ]
+}

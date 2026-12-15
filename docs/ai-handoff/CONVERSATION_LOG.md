@@ -116,3 +116,10 @@
 - Codex: the environment rejected adding the approved hosts because its published configuration disallows that network access; kept the live-connection claim open and published the reviewable implementation without bypassing the restriction.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bc569a5992d224fb3c466bb25e00d25a08c1e792)
+
+## [2026-12-15T15:39:48Z · Owner chose approximate seasonal rain without a live-feed prerequisite](events/weather-seasonal-estimates-tested.json)
+
+- Owner: make rain follow approximate past trends; exact live weather is unnecessary for now. Then verify seed-to-maturity/harvest, Rune sales and seed repurchase/planting.
+- Codex: reused the existing effects/provider and added versioned monthly rain/wet-day estimates, set the device-local mode to simulation while preserving the saved city, and checked existing harvest branches before starting a focused loop follow-up.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/58a17d104d0cafc7f44289a39a4f84237bb8015b)

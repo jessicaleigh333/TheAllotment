@@ -230,3 +230,11 @@
 - GitHub Actions must be checked at the final PR head. Local results and source revision are recorded here independently of the final reporting commit.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bc569a5992d224fb3c466bb25e00d25a08c1e792)
+
+## [2026-12-15T15:39:48Z · Owner chose approximate seasonal rain without a live-feed prerequisite](events/weather-seasonal-estimates-tested.json)
+
+- PASS — verify_weather_effects, verify_weather and verify_live_weather with isolated user data.
+- PASS — 40-year deterministic simulation: each monthly total/wet-day mean within 25% of configured estimates, finite/bounded rates and leap-day handling. Existing sum/history/effects/clock/save assertions pass.
+- PASS — device-local mode changed to offline; saved city and unrelated preferences preserved. No actual live weather response is claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/58a17d104d0cafc7f44289a39a4f84237bb8015b)
