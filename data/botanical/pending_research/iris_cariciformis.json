@@ -1,0 +1,270 @@
+{
+  "scientific_name": "Iris cariciformis",
+  "research_date": "2026-12-15",
+  "registry_status": "unmatched",
+  "verification_status": "primary_source_checked",
+  "modeled_values": false,
+  "fields": [
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "taxonomic_author",
+      "value": "Z.Z.Zhang & G.X.Zhang",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "publication_date",
+      "value": "2026-03-16",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "ipni_id",
+      "value": "77377783-1",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "life_cycle",
+      "value": "Perennial",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "habit",
+      "value": "Tufted herb",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "rhizome_habit",
+      "value": "Slender, typically stolon-producing",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "root_branching",
+      "value": "Extensive",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "root_nodules",
+      "value": true,
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Narrow linear",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "leaf_color",
+      "value": "Pale green",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "leaf_length",
+      "value": [
+        20,
+        40
+      ],
+      "unit": "cm",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "leaf_width",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "mm",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "leaf_veins",
+      "value": [
+        1,
+        2
+      ],
+      "unit": "count",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "flowering_stem_height",
+      "value": [
+        10,
+        15
+      ],
+      "unit": "cm",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "stem_leaf_count",
+      "value": [
+        1,
+        2
+      ],
+      "unit": "count",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "bract_length",
+      "value": [
+        2.7,
+        4.2
+      ],
+      "unit": "cm",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "flower_color",
+      "value": "Pale purple",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        2.5,
+        3
+      ],
+      "unit": "cm",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "pedicel_length",
+      "value": [
+        1.7,
+        2.5
+      ],
+      "unit": "cm",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "perianth_tube_length",
+      "value": [
+        1.6,
+        2.5
+      ],
+      "unit": "cm",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "sepal_length",
+      "value": [
+        1.8,
+        2.3
+      ],
+      "unit": "cm",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "sepal_width",
+      "value": [
+        6,
+        9
+      ],
+      "unit": "mm",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "petal_length",
+      "value": [
+        1.5,
+        1.7
+      ],
+      "unit": "cm",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "capsule_shape",
+      "value": "Ovoid, prominently beaked",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "capsule_length",
+      "value": [
+        1.7,
+        2
+      ],
+      "unit": "cm",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "seed_color",
+      "value": "Brown",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "seed_diameter",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "mm",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "seed_appendage_color",
+      "value": "White",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "flowering_months",
+      "value": [
+        4
+      ],
+      "unit": "month",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "fruiting_months",
+      "value": [
+        5,
+        6
+      ],
+      "unit": "month",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "native_range",
+      "value": "Central Qinling Mountains, Shaanxi, China",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "habitat",
+      "value": "Open slopes and cliffs",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "type_collection_elevation",
+      "value": 326,
+      "unit": "m",
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    },
+    {
+      "field": "conservation_preliminary_author_assessment",
+      "value": "Least Concern",
+      "unit": null,
+      "source_url": "https://doi.org/10.3897/phytokeys.271.176663"
+    }
+  ],
+  "notes": [
+    "Conservation assessment is authors' preliminary assessment, not an official listing.",
+    "Flowering stem height is not total foliage height."
+  ]
+}
