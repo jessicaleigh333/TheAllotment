@@ -1,0 +1,73 @@
+# Actual game screenshots and visual playtesting
+
+[Latest published gallery](latest/README.md) · [Full gallery](latest/GALLERY.md) · [Metadata](latest/manifest.json) · [Dated archive](archive/README.md)
+
+These are actual Godot viewport exports, not illustrations, mockups or generated game art. Default capture resolution is **1920×1080**, without upscaling or retouching. Date, game label/version, full game commit, game branch, capture-tool commit, renderer, resolution, file hashes, fixture state and review findings accompany each set. The project currently has a v0.2 application-name label rather than a formal release-version field; Godot's runtime version is recorded separately.
+
+The initial gallery deliberately captures the newest tested **development build**, `feat/seed-harvest-rune-loop` at `305b0c1`, including weather PR #83 and seed-loop PR #84. It is not labelled as merged main. The capture tooling lives on an independent main-based branch. Automatic post-merge runs capture accepted **main**, so always read the gallery's source branch/commit before comparing features. A staging scene or standalone workshop is explicitly labelled; its image does not prove in-game navigation or acquisition exists.
+
+## Confirmed Cloud rendering
+
+Before implementing this workflow, the Cloud computer successfully rendered and exported an inspected 1920×1080 garden image using Godot 4.6.3, Compatibility/OpenGL, X11 and Mesa llvmpipe. Shared-desktop click/type tools were unavailable in this chat. Native graphics were verified through a private graphical display and actual game viewports, not a headless rendering assertion. Interactive shared-viewer control is not claimed. Software rendering establishes visual compatibility, not production GPU performance or native Windows acceptance.
+
+The command below uses an existing `DISPLAY`, or starts and cleans up its own Xvfb/Xorg dummy display. It never changes a shared desktop's resolution or stops an existing display server. This Cloud image has Xorg/dummy but lacks Xvfb, sudo and the package helper, so its existing graphical stack is used. GitHub Actions installs Xvfb/Mesa explicitly. Python needs Pillow and the tested Godot executable must be on PATH. The project's 4.7 feature marker is preserved; no engine upgrade is implied.
+
+## Capture after significant changes
+
+After a substantial visual or functional update, commit the relevant game/tool code, then run from the repository root:
+
+```sh
+python -m tools.visual_playtest capture --out /tmp/allotment-capture-NEW
+```
+
+To inspect a separate existing game checkout instead of the workflow checkout:
+
+```sh
+python -m tools.visual_playtest capture \
+  --game-repo /workspace/allotment-seed-loop \
+  --out /tmp/allotment-development-NEW
+```
+
+Choose a new output directory for each run. Optional `--width 2560 --height 1440` or up to 3840×2160 captures native larger viewports when the renderer supports them. A complete run covers gardens, courtyard, greenhouse, avatar, title/profiles, shop/seeds, botanical catalog, Backpack/harvest, Item Creator, workshop, weather/rain/night, Louise, Diary, Settings, surface editor and explicitly separate avatar/atrium preview scenes. Missing implementations are listed rather than fabricated. The fixed fixture weather clock, camera/lighting overrides and fictional mature-plant setup are labelled. Automated menu/movement/harvest observations do not imply comprehensive manual playtesting.
+
+Inspect the actual PNGs. Record only observed issues and honest access limitations in a small JSON review file:
+
+```json
+{
+  "status": "reviewed",
+  "reviewer": "Codex",
+  "findings": ["Name the screenshot and the visible finding, or record no observed issue."]
+}
+```
+
+Then publish and validate:
+
+```sh
+python -m tools.visual_playtest publish /tmp/allotment-capture-NEW --review /tmp/visual-review.json
+python -m tools.visual_playtest check docs/screenshots/latest
+```
+
+Omitting `--review` preserves **review pending** status; automation must not claim human/AI visual inspection. Publishing copies the complete set to both `latest/` and an immutable `archive/YYYY-MM-DD/HHMMSS-<game-sha>/`. Each run has its own manifest and access instructions. A failed/incomplete/dirty render never replaces the previous latest set. Old archives are never overwritten or automatically pruned. Git deduplicates identical image blobs shared by latest/archive. Review corrections should be new notes/events, not rewrites of old captures.
+
+Commit `docs/screenshots/` and any new handoff event with the task's PR. Link the affected images and observed problems in its description. Keep generated engine caches/import sidecars and temporary outputs out of the commit. `python -m unittest tools.visual_playtest.test_workflow -v` checks archive preservation, duplicate refusal, invalid-source/image rejection and pending-review semantics.
+
+## Automatic GitHub workflow
+
+`.github/workflows/visual-playtest.yml` renders actual Full HD screenshots for game-changing PRs, accepted game/tool changes on main, and manual dispatches. PR capture runs use read-only repository access and upload a 30-day artifact named **actual-game-screenshots**. Artifact expiry does not remove the committed gallery/archive.
+
+After accepted main updates, a separate trusted-main job publishes PNGs/metadata to **`docs/visual-playtest-latest`** and opens or updates a screenshot-only PR. It preserves prior archives, merges newer accepted source without force-pushing and checks that no unrelated changes enter that branch. It never merges itself. If repository settings prevent GitHub Actions from creating PRs, the committed screenshots remain directly readable on that branch and the job summary links them; a reviewer can open the PR. No settings are widened automatically. A manual dispatch can publish only when run on main with the publish option enabled. Fork/ordinary PR jobs receive no publishing token.
+
+Default-branch `docs/screenshots/latest/` represents the last merged gallery. The automatic branch can hold a newer **unreviewed** capture. Screenshot-only merges do not trigger an endless capture loop. Agent-driven development should also refresh the affected gallery before requesting review; CI artifacts do not silently update committed files on feature branches.
+
+## How ChatGPT retrieves the actual game
+
+1. Read `docs/screenshots/latest/README.md` and `manifest.json` from the intended branch. Check the full game commit and whether the set is development, accepted main, fixture, standalone or staging.
+2. Fetch the linked PNG/raw file for the feature being reviewed. `GALLERY.md` provides a browsable image list. Every PNG has a SHA-256 hash in the manifest and remains the original viewport export.
+3. For the newest automated snapshots before their PR merges, use branch `docs/visual-playtest-latest`, path `docs/screenshots/latest/`. For historical comparisons, use `docs/screenshots/archive/` and each set's own manifest. The archive index gives dates and commits.
+4. Describe visible evidence separately from inferred causes or untested functionality. Link a dated image when suggesting a fix, then recapture after the change. Final owner art approval is separate from a successful render or Codex review.
+
+## Save and gameplay protection
+
+Every import and game process launched by the tool receives disposable `XDG_DATA_HOME`, `XDG_CONFIG_HOME` and `XDG_CACHE_HOME`. Fixtures create an anonymous local profile there. No real profile, location, vault, avatar or title preferences are opened or copied. The driver never presses the official Item Creator save button. Tracked game-source fingerprints are checked before and after capture, including the official catalog. No gameplay scripts, scenes, terrain or growth clocks are patched for screenshots.
+
+Only the launcher sets the required isolation marker; invoking `scenes.gd` against normal saves is unsupported. The automated publisher is limited to screenshot documents and never publishes a release or changes main gameplay. Unexpected script/shader failures stop capture; renderer warnings and unavailable features are recorded. The task's reviewed gallery documents observed visual issues without quietly fixing them or claiming unrelated systems complete.
