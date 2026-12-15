@@ -123,3 +123,11 @@
 - Codex: reused the existing effects/provider and added versioned monthly rain/wet-day estimates, set the device-local mode to simulation while preserving the saved city, and checked existing harvest branches before starting a focused loop follow-up.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/58a17d104d0cafc7f44289a39a4f84237bb8015b)
+
+## [2026-12-15T15:53:08Z · Four crop loops verified from paid seed to harvest sale and earnings-funded replanting](events/seed-harvest-rune-loop-tested.json)
+
+- Owner: use rain based on approximate past trends for now, then verify seeds grow into mature harvestable plants, make harvests sellable for Runes, and verify earnings buy plantable seeds.
+- Codex: fetched development heads and inspected existing main, weather #83, seed-journey #44 and four-variety #56 work before changing code; reused their implemented systems instead of rebuilding them.
+- Codex: implemented estimated monthly offline rain on #83, then completed priced seed acquisition, owned-packet planting, discoverable four-crop controls, actual Rune sales and repeat purchases on a dependent branch. Verified test-clock boundaries and real UI/terrain/restart behavior.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/62d1f8a0f50c3a6b2df1976d258ad3946b193dc0)

@@ -157,3 +157,11 @@
 - Independent water/soil PR #80, reviewed weather-to-soil coupling/ET0, winter pots/root temperatures/heaters/germination, complete #61 visuals/performance acceptance, shared-neighborhood authority, native Windows and production service acceptance remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bc569a5992d224fb3c466bb25e00d25a08c1e792)
+
+## [2026-12-15T15:53:08Z · Four crop loops verified from paid seed to harvest sale and earnings-funded replanting](events/seed-harvest-rune-loop-tested.json)
+
+- Owner review/merge and native Windows/visual acceptance remain open. Tests cover future growth boundaries using injected fixture clocks, not a claim of waiting real years during this session.
+- Four-crop/local-price integration is focused; full #60/#74 scientific soil/root-temperature/propagation, additional produce types, #61 broader botanical work and shared production authority remain independent. Existing soil PR #80 is not merged or rebuilt.
+- Older #44/#56 PRs remain historical overlapping work; selectively reused functionality must not be blindly reapplied over newer creator/container changes.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/62d1f8a0f50c3a6b2df1976d258ad3946b193dc0)

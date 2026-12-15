@@ -166,3 +166,14 @@
 - Reuse #44 seed-journey UI/test-clock work and #56 existing harvest types selectively; preserve newer creator/container changes. No subagents delegated.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/58a17d104d0cafc7f44289a39a4f84237bb8015b)
+
+## [2026-12-15T15:53:08Z · Four crop loops verified from paid seed to harvest sale and earnings-funded replanting](events/seed-harvest-rune-loop-tested.json)
+
+- The new owner instruction authorizes paid seed purchases, superseding the historical all-free seed rule. Use one configured 5-Rune ordinary-packet cost and consume one owned inventory unit per planting; preserve existing saved inventory, other free development acquisition, authored pricing and unrestricted official Item Creator access.
+- Reuse existing real elapsed growth curves: basil 56 days, cosmos 90, daisy 365 and lavender 730. Controlled fixture clocks verify future boundaries without accelerating production or rewriting planted ages.
+- The supported harvest loop covers four existing species; do not claim every ornamental/tree now yields produce. Flowering seasons, scientific yields and approved shared-economy pricing are not added. Local yields/prices/cooldowns remain explicit game tuning.
+- Harvest earnings and purchases stay in the current private/local profile purse. No payments, shared Rune authority, broad migration, soil activation, native release or automatic merge is authorized by this increment.
+- PR #84 depends on #83. Review weather first and then retarget the focused loop to main when appropriate; preserve both histories and regenerate generated handoff reports if future integration conflicts arise.
+- Approximate offline seasonal rain is the current requested mode. Live adapter/network verification is optional for later; do not treat the published network restriction as blocking this completed offline loop.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/62d1f8a0f50c3a6b2df1976d258ad3946b193dc0)

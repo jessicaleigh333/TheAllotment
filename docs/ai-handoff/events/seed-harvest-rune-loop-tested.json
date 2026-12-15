@@ -1,0 +1,99 @@
+{
+  "title": "Four crop loops verified from paid seed to harvest sale and earnings-funded replanting",
+  "status": "tested",
+  "summary": "PR #84 on feat/seed-harvest-rune-loop is stacked on weather PR #83. It selectively reuses #44/#56 to complete the owner-requested seed → mature harvest → Rune sale → paid seed → planting loop for basil, cosmos, Shasta daisy and lavender. All 21 local Godot suite types, three separate restart phases, official creator acceptance and actual renderer checks pass. Growth remains real elapsed time. Weather now runs approximate seasonal rain offline, as the owner requested; exact live weather is optional. Neither feature is automatically merged.",
+  "pr": 84,
+  "conversation": [
+    "Owner: use rain based on approximate past trends for now, then verify seeds grow into mature harvestable plants, make harvests sellable for Runes, and verify earnings buy plantable seeds.",
+    "Codex: fetched development heads and inspected existing main, weather #83, seed-journey #44 and four-variety #56 work before changing code; reused their implemented systems instead of rebuilding them.",
+    "Codex: implemented estimated monthly offline rain on #83, then completed priced seed acquisition, owned-packet planting, discoverable four-crop controls, actual Rune sales and repeat purchases on a dependent branch. Verified test-clock boundaries and real UI/terrain/restart behavior."
+  ],
+  "changes": [
+    "Shared Catalog.purchase_cost/requires_stock rules charge 5 local Runes for ordinary seeds including legacy aliases, preserve authored-item prices and existing free decorations/nursery plants, and block seed planting without inventory. Actual placement consumes exactly one packet.",
+    "Reused #56 daisy/lavender harvest recipes alongside existing basil/cosmos; all four first harvests sell for 6 Runes, enough to buy a fresh 5-Rune packet with one Rune remaining. Harvest/cooldown/stock validation remains in the existing atomic store.",
+    "Adapted #44/#56 Backpack Plants and harvest seed shortcuts and guidance, preserving the newer Item Creator/container code. Purchases/placement controls show real prices/ownership, sales update the visible balance, and shortcuts clear stale filters.",
+    "Per-store test clock defaults to production device UTC; fresh disk reloads retain path/clock for isolated tests. No player growth-speed control or timestamp migration is introduced.",
+    "New full-loop test extends the prior four-variety suite with earnings-funded purchases/terrain planting, stock exhaustion, failure guards and separate-process persistence. Existing seed fixtures now acquire a packet before planting. Catalog CI includes 21 suite types plus three restart phases.",
+    "docs/SEED_HARVEST_RUNE_LOOP.md, owner-design addendum, AGENTS.md and docs/ai-handoff/AGENT_REGISTRY.md preserve access, pricing, real-time and reuse decisions. Reviewed actual screenshots/logs are retained under docs/ai-handoff/evidence/seed-harvest-rune-loop. No subagents were delegated."
+  ],
+  "tests": [
+    "PASS — isolated Godot 4.6.3 resource import and complete 21-suite catalog runner: four-crop loop, existing care/harvest, all 16 growth profiles, realistic scale, renderer helpers, saved profiles/vault, market, collections and weather.",
+    "PASS — exact one-second-before/at maturity and repeat boundaries for 56/90/365/730-real-day crops, actual mature model stage, UI harvest/sale balances, initial test-purse depletion, earned Rune repurchase and actual Garden 01 planting of the new packets.",
+    "PASS — three separate Godot processes using the same isolated directory: initial buy/plant at 5 → reopen/grow/harvest/sell at 6 → reopen/buy/replant at 1. Saved planted timestamps are not rewritten to manufacture age.",
+    "PASS — seed stock exhaustion, insufficient purse, repeat/rollback harvest rejection, missing/unknown produce, failed-save preservation, stable original placement IDs, eight plantings, vault/reopen and twelve Diary entries.",
+    "PASS — current official Item Creator create/edit/duplicate and tracked writer/readback, export-save refusal, creator scale, workshop, light/water and living-site suites.",
+    "PASS — extra Eden walking/targeting/transplant, two-process watered-seed restart and garden guides. Existing official item/botanical catalogs, species growth file and main scene are unchanged relative to main.",
+    "PASS — actual Compatibility-renderer test run and reviewed screenshots show mature basil/Harvest 3 at 0 Runes, completed sales at 6, then one purchased seed/available replant control at 1. Captures label isolated fictional profiles and injected test dates.",
+    "During verification the updated fixture needed its Store import, and placement refresh initially dropped the test clock; fixed the fixture and reused fresh-store reopen with preserved path/clock, then reran the affected cycle/care checks successfully.",
+    "Weather parent #83 at 7f3efaf passed Master item catalog run 49578876539 and AI handoff run 49578876510. Its 40-year approximate-rain monthly-statistics and forecast/history/effects checks pass. Check #84 final-head CI before merge."
+  ],
+  "decisions": [
+    "The new owner instruction authorizes paid seed purchases, superseding the historical all-free seed rule. Use one configured 5-Rune ordinary-packet cost and consume one owned inventory unit per planting; preserve existing saved inventory, other free development acquisition, authored pricing and unrestricted official Item Creator access.",
+    "Reuse existing real elapsed growth curves: basil 56 days, cosmos 90, daisy 365 and lavender 730. Controlled fixture clocks verify future boundaries without accelerating production or rewriting planted ages.",
+    "The supported harvest loop covers four existing species; do not claim every ornamental/tree now yields produce. Flowering seasons, scientific yields and approved shared-economy pricing are not added. Local yields/prices/cooldowns remain explicit game tuning.",
+    "Harvest earnings and purchases stay in the current private/local profile purse. No payments, shared Rune authority, broad migration, soil activation, native release or automatic merge is authorized by this increment.",
+    "PR #84 depends on #83. Review weather first and then retarget the focused loop to main when appropriate; preserve both histories and regenerate generated handoff reports if future integration conflicts arise.",
+    "Approximate offline seasonal rain is the current requested mode. Live adapter/network verification is optional for later; do not treat the published network restriction as blocking this completed offline loop."
+  ],
+  "issues": [
+    "Owner review/merge and native Windows/visual acceptance remain open. Tests cover future growth boundaries using injected fixture clocks, not a claim of waiting real years during this session.",
+    "Four-crop/local-price integration is focused; full #60/#74 scientific soil/root-temperature/propagation, additional produce types, #61 broader botanical work and shared production authority remain independent. Existing soil PR #80 is not merged or rebuilt.",
+    "Older #44/#56 PRs remain historical overlapping work; selectively reused functionality must not be blindly reapplied over newer creator/container changes."
+  ],
+  "screenshots": [
+    "[Actual mature basil and harvest control](https://github.com/jessicaleigh333/TheAllotment/blob/62d1f8a0f50c3a6b2df1976d258ad3946b193dc0/docs/ai-handoff/evidence/seed-harvest-rune-loop/ready-to-harvest.png)",
+    "[Actual harvest earnings: 6 Runes](https://github.com/jessicaleigh333/TheAllotment/blob/62d1f8a0f50c3a6b2df1976d258ad3946b193dc0/docs/ai-handoff/evidence/seed-harvest-rune-loop/harvest-earnings.png)",
+    "[Actual new seed and replant control: 1 Rune remaining](https://github.com/jessicaleigh333/TheAllotment/blob/62d1f8a0f50c3a6b2df1976d258ad3946b193dc0/docs/ai-handoff/evidence/seed-harvest-rune-loop/earned-seeds.png)"
+  ],
+  "next": [
+    "Verify final-head #84 CI, review weather #83 first and then the dependent seed-loop #84. No automatic main merge.",
+    "Play combined build from feat/seed-harvest-rune-loop: Backpack → Plants and harvest → choose seeds → Buy 5 → Place in Garden 01; later Harvest → Sell one, then buy/replant with earnings.",
+    "Continue existing #80 soil and #74 winter growing work separately after review; retain real-time growth, official creator/catalog, local purse scope and protected layout."
+  ],
+  "backlog": {
+    "harvesting": "P1 · #84 tested on weather #83: reused #44/#56 four-crop real-day harvests, Rune sales and earnings-funded 5-Rune seed repurchase/planting; local prices only, review/merge/native/scientific acceptance remain",
+    "seed-harvest-rune-loop": "P1 · #84 tested · 21 Godot suite types, three process restart phases and actual UI captures; four supported crops, paid seed stock guards, real elapsed growth; depends on #83 review/integration",
+    "environment": "P1 · #83 offline approximate seasonal rain/effects tested and CI green at 7f3efaf; exact live feed optional per owner, no network prerequisite; visual/native and scientific coupling remain"
+  },
+  "id": "seed-harvest-rune-loop-tested",
+  "timestamp": "2026-12-15T15:53:08Z",
+  "branch": "feat/seed-harvest-rune-loop",
+  "commit": "62d1f8a0f50c3a6b2df1976d258ad3946b193dc0",
+  "files": [
+    ".github/workflows/item-catalog.yml",
+    "AGENTS.md",
+    "THE_ALLOTMENT_GAME_DESIGN.md",
+    "docs/SEED_HARVEST_RUNE_LOOP.md",
+    "docs/WEATHER_RAIN_WIND.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/README.md",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/capture.log",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/earned-seeds.png",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/export-save-limitation.log",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/harvest-earnings.png",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/official-read.log",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/official-write.log",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/ready-to-harvest.png",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/verify_eden_restart-read.log",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/verify_eden_restart-write.log",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/verify_plant_care.log",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/verify_plant_harvest.log",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/verify_seed_harvest_loop-restart-resow.log",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/verify_seed_harvest_loop-restart-sell.log",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/verify_seed_harvest_loop-restart-write.log",
+    "docs/ai-handoff/evidence/seed-harvest-rune-loop/verify_seed_harvest_loop.log",
+    "the-allotment-garden-world-v-02/features/market/catalog.gd",
+    "the-allotment-garden-world-v-02/features/market/garden_placement.gd",
+    "the-allotment-garden-world-v-02/features/market/market_screen.gd",
+    "the-allotment-garden-world-v-02/features/market/market_store.gd",
+    "the-allotment-garden-world-v-02/features/market/plant_harvest.gd",
+    "the-allotment-garden-world-v-02/tests/verify_eden.gd",
+    "the-allotment-garden-world-v-02/tests/verify_eden_restart.gd",
+    "the-allotment-garden-world-v-02/tests/verify_plant_care.gd",
+    "the-allotment-garden-world-v-02/tests/verify_plant_growth.gd",
+    "the-allotment-garden-world-v-02/tests/verify_plant_harvest.gd",
+    "the-allotment-garden-world-v-02/tests/verify_seed_harvest_loop.gd",
+    "the-allotment-garden-world-v-02/tests/verify_seed_harvest_loop.gd.uid",
+    "tools/item_catalog/check_godot.py"
+  ]
+}
