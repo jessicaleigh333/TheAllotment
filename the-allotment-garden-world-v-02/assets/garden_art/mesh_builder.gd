@@ -8,6 +8,14 @@ var surfaces := {}
 var detail := 0
 static var materials := {}
 static var night_amount := 0.0
+static var weather_wind := Vector2(.012,.0054)
+
+static func set_weather_wind(direction: Vector2, speed_m_s: float) -> void:
+	if not direction.is_finite() or not is_finite(speed_m_s): return
+	weather_wind = direction.normalized()*clampf(speed_m_s*.004,0,.065)
+	for value in materials.values():
+		if value is ShaderMaterial and value.shader==preload("res://assets/garden_art/garden_surface.gdshader"):
+			value.set_shader_parameter("weather_wind",weather_wind)
 
 func _init(level: int = 0) -> void:
 	detail = level
@@ -35,6 +43,7 @@ static func material(role: int) -> Material:
 	if role == 14:
 		result.shader = preload("res://assets/garden_art/stream.gdshader")
 	result.set_shader_parameter("kind",role)
+	if role!=14: result.set_shader_parameter("weather_wind",weather_wind)
 	result.set_shader_parameter("night_amount",night_amount)
 	var settings := ConfigFile.new()
 	settings.load("user://title_settings.cfg")

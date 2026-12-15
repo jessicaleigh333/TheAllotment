@@ -158,6 +158,7 @@ func _apply_settings() -> void:
 	ambience.apply_volume()
 	(picture.material as ShaderMaterial).set_shader_parameter("motion",0.0 if reduced_motion else 1.0)
 	var config := ConfigFile.new()
+	config.load("user://title_settings.cfg")
 	config.set_value("title","volume",ambience.volume)
 	config.set_value("title","muted",ambience.muted)
 	config.set_value("title","reduced_motion",reduced_motion)

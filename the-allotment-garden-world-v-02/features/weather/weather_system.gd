@@ -7,8 +7,15 @@ signal weather_changed
 var simulation_time := 0
 var last_hour := -1
 const CONDITIONS := ["Sunny", "Partly cloudy", "Cloudy", "Light showers", "Rainy", "Breezy"]
+const Live := preload("res://features/weather/live_weather_client.gd")
+var live: Node
 
 func _ready() -> void:
+	live = Live.new()
+	live.name = "LiveRegionalWeather"
+	live.autostart = use_system_clock
+	add_child(live)
+	live.changed.connect(func(): weather_changed.emit())
 	_tick()
 
 func _process(_delta: float) -> void:
@@ -25,6 +32,7 @@ func _tick() -> void:
 
 func set_simulation_time(value: int) -> void:
 	use_system_clock = false
+	if live!=null: live.autostart = false
 	simulation_time = maxi(0, value)
 	_tick()
 
@@ -40,10 +48,45 @@ func daily_weather(day: int) -> Dictionary:
 	var low := snappedf(high - random.randf_range(5.0, 9.0), 0.1)
 	var rain_chance: int = [5, 15, 30, 65, 90, 20][condition_index] + random.randi_range(-4, 4)
 	var wind := random.randi_range(5, 15) if condition_index != 5 else random.randi_range(18, 29)
-	return {"day": day, "date": "%04d-%02d-%02d" % [date.year,date.month,date.day], "weekday": ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][date.weekday], "condition": CONDITIONS[condition_index], "condition_index": condition_index, "high_c": high, "low_c": low, "rain_chance": clampi(rain_chance,0,100), "wind_kmh": wind}
+	# Separate stream preserves all existing v1 temperatures/conditions/wind draws.
+	var rain := rain_hours(day,condition_index)
+	var total := 0.0
+	for amount in rain: total += amount
+	var direction := RandomNumberGenerator.new()
+	direction.seed = hash("allotment-weather-wind-v1:%d:%d" % [neighborhood_seed,day])
+	return {"day": day, "date": "%04d-%02d-%02d" % [date.year,date.month,date.day], "weekday": ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][date.weekday], "condition": CONDITIONS[condition_index], "condition_index": condition_index, "high_c": high, "low_c": low, "rain_chance": clampi(rain_chance,0,100), "wind_kmh": wind,
+		"rainfall_mm":total,"wind_direction_degrees":direction.randf_range(0,360),"source":"simulated_neighborhood","weather_model":"allotment-weather-v1+rain-wind-v1"}
+
+func rain_hours(day: int, condition: int) -> Array[float]:
+	var random := RandomNumberGenerator.new()
+	random.seed = hash("allotment-weather-rain-v1:%d:%d" % [neighborhood_seed,day])
+	var result: Array[float] = []
+	for hour in 24:
+		var wet := random.randf()<(.6 if condition==3 else .9)
+		var rate := random.randf_range(.2,2.0) if condition==3 else random.randf_range(1,4.5)
+		result.append(snappedf(rate,.01) if wet and condition in [3,4] else 0.0)
+	return result
 
 func current_weather() -> Dictionary:
-	var now := timestamp()
+	if use_system_clock and live!=null:
+		var value: Dictionary = live.current(timestamp())
+		if not value.is_empty(): return value
+	return weather_at(timestamp())
+
+func source_description() -> String:
+	if use_system_clock and live!=null and live.enabled:
+		var value: Dictionary = live.current(timestamp())
+		if not value.is_empty(): return ("Live regional model" if value.live_status=="live" else "Cached regional forecast")+" · Open-Meteo · fetched "+Time.get_datetime_string_from_unix_time(value.fetched_at)+" UTC · weather time "+Time.get_datetime_string_from_unix_time(value.weather_time)+" UTC"
+		return "Live weather unavailable · simulated offline fallback. "+live.status
+	return "Simulated neighborhood weather · no live connection."
+
+func source_badge() -> String:
+	if use_system_clock and live!=null:
+		var value: Dictionary = live.current(timestamp())
+		if not value.is_empty(): return ("Live regional model" if value.live_status=="live" else "Cached regional forecast")+" · Open-Meteo"
+	return "Offline · simulated neighborhood weather"
+
+func weather_at(now: int) -> Dictionary:
 	var day := floori(now / 86400.0)
 	var result := daily_weather(day)
 	var hour := fposmod(now / 3600.0,24.0)
@@ -51,9 +94,35 @@ func current_weather() -> Dictionary:
 	var warmth := (1.0 + cos((hour - 15.0) * TAU / 24.0)) * 0.5
 	result.temperature_c = snappedf(lerpf(result.low_c, result.high_c, warmth),0.1)
 	result.clock_label = "%02d:%02d UTC" % [floori(hour),floori(fposmod(now / 60.0,60.0))]
+	result.rain_rate_mm_h = rain_hours(day,result.condition_index)[floori(hour)]
+	result.wind_gust_kmh = result.wind_kmh*(1.2+.2*sin(hour*.63+day))
 	return result
 
+func rainfall_between(start_utc: int, end_utc: int, maximum_hours: int = 256) -> Dictionary:
+	if use_system_clock and live!=null and live.enabled:
+		if live.payload.is_empty(): return {"ok":false,"reason":"Live rainfall history unavailable; no simulated data substituted."}
+		var result := Live.Data.rainfall_between(live.payload,start_utc,end_utc,maximum_hours,live.fetched_at)
+		result.requested_location = live.location.duplicate(true)
+		return result
+	# Quantified *simulated* history for a future reviewed soil adapter. Bounded
+	# continuation never replaces an old interval with today's conditions.
+	if start_utc<0 or end_utc<start_utc or maximum_hours<1 or maximum_hours>4096:
+		return {"ok":false,"reason":"Invalid rainfall interval/budget."}
+	var cursor := start_utc
+	var records := []
+	var total := 0.0
+	while cursor<end_utc and records.size()<maximum_hours:
+		var boundary := mini((floori(cursor/3600.0)+1)*3600,end_utc)
+		var weather := weather_at(cursor)
+		var amount: float = weather.rain_rate_mm_h*(boundary-cursor)/3600.0
+		records.append({"start_utc":cursor,"end_utc":boundary,"rainfall_mm":amount,"rain_rate_mm_h":weather.rain_rate_mm_h,"source":weather.source,"weather_model":weather.weather_model})
+		total += amount
+		cursor = boundary
+	return {"ok":true,"rainfall_mm":total,"records":records,"through_utc":cursor,"complete":cursor==end_utc,"source":"simulated_neighborhood","calibration":"artistic_unvalidated","et0_mm_day":null}
+
 func forecast(days: int = 5) -> Array[Dictionary]:
+	if use_system_clock and live!=null and not live.current(timestamp()).is_empty():
+		return Live.Data.forecast(live.payload,timestamp(),clampi(days,1,14))
 	var result: Array[Dictionary] = []
 	var today := floori(timestamp() / 86400.0)
 	for offset in range(1, clampi(days,1,14) + 1): result.append(daily_weather(today + offset))

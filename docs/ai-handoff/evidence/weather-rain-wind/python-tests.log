@@ -1,0 +1,53 @@
+test_asset_reuse_and_paths (tools.item_catalog.test_catalog.ItemTests.test_asset_reuse_and_paths) ... ok
+test_behaviors_do_not_claim_unfinished_mechanics (tools.item_catalog.test_catalog.ItemTests.test_behaviors_do_not_claim_unfinished_mechanics) ... ok
+test_botanical_authority_referenced_not_duplicated (tools.item_catalog.test_catalog.ItemTests.test_botanical_authority_referenced_not_duplicated) ... ok
+test_category_and_component_cycles_rejected (tools.item_catalog.test_catalog.ItemTests.test_category_and_component_cycles_rejected) ... ok
+test_clear_and_blank_semantics (tools.item_catalog.test_catalog.ItemTests.test_clear_and_blank_semantics) ... ok
+test_complete_existing_catalog_and_distinct_domains (tools.item_catalog.test_catalog.ItemTests.test_complete_existing_catalog_and_distinct_domains) ... ok
+test_duplicate_bad_schema_ids_and_categories_rejected (tools.item_catalog.test_catalog.ItemTests.test_duplicate_bad_schema_ids_and_categories_rejected) ... ok
+test_duplicate_conflict_stale_identity_economy_guards (tools.item_catalog.test_catalog.ItemTests.test_duplicate_conflict_stale_identity_economy_guards) ... ok
+test_every_evaluated_shop_value_preserved (tools.item_catalog.test_catalog.ItemTests.test_every_evaluated_shop_value_preserved) ... ok
+test_free_shop_historical_prices_and_no_sale (tools.item_catalog.test_catalog.ItemTests.test_free_shop_historical_prices_and_no_sale) ... ok
+test_full_rebuild_deterministic (tools.item_catalog.test_catalog.ItemTests.test_full_rebuild_deterministic) ... ok
+test_invalid_dimensions_rejected (tools.item_catalog.test_catalog.ItemTests.test_invalid_dimensions_rejected) ... ok
+test_missing_foreign_key_rejected (tools.item_catalog.test_catalog.ItemTests.test_missing_foreign_key_rejected) ... ok
+test_output_cannot_overwrite_inputs (tools.item_catalog.test_catalog.ItemTests.test_output_cannot_overwrite_inputs) ... ok
+test_parent_cycles_rejected (tools.item_catalog.test_catalog.ItemTests.test_parent_cycles_rejected) ... ok
+test_request_receipt_does_not_create_item (tools.item_catalog.test_catalog.ItemTests.test_request_receipt_does_not_create_item) ... ok
+test_review_overlay_retry_chain_and_reversible_values (tools.item_catalog.test_catalog.ItemTests.test_review_overlay_retry_chain_and_reversible_values) ... ok
+test_schema_integrity_and_content_hash (tools.item_catalog.test_catalog.ItemTests.test_schema_integrity_and_content_hash) ... ok
+test_sql_index_scale (tools.item_catalog.test_catalog.ItemTests.test_sql_index_scale) ... ok
+test_workbook_and_actual_thumbnails (tools.item_catalog.test_catalog.ItemTests.test_workbook_and_actual_thumbnails) ... ok
+test_all_fields_retain_values_and_types (tools.botanical.test_foundation.FoundationTests.test_all_fields_retain_values_and_types) ... ok
+test_approved_overlay_changes_effective_only (tools.botanical.test_foundation.FoundationTests.test_approved_overlay_changes_effective_only) ... ok
+test_asset_traversal_rejected (tools.botanical.test_foundation.FoundationTests.test_asset_traversal_rejected) ... ok
+test_blank_and_rejected_rows_not_deletions (tools.botanical.test_foundation.FoundationTests.test_blank_and_rejected_rows_not_deletions) ... ok
+test_broken_taxonomy_foreign_key_rejected (tools.botanical.test_foundation.FoundationTests.test_broken_taxonomy_foreign_key_rejected) ... ok
+test_duplicate_changes_rejected (tools.botanical.test_foundation.FoundationTests.test_duplicate_changes_rejected) ... ok
+test_duplicate_keys_and_nonfinite_not_silently_lost (tools.botanical.test_foundation.FoundationTests.test_duplicate_keys_and_nonfinite_not_silently_lost) ... ok
+test_duplicate_registry_id_rejected (tools.botanical.test_foundation.FoundationTests.test_duplicate_registry_id_rejected) ... ok
+test_duplicate_source_row_rejected (tools.botanical.test_foundation.FoundationTests.test_duplicate_source_row_rejected) ... ok
+test_evidence_retains_exact_source_pointer (tools.botanical.test_foundation.FoundationTests.test_evidence_retains_exact_source_pointer) ... ok
+test_existing_output_and_game_directory_rejected (tools.botanical.test_foundation.FoundationTests.test_existing_output_and_game_directory_rejected) ... ok
+test_expected_counts_and_foreign_keys (tools.botanical.test_foundation.FoundationTests.test_expected_counts_and_foreign_keys) ... ok
+test_followup_overlay_preserves_change_chain (tools.botanical.test_foundation.FoundationTests.test_followup_overlay_preserves_change_chain) ... ok
+test_future_profile_schema_does_not_require_season_as_age_stage (tools.botanical.test_foundation.FoundationTests.test_future_profile_schema_does_not_require_season_as_age_stage) ... ok
+test_missing_art_reference_is_reported (tools.botanical.test_foundation.FoundationTests.test_missing_art_reference_is_reported) ... ok
+test_name_collisions_not_duplicates (tools.botanical.test_foundation.FoundationTests.test_name_collisions_not_duplicates) ... ok
+test_no_art_or_simulation_approval_inferred (tools.botanical.test_foundation.FoundationTests.test_no_art_or_simulation_approval_inferred) ... ok
+test_pointer_and_empty_value_losslessness (tools.botanical.test_foundation.FoundationTests.test_pointer_and_empty_value_losslessness) ... ok
+test_profile_age_order_dimensions_and_evidence (tools.botanical.test_foundation.FoundationTests.test_profile_age_order_dimensions_and_evidence) ... ok
+test_schema_and_deterministic_exports (tools.botanical.test_foundation.FoundationTests.test_schema_and_deterministic_exports) ... ok
+test_source_bytes_roundtrip_and_restore (tools.botanical.test_foundation.FoundationTests.test_source_bytes_roundtrip_and_restore) ... ok
+test_source_traversal_rejected (tools.botanical.test_foundation.FoundationTests.test_source_traversal_rejected) ... ok
+test_spreadsheet_formula_injection_neutralized (tools.botanical.test_foundation.FoundationTests.test_spreadsheet_formula_injection_neutralized) ... ok
+test_stale_or_unscoped_approval_rejected (tools.botanical.test_foundation.FoundationTests.test_stale_or_unscoped_approval_rejected) ... ok
+test_symlink_rejected (tools.botanical.test_foundation.FoundationTests.test_symlink_rejected) ... ok
+test_taxonomy_self_cycle_rejected (tools.botanical.test_foundation.FoundationTests.test_taxonomy_self_cycle_rejected) ... ok
+test_unsupported_source_schema_rejected (tools.botanical.test_foundation.FoundationTests.test_unsupported_source_schema_rejected) ... ok
+test_workbook_contains_review_tabs_and_no_formulas (tools.botanical.test_foundation.FoundationTests.test_workbook_contains_review_tabs_and_no_formulas) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 20.761s
+
+OK

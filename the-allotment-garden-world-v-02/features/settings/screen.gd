@@ -31,9 +31,26 @@ func _ready() -> void:
  smoothing.button_pressed = get_viewport().msaa_3d != Viewport.MSAA_DISABLED
  smoothing.tooltip_text = "Turn off for faster rendering. Applies until you quit."
  add_child(smoothing)
+ for entry in [["Weather visuals","visuals"],["Weather sounds","sounds"]]:
+  var setting := CheckButton.new()
+  setting.text = entry[0]
+  setting.add_theme_color_override("font_color",Color("334632"))
+  setting.add_theme_color_override("font_pressed_color",Color("334632"))
+  var configuration := ConfigFile.new()
+  configuration.load("user://title_settings.cfg")
+  setting.button_pressed = bool(configuration.get_value("weather",entry[1],true))
+  setting.toggled.connect(_set_weather_setting.bind(str(entry[1])))
+  add_child(setting)
  status.text = world.local_vault.status if world != null else "Open this panel from your garden."
  save_button.disabled = world == null
  folder.disabled = world == null
+
+func _set_weather_setting(enabled: bool, key: String) -> void:
+ var config := ConfigFile.new()
+ config.load("user://title_settings.cfg")
+ config.set_value("weather",key,enabled)
+ config.save("user://title_settings.cfg")
+ if world!=null and world.get_node_or_null("WeatherEffects")!=null: world.get_node("WeatherEffects").refresh_preferences()
 
 func _open_save_folder() -> void:
  var path := ProjectSettings.globalize_path(world.local_vault.save_root)

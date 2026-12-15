@@ -20,6 +20,7 @@ var plant_actions := preload("res://features/market/plant_actions.gd").new()
 var market_garden
 var lighting_button: Button
 var garden_lighting
+var weather_effects
 var walking_mode := true
 var exploration_button: Button
 var exploration_hint: Label
@@ -53,6 +54,9 @@ func _ready() -> void:
 		garden_lighting.configure(self)
 	garden_lighting.phase_changed.connect(_update_lighting_label)
 	garden_lighting.follow_garden_clock(get_node("GardenWeather"))
+	weather_effects = preload("res://features/weather/weather_effects.gd").new()
+	add_child(weather_effects)
+	weather_effects.configure(self,get_node("GardenWeather"))
 	local_vault = preload("res://features/vault/local_vault.gd").new()
 	local_vault.name = "LocalSaveVault"
 	add_child(local_vault)
@@ -231,6 +235,10 @@ func _unhandled_input(event: InputEvent) -> void:
 
 func _build_lighting() -> void:
 	super._build_lighting()
+	if has_node("StorybookBackdrop/Countryside"):
+		var clouds := ShaderMaterial.new()
+		clouds.shader = preload("res://features/weather/overcast.gdshader")
+		get_node("StorybookBackdrop/Countryside").material = clouds
 	# Draw the illustrated canvas behind the 3D neighborhood. The staging scene
 	# continues to use the original plain environment from world.gd.
 	for child in get_children():
