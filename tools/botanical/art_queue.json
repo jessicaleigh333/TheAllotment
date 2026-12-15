@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-14-red-acre-001",
+    "last_batch": "2026-12-15-peppers-001",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -34,7 +34,9 @@
       "starter_brassicas_lacinato_kale",
       "starter_brassicas_redbor_kale",
       "starter_brassicas_waltham_29_broccoli",
-      "starter_brassicas_red_acre_cabbage"
+      "starter_brassicas_red_acre_cabbage",
+      "starter_peppers_purple_beauty",
+      "starter_peppers_shishito"
     ],
     "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources."
   },
@@ -72,7 +74,8 @@
       "Keep dry seed macros distinct from immature edible pods; preserve documented irregular markings without copying supplier photographs or implying exact pattern geometry.",
       "For leaf macros distinguish actual modeled surface relief from normal-map shading; label Lacinato as a cultivar group and avoid implying a single uniform strain.",
       "Label postharvest lateral shoots separately and identify source-specific strain variation; do not imply all Waltham 29 strains produce lateral shoots.",
-      "For cabbage sections distinguish measured trial specimens from universal cultivar dimensions; require internal leaf packing review before publication."
+      "For cabbage sections distinguish measured trial specimens from universal cultivar dimensions; require internal leaf packing review before publication.",
+      "For wrinkled pepper fruit distinguish modeled relief from texture shading; label purple and red maturity stages separately and retain selection-specific dimensions."
     ]
   },
   "jobs": [
@@ -2450,6 +2453,172 @@
         "nested curved leaf meshes and wrapper leaf attachment",
         "vein relief and surface wax texture",
         "internal leaf packing and core shape"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_peppers_purple_beauty",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Purple Beauty pepper",
+      "scientific_name": "Capsicum annuum 'Purple Beauty'",
+      "sources": [
+        {
+          "url": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=2174",
+          "provider": "Cornell Cooperative Extension",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://cucurbitbreeding.wordpress.ncsu.edu/2016/06/03/pepper-m-z/",
+          "provider": "NC State cultivar descriptions",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Compact sturdy plant; fruit at crown and along branches.",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=2174"
+        },
+        {
+          "value": "Four-lobed blocky bell fruit with thick walls; dark purple before red maturity.",
+          "source": "https://cucurbitbreeding.wordpress.ncsu.edu/2016/06/03/pepper-m-z/"
+        },
+        {
+          "value": "Green fruit precedes purple and deep red stages.",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=2174"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": [
+            0.4572,
+            0.508
+          ],
+          "fruit_width_m": 0.0762,
+          "scope": "Cornell descriptive profile; nominal square fruit size",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?variety_id=2174"
+        }
+      ],
+      "dimension_note": "Source-specific dimensions, not universal; leaf size and wall thickness unknown.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole fruiting plant, crown visible",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_peppers_purple_beauty/habit.png"
+        },
+        {
+          "id": "purple_fruit",
+          "camera": "Oblique macro of purple-stage fruit showing four lobes and pedicel",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_peppers_purple_beauty/purple_fruit.png"
+        },
+        {
+          "id": "ripe_fruit",
+          "camera": "Matching oblique macro of separate deep-red mature fruit",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_peppers_purple_beauty/ripe_fruit.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "branch and pedicel attachment",
+        "four-lobed fruit mesh and calyx",
+        "stage-specific skin pigmentation and gloss; exact leaf dimensions"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_peppers_shishito",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Shishito pepper",
+      "scientific_name": "Capsicum annuum 'Shishito'",
+      "sources": [
+        {
+          "url": "https://www.vegvariety.cce.cornell.edu/main/detail.php?filterBy=&variety_id=4785",
+          "provider": "Cornell Cooperative Extension",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.johnnyseeds.com/vegetables/peppers/sweet-peppers/shishito-organic-shishito-pepper-seed-4227G.11.html",
+          "provider": "Johnny's Selected Seeds",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Elongated green fruit with wrinkled skin and thin walls.",
+          "source": "https://www.vegvariety.cce.cornell.edu/main/detail.php?filterBy=&variety_id=4785"
+        },
+        {
+          "value": "Documented open-pollinated supplier selection has large plants and red mature fruit.",
+          "source": "https://www.johnnyseeds.com/vegetables/peppers/sweet-peppers/shishito-organic-shishito-pepper-seed-4227G.11.html"
+        }
+      ],
+      "dimensions": [
+        {
+          "fruit_length_m": [
+            0.0762,
+            0.1016
+          ],
+          "fruit_width_m": 0.0254,
+          "scope": "Cornell descriptive profile",
+          "source": "https://www.vegvariety.cce.cornell.edu/main/detail.php?filterBy=&variety_id=4785"
+        },
+        {
+          "fruit_length_m": [
+            0.0762,
+            0.0889
+          ],
+          "scope": "Johnny's named open-pollinated selection average",
+          "source": "https://www.johnnyseeds.com/vegetables/peppers/sweet-peppers/shishito-organic-shishito-pepper-seed-4227G.11.html"
+        }
+      ],
+      "dimension_note": "Shishito named type varies by selection; do not substitute Shishimai hybrid; plant height unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole plant; provisional architecture pending review",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_peppers_shishito/habit.png"
+        },
+        {
+          "id": "green_fruit",
+          "camera": "Oblique macro of green fruit with irregular longitudinal wrinkles",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_peppers_shishito/green_fruit.png"
+        },
+        {
+          "id": "ripe_fruit",
+          "camera": "Matching oblique macro of separate red mature fruit",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_peppers_shishito/ripe_fruit.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "irregular fruit surface relief and tapered mesh",
+        "calyx and pedicel attachment",
+        "leaf dimensions and branch architecture; calibrated plant height"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
