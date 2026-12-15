@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-14-lacinato-redbor-001",
+    "last_batch": "2026-12-14-waltham29-001",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -32,7 +32,8 @@
       "starter_snap_beans_provider",
       "starter_snap_beans_dragon_tongue",
       "starter_brassicas_lacinato_kale",
-      "starter_brassicas_redbor_kale"
+      "starter_brassicas_redbor_kale",
+      "starter_brassicas_waltham_29_broccoli"
     ],
     "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources."
   },
@@ -68,7 +69,8 @@
       "Label green and ripe fruit as distinct maturity stages; use matching neutral illumination and never display an uncalibrated scale bar.",
       "For named cultivars with multiple strains, identify the documented form in the catalog; distinguish cooked color from living developmental stages.",
       "Keep dry seed macros distinct from immature edible pods; preserve documented irregular markings without copying supplier photographs or implying exact pattern geometry.",
-      "For leaf macros distinguish actual modeled surface relief from normal-map shading; label Lacinato as a cultivar group and avoid implying a single uniform strain."
+      "For leaf macros distinguish actual modeled surface relief from normal-map shading; label Lacinato as a cultivar group and avoid implying a single uniform strain.",
+      "Label postharvest lateral shoots separately and identify source-specific strain variation; do not imply all Waltham 29 strains produce lateral shoots."
     ]
   },
   "jobs": [
@@ -2253,6 +2255,106 @@
         "ruffled blade geometry with nonintersecting margins",
         "petiole attachment and venation",
         "temperature-dependent pigment variation without invented thresholds"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_brassicas_waltham_29_broccoli",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Waltham 29 broccoli",
+      "scientific_name": "Brassica oleracea 'Waltham 29'",
+      "sources": [
+        {
+          "url": "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=5471",
+          "provider": "Cornell Cooperative Extension",
+          "accessed": "2026-12-14"
+        },
+        {
+          "url": "https://cucurbitbreeding.wordpress.ncsu.edu/2016/05/24/broccoli/",
+          "provider": "NC State cultivar descriptions",
+          "accessed": "2026-12-14"
+        },
+        {
+          "url": "https://www.burpee.com/products/broccoli-waltham-29-prod002005",
+          "provider": "Burpee",
+          "accessed": "2026-12-14"
+        },
+        {
+          "url": "https://fedcoseeds.com/seeds/waltham-29-broccoli-3320",
+          "provider": "Fedco",
+          "accessed": "2026-12-14"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Compact habit, dark blue-green heads.",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=5471"
+        },
+        {
+          "value": "Small buds and substantial lateral shoots in historical description.",
+          "source": "https://cucurbitbreeding.wordpress.ncsu.edu/2016/05/24/broccoli/"
+        },
+        {
+          "value": "Long stalks and lateral shoots in supplier description.",
+          "source": "https://www.burpee.com/products/broccoli-waltham-29-prod002005"
+        },
+        {
+          "value": "Fedco reports a strain with loose heads and no lateral shoots; do not generalize side shoot abundance.",
+          "source": "https://fedcoseeds.com/seeds/waltham-29-broccoli-3320"
+        }
+      ],
+      "dimensions": [
+        {
+          "height_m": 0.508,
+          "scope": "Cornell profile",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=5471"
+        },
+        {
+          "height_m": 0.762,
+          "head_diameter_m": [
+            0.1016,
+            0.1524
+          ],
+          "scope": "Burpee supplier profile; not universal",
+          "source": "https://www.burpee.com/products/broccoli-waltham-29-prod002005"
+        }
+      ],
+      "dimension_note": "Use Cornell height for preview and label source-specific variation; bud and leaf dimensions unverified.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole plant before central head harvest",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_brassicas_waltham_29_broccoli/habit.png"
+        },
+        {
+          "id": "head",
+          "camera": "Oblique macro of unopened clustered buds, no invented microscopic detail",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_brassicas_waltham_29_broccoli/head.png"
+        },
+        {
+          "id": "side_shoot",
+          "camera": "Macro of lateral shoot attachment on documented side-shoot-producing form, separate postharvest stage",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_brassicas_waltham_29_broccoli/side_shoot.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "branching inflorescence and bud clustering",
+        "leaf venation and stalk attachment",
+        "lateral shoot geometry and cultivar strain variation"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
