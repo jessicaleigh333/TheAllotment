@@ -8,6 +8,7 @@ var simulation_time := 0
 var last_hour := -1
 const CONDITIONS := ["Sunny", "Partly cloudy", "Cloudy", "Light showers", "Rainy", "Breezy"]
 const Live := preload("res://features/weather/live_weather_client.gd")
+const SeasonalRain := preload("res://features/weather/seasonal_rain.gd")
 var live: Node
 
 func _ready() -> void:
@@ -48,24 +49,22 @@ func daily_weather(day: int) -> Dictionary:
 	var low := snappedf(high - random.randf_range(5.0, 9.0), 0.1)
 	var rain_chance: int = [5, 15, 30, 65, 90, 20][condition_index] + random.randi_range(-4, 4)
 	var wind := random.randi_range(5, 15) if condition_index != 5 else random.randi_range(18, 29)
-	# Separate stream preserves all existing v1 temperatures/conditions/wind draws.
+	# Separate stream preserves v1 temperature/wind draws; rain now follows a
+	# monthly estimated climate profile rather than uniform rainy-day categories.
 	var rain := rain_hours(day,condition_index)
 	var total := 0.0
 	for amount in rain: total += amount
+	# Owner-authorized approximate seasonal wet days replace uniform daily rain.
+	if total>0: condition_index = 4 if total>=12 else 3
+	elif condition_index in [3,4]: condition_index = 2
+	rain_chance = 85 if total>0 else 10
 	var direction := RandomNumberGenerator.new()
 	direction.seed = hash("allotment-weather-wind-v1:%d:%d" % [neighborhood_seed,day])
 	return {"day": day, "date": "%04d-%02d-%02d" % [date.year,date.month,date.day], "weekday": ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][date.weekday], "condition": CONDITIONS[condition_index], "condition_index": condition_index, "high_c": high, "low_c": low, "rain_chance": clampi(rain_chance,0,100), "wind_kmh": wind,
-		"rainfall_mm":total,"wind_direction_degrees":direction.randf_range(0,360),"source":"simulated_neighborhood","weather_model":"allotment-weather-v1+rain-wind-v1"}
+		"rainfall_mm":total,"wind_direction_degrees":direction.randf_range(0,360),"source":"simulated_neighborhood","weather_model":"allotment-weather-v1+"+SeasonalRain.VERSION,"calibration":"seasonal_estimate_unvalidated"}
 
-func rain_hours(day: int, condition: int) -> Array[float]:
-	var random := RandomNumberGenerator.new()
-	random.seed = hash("allotment-weather-rain-v1:%d:%d" % [neighborhood_seed,day])
-	var result: Array[float] = []
-	for hour in 24:
-		var wet := random.randf()<(.6 if condition==3 else .9)
-		var rate := random.randf_range(.2,2.0) if condition==3 else random.randf_range(1,4.5)
-		result.append(snappedf(rate,.01) if wet and condition in [3,4] else 0.0)
-	return result
+func rain_hours(day: int, _condition: int = 0) -> Array[float]:
+	return SeasonalRain.hours(day,neighborhood_seed)
 
 func current_weather() -> Dictionary:
 	if use_system_clock and live!=null:
@@ -78,13 +77,13 @@ func source_description() -> String:
 		var value: Dictionary = live.current(timestamp())
 		if not value.is_empty(): return ("Live regional model" if value.live_status=="live" else "Cached regional forecast")+" · Open-Meteo · fetched "+Time.get_datetime_string_from_unix_time(value.fetched_at)+" UTC · weather time "+Time.get_datetime_string_from_unix_time(value.weather_time)+" UTC"
 		return "Live weather unavailable · simulated offline fallback. "+live.status
-	return "Simulated neighborhood weather · no live connection."
+	return "Simulated seasonal weather · approximate rainfall trends, not measured history · no live connection."
 
 func source_badge() -> String:
 	if use_system_clock and live!=null:
 		var value: Dictionary = live.current(timestamp())
 		if not value.is_empty(): return ("Live regional model" if value.live_status=="live" else "Cached regional forecast")+" · Open-Meteo"
-	return "Offline · simulated neighborhood weather"
+	return "Offline · approximate seasonal weather"
 
 func weather_at(now: int) -> Dictionary:
 	var day := floori(now / 86400.0)

@@ -8,6 +8,7 @@ func _initialize() -> void:
 	call_deferred("verify")
 
 func verify() -> void:
+	verify_seasonal_trends()
 	var provider := Weather.new()
 	var day := 20500
 	var wet_day := -1
@@ -107,3 +108,31 @@ func verify() -> void:
 	world.free()
 	print("PASS weather: deterministic simulated rain rates/amounts, partial/bounded history, moving capped rain, authored roof shelter, wind/overcast/audio, preferences and unchanged clock/growth/save state")
 	quit()
+
+
+func verify_seasonal_trends() -> void:
+	var climate = Weather.SeasonalRain
+	var totals: Array[float] = []
+	var wet: Array[int] = []
+	totals.resize(12)
+	totals.fill(0.0)
+	wet.resize(12)
+	wet.fill(0)
+	var first := int(Time.get_unix_time_from_datetime_string("1991-01-01T00:00:00"))/86400
+	var end := int(Time.get_unix_time_from_datetime_string("2031-01-01T00:00:00"))/86400
+	for day in range(first,end):
+		var month := int(Time.get_datetime_dict_from_unix_time(day*86400).month)-1
+		var hours: Array[float] = climate.hours(day,20261013)
+		assert(hours.size()==24)
+		var amount := 0.0
+		for rate in hours:
+			assert(is_finite(rate) and rate>=0 and rate<50)
+			amount += rate
+		totals[month] += amount
+		if amount>0: wet[month] += 1
+	for month in 12:
+		assert(absf(totals[month]/40-climate.MONTHLY_MM[month])<climate.MONTHLY_MM[month]*.25)
+		assert(absf(wet[month]/40.0-climate.WET_DAYS[month])<climate.WET_DAYS[month]*.25)
+	var leap := int(Time.get_unix_time_from_datetime_string("2028-02-29T00:00:00"))/86400
+	assert(climate.hours(leap,123)==climate.hours(leap,123))
+	assert(climate.hours(leap,123)!=climate.hours(leap+1,123) or climate.hours(leap+1,123)!=climate.hours(leap+2,123))
