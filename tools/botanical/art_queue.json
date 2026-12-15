@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-15-peppers-001",
+    "last_batch": "2026-12-15-cucumber-001",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -36,7 +36,8 @@
       "starter_brassicas_waltham_29_broccoli",
       "starter_brassicas_red_acre_cabbage",
       "starter_peppers_purple_beauty",
-      "starter_peppers_shishito"
+      "starter_peppers_shishito",
+      "starter_cucurbits_marketmore_76_cucumber"
     ],
     "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources."
   },
@@ -75,7 +76,8 @@
       "For leaf macros distinguish actual modeled surface relief from normal-map shading; label Lacinato as a cultivar group and avoid implying a single uniform strain.",
       "Label postharvest lateral shoots separately and identify source-specific strain variation; do not imply all Waltham 29 strains produce lateral shoots.",
       "For cabbage sections distinguish measured trial specimens from universal cultivar dimensions; require internal leaf packing review before publication.",
-      "For wrinkled pepper fruit distinguish modeled relief from texture shading; label purple and red maturity stages separately and retain selection-specific dimensions."
+      "For wrinkled pepper fruit distinguish modeled relief from texture shading; label purple and red maturity stages separately and retain selection-specific dimensions.",
+      "Label edible cucumber harvest stage separately from seed maturity; distinguish trained vine habit from intrinsic vine length and require calibrated spine macro scale."
     ]
   },
   "jobs": [
@@ -2619,6 +2621,83 @@
         "irregular fruit surface relief and tapered mesh",
         "calyx and pedicel attachment",
         "leaf dimensions and branch architecture; calibrated plant height"
+      ],
+      "review_status": "source_checked_spec_pending_geometry_and_owner_review",
+      "asset_status": "not_rendered",
+      "asset_provenance": null
+    },
+    {
+      "plant_record_id": "starter_cucurbits_marketmore_76_cucumber",
+      "record_source": "the-allotment-garden-world-v-02/data/botanical/01_scientific_records/starter_named_varieties_batch_001.json",
+      "display_name": "Marketmore 76 cucumber",
+      "scientific_name": "Cucumis sativus 'Marketmore 76'",
+      "sources": [
+        {
+          "url": "https://cucurbitbreeding.wordpress.ncsu.edu/2016/06/01/cucumber-j-r/",
+          "provider": "NC State Cucurbit Breeding",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=687",
+          "provider": "Cornell Cooperative Extension",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "traits": [
+        {
+          "value": "Vigorous vine bearing straight dark green slicing fruit with slight taper and white spines.",
+          "source": "https://cucurbitbreeding.wordpress.ncsu.edu/2016/06/01/cucumber-j-r/"
+        },
+        {
+          "value": "Open-pollinated vining selection.",
+          "source": "https://vegvariety.cce.cornell.edu/main/detail.php?filterBy=0&variety_id=687"
+        }
+      ],
+      "dimensions": [
+        {
+          "fruit_length_m": [
+            0.2032,
+            0.2286
+          ],
+          "fruit_width_m": 0.05715,
+          "scope": "NC State cultivar description; edible harvest stage",
+          "source": "https://cucurbitbreeding.wordpress.ncsu.edu/2016/06/01/cucumber-j-r/"
+        }
+      ],
+      "dimension_note": "Vine length, leaf size and spine spacing unverified; harvest stage is not seed maturity.",
+      "shots": [
+        {
+          "id": "habit",
+          "camera": "Orthographic three-quarter whole vine, trained support explicitly labeled; provisional architecture",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_cucurbits_marketmore_76_cucumber/habit.png"
+        },
+        {
+          "id": "fruit",
+          "camera": "Orthographic oblique whole harvest-stage fruit, showing taper",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_cucurbits_marketmore_76_cucumber/fruit.png"
+        },
+        {
+          "id": "skin",
+          "camera": "Oblique macro of white spines and dark green skin; no scale until calibrated",
+          "pixels": [
+            4096,
+            4096
+          ],
+          "file": "starter_cucurbits_marketmore_76_cucumber/skin.png"
+        }
+      ],
+      "geometry_requirements_unverified": [
+        "vine and tendril attachment topology",
+        "leaf shape and dimensions",
+        "spine spacing, length and surface relief"
       ],
       "review_status": "source_checked_spec_pending_geometry_and_owner_review",
       "asset_status": "not_rendered",
