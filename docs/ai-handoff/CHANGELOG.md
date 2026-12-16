@@ -181,3 +181,13 @@
 - Access on main: Inventory/Backpack -> + Create New Item; select listing -> Edit Item -> Save Changes or Save as New Item. The writer targets tracked data/items/catalog.authored.v1.json with stable IDs, safe-update guards and explicit exported-build limitation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- tools/visual_playtest provides actual Compatibility-renderer capture with disposable XDG data/config/cache, automatic private Xvfb or Xorg/dummy display cleanup, strict script/shader failure detection and game-source before/after fingerprints.
+- The external capture driver reuses actual scenes/buttons/menu handlers, checks avatar movement and fixture harvest, opens the official Item Creator without saving it, and distinguishes regular gameplay, inspection cameras, fictional fixture states, standalone avatar editor and staged atrium.
+- docs/screenshots/latest and archive/2026-12-15/162125-305b0c12b6a8 each contain 24 native 1920×1080 PNGs, README/GALLERY and manifest. Game commit 305b0c12b6a89e32acd00cb4bc8cdd0f4d597ff5; tooling commit 67bb97fe19f9ebec44ac0fb09e13de86cbb9f0ea; capture began 2026-12-15T16:21:25.887899Z; game v0.2 is an application-name label, not a formal release version.
+- The visual-playtest Actions workflow renders read-only PR snapshots/artifacts. Accepted main updates use a separate trusted-main job to commit only screenshot documents on docs/visual-playtest-latest and open/update a review PR; no force push or automatic merge. If PR creation is unavailable, committed images remain on that branch.
+- AGENTS.md now requires actual affected-area evidence after significant updates, while docs/screenshots/README.md explains captures, review status, GitHub retrieval, archives and privacy/source isolation. docs/ai-handoff/AGENT_REGISTRY.md records the primary assignment; no subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)

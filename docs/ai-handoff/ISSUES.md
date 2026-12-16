@@ -149,3 +149,12 @@
 - Linux Godot 4.6.3 is the verified runtime; native Windows/Godot 4.7 visual approval and physical-device verification were unavailable here. Umbrella issues remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- Observed visual follow-ups: wax/wick cards reuse lantern artwork; the default unlit night scene is very dark; weather overlay text remains partly visible behind the surface editor; lower-right HUD obscures inspection views; seed thumbnails are visually similar and long forms/harvest controls require scrolling.
+- Avatar appearance workshop lacks normal main-game entry. World Map/social/event/challenge destinations are placeholder panels. The multilevel atrium is a staging scene in this build; existing #45/#66 acquisition/estate integration is separate and unmerged.
+- Private X11 native rendering is verified; shared desktop interaction, native Windows, production GPU performance, final owner art approval and full scientific climate/soil behavior are not claimed.
+- Main-only automatic screenshot publication awaits this workflow merge and actual event. Its branch fallback preserves direct GitHub retrieval if Actions PR creation is unavailable; no repository policy change is required by this task.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)

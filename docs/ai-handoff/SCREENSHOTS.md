@@ -47,3 +47,13 @@
 - [Lantern](evidence/eden/lantern.png) and [matched movement frames](evidence/eden/edges.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- [Actual complete gallery](https://github.com/jessicaleigh333/TheAllotment/blob/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/latest/GALLERY.md)
+- [Actual playable garden](https://github.com/jessicaleigh333/TheAllotment/blob/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/latest/garden-courtyard.png)
+- [Actual greenhouse exterior](https://github.com/jessicaleigh333/TheAllotment/blob/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/latest/greenhouse-exterior.png)
+- [Actual avatar workshop (standalone)](https://github.com/jessicaleigh333/TheAllotment/blob/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/latest/avatar-workshop.png)
+- [Immutable dated archive](https://github.com/jessicaleigh333/TheAllotment/tree/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/archive/2026-12-15/162125-305b0c12b6a8)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)

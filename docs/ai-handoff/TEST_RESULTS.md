@@ -217,3 +217,17 @@
 - No new runtime work was introduced by this merge record; native graphical/physical acceptance remains outstanding.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- PASS — native 1920×1080 garden render and visual inspection before full workflow implementation: Godot 4.6.3 Compatibility/OpenGL, X11, Mesa llvmpipe.
+- PASS — final reusable command captured 24 actual Full HD viewports with fresh fixture profile/config/cache and unchanged tracked game-source fingerprint. Both game and tool source were clean/committed in the final manifest.
+- PASS — actual title/profile, gardens, greenhouse exterior/interior, avatar, shops/seeds, botanical catalog, Backpack, Creator, workshop, weather/rain/night, help, Diary, Settings, surface editor and explicit standalone/staging captures. Actual click-to-walk moved the avatar; the fixture basil was harvested through the existing store.
+- PASS — all 24 final PNGs inspected; full gallery and dated archive pass image decode/dimension/hash/source/coverage validation. No script/shader failure or missing-texture checkerboard observed; expected unsupported VSync warning retained.
+- PASS — six meaningful gallery tests: preserve old archive on refresh, reject overwrite, preserve latest after invalid capture, reject dirty/headless/missing-core/traversal inputs, preserve pending visual-review semantics, and refuse interrupted publication without inspection.
+- PASS — GitHub connector fetched the manifest and actual base64 PNGs, including the full-HD playable garden. Whitespace-normalized transport displayed correctly; returned blob SHAs matched committed files (atrium 7043f8084b69ce5d96daba235c7bb56f2827c05c, garden 9f9b76d90f33063020cdf4ffa587fb8cf6021490).
+- PASS — no changes to game project files relative to origin/main on this independent workflow branch; shell syntax, generated handoff and whitespace checks. Existing older screenshot evidence remains untouched.
+- Resolved setup limits: this Cloud image lacks Xvfb/sudo/package helper, so the reusable launcher successfully used its existing private Xorg/dummy stack. One preliminary standalone parser check hit a sandbox log error; final import/render checks use the isolated launcher and no player save was changed.
+- LIMIT — GitHub administration permission lookup returned 403; no repository settings were changed. Trusted-main automated publication cannot be exercised before workflow review/merge. Local publication/archive behavior is verified, and final PR CI must be checked separately.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)

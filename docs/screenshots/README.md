@@ -64,6 +64,8 @@ Default-branch `docs/screenshots/latest/` represents the last merged gallery. Th
 1. Read `docs/screenshots/latest/README.md` and `manifest.json` from the intended branch. Check the full game commit and whether the set is development, accepted main, fixture, standalone or staging.
 2. Fetch the linked PNG/raw file for the feature being reviewed. `GALLERY.md` provides a browsable image list. Every PNG has a SHA-256 hash in the manifest and remains the original viewport export.
 3. For the newest automated snapshots before their PR merges, use branch `docs/visual-playtest-latest`, path `docs/screenshots/latest/`. For historical comparisons, use `docs/screenshots/archive/` and each set's own manifest. The archive index gives dates and commits.
+A verified GitHub-connector retrieval uses `fetch_file` with repository `jessicaleigh333/TheAllotment`, the PNG path, the known branch/ref and `encoding="base64"`. Remove whitespace from the returned base64 transport before forwarding it as PNG image content. Both the full-HD garden and atrium PNGs were retrieved and viewed from GitHub successfully; returned blob SHAs matched the committed files. Fetching metadata as UTF-8 first avoids guessing image paths or source versions.
+
 4. Describe visible evidence separately from inferred causes or untested functionality. Link a dated image when suggesting a fix, then recapture after the change. Final owner art approval is separate from a successful render or Codex review.
 
 ## Save and gameplay protection

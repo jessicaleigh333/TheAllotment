@@ -147,3 +147,14 @@
 - Continue #60/#74 next; starter moisture/greenhouse estimates and the local production loop are not a completed scientific simulation or full manufacturing/studio implementation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- Use actual original viewport exports, never generated art, altered screenshots or a headless assertion. Default Full HD; record exact game/tool commits, source fingerprints, UTC time, renderer, dimensions, file hashes and fixture context alongside each set.
+- Keep the capture workflow independent of gameplay code and use the selected existing checkout. Initial newest tested development build is #84 at 305b0c1; main remains a separate accepted baseline. Standalone/staging previews are explicitly labelled, not misrepresented as integrated routes.
+- Every coherent run is copied to immutable dated archive plus latest; invalid/dirty/incomplete runs never replace the old latest. Preserve existing historical evidence. Automated sets remain review pending until actually inspected; final owner art approval is separate.
+- Automatic jobs use read-only PR capture and a separate trusted-main publishing permission scope. No pull_request_target, automatic game merge, shared desktop modification, player-data copy or Actions-setting broadening.
+- After significant updates, refresh actual affected-area evidence with the task PR; CI artifacts alone do not silently update a feature branch gallery. Default-branch latest is the last merged gallery; docs/visual-playtest-latest can contain a newer automated/unreviewed set.
+- Future ChatGPT sessions should read manifest/README on the intended branch, retrieve PNGs using GitHub encoding=base64 and remove transport whitespace before image display, then compare dated archives and state observations separately from inferences.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
