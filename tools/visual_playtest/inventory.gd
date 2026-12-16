@@ -216,6 +216,10 @@ func guides() -> void:
 func staging() -> void:
 	var scenes := ["ground_cover_demo","ground_cover_night","asset_staging","plant_scale_studio","garden_art_gallery","woody_growth_showcase","french_garden_showcase","roman_building_showcase","enchanted_garden_showcase","rustic_garden_showcase","woodland_gathering_showcase","climbing_vine_showcase","greenhouse_atrium_study"]
 	for i in scenes.size():
+		var wanted := entries.has("AL-06-%03d" % (30+i))
+		if scenes[i]=="woody_growth_showcase":
+			for suffix in ["050","051","052"]: wanted = wanted or entries.has("AL-06-"+suffix)
+		if not wanted: continue
 		var node = mount("res://staging/"+scenes[i]+".tscn")
 		await take("06-%03d" % (30+i))
 		if scenes[i]=="woody_growth_showcase":
@@ -227,10 +231,11 @@ func staging() -> void:
 			await dropdown(node.stage_choice,"06-052")
 		node.free()
 		await frames(3)
-	var old = mount("res://scenes/plant_catalog.tscn")
-	await take("06-053")
-	old.free()
-	await frames(3)
+	if entries.has("AL-06-053"):
+		var old = mount("res://scenes/plant_catalog.tscn")
+		await take("06-053")
+		old.free()
+		await frames(3)
 
 func run() -> void:
 	assert(OS.get_environment("ALLOTMENT_VISUAL_ISOLATED")=="1")
@@ -383,14 +388,16 @@ func gardening() -> void:
 	await take("03-029")
 	world.garden_lighting.set_night_amount(0)
 	# Existing stack model and support validator; no scene geometry is modified.
-	assert(session.begin("roman_plinth","courtyard"))
-	var point := Vector2(-4,7)
+	assert(session.begin("roman_plinth","garden"))
+	var point := Vector2(0,55)
 	assert(session.place_at(point))
 	var block: Dictionary = session.store.data.placed[-1]
 	var elevation: float = Store.Stack.size(block.id).y
+	session.finish()
+	assert(session.begin("fluted_column_drum","garden"))
 	assert(session.place_at(point,elevation,[block.uid]))
 	session.finish()
-	pose(Vector3(-4,.5,7),5,.3,.5)
+	pose(session.areas.garden.to_global(Vector3(0,.7,55)),5,.3,.5)
 	await take("03-030")
 	world.open_ground_editor()
 	var editor = world.ground_editor_session
@@ -409,8 +416,8 @@ func gardening() -> void:
 	await take("03-052")
 	editor.panel.scroll.scroll_vertical = 0
 	editor.panel._select_tool("line")
-	editor._click(Vector2(-7,50))
-	editor._click(Vector2(-7,58))
+	editor._click(Vector2(-7,65))
+	editor._click(Vector2(-7,70))
 	await take("03-053")
 	editor._action("undo")
 	await take("03-054")

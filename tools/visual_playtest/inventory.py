@@ -37,10 +37,16 @@ def capture(args):
     if out.exists() and any(out.iterdir()): raise ValueError('Use a new/empty run directory.')
     out.mkdir(parents=True,exist_ok=True)
     before=base.source(repo,[project_path]); workflow=base.source(base.ROOT,['tools/visual_playtest','.github/workflows/visual-playtest.yml'])
-    if args.branch_label: before['branch']=args.branch_label
+    if args.branch_label:
+        ref='refs/remotes/origin/'+args.branch_label
+        if base.git(repo,'rev-parse','--verify',ref)!=before['commit']:raise ValueError('Branch label does not match the checked-out commit.')
+        before['branch']=args.branch_label
     started=datetime.now(timezone.utc).isoformat().replace('+00:00','Z')
     with tempfile.TemporaryDirectory(prefix='inventory-',dir=out.parent) as tmp:
         temp=Path(tmp); project=temp/'project'
+        driver=temp/'driver'
+        shutil.copytree(Path(__file__).parent,driver,ignore=shutil.ignore_patterns('__pycache__'))
+        if base.source(base.ROOT,['tools/visual_playtest','.github/workflows/visual-playtest.yml'])!=workflow:raise RuntimeError('Capture tooling changed while freezing driver snapshot.')
         # Creator saves exercise the real res:// writer, but only inside this copy.
         shutil.copytree(original,project,ignore=shutil.ignore_patterns('.godot','.git','*.tmp','core.*'))
         env=dict(os.environ,ALLOTMENT_VISUAL_ISOLATED='1',LIBGL_ALWAYS_SOFTWARE='1',LP_NUM_THREADS='2')
@@ -51,7 +57,7 @@ def capture(args):
         if imported.returncode or 'SCRIPT ERROR' in imported.stdout: raise RuntimeError('Import failed: '+imported.stdout[-5000:])
         with base.graphics(env,1920,1080) as (display_env,display_kind):
             with (out/'render.log').open('w') as log:
-                proc=subprocess.Popen(['godot','--path',str(project),'--rendering-method','gl_compatibility','--audio-driver','Dummy','--resolution','1920x1080','--script',str(Path(__file__).with_name('launcher_inventory.gd' if args.source=='launcher' else 'inventory.gd')),'--',str(out),str(job)],env=display_env,stdout=log,stderr=subprocess.STDOUT)
+                proc=subprocess.Popen(['godot','--path',str(project),'--rendering-method','gl_compatibility','--audio-driver','Dummy','--resolution','1920x1080','--script',str(driver/('launcher_inventory.gd' if args.source=='launcher' else 'inventory.gd')),'--',str(out),str(job)],env=display_env,stdout=log,stderr=subprocess.STDOUT)
                 deadline=time.monotonic()+args.timeout
                 try:
                     while proc.poll() is None:
@@ -100,7 +106,7 @@ def validate(folder,allow_dirty=False):
 
 def documents(m):
     shots={s['id']:s for s in m['captures']}
-    lines=['# The Allotment — visual review inventory','',f'Published capture assembly: **{m["captured_at"]}**. {len(shots)} actual **1920 × 1080** PNGs. Each row retains its own source branch, full commit, capture date and review status; partial refreshes do not relabel old images.','', 'Use permanent IDs in revision requests. Numbered categories and IDs never change; missing features have reserved IDs and no fabricated PNG. Screens are actual game viewports exported without resizing/retouching. Test saves and the project copy are disposable. Mature plants, money, camera, lighting and weather are explicit fixtures; a screenshot alone does not establish end-to-end acceptance.','',f'Godot {m["engine"]} · {m["renderer"]} · {m["adapter"]} · {m["display_kind"]}. Garden label: v0.2, not a formal release version; standalone launcher: v1.0.0.','', '[Manifest / per-image hashes](manifest.json) · [Workflow](../README.md) · [Archive](../archive/README.md)','']
+    lines=['# The Allotment — visual review inventory','',f'Published capture assembly: **{m["captured_at"]}**. {len(shots)} actual **1920 × 1080** PNGs. Each row retains its own source branch, full commit, capture date and review status; partial refreshes do not relabel old images.','', 'Use permanent IDs in revision requests. Numbered categories and IDs never change; missing features have reserved IDs and no fabricated PNG. Screens are actual game viewports exported without resizing/retouching. Test saves and the project copy are disposable. Mature plants, money, camera, lighting and weather are explicit fixtures; a screenshot alone does not establish end-to-end acceptance.','',f'Godot {m["engine"]} · {m["renderer"]} · {m["adapter"]} · {m["display_kind"]}. Garden label: v0.2, not a formal release version; standalone launcher: v1.0.0.','', f'[Manifest / per-image hashes](manifest.json) · [Workflow](https://github.com/jessicaleigh333/TheAllotment/blob/{m["workflow"]["commit"]}/docs/screenshots/README.md) · Archives are preserved alongside latest in docs/screenshots/archive','']
     for category in dict.fromkeys(r['category'] for r in registry()):
         lines += ['## '+category,'','| ID / image | Screen / purpose | Access | Implementation | Known issues / fixture scope | Source / captured UTC |','| --- | --- | --- | --- | --- | --- |']
         for r in registry():
@@ -187,7 +193,7 @@ def refresh_smoke(args):
     for old in m['captures']:
         key=SMOKE_IDS[old['id']];row=rows[key];file=row['category']+'/'+key+'.png'
         (out/file).parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(args.run/old['file'],out/file)
-        shot=dict(old);shot.update(row,id=key,file=file,game=m['game'],workflow=m['workflow'],captured_at=m['captured_at'],review={'status':'pending'});shots.append(shot)
+        shot=dict(old);shot.update(row,id=key,file=file,game=m['game'],workflow=m['workflow'],captured_at=old.get('captured_at',m['captured_at']),game_version=m['game_version'],review={'status':'pending'});shots.append(shot)
     # The legacy smoke driver never presses official Save; it runs original source
     # with isolated XDG directories. Distinguish that from copied-project full audits.
     m.update(schema=2,project_copy=False,source_protection='read-only smoke; original before/after fingerprint verified',captures=shots,scope='automated smoke subset')
