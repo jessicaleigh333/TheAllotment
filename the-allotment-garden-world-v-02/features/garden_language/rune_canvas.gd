@@ -5,6 +5,7 @@ var codes := PackedInt32Array()
 const CELL := Vector2(30, 55)
 const PAD := 12.0
 const INK := Color("#b9d3a1")
+const VEIN := Color("#526b49")
 func set_codes(value: PackedInt32Array) -> void:
 	codes = value
 	_refresh()
@@ -32,6 +33,38 @@ func _draw() -> void:
 				continue
 			var y := 7.0 + (bit / 2) * 12.0
 			var side := -1.0 if bit % 2 == 0 else 1.0
-			var base := o + Vector2(0, y + 5)
-			var tip := o + Vector2(side * 10, y - 3)
-			draw_colored_polygon(PackedVector2Array([base, o + Vector2(side * 10, y + 4), tip, o + Vector2(side * 3, y - 2)]), INK)
+			_draw_leaf(o + Vector2(0, y), side)
+
+## The original attachment, outer tip, stem, bit positions and code mapping
+## are unchanged. Only the silhouette and engraved veins are refined.
+static func leaf_outline(side: float) -> PackedVector2Array:
+	var points := PackedVector2Array()
+	var curves := [
+		[Vector2(0, 5), Vector2(3, 6), Vector2(8.5, 6), Vector2(9.6, 2.2)],
+		[Vector2(9.6, 2.2), Vector2(10, 0.8), Vector2(9.7, -1.5), Vector2(10, -3)],
+		[Vector2(10, -3), Vector2(8.2, -2.1), Vector2(5.1, -3), Vector2(3, -1.1)],
+		[Vector2(3, -1.1), Vector2(0.9, 0.8), Vector2(1.5, 3.2), Vector2(0, 5)]
+	]
+	for curve in curves:
+		for step in range(9):
+			var t := float(step) / 8.0
+			var a: Vector2 = curve[0]
+			var p: Vector2 = a.bezier_interpolate(curve[1], curve[2], curve[3], t)
+			points.append(Vector2(p.x * side, p.y))
+	return points
+
+func _draw_leaf(origin: Vector2, side: float) -> void:
+	var points := leaf_outline(side)
+	for i in points.size():
+		points[i] += origin
+	draw_colored_polygon(points, INK)
+	draw_polyline(points, INK, 0.6, true)
+	# Delicate curved midrib and two tiny secondary veins.
+	var midrib := PackedVector2Array()
+	for step in range(9):
+		var t := float(step) / 8.0
+		var p := Vector2(1.4, 4.0).bezier_interpolate(Vector2(4.5, 3.0), Vector2(7.8, 0.5), Vector2(9.3, -2.0), t)
+		midrib.append(origin + Vector2(p.x * side, p.y))
+	draw_polyline(midrib, VEIN, 0.65, true)
+	draw_line(origin + Vector2(4.5 * side, 2.5), origin + Vector2(4.6 * side, -0.5), VEIN, 0.55, true)
+	draw_line(origin + Vector2(6.4 * side, 1.4), origin + Vector2(8.0 * side, 2.1), VEIN, 0.55, true)

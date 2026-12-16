@@ -30,3 +30,10 @@ Each new entry uses the same reversible script. The vocabulary is fictional, not
 ![Research inscription — programmatically rendered preview, not a gameplay screenshot](research-inscription.png)
 
 Edition 0.2 verified in a disposable Godot 4.8 project on 2026-12-16: vocabulary/roundtrip/invalid input and actual translator scene tests both PASS. Full game integration and native GUI review remain pending.
+
+## Refined leaf-script artwork (0.2)
+Owner requested that every stem, leaf attachment/location, numeric code and vocabulary mapping remain intact while giving the leaf marks curved organic silhouettes and delicately engraved veins. `rune_canvas.gd` now draws a mirrored four-segment Bézier outline, curved midrib and two tiny veins for every active leaf bit. Existing inscriptions decode identically. The earlier research preview depicts the original style. The new comparison is a magnified programmatic preview using the revised geometry, not a native GUI screenshot.
+
+![Original and refined leaf glyphs](leaf-script-refinement.png)
+
+Godot 4.8 isolated vocabulary and translator scene tests PASS; translator verification additionally checks mirrored geometry, exact attachment/tip coordinates and leaf boundary. Native in-game visual review remains pending.
