@@ -211,7 +211,8 @@ def refresh_smoke(args):
     if out.exists() and any(out.iterdir()):raise ValueError('Use empty conversion output.')
     out.mkdir(parents=True,exist_ok=True);rows={r['id']:r for r in registry()};shots=[]
     for old in m['captures']:
-        key=SMOKE_IDS[old['id']];row=rows[key];file=row['category']+'/'+key+'.png'
+        key='AL-01-054' if old['id']=='avatar-workshop' and old.get('kind')=='beta' else SMOKE_IDS[old['id']]
+        row=rows[key];file=row['category']+'/'+key+'.png'
         (out/file).parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(args.run/old['file'],out/file)
         shot=dict(old);shot.update(row,id=key,file=file,game=m['game'],workflow=m['workflow'],captured_at=old.get('captured_at',m['captured_at']),game_version=m['game_version'],review={'status':'pending'});shots.append(shot)
     # The legacy smoke driver never presses official Save; it runs original source

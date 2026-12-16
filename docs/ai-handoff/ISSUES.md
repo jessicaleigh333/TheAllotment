@@ -167,3 +167,12 @@
 - Automatic trusted-main publication still needs the workflow to be reviewed/merged and its first actual publisher event verified. No automatic merge.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:31:37Z · Fourteen hybrid dressing-room views reviewed with targeted correction archives](events/visual-dressing-room-261-tested.json)
+
+- #82's broader wardrobe, production rig/garment art and LOD, remaining approved rooms, optional Dino/runes/ambient/cosmetic interactions and physical-device/platform acceptance remain unfinished.
+- Face zoom crops part of the hat crown; neck/hair joints and simplified trousers/apron remain visible. The side panel covers much of the waterfall. These are recorded for owner art/UI review.
+- For this new build, use the supported dressing_room targeted group. The older comprehensive standalone-avatar scenarios need a deliberate revision-aware migration before running a new full audit against the changed hybrid UI; their original sources remain supported.
+- The gallery is intentionally mixed-source. Weather/seed/estate screenshots from previous audits do not establish those unmerged branches are included in the focused avatar build.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)

@@ -169,3 +169,11 @@
 - The current task is an audit. Missing gameplay, artwork revisions, integration/merge decisions and scientific/native acceptance remain separate work.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:31:37Z · Fourteen hybrid dressing-room views reviewed with targeted correction archives](events/visual-dressing-room-261-tested.json)
+
+- Never reuse or rename the historical standalone avatar IDs. New hybrid views get distinct stable IDs and retain their own branch/source/tool/date/dimension metadata.
+- Preserve first observations in immutable dated archives before replacing affected IDs. Untouched images retain their older source and review; a partial refresh is not a fresh full-project audit.
+- Use actual rendered gameplay as visual evidence. Environment plate art and owner reference concepts are not gameplay screenshots or proof of implemented features.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)

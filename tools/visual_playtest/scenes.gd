@@ -181,7 +181,8 @@ func run() -> void:
 	world.free()
 	await frames(3)
 	var avatar = mount("res://features/avatar/screen.tscn")
-	await snap("avatar-workshop","Standalone avatar appearance workshop","F6 on features/avatar/screen.tscn","standalone","Not exposed by current main-game navigation; no appearance save is performed.")
+	var hybrid: bool = prop(avatar,"interface") != null
+	await snap("avatar-workshop","Hybrid dressing room" if hybrid else "Standalone avatar appearance workshop","Profile or garden → Your garden self · Dressing room" if hybrid else "F6 on features/avatar/screen.tscn","beta" if hybrid else "standalone","Two illustrated stages with an existing live avatar; no appearance save is performed by this smoke capture." if hybrid else "Not exposed by current main-game navigation; no appearance save is performed.")
 	avatar.free()
 	await frames(3)
 	var study = mount("res://staging/greenhouse_atrium_study.tscn")

@@ -245,3 +245,13 @@
 - PASS — GitHub connector retrieved the new 269-row index, 247-image manifest and actual Full HD AL-06-007 PNG; remote blob SHAs matched committed local blobs.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:31:37Z · Fourteen hybrid dressing-room views reviewed with targeted correction archives](events/visual-dressing-room-261-tested.json)
+
+- PASS — 12 Python screenshot workflow tests, including source protection, permanent IDs, invalid/tampered metadata, archive/partial provenance and native larger-image dimensions.
+- PASS — 14 first-run and four targeted-refreshed actual X11/OpenGL PNGs; all opened at original resolution, with RGB spacing and settled lower face/body controls visibly corrected.
+- PASS — latest schema-2 integrity validation for 261 original native PNGs. Historical 24/247-image archives and the first 14-view assembly were unchanged by the targeted refresh.
+- PASS — actual capture assertions cover vault-backed garden entry, shared appearance changes, atomic Save and existing garden visual identity after Save & enter. Separate avatar acceptance/regression results are in PR #90.
+- OBSERVED — unsupported V-Sync was the only dedicated capture diagnostic. The initial 60-frame steady Full HD preview sample took 8.96 seconds on llvmpipe; this is not production-GPU acceptance. Final reporting-head Actions checks remain a live PR check.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)

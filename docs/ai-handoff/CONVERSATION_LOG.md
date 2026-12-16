@@ -123,3 +123,10 @@
 - Codex reused the existing renderer and capture workflow, inspected actual scene access and development branches, captured the implemented UI, and documented missing/inaccessible features rather than fabricating images.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:31:37Z · Fourteen hybrid dressing-room views reviewed with targeted correction archives](events/visual-dressing-room-261-tested.json)
+
+- Owner: asked Codex to inspect available work and begin the next development assignment while retaining the existing screenshot workflow and persistent decisions.
+- Codex: implemented #82's two-room foundation separately in PR #90, then used this existing isolated native workflow to review and publish its actual gameplay, without relabeling the historical avatar captures.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)

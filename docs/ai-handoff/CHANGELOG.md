@@ -199,3 +199,12 @@
 - Added dated rendering/access findings and updated AGENT_REGISTRY.md; no subagents were delegated.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:31:37Z · Fourteen hybrid dressing-room views reviewed with targeted correction archives](events/visual-dressing-room-261-tested.json)
+
+- Added permanent AL-01-054–067 scenarios for French cottage, waterfall terrace, live rotation/face zoom, inline skin colors, hair/current wardrobe/accessories, body/face controls, saved feedback, profile/garden entry, compact layout and saved garden appearance.
+- Archived the first 14-view run in 2026-12-16/162200-inventory, then fixed RGB spacing on the feature branch and settled the capture scroll before a four-ID refresh. Archived the refreshed 261-image assembly in 2026-12-16/162634-inventory.
+- Native Full HD screenshots remain 1920x1080; AL-01-066 is native 1920x1440 with an explicit 960x720 logical UI size and uniform 2x scaling. Added actual-file/manifest dimension verification and an integrity regression for larger images and mismatches.
+- The new revision-specific group is explicitly opt-in via --groups dressing_room or permanent IDs, preserving default older-build capture selection. Source project copies and all data/config/cache roots remain disposable; real player saves and official catalogs are unchanged.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)

@@ -66,3 +66,11 @@
 - [Harvest sale controls AL-04-034](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/latest/04-shops-economy/AL-04-034.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:31:37Z · Fourteen hybrid dressing-room views reviewed with targeted correction archives](events/visual-dressing-room-261-tested.json)
+
+- [Reviewed latest index](https://github.com/jessicaleigh333/TheAllotment/blob/1f4777b07b64853335e5d288c1e98b885d40f73a/docs/screenshots/latest/VISUAL_REVIEW_INDEX.md) — 261 native views with permanent IDs and exact individual provenance.
+- [Corrected inline color editor AL-01-058](https://github.com/jessicaleigh333/TheAllotment/blob/1f4777b07b64853335e5d288c1e98b885d40f73a/docs/screenshots/latest/01-starting/AL-01-058.png).
+- [Compact room AL-01-066](https://github.com/jessicaleigh333/TheAllotment/blob/1f4777b07b64853335e5d288c1e98b885d40f73a/docs/screenshots/latest/01-starting/AL-01-066.png).
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
