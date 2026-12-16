@@ -49,12 +49,17 @@ const DEMO_QR := [
 	"111111101100001010111110101110111",
 ]
 const STARTING_DEMO_RUNES := 500000
+# Machine-local, never shipped in the public project or used to process payments.
+const PRIVATE_PREVIEW_PATH := "user://private_rune_qr_preview.png"
 var demo_balance := STARTING_DEMO_RUNES
 var selected_pack := 0
 var order: Dictionary = {}
 var order_count := 0
 var history: Array[Dictionary] = []
 var owner_view := false
+var private_preview_visible := false
+var private_preview_path := PRIVATE_PREVIEW_PATH
+var private_qr_texture: ImageTexture
 var content: VBoxContainer
 var balance_label: Label
 var status_label: Label
@@ -63,6 +68,10 @@ var serif: SystemFont
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	theme = GardenTheme.build()
+	if FileAccess.file_exists(private_preview_path):
+		var saved := Image.load_from_file(private_preview_path)
+		if _valid_preview_image(saved):
+			private_qr_texture = ImageTexture.create_from_image(saved)
 	serif = SystemFont.new()
 	serif.font_names = PackedStringArray(["Georgia", "DejaVu Serif"])
 	var background := TextureRect.new()
@@ -230,6 +239,40 @@ func _render() -> void:
 	else:
 		_render_player()
 
+func _valid_preview_image(photo: Image) -> bool:
+	return photo != null and not photo.is_empty() and photo.get_width() <= 4096 and photo.get_height() <= 4096
+
+func load_private_preview_photo(path: String) -> bool:
+	# Allow a local image only, and copy to user://, never res:// or Git.
+	var file := FileAccess.open(path, FileAccess.READ)
+	if file == null or file.get_length() > 12 * 1024 * 1024:
+		return false
+	file.close()
+	var photo := Image.load_from_file(path)
+	if not _valid_preview_image(photo):
+		return false
+	if photo.save_png(private_preview_path) != OK:
+		return false
+	private_qr_texture = ImageTexture.create_from_image(photo)
+	return true
+
+func _pick_private_preview_photo() -> void:
+	var dialog := FileDialog.new()
+	dialog.title = "Select your private QR photograph"
+	dialog.file_mode = FileDialog.FILE_MODE_OPEN_FILE
+	dialog.access = FileDialog.ACCESS_FILESYSTEM
+	dialog.filters = PackedStringArray(["*.png, *.jpg, *.jpeg, *.webp ; Images"])
+	add_child(dialog)
+	dialog.file_selected.connect(func(path: String):
+		if load_private_preview_photo(path):
+			private_preview_visible = true
+			_render()
+		else:
+			status_label.text = "Could not load the private photograph. No payment action was taken."
+		dialog.queue_free())
+	dialog.canceled.connect(dialog.queue_free)
+	dialog.popup_centered_ratio(0.75)
+
 func _center_text(value: String, font_size: int, gold := false) -> Label:
 	var label := _label(value, font_size, Color("f4d58d") if gold else Color("fff0cb"))
 	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -277,17 +320,18 @@ func _render_player() -> void:
 		for x in range(DEMO_QR[y].length()):
 			if DEMO_QR[y][x] == "1":
 				pixels.set_pixel(x + 4, y + 4, Color.BLACK)
-	qr.texture = ImageTexture.create_from_image(pixels)
+	var show_private := private_preview_visible and private_qr_texture != null
+	qr.texture = private_qr_texture if show_private else ImageTexture.create_from_image(pixels)
 	qr.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	qr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	qr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	qr.custom_minimum_size = Vector2(180, 180)
 	pay.add_child(qr)
-	pay.add_child(_center_text("Non-payment QR · demo message only", 14))
+	pay.add_child(_center_text("PRIVATE PHOTO PREVIEW · DO NOT PAY" if show_private else "Non-payment QR · demo message only", 14))
 	var selected: Dictionary = PACKS[selected_pack]
 	pay.add_child(_center_text("Selected: " + str(selected.name), 18))
 	pay.add_child(_center_text("Order total  " + _usd(selected.cents), 24, true))
-	pay.add_child(_label("No money is collected in this preview.", 14))
+	pay.add_child(_label("Photo displayed for review only; do not send money. Live payments are disabled." if show_private else "No money is collected in this preview.", 14))
 	if not _is_pending():
 		pay.add_child(_button("Create simulated order", func(): start_order(selected_pack); _render()))
 	if not order.is_empty():
@@ -308,6 +352,19 @@ func _render_steward() -> void:
 	var box := _panel(content)
 	box.add_child(_label("Steward’s Office · simulated approval", 24))
 	box.add_child(_label("Demonstration role only. Production requires protected owner authentication and an authoritative ledger.", 15))
+	box.add_child(_button("Load private QR photograph (this device only)", _pick_private_preview_photo))
+	if private_qr_texture != null:
+		box.add_child(_button("Show in my private preview" if not private_preview_visible else "Return to non-payment QR", func():
+			private_preview_visible = not private_preview_visible
+			_render()))
+		box.add_child(_button("Remove private photograph", func():
+			var err := DirAccess.remove_absolute(ProjectSettings.globalize_path(private_preview_path))
+			if err == OK or err == ERR_DOES_NOT_EXIST:
+				private_qr_texture = null
+				private_preview_visible = false
+				_render()
+			else:
+				status_label.text = "Could not remove the locally saved photo."))
 	if order.is_empty():
 		box.add_child(_label("No demo order. Create one in Player checkout.", 16))
 	else:

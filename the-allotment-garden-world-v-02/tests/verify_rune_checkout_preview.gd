@@ -2,9 +2,24 @@ extends SceneTree
 const Preview := preload("res://features/economy/rune_checkout_preview.gd")
 func _initialize() -> void:
 	var p := Preview.new()
+	var stamp := str(Time.get_ticks_usec())
+	p.private_preview_path = "user://qr_preview_test_" + stamp + ".png"
+	var test_photo := "user://qr_preview_input_test_" + stamp + ".png"
+	var dummy := Image.create(32, 32, false, Image.FORMAT_RGB8)
+	dummy.fill(Color.WHITE)
+	assert(dummy.save_png(test_photo) == OK)
 	root.add_child.call_deferred(p)
 	await process_frame
 	assert(p.demo_balance == 500000)
+	assert(not p.private_preview_visible)
+	assert(p.load_private_preview_photo(test_photo))
+	assert(p.private_qr_texture != null)
+	assert(not p.private_preview_visible)
+	assert(FileAccess.file_exists(p.private_preview_path))
+	assert(not p.load_private_preview_photo("user://nonexistent-preview-test-file.png"))
+	assert(p.demo_balance == 500000)
+	DirAccess.remove_absolute(ProjectSettings.globalize_path(test_photo))
+	DirAccess.remove_absolute(ProjectSettings.globalize_path(p.private_preview_path))
 	assert(not p.approve_order(100))
 	assert(p.start_order(0))
 	assert(not p.start_order(1))
