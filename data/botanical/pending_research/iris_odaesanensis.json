@@ -1,7 +1,7 @@
 {
   "Iris odaesanensis": {
     "research_date": "2026-12-16",
-    "registry_status": "unmatched",
+    "registry_status": "partially_integrated_review_only",
     "verification": "institutional_taxonomy_and_floras",
     "candidate_fields": {
       "scientific_name": {
@@ -282,6 +282,8 @@
     "notes": [
       "Flowering stem height is not mature plant height. Habitat does not establish cultivation tolerances.",
       "Kew notes alternate taxonomic treatment as Iris minutoaurea; check this name separately for possible overlapping concepts, without treating all I. minutoaurea records as synonyms."
-    ]
+    ],
+    "plant_id": "species-iris-odaesanensis",
+    "integration_note": "Core profile and registry added; detailed candidate fields retained for schema mapping. Distinct taxon treatment supported by https://pubmed.ncbi.nlm.nih.gov/36142840/."
   }
 }
