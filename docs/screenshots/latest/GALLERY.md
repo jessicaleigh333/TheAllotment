@@ -306,6 +306,30 @@ Login / Create Account or garden exploration controls → Your garden self · Dr
 
 ![AL-01-067](01-starting/AL-01-067.png)
 
+## AL-01-068 — Avatar fit: bare-head and neckline
+
+Dressing room → Accessories; remove hat for head/neck inspection, rotate for side/rear, use Idle / walk for the existing animation.
+
+![AL-01-068](01-starting/AL-01-068.png)
+
+## AL-01-069 — Avatar fit: profile and shoulder
+
+Dressing room → Accessories; remove hat for head/neck inspection, rotate for side/rear, use Idle / walk for the existing animation.
+
+![AL-01-069](01-starting/AL-01-069.png)
+
+## AL-01-070 — Avatar fit: rear shoulder strap
+
+Dressing room → Accessories; remove hat for head/neck inspection, rotate for side/rear, use Idle / walk for the existing animation.
+
+![AL-01-070](01-starting/AL-01-070.png)
+
+## AL-01-071 — Avatar fit: walking trousers and apron
+
+Dressing room → Accessories; remove hat for head/neck inspection, rotate for side/rear, use Idle / walk for the existing animation.
+
+![AL-01-071](01-starting/AL-01-071.png)
+
 ## AL-02-001 — Entire allotment overhead
 
 Enter main.tscn; garden camera / lighting / weather preview.
