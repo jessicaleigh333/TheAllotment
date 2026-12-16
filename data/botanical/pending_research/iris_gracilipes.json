@@ -1,0 +1,240 @@
+{
+  "Iris gracilipes": {
+    "research_date": "2026-12-16",
+    "registry_status": "unmatched",
+    "verification": "source_checked",
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris gracilipes A.Gray",
+        "sources": [
+          "https://powo.science.kew.org/taxon/438653-1"
+        ],
+        "verification": "source_supported"
+      },
+      "common_name": {
+        "value": "Japanese dwarf iris",
+        "sources": [
+          "https://gardens.si.edu/collections/explore/ead_component/sova-aag-gca-arc-ref234"
+        ],
+        "verification": "source_supported"
+      },
+      "japanese_name": {
+        "value": "ヒメシャガ",
+        "sources": [
+          "https://ikilog.biodic.go.jp/rl_rdb/d/118.html"
+        ],
+        "verification": "source_supported"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "sources": [
+          "https://powo.science.kew.org/taxon/438653-1"
+        ],
+        "verification": "source_supported"
+      },
+      "synonyms": {
+        "value": [
+          "Evansia gracilipes (A.Gray) Klatt",
+          "Rodionenkoa gracilipes (A.Gray) M.B.Crespo, Mart.-Azorín & Mavrodiev"
+        ],
+        "sources": [
+          "https://powo.science.kew.org/taxon/438653-1"
+        ],
+        "verification": "source_supported"
+      },
+      "native_range": {
+        "value": "Japan (endemic)",
+        "sources": [
+          "https://ikilog.biodic.go.jp/rl_rdb/d/118.html"
+        ],
+        "verification": "source_supported"
+      },
+      "biome": {
+        "value": "temperate",
+        "sources": [
+          "https://powo.science.kew.org/taxon/438653-1"
+        ],
+        "verification": "source_supported"
+      },
+      "habit": {
+        "value": "rhizomatous herbaceous perennial",
+        "sources": [
+          "https://powo.science.kew.org/taxon/438653-1",
+          "https://ikilog.biodic.go.jp/rl_rdb/d/118.html"
+        ],
+        "verification": "source_supported"
+      },
+      "flowering_stem_height": {
+        "value": [
+          15,
+          30
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://www.pref.kyoto.jp/kankyo/rdb/bio/db/flo0160.html"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_length": {
+        "value": [
+          20,
+          40
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://ikilog.biodic.go.jp/rl_rdb/d/118.html"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_tip": {
+        "value": "drooping",
+        "sources": [
+          "https://biodiversity.pref.fukuoka.lg.jp/rdb/rdbs/detail/202400261"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_texture": {
+        "value": "thin, leathery, matte",
+        "sources": [
+          "https://www.pref.kyoto.jp/kankyo/rdb/bio/db/flo0160.html"
+        ],
+        "verification": "source_supported"
+      },
+      "foliage_seasonality": {
+        "value": "dies back in winter",
+        "sources": [
+          "https://www.pref.kyoto.jp/kankyo/rdb/bio/db/flo0160.html"
+        ],
+        "verification": "source_supported"
+      },
+      "stem_branching": {
+        "value": "branched; 2–3 bracts",
+        "sources": [
+          "https://www.pref.kyoto.jp/kankyo/rdb/bio/db/flo0160.html"
+        ],
+        "verification": "source_supported"
+      },
+      "stem_orientation": {
+        "value": "upright",
+        "sources": [
+          "https://ikilog.biodic.go.jp/rl_rdb/d/118.html"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_color": {
+        "value": "pale bluish violet",
+        "sources": [
+          "https://www.pref.kyoto.jp/kankyo/rdb/bio/db/flo0160.html"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_diameter": {
+        "value": [
+          4,
+          5
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://www.pref.kyoto.jp/kankyo/rdb/bio/db/flo0160.html"
+        ],
+        "verification": "source_supported"
+      },
+      "outer_tepal_pattern": {
+        "value": "white center, purple veins and yellow markings",
+        "sources": [
+          "https://ikilog.biodic.go.jp/rl_rdb/d/118.html"
+        ],
+        "verification": "source_supported"
+      },
+      "tepal_margin": {
+        "value": "entire",
+        "sources": [
+          "https://ikilog.biodic.go.jp/rl_rdb/d/118.html"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_number": {
+        "value": "several per flowering stalk",
+        "sources": [
+          "https://www.pref.kyoto.jp/kankyo/rdb/bio/db/flo0160.html"
+        ],
+        "verification": "source_supported"
+      },
+      "flowering_months": {
+        "value": [
+          5,
+          6
+        ],
+        "unit": "month",
+        "sources": [
+          "https://ikilog.biodic.go.jp/rl_rdb/d/118.html"
+        ],
+        "verification": "source_supported"
+      },
+      "regional_flowering": {
+        "value": "late April to early May in Fukuoka",
+        "sources": [
+          "https://biodiversity.pref.fukuoka.lg.jp/rdb/rdbs/detail/202400261"
+        ],
+        "verification": "source_supported"
+      },
+      "fruit_shape": {
+        "value": "approximately spherical, splits into three from apex",
+        "sources": [
+          "https://www.pref.kyoto.jp/kankyo/rdb/bio/db/flo0160.html"
+        ],
+        "verification": "source_supported"
+      },
+      "fruit_diameter": {
+        "value": 8,
+        "unit": "mm",
+        "sources": [
+          "https://www.pref.kyoto.jp/kankyo/rdb/bio/db/flo0160.html"
+        ],
+        "verification": "source_supported"
+      },
+      "habitat": {
+        "value": "montane woodland floor and rocky sites, somewhat dry",
+        "sources": [
+          "https://www.pref.kyoto.jp/kankyo/rdb/bio/db/flo0160.html",
+          "https://ikilog.biodic.go.jp/rl_rdb/d/118.html"
+        ],
+        "verification": "source_supported"
+      },
+      "observed_light": {
+        "value": "bright understory",
+        "sources": [
+          "https://biodiversity.pref.fukuoka.lg.jp/rdb/rdbs/detail/202400261"
+        ],
+        "verification": "source_supported"
+      },
+      "national_conservation_status": {
+        "value": "Near Threatened (Japan Ministry of Environment, not global IUCN)",
+        "sources": [
+          "https://ikilog.biodic.go.jp/rl_rdb/d/118.html"
+        ],
+        "verification": "source_supported"
+      },
+      "conservation_threat": {
+        "value": "wild collection for horticulture",
+        "sources": [
+          "https://ikilog.biodic.go.jp/rl_rdb/d/118.html"
+        ],
+        "verification": "source_supported"
+      },
+      "excluded_homonym": {
+        "value": "Iris gracilipes Pamp. is a synonym of Iris henryi, not this species",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438654-1"
+        ],
+        "verification": "source_supported"
+      }
+    },
+    "modeled_fields": [],
+    "notes": [
+      "Height refers to flowering stalk, not mature canopy.",
+      "Habitat observations are not irrigation or soil prescriptions.",
+      "Do not match the later homonym without author or other identity evidence."
+    ]
+  }
+}
