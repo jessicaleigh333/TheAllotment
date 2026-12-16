@@ -104,7 +104,7 @@ func backup() -> bool:
  var folder := save_root+"vault/"
  if DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(folder)) != OK: return false
  var files: Array[String] = []
- for name in ["market.json","session.json","avatar/appearance.json"]:
+ for name in ["market.json","session.json","avatar/appearance.json","avatar/dressing_room.cfg"]:
   if FileAccess.file_exists(save_root+name): files.append(name)
  if DirAccess.dir_exists_absolute(save_root+"ground_cover"):
   for name in DirAccess.get_files_at(save_root+"ground_cover"):

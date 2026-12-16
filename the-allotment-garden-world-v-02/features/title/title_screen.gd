@@ -225,6 +225,9 @@ func _open_profiles(create_new: bool) -> void:
 	var start := Button.new()
 	start.text = "Enter garden"
 	start.custom_minimum_size.y = 52
+	var customize := Button.new()
+	customize.text = "Your garden self · Dressing room"
+	customize.custom_minimum_size.y = 48
 	if create_new:
 		var name_field := LineEdit.new()
 		name_field.name = "ProfileName"
@@ -232,11 +235,12 @@ func _open_profiles(create_new: bool) -> void:
 		name_field.max_length = 24
 		name_field.custom_minimum_size.y = 52
 		column.add_child(name_field)
-		var create := func() -> void:
+		var create := func(open_dressing_room: bool = false) -> void:
 			var id: String = profile_store.create(name_field.text)
 			if id.is_empty(): feedback.text = profile_store.last_error
-			else: _enter_garden()
+			else: _enter_garden(open_dressing_room)
 		start.pressed.connect(create)
+		customize.pressed.connect(create.bind(true))
 		name_field.text_submitted.connect(func(_text: String) -> void: create.call())
 		name_field.grab_focus()
 	else:
@@ -256,13 +260,16 @@ func _open_profiles(create_new: bool) -> void:
 			if data.profiles.is_empty():
 				feedback.text = "Create a profile to begin your garden story."
 				start.disabled = true
-		start.pressed.connect(func() -> void:
+		var login := func(open_dressing_room: bool = false) -> void:
 			if select.selected < 0: return
-			if profile_store.activate(str(select.get_selected_metadata())): _enter_garden()
+			if profile_store.activate(str(select.get_selected_metadata())): _enter_garden(open_dressing_room)
 			else: feedback.text = profile_store.last_error
-		)
+		start.pressed.connect(login)
+		customize.pressed.connect(login.bind(true))
+		customize.disabled = start.disabled
 	column.add_child(feedback)
 	column.add_child(start)
+	column.add_child(customize)
 	var switch_mode := Button.new()
 	switch_mode.text = "Choose a saved profile" if create_new else "Create a new profile"
 	switch_mode.custom_minimum_size.y = 48
@@ -274,8 +281,8 @@ func _open_profiles(create_new: bool) -> void:
 	back.pressed.connect(func() -> void: profile_panel.queue_free())
 	column.add_child(back)
 
-func _enter_garden() -> void:
-	get_tree().change_scene_to_file("res://main.tscn")
+func _enter_garden(open_dressing_room: bool = false) -> void:
+	get_tree().change_scene_to_file("res://features/avatar/screen.tscn" if open_dressing_room else "res://main.tscn")
 
 func _process(delta: float) -> void:
 	calendar_timer += delta

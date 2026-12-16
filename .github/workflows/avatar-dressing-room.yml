@@ -1,0 +1,51 @@
+name: Avatar dressing room
+on:
+  pull_request:
+    paths:
+      - 'the-allotment-garden-world-v-02/features/avatar/**'
+      - 'the-allotment-garden-world-v-02/features/profiles/**'
+      - 'the-allotment-garden-world-v-02/features/title/**'
+      - 'the-allotment-garden-world-v-02/features/vault/**'
+      - 'the-allotment-garden-world-v-02/scripts/courtyard_world.gd'
+      - 'the-allotment-garden-world-v-02/assets/dressing_rooms/**'
+      - 'the-allotment-garden-world-v-02/assets/characters/**'
+      - 'the-allotment-garden-world-v-02/tests/verify_dressing_room.gd'
+      - '.github/workflows/avatar-dressing-room.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install native software renderer and tested Godot
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb libgl1-mesa-dri libgl1
+          curl --fail --location --retry 2 https://github.com/godotengine/godot/releases/download/4.6.3-stable/Godot_v4.6.3-stable_linux.x86_64.zip -o "$RUNNER_TEMP/godot.zip"
+          unzip -q "$RUNNER_TEMP/godot.zip" -d "$RUNNER_TEMP/godot"
+          mv "$RUNNER_TEMP/godot/Godot_v4.6.3-stable_linux.x86_64" "$RUNNER_TEMP/godot/godot"
+          chmod +x "$RUNNER_TEMP/godot/godot"
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+      - name: Import and exercise real GUI input and garden/save transitions
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+          LP_NUM_THREADS: '2'
+          ALLOTMENT_AVATAR_TEST_ISOLATED: '1'
+        run: |
+          export XDG_DATA_HOME="$RUNNER_TEMP/avatar-data"
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/avatar-config"
+          export XDG_CACHE_HOME="$RUNNER_TEMP/avatar-cache"
+          mkdir -p "$XDG_DATA_HOME" "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME"
+          godot --headless --path the-allotment-garden-world-v-02 --editor --import --quit 2>&1 | tee "$RUNNER_TEMP/avatar-import.log"
+          ! rg 'SCRIPT ERROR|SHADER ERROR' "$RUNNER_TEMP/avatar-import.log"
+          timeout 240s xvfb-run -a --server-args='-screen 0 1920x1080x24' godot --path the-allotment-garden-world-v-02 --audio-driver Dummy --resolution 1920x1080 --script tests/verify_dressing_room.gd 2>&1 | tee "$RUNNER_TEMP/avatar-acceptance.log"
+          ! rg 'SCRIPT ERROR|SHADER ERROR' "$RUNNER_TEMP/avatar-acceptance.log"
+          rg 'PASS hybrid dressing room' "$RUNNER_TEMP/avatar-acceptance.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: avatar-dressing-room-logs
+          path: ${{ runner.temp }}/avatar-*.log
