@@ -223,6 +223,138 @@
             "automatic_publication": false
           }
         }
+      },
+      {
+        "comment_id": "7780540589",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7780540589",
+        "date": "2026-12-16",
+        "plant_record_ids": [],
+        "status": "candidate_spec_saved_registry_match_pending_not_implemented_or_tested",
+        "catalog_action": "Extend Akebono candidate motion QA; retain stationary catalog masters; no new canonical job. World-space trajectory diagnostic is not botanical evidence.",
+        "pending": [
+          "canonical ID and artwork branch duplicate verification",
+          "cultivar petal dimensions and contour reference",
+          "actual integrated drift tests, rotation/tumbling, collision, settling, pooling and LOD",
+          "owner review"
+        ],
+        "checkpoint_key": "art:7780540589:prunus_x_yedoensis_akebono:drift-v1",
+        "art_spec_comment_id": "7781286873",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7781286873",
+        "candidate_spec": {
+          "key": "art:7780540589:prunus_x_yedoensis_akebono:drift-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "engine_comment_id": 7780540589,
+          "dependencies": [
+            7779037090,
+            7779358065
+          ],
+          "engine_commit": null,
+          "status": "proposed_unrendered_pending_registry_and_owner_review",
+          "source_checked": "2026-12-16",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar morphology only; no aerodynamic data"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "rounded upright when young, spreading with age",
+            "bloom": "before spring foliage; soft pink blossoms fade to white at full opening; single through double forms occur"
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "petal_palette_srgb": {
+              "pink": "#F3C7D5",
+              "white": "#FFF9F8"
+            },
+            "petal_dimensions_mm": null,
+            "petal_shape": "reuse approved blossom mesh and matching bloom-stage material; author thin curved silhouette; avoid glitter or opaque confetti",
+            "fall_speed_mps": 0.5,
+            "response_s": 0.8,
+            "wind_vectors_mps": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                6,
+                0,
+                0
+              ]
+            ],
+            "engine_status": "GDScript comment proposal only; no repository implementation or execution verified",
+            "motion": "world-space release at actual flower; use existing wind and exact constant-target integrator with 0.25 s cap; stop new emissions outside eligible bloom; existing particles finish/fade"
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7780540589_drift_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70mm equivalent, entire 9m sample crown, three-quarter view, soft side daylight, neutral gray, calm control; reuse prior approved crown when available"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7780540589_drift_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic isolated petal, top and oblique surface, neutral gray, broad soft backlight and diffuse fill; scale bar prohibited until dimensions verified"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7780540589_drift_sequence_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "fixed world camera, 3 panels at 0, 0.5, 1 second under 2 m/s crosswind; same flower origin and visible path reference; diagnostic only, not botanical measurements"
+            }
+          ],
+          "acceptance": [
+            "compare equal elapsed time at 30/60/120 fps with constant wind, tolerance from engine fixture; no hitch catch-up",
+            "verify world-space drift stays independent of parent tree transforms",
+            "no new particles in calm or out of bloom; existing particles may finish",
+            "no motion arrows or diagram overlays in approved botanical images",
+            "native 1:1 pixel zoom without fabricated detail; diagnostic sequence distinct from catalog art"
+          ],
+          "gaps": [
+            "canonical ID and artwork branch duplicate verification",
+            "cultivar petal dimensions and contour reference",
+            "actual integrated drift tests, rotation/tumbling, collision, settling, pooling and LOD",
+            "owner review"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_images": "reference only; no copied texture",
+            "engine_commit": null
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "automatic_publication": false
+          }
+        }
       }
     ]
   },
