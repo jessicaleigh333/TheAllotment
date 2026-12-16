@@ -1,7 +1,7 @@
 extends RefCounted
-## GardenScript v0.1: deterministic, display-only controlled vocabulary.
+## GardenScript v0.2: deterministic, display-only controlled vocabulary.
 ## No gameplay execution, network calls, or permissions are provided by translation.
-const VERSION := "0.1"
+const VERSION := "0.2"
 const WORDS := {
 	"hello": "vela", "goodbye": "resta", "welcome": "aveli", "friend": "mirel",
 	"garden": "sylva", "home": "rutha", "seed": "nivi", "plant": "nivor",
@@ -20,7 +20,40 @@ const WORDS := {
 	"spring": "verna", "summer": "solara", "autumn": "ambera", "winter": "nivae",
 	"new": "neva", "old": "olden", "small": "minel", "large": "grandor",
 	"love": "amora", "hope": "espera", "please": "sela", "grower": "velari",
-	"nature": "natur", "time": "temora", "patience": "pacera", "together": "unira"
+	"nature": "natur", "time": "temora", "patience": "pacera", "together": "unira",
+	"truth": "vera",
+	"knowledge": "scienta",
+	"evidence": "evida",
+	"uncertainty": "dubera",
+	"variation": "varia",
+	"cause": "causa",
+	"discovery": "lumer",
+	"correction": "emenda",
+	"balance": "harmona",
+	"continuously": "eternum",
+	"complex": "intrava",
+	"many": "multa",
+	"causes": "causan",
+	"possible": "potera",
+	"learn": "discela",
+	"research": "investara",
+	"academic": "academia",
+	"realistic": "realora",
+	"simulation": "simora",
+	"source": "fonta",
+	"sources": "fontan",
+	"observation": "liventa",
+	"unknown": "incerta",
+	"confidence": "fidela",
+	"improve": "melora",
+	"conflicting": "discorda",
+	"model": "forma",
+	"real": "verala",
+	"world": "orbis",
+	"accuracy": "exacta",
+	"goal": "tenda",
+	"from": "deva",
+	"vary": "variar"
 }
 const ALPHABET := "abcdefghijklmnopqrstuvwxyz"
 const PUNCT := ".,!?'"

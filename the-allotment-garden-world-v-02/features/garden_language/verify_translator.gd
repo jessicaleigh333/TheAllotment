@@ -7,10 +7,10 @@ func _verify() -> void:
 	root.add_child(ui)
 	await process_frame
 	var failed := false
-	var phrase := "hello friend. our garden is beautiful!"
+	var phrase := "nature is complex. many causes are possible. we observe, learn and share evidence. we welcome correction."
 	var translated: String = ui.result.text
 	var rune_text: String = ui.codes_field.text
-	if translated.is_empty() or rune_text.is_empty() or ui.runes.codes.is_empty():
+	if translated != "natur essa intrava. multa causan essan potera. ivae liven, discela en miren evida. ivae aveli emenda." or rune_text.is_empty() or ui.runes.codes.is_empty():
 		failed = true
 	ui.mode.select(1)
 	ui.source.text = translated

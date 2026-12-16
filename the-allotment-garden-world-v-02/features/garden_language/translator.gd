@@ -56,7 +56,7 @@ func _ready() -> void:
 	panel.add_child(codes_field)
 	var words := _label(panel, "Vocabulary: " + ", ".join(PackedStringArray(Language.WORDS.keys())), 15)
 	words.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	source.text = "hello friend. our garden is beautiful!"
+	source.text = "nature is complex. many causes are possible. we observe, learn and share evidence. we welcome correction."
 	_translate()
 func _label(parent: Node, value: String, font: int) -> Label:
 	var label := Label.new()
