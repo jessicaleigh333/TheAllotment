@@ -1,0 +1,287 @@
+{
+  "Iris odaesanensis": {
+    "research_date": "2026-12-16",
+    "registry_status": "unmatched",
+    "verification": "institutional_taxonomy_and_floras",
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris odaesanensis",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438923-1",
+        "verification": "source_supported"
+      },
+      "authority": {
+        "value": "Y.N.Lee",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438923-1",
+        "verification": "source_supported"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438923-1",
+        "verification": "source_supported"
+      },
+      "habit": {
+        "value": "rhizomatous geophyte",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438923-1",
+        "verification": "source_supported"
+      },
+      "native_range": {
+        "value": "Jilin, northeastern China to Korea",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438923-1",
+        "verification": "source_supported"
+      },
+      "biome": {
+        "value": "temperate",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438923-1",
+        "verification": "source_supported"
+      },
+      "synonyms": {
+        "value": [
+          "Limniris odaesanensis",
+          "Zhaoanthus odaesanensis",
+          "Iris koreana f. albiflora",
+          "Iris odaesanensis f. purpurascens"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438923-1",
+        "verification": "source_supported"
+      },
+      "ipni_id": {
+        "value": "438923-1",
+        "source_url": "https://www.ipni.org/n/438923-1",
+        "verification": "source_supported"
+      },
+      "publication_year": {
+        "value": 1974,
+        "source_url": "https://www.ipni.org/n/438923-1",
+        "verification": "source_supported"
+      },
+      "conservation_status_iucn": {
+        "value": "Endangered (EN), as reported by Kew",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438923-1/general-information",
+        "verification": "source_supported"
+      },
+      "chinese_name": {
+        "value": "朝鲜鸢尾",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "rhizome_shape": {
+        "value": "slender, elongated, producing stolons",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "leaf_color": {
+        "value": "glaucous",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "leaf_length": {
+        "value": [
+          11,
+          25
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "leaf_width": {
+        "value": [
+          0.8,
+          1.1
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "leaf_length_after_flowering_max": {
+        "value": 35,
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "leaf_rib_count": {
+        "value": [
+          10,
+          12
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "flowering_stem_height": {
+        "value": [
+          9,
+          13
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "spathe_count": {
+        "value": 2,
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "spathe_shape": {
+        "value": "lanceolate",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "spathe_length": {
+        "value": [
+          3.3,
+          6.2
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "spathe_width": {
+        "value": [
+          0.1,
+          0.4
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "flowers_per_inflorescence": {
+        "value": 2,
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "flower_color": {
+        "value": "white",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "flower_diameter": {
+        "value": [
+          3,
+          4
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "perianth_tube_length": {
+        "value": [
+          1,
+          5
+        ],
+        "unit": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "outer_tepal_orientation": {
+        "value": "spreading",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "outer_tepal_shape": {
+        "value": "obovate with rounded tip",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "outer_tepal_markings": {
+        "value": "central yellow patch extending into claw",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "outer_tepal_length": {
+        "value": [
+          1.8,
+          2.4
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "outer_tepal_width": {
+        "value": [
+          1,
+          1.6
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "inner_tepal_shape": {
+        "value": "obovate",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "inner_tepal_length": {
+        "value": [
+          1.4,
+          1.9
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "inner_tepal_width": {
+        "value": [
+          6,
+          9
+        ],
+        "unit": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "flowering_months": {
+        "value": [
+          4,
+          5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "fruiting_months": {
+        "value": [
+          6,
+          7
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "fruit_shape": {
+        "value": "ovoid capsule with three prominent angles and short beak",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "fruit_length": {
+        "value": [
+          2.3,
+          2.7
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "fruit_width": {
+        "value": [
+          1.2,
+          1.5
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "habitat": {
+        "value": "woodland edges, meadows and moist slopes beside ditches",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      },
+      "habitat_elevation_approx": {
+        "value": 1500,
+        "unit": "m",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001320",
+        "verification": "source_supported"
+      }
+    },
+    "modeled_fields": [],
+    "notes": [
+      "Flowering stem height is not mature plant height. Habitat does not establish cultivation tolerances.",
+      "Kew notes alternate taxonomic treatment as Iris minutoaurea; check this name separately for possible overlapping concepts, without treating all I. minutoaurea records as synonyms."
+    ]
+  }
+}
