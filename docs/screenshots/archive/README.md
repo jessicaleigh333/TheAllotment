@@ -1,5 +1,4 @@
-# Screenshot archive
+# Immutable screenshot archives
 
-Every capture is retained; latest is a copy of the newest published run.
-
-- [2026-12-15T16:21:25.887899Z · feat/seed-harvest-rune-loop · 305b0c12b6a8](2026-12-15/162125-305b0c12b6a8/README.md)
+- [2026-12-16/150531-inventory](2026-12-16/150531-inventory/README.md)
+- [2026-12-15/162125-305b0c12b6a8](2026-12-15/162125-305b0c12b6a8/README.md)
