@@ -104,6 +104,7 @@ func _build() -> void:
 	top.add_child(heading)
 	balance = _text("",21)
 	top.add_child(balance)
+	top.add_child(_button("Get Runes (demo)", _open_rune_checkout_preview, true))
 	top.add_child(_button("Back to garden",func() -> void: close_requested.emit()))
 	var tabs := HBoxContainer.new()
 	layout.add_child(tabs)
@@ -624,3 +625,18 @@ func _trade(action: String,id: String = "") -> void:
 	refresh()
 	_workshop()
 	status.text = "Workshop updated" if ok else latest.last_error
+
+# Isolated payment simulation; never writes to the market wallet.
+func _open_rune_checkout_preview() -> void:
+	var concealed: Array[Control] = []
+	for child in get_children():
+		if child is Control and child.visible:
+			concealed.append(child)
+			child.hide()
+	var preview := preload("res://features/economy/rune_checkout_preview.tscn").instantiate()
+	add_child(preview)
+	preview.close_requested.connect(func() -> void:
+		preview.queue_free()
+		for control in concealed:
+			if is_instance_valid(control): control.show()
+	)
