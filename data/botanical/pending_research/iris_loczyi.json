@@ -1,0 +1,231 @@
+{
+  "scientific_name": "Iris loczyi",
+  "research_date": "2026-12-16",
+  "registry_status": "unmatched",
+  "modeled_values": false,
+  "fields": [
+    {
+      "field": "common_name",
+      "value": "Tian Shan Mountain iris",
+      "source": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428821",
+      "verification": "source_checked"
+    },
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438801-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "taxonomic_status",
+      "value": "accepted",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438801-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "native_range",
+      "value": "Iran to Mongolia",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438801-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "habit",
+      "value": "rhizomatous geophyte",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438801-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "life_cycle",
+      "value": "perennial",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8643446/",
+      "verification": "source_checked"
+    },
+    {
+      "field": "clumping",
+      "value": "compact rigid tussocks",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "rhizome",
+      "value": "irregularly swollen",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "linear",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_length",
+      "value": [
+        20,
+        40
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_width_approx",
+      "value": 3,
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_texture",
+      "value": "rigid",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_midvein_present",
+      "value": false,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_sheath_color",
+      "value": "maroon-brown",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_stem_position",
+      "value": "below or barely above soil",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "spathe_count",
+      "value": 3,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowers_per_spathe_group",
+      "value": [
+        1,
+        2
+      ],
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_color",
+      "value": "light violet with darker veins",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        5.5,
+        7
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "floral_tube_max_length",
+      "value": 14,
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "outer_segment_shape",
+      "value": "oblanceolate to narrowly obovate",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "inner_segment_shape",
+      "value": "oblanceolate",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_months",
+      "value": [
+        5,
+        6
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "fruiting_months",
+      "value": [
+        7,
+        8,
+        9
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_length",
+      "value": [
+        4,
+        7
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_width_approx",
+      "value": 2,
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_color",
+      "value": "reddish brown",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_shape",
+      "value": "ovoid to cylindrical",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028188",
+      "verification": "source_checked"
+    },
+    {
+      "field": "natural_habitat",
+      "value": "sunlit alpine meadows and gravelly desert",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8643446/",
+      "verification": "source_checked"
+    },
+    {
+      "field": "observed_habitat_elevation_lower_bound",
+      "value": 2000,
+      "unit": "m",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8643446/",
+      "verification": "source_checked"
+    }
+  ],
+  "scientific_synonyms": {
+    "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438801-1",
+    "values": [
+      "Cryptobasis loczyi",
+      "Cryptobasis thianschanica",
+      "Iris tenuifolia var. thianschanica",
+      "Iris thianschanica"
+    ]
+  },
+  "review_flags": [
+    "Flora of China cautions that eastern Chinese records may represent Iris tenuifolia; 2021 field study reports eastern Tibet and Qinghai populations.",
+    "Habitat is not a quantified cultivation prescription."
+  ]
+}
