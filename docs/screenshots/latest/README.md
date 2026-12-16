@@ -2,4 +2,4 @@
 
 [Open permanent-ID visual review index](VISUAL_REVIEW_INDEX.md) · [Metadata](manifest.json)
 
-247 actual Full HD screenshots. Source branch, commit, capture time, implementation status and access are recorded individually. Some screenshots are from a separately identified estate development branch.
+261 actual Full HD screenshots. Source branch, commit, capture time, implementation status and access are recorded individually. Some screenshots are from a separately identified estate development branch.

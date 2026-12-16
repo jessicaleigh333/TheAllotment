@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "captured_at": "2026-12-16T15:05:31Z",
+  "captured_at": "2026-12-16T16:22:00Z",
   "game": {
-    "commit": "305b0c12b6a89e32acd00cb4bc8cdd0f4d597ff5",
-    "branch": "feat/seed-harvest-rune-loop",
-    "fingerprint": "9e1fcc104c8a86bb77da660dc04f27659c0c77511f65be1af0dafbfd97adf3ae",
+    "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+    "branch": "feat/82-hybrid-dressing-room",
+    "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
     "dirty": false
   },
   "workflow": {
-    "commit": "b8080ca900d71170f9028b061af7062d0c5a059c",
+    "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
     "branch": "chore/visual-playtest-workflow",
-    "fingerprint": "0909061281dfb9978d378b8eb33a4debcbf98c4b72b4f13d169998447a33daa3",
+    "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
     "dirty": false
   },
-  "game_version": "1.0.0",
+  "game_version": "0.2 (application label)",
   "isolated_saves": true,
   "project_copy": true,
   "display_kind": "private Xorg/dummy",
@@ -1349,6 +1349,514 @@
         "status": "reviewed",
         "reviewer": "Codex primary session",
         "method": "Source/access review and automated integrity/state checks for the full set; contact-sheet review across categories and selected Full HD inspections. Not exhaustive manual interaction/performance testing or final owner art approval."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:21:18Z",
+      "file": "01-starting/AL-01-054.png",
+      "height": 1080,
+      "id": "AL-01-054",
+      "kind": "beta",
+      "notes": "",
+      "title": "Dressing room: French cottage",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "1fde194614f6ff912e2e05a0cfd4afc014726a34d44ae9835b7fa141fea3d161",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:21:19Z",
+      "file": "01-starting/AL-01-055.png",
+      "height": 1080,
+      "id": "AL-01-055",
+      "kind": "beta",
+      "notes": " Context panel covers much of the waterfall artwork.",
+      "title": "Dressing room: Waterfall terrace",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "165a50866e2e7f363d641158997790b2f56ca7a233192d5cecb71f8d803eef8f",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:21:20Z",
+      "file": "01-starting/AL-01-056.png",
+      "height": 1080,
+      "id": "AL-01-056",
+      "kind": "beta",
+      "notes": "Rotation controller command applied to the live rig; 2D artwork remains fixed.",
+      "title": "Dressing room: rotated avatar",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "d6a80e97fdccddba2e3a2096757f657c777680d37746319db8e8daa30d2394e9",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:21:37Z",
+      "file": "01-starting/AL-01-057.png",
+      "height": 1080,
+      "id": "AL-01-057",
+      "kind": "beta",
+      "notes": "Camera moved to its closest clamped distance; avatar mesh scale unchanged. Face zoom crops the hat crown; existing rig/garment art remains a prototype.",
+      "title": "Dressing room: face zoom",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "f696536d12084e9884c201e1036ade597a359de2fa6b275b3296e1d76a117c08",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:21:38Z",
+      "file": "01-starting/AL-01-058.png",
+      "height": 1080,
+      "id": "AL-01-058",
+      "kind": "beta",
+      "notes": " Observed RGB label spacing issue; superseded by the targeted fix/refresh when available.",
+      "title": "Dressing room: inline skin colors",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "d4c5d55f5768e4359323635c890ea09b4753b64a7c6ffd5699b812b43ae2e66c",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:21:39Z",
+      "file": "01-starting/AL-01-059.png",
+      "height": 1080,
+      "id": "AL-01-059",
+      "kind": "beta",
+      "notes": "",
+      "title": "Dressing room: hair controls",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "6c1dd59ba3bb06ed5ac9cc18106748266e89ec8b66da1b8940755d5f2274fa5c",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:21:40Z",
+      "file": "01-starting/AL-01-060.png",
+      "height": 1080,
+      "id": "AL-01-060",
+      "kind": "beta",
+      "notes": "",
+      "title": "Dressing room: current wardrobe",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "c70dfd387c77572a65e4ab17593ad14d325fd279afd99ac529128a9588e414a4",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:21:41Z",
+      "file": "01-starting/AL-01-061.png",
+      "height": 1080,
+      "id": "AL-01-061",
+      "kind": "beta",
+      "notes": "",
+      "title": "Dressing room: accessories",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "d452f3fea224a6fe5d8cbaeece2df33b10ae3fd8b2e225c2540a24398c3fc2cf",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:21:43Z",
+      "file": "01-starting/AL-01-062.png",
+      "height": 1080,
+      "id": "AL-01-062",
+      "kind": "beta",
+      "notes": " Capture scroll did not settle before this frame; targeted refresh pending.",
+      "title": "Dressing room: body and face",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "351a252283d3ec38d3dfc1fcf1224c3350a2d5e43ae514caad4870c8ee14a753",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:21:44Z",
+      "file": "01-starting/AL-01-063.png",
+      "height": 1080,
+      "id": "AL-01-063",
+      "kind": "beta",
+      "notes": "",
+      "title": "Dressing room: saved-look feedback",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "36f14159d0fafa1ea9ad21b329015ce2d75c7e19f109cad72b802b30efd9b264",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:20:59Z",
+      "file": "01-starting/AL-01-064.png",
+      "height": 1080,
+      "id": "AL-01-064",
+      "kind": "beta",
+      "notes": "",
+      "title": "Profile menu: dressing-room entry",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "22495afe021ad37bc10baa9de62adb9e6578e8e9ed3ec879639f7627e2c395e8",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:21:12Z",
+      "file": "01-starting/AL-01-065.png",
+      "height": 1080,
+      "id": "AL-01-065",
+      "kind": "beta",
+      "notes": "",
+      "title": "Garden: dressing-room entry",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "d50831d7c0d915eb0ce03f1e9cd0a3869af33ef612feb12b6fc0f16c7c0056a8",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:21:56Z",
+      "file": "01-starting/AL-01-066.png",
+      "height": 1440,
+      "id": "AL-01-066",
+      "kind": "beta",
+      "notes": "Actual 1920x1440 window; isolated logical UI size 960x720 to exercise the compact layout, with uniform 2x scaling. No PNG resizing.",
+      "title": "Dressing room: compact layout",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "resolution": [
+        1920,
+        1440
+      ],
+      "sha256": "47014a2dced1a981f7c7c1dbab77761bd19c7fa453e88662b1bc1697c2045387",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
+      }
+    },
+    {
+      "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "captured_at": "2026-12-16T16:22:00Z",
+      "file": "01-starting/AL-01-067.png",
+      "height": 1080,
+      "id": "AL-01-067",
+      "kind": "beta",
+      "notes": "Actual Save & enter route; the existing garden player loaded the exact saved appearance dictionary. Garden camera/lighting are inspection fixtures.",
+      "title": "Garden: saved dressing-room appearance",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "sha256": "b8af55c91e3f777d10ca2dcc3928b4c5ba23448da81dede37297a87e43f10ad8",
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "88bd267e2f239a62a79ab58137ef9a66863c4d6c",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "8c2e9538d75f042aa047046ac78743cc8c7e75219f73ea753c22196c3f33cf0e",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing."
       }
     },
     {
@@ -8909,17 +9417,20 @@
     }
   ],
   "checks": [
-    "Standalone launcher rendered without network checks or installing a game; actual invalid-media verification message captured."
+    "Hybrid room: 60 steady preview frames in 8.96 seconds on the recorded software adapter at 1920x1080; not a production-GPU benchmark.",
+    "Hybrid room: actual garden vault-backed entry, room switch, existing hair/outfit/toggle/height/color controls, atomic appearance Save and real garden re-entry retained one appearance identity."
   ],
   "display": "X11",
   "engine": "4.6.3-stable (official)",
+  "fixture_profile": "Visual Playtest",
+  "fixture_weather_utc": "2026-06-15T12:00:00Z",
   "renderer": "gl_compatibility",
   "unavailable": [],
   "diagnostics": [
     "WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver."
   ],
-  "finished_at": "2026-12-16T15:05:41.622559Z",
-  "assembled_at": "2026-12-16T15:36:55.774334Z",
+  "finished_at": "2026-12-16T16:22:01.953651Z",
+  "assembled_at": "2026-12-16T16:24:04.013815Z",
   "metadata_scope": "Per-image game/workflow/date fields are authoritative; top-level game/workflow identify the final input run in this mixed-source assembly.",
   "sources": [
     {
@@ -8944,6 +9455,14 @@
       "commit": "305b0c12b6a89e32acd00cb4bc8cdd0f4d597ff5",
       "branch": "feat/seed-harvest-rune-loop",
       "fingerprint": "9e1fcc104c8a86bb77da660dc04f27659c0c77511f65be1af0dafbfd97adf3ae",
+      "dirty": false
+    },
+    {
+      "component": "primary",
+      "game_version": "0.2 (application name label)",
+      "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+      "branch": "feat/82-hybrid-dressing-room",
+      "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
       "dirty": false
     }
   ],
@@ -9158,89 +9677,53 @@
       "diagnostics": [
         "WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver."
       ]
+    },
+    {
+      "game": {
+        "commit": "1825fd084f47aab122f40926f73b4ded4e2ed7bd",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "dd49f75a29a27b41b61efaed394c737fba96841a6e723a09ab85951adbe31531",
+        "dirty": false
+      },
+      "captured_at": "2026-12-16T16:20:44.396096Z",
+      "checks": [
+        "Hybrid room: 60 steady preview frames in 8.96 seconds on the recorded software adapter at 1920x1080; not a production-GPU benchmark.",
+        "Hybrid room: actual garden vault-backed entry, room switch, existing hair/outfit/toggle/height/color controls, atomic appearance Save and real garden re-entry retained one appearance identity."
+      ],
+      "diagnostics": [
+        "WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver."
+      ]
     }
   ],
   "findings": [
-    "AL-01-019/031/032: checked/focused checkbox captions can have very low contrast on light panels.",
-    "AL-01-040 through AL-01-053: the avatar workshop is standalone; no current title/HUD entry was found.",
-    "AL-02-007/016 and AL-06-059/060: night scenery/non-emissive props are very dark; PNG exposure is unchanged.",
-    "AL-02-008/009: sunrise and sunset share the existing day/night blend; no separate authored sky is claimed.",
-    "AL-02-039 through AL-02-042: the tested atrium site shows scenery interference and grass/floor striping; actual collision-based stair/mezzanine traversal passed.",
-    "AL-02-030 through AL-02-042: separate unmerged estate build; local land-test balance and default labelled 450-Rune atrium TEST PRICES, with 40000 canonical catalog price.",
-    "AL-03-008 through AL-03-012: mature plants grown from packets retain a Seed suffix in care labels.",
-    "AL-03-040 through AL-03-057: editor hints can retain the previous tool instruction, and weather text remains visible behind/alongside the editor.",
-    "AL-04-006: watering-can merchandise has a stale not-connected description; plant-care watering exists.",
-    "AL-04-010/011: previous item details can remain visible after filtering to no matching cards.",
-    "AL-04-025 through AL-04-028: some supplies reuse generic item illustrations. AL-04-034/035 document lower scrolling sale/workshop controls.",
-    "AL-05-010 through AL-05-025: 16 runtime plant profiles; research intake is not additional playable records.",
-    "AL-06-001 through AL-06-020: developer Creator reached through Backpack + Create New Item; actual create/edit/duplicate/save, checkout guard, stale revision and self-ingredient errors exercised only inside a separate temporary Git/catalog copy.",
-    "AL-07-010 through AL-07-014: accessible placeholder panels, not connected map/social/events/challenge services.",
-    "AL-07-009/095: empty or short city input is silently ignored; no live geocoding/forecast result was fetched or fabricated.",
-    "All 247 images are actual native 1920x1080 Godot viewport PNGs. Synthetic funds, ages/readiness, weather, lighting and camera positions are fixtures; normal saves and original source/catalog fingerprints remained unchanged.",
-    "Private X11/OpenGL Compatibility rendering was verified before the initial workflow. Shared-desktop mouse/keyboard control, native Windows acceptance and production GPU performance are not claimed."
+    "AL-01-054 through AL-01-067 show actual hybrid-room and garden rendering with the existing avatar rig. Full-body, rotation, palette, room choice, save feedback and both entry routes are accessible.",
+    "AL-01-058: RGB labels are cramped against their sliders. A focused UI correction and targeted recapture are planned; this archive preserves the observation.",
+    "AL-01-062: the capture driver requested scrolling before the newly visible page settled, so this image shows upper appearance controls. Refresh after settling the page to capture lower face/body controls.",
+    "AL-01-057: face zoom crops the hat crown near the heading; the face stays visible and Reset view restores the full body. The existing procedural avatar still has visible neck/hair junctions and simplified garment shapes, especially trousers/apron; production art approval remains open.",
+    "AL-01-055: the right contextual panel covers much of the waterfall artwork. This beta prioritizes an unobstructed live avatar and readable controls; background composition remains for owner review.",
+    "AL-01-066 is a native 1920x1440 viewport with an explicit isolated 960x720 logical UI size, showing the compact category selector. Other captures are native 1920x1080.",
+    "60 steady preview frames took 8.96 seconds on this cloud software renderer. This is a limited llvmpipe observation, not hardware or production performance acceptance.",
+    "The screenshot source is the focused main-based avatar branch, not a merge of weather/seed/estate PRs. Older gallery images retain their own branches and dates."
   ],
   "review": {
     "status": "reviewed",
     "reviewer": "Codex primary session",
-    "method": "Source/access review and automated integrity/state checks for the full set; contact-sheet review across categories and selected Full HD inspections. Not exhaustive manual interaction/performance testing or final owner art approval.",
+    "method": "Opened all 14 original full-resolution PNGs after native X11/OpenGL capture; no image retouching or resizing.",
     "findings": [
-      "AL-01-019/031/032: checked/focused checkbox captions can have very low contrast on light panels.",
-      "AL-01-040 through AL-01-053: the avatar workshop is standalone; no current title/HUD entry was found.",
-      "AL-02-007/016 and AL-06-059/060: night scenery/non-emissive props are very dark; PNG exposure is unchanged.",
-      "AL-02-008/009: sunrise and sunset share the existing day/night blend; no separate authored sky is claimed.",
-      "AL-02-039 through AL-02-042: the tested atrium site shows scenery interference and grass/floor striping; actual collision-based stair/mezzanine traversal passed.",
-      "AL-02-030 through AL-02-042: separate unmerged estate build; local land-test balance and default labelled 450-Rune atrium TEST PRICES, with 40000 canonical catalog price.",
-      "AL-03-008 through AL-03-012: mature plants grown from packets retain a Seed suffix in care labels.",
-      "AL-03-040 through AL-03-057: editor hints can retain the previous tool instruction, and weather text remains visible behind/alongside the editor.",
-      "AL-04-006: watering-can merchandise has a stale not-connected description; plant-care watering exists.",
-      "AL-04-010/011: previous item details can remain visible after filtering to no matching cards.",
-      "AL-04-025 through AL-04-028: some supplies reuse generic item illustrations. AL-04-034/035 document lower scrolling sale/workshop controls.",
-      "AL-05-010 through AL-05-025: 16 runtime plant profiles; research intake is not additional playable records.",
-      "AL-06-001 through AL-06-020: developer Creator reached through Backpack + Create New Item; actual create/edit/duplicate/save, checkout guard, stale revision and self-ingredient errors exercised only inside a separate temporary Git/catalog copy.",
-      "AL-07-010 through AL-07-014: accessible placeholder panels, not connected map/social/events/challenge services.",
-      "AL-07-009/095: empty or short city input is silently ignored; no live geocoding/forecast result was fetched or fabricated.",
-      "All 247 images are actual native 1920x1080 Godot viewport PNGs. Synthetic funds, ages/readiness, weather, lighting and camera positions are fixtures; normal saves and original source/catalog fingerprints remained unchanged.",
-      "Private X11/OpenGL Compatibility rendering was verified before the initial workflow. Shared-desktop mouse/keyboard control, native Windows acceptance and production GPU performance are not claimed."
+      "AL-01-054 through AL-01-067 show actual hybrid-room and garden rendering with the existing avatar rig. Full-body, rotation, palette, room choice, save feedback and both entry routes are accessible.",
+      "AL-01-058: RGB labels are cramped against their sliders. A focused UI correction and targeted recapture are planned; this archive preserves the observation.",
+      "AL-01-062: the capture driver requested scrolling before the newly visible page settled, so this image shows upper appearance controls. Refresh after settling the page to capture lower face/body controls.",
+      "AL-01-057: face zoom crops the hat crown near the heading; the face stays visible and Reset view restores the full body. The existing procedural avatar still has visible neck/hair junctions and simplified garment shapes, especially trousers/apron; production art approval remains open.",
+      "AL-01-055: the right contextual panel covers much of the waterfall artwork. This beta prioritizes an unobstructed live avatar and readable controls; background composition remains for owner review.",
+      "AL-01-066 is a native 1920x1440 viewport with an explicit isolated 960x720 logical UI size, showing the compact category selector. Other captures are native 1920x1080.",
+      "60 steady preview frames took 8.96 seconds on this cloud software renderer. This is a limited llvmpipe observation, not hardware or production performance acceptance.",
+      "The screenshot source is the focused main-based avatar branch, not a merge of weather/seed/estate PRs. Older gallery images retain their own branches and dates."
     ],
     "issues_by_id": {
-      "AL-01-019": "Observed low-contrast checked/focused checkbox text.",
-      "AL-01-031": "Observed low-contrast checked/focused checkbox text.",
-      "AL-01-032": "Observed low-contrast checked/focused checkbox text.",
-      "AL-02-007": "Observed very dark night rendering; no exposure correction applied.",
-      "AL-02-016": "Observed very dark night rendering; no exposure correction applied.",
-      "AL-06-059": "Observed very dark night rendering; no exposure correction applied.",
-      "AL-06-060": "Observed very dark night rendering; no exposure correction applied.",
-      "AL-02-039": "At this fixture site, existing scenery interferes with the structure and grass/floor overlap is visible; traversal passed.",
-      "AL-02-040": "At this fixture site, existing scenery interferes with the structure and grass/floor overlap is visible; traversal passed.",
-      "AL-02-041": "At this fixture site, existing scenery interferes with the structure and grass/floor overlap is visible; traversal passed.",
-      "AL-02-042": "At this fixture site, existing scenery interferes with the structure and grass/floor overlap is visible; traversal passed.",
-      "AL-03-008": "Observed mature-stage care label still containing Seed.",
-      "AL-03-009": "Observed mature-stage care label still containing Seed.",
-      "AL-03-010": "Observed mature-stage care label still containing Seed.",
-      "AL-03-011": "Observed mature-stage care label still containing Seed.",
-      "AL-03-012": "Observed mature-stage care label still containing Seed.",
-      "AL-03-040": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-041": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-042": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-043": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-044": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-045": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-046": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-047": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-048": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-049": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-050": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-051": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-052": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-053": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-054": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-055": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-056": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-03-057": "Weather overlay remains visible; tool hint may be stale until another operation.",
-      "AL-04-006": "Watering-can description is stale; plant-care watering is functional.",
-      "AL-04-010": "Previous selected-item details remain visible after a search filter change.",
-      "AL-04-011": "Previous selected-item details remain visible after a search filter change.",
-      "AL-07-009": "Empty city input is silently ignored; no visible validation error appears."
+      "AL-01-058": "Observed RGB label spacing issue; superseded by the targeted fix/refresh when available.",
+      "AL-01-062": "Capture scroll did not settle before this frame; targeted refresh pending.",
+      "AL-01-057": "Face zoom crops the hat crown; existing rig/garment art remains a prototype.",
+      "AL-01-055": "Context panel covers much of the waterfall artwork."
     }
   }
 }

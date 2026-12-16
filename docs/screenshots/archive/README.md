@@ -1,4 +1,5 @@
 # Immutable screenshot archives
 
+- [2026-12-16/162200-inventory](2026-12-16/162200-inventory/README.md)
 - [2026-12-16/150531-inventory](2026-12-16/150531-inventory/README.md)
 - [2026-12-15/162125-305b0c12b6a8](2026-12-15/162125-305b0c12b6a8/README.md)

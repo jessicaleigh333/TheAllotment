@@ -867,6 +867,7 @@ func dressing_rooms() -> void:
 	avatar.interface.show_category(0)
 	avatar.controls.height.value = 1.1
 	avatar.controls.face_width.value = .35
+	await frames(3)
 	await scroll_to(avatar.controls.eye_spacing)
 	await take("01-062")
 	press(avatar,"Save look")

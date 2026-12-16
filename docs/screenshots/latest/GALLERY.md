@@ -222,6 +222,90 @@ Avatar workshop → height and body sliders
 
 ![AL-01-053](01-starting/AL-01-053.png)
 
+## AL-01-054 — Dressing room: French cottage
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-054](01-starting/AL-01-054.png)
+
+## AL-01-055 — Dressing room: Waterfall terrace
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-055](01-starting/AL-01-055.png)
+
+## AL-01-056 — Dressing room: rotated avatar
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-056](01-starting/AL-01-056.png)
+
+## AL-01-057 — Dressing room: face zoom
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-057](01-starting/AL-01-057.png)
+
+## AL-01-058 — Dressing room: inline skin colors
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-058](01-starting/AL-01-058.png)
+
+## AL-01-059 — Dressing room: hair controls
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-059](01-starting/AL-01-059.png)
+
+## AL-01-060 — Dressing room: current wardrobe
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-060](01-starting/AL-01-060.png)
+
+## AL-01-061 — Dressing room: accessories
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-061](01-starting/AL-01-061.png)
+
+## AL-01-062 — Dressing room: body and face
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-062](01-starting/AL-01-062.png)
+
+## AL-01-063 — Dressing room: saved-look feedback
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-063](01-starting/AL-01-063.png)
+
+## AL-01-064 — Profile menu: dressing-room entry
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-064](01-starting/AL-01-064.png)
+
+## AL-01-065 — Garden: dressing-room entry
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-065](01-starting/AL-01-065.png)
+
+## AL-01-066 — Dressing room: compact layout
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-066](01-starting/AL-01-066.png)
+
+## AL-01-067 — Garden: saved dressing-room appearance
+
+Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.
+
+![AL-01-067](01-starting/AL-01-067.png)
+
 ## AL-02-001 — Entire allotment overhead
 
 Enter main.tscn; garden camera / lighting / weather preview.
