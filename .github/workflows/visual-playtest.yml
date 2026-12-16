@@ -1,0 +1,90 @@
+name: Visual playtest
+on:
+  pull_request:
+    paths:
+      - 'the-allotment-garden-world-v-02/**'
+      - 'tools/visual_playtest/**'
+      - 'docs/screenshots/**'
+      - '.github/workflows/visual-playtest.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'the-allotment-garden-world-v-02/**'
+      - 'tools/visual_playtest/**'
+      - '.github/workflows/visual-playtest.yml'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish a screenshot update PR (accepted main only)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: visual-playtest-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'Pillow>=10,<13'
+      - run: python -m unittest tools.visual_playtest.test_workflow tools.visual_playtest.test_inventory -v
+      - name: Install graphical software renderer and tested Godot
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb libgl1-mesa-dri libgl1
+          curl --fail --location --retry 2 https://github.com/godotengine/godot/releases/download/4.6.3-stable/Godot_v4.6.3-stable_linux.x86_64.zip -o "$RUNNER_TEMP/godot.zip"
+          mkdir -p "$RUNNER_TEMP/godot"
+          unzip -q "$RUNNER_TEMP/godot.zip" -d "$RUNNER_TEMP/godot"
+          mv "$RUNNER_TEMP/godot/Godot_v4.6.3-stable_linux.x86_64" "$RUNNER_TEMP/godot/godot"
+          chmod +x "$RUNNER_TEMP/godot/godot"
+          echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
+      - name: Capture actual Full HD game viewports with disposable saves
+        run: |
+          python -m tools.visual_playtest capture --out .visual-playtest/smoke
+          python -m tools.visual_playtest.inventory refresh-smoke .visual-playtest/smoke --out .visual-playtest/run
+      - name: Validate the committed gallery when present
+        run: |
+          if test -f docs/screenshots/latest/manifest.json; then
+            python -m tools.visual_playtest check docs/screenshots/latest
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-game-screenshots
+          path: .visual-playtest/run/
+          retention-days: 30
+  publish:
+    needs: capture
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.publish))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'Pillow>=10,<13'
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-game-screenshots
+          path: ${{ runner.temp }}/actual-game-capture
+      - name: Publish only screenshots through a review PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          bash tools/visual_playtest/publish_ci.sh "$RUNNER_TEMP/actual-game-capture"

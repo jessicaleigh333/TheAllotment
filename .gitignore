@@ -2,3 +2,4 @@
 .item-build/
 __pycache__/
 *.pyc
+.visual-playtest/

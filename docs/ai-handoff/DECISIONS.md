@@ -147,3 +147,49 @@
 - Continue #60/#74 next; starter moisture/greenhouse estimates and the local production loop are not a completed scientific simulation or full manufacturing/studio implementation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- Use actual original viewport exports, never generated art, altered screenshots or a headless assertion. Default Full HD; record exact game/tool commits, source fingerprints, UTC time, renderer, dimensions, file hashes and fixture context alongside each set.
+- Keep the capture workflow independent of gameplay code and use the selected existing checkout. Initial newest tested development build is #84 at 305b0c1; main remains a separate accepted baseline. Standalone/staging previews are explicitly labelled, not misrepresented as integrated routes.
+- Every coherent run is copied to immutable dated archive plus latest; invalid/dirty/incomplete runs never replace the old latest. Preserve existing historical evidence. Automated sets remain review pending until actually inspected; final owner art approval is separate.
+- Automatic jobs use read-only PR capture and a separate trusted-main publishing permission scope. No pull_request_target, automatic game merge, shared desktop modification, player-data copy or Actions-setting broadening.
+- After significant updates, refresh actual affected-area evidence with the task PR; CI artifacts alone do not silently update a feature branch gallery. Default-branch latest is the last merged gallery; docs/visual-playtest-latest can contain a newer automated/unreviewed set.
+- Future ChatGPT sessions should read manifest/README on the intended branch, retrieve PNGs using GitHub encoding=base64 and remove transport whitespace before image display, then compare dated archives and state observations separately from inferences.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Keep screenshot IDs permanent: never renumber/reuse an ID for a different screen; archive prior versions and retain per-image dates/commits during partial updates.
+- Continue the existing unrestricted developer Item Creator through Backpack → + Create New Item. Reuse its official version-controlled catalogue writer for create/edit/duplicate/save and future merchandise categories; do not replace it with personal-only design storage.
+- Exercise official writes only in a disposable Git/project copy and isolate all data/config/cache directories. Never copy fixtures back into normal saves or the original catalogue.
+- Keep primary, estate, standalone, staging, prototype and placeholder scopes explicit. The estate branch defaults to labelled 450-Rune test pricing for a canonically 40000-Rune atrium and a separate local land-test balance.
+- After significant visual/functional changes, regenerate affected IDs, inspect actual PNGs, publish the coherent latest inventory and dated archive, and update the handoff.
+- The current task is an audit. Missing gameplay, artwork revisions, integration/merge decisions and scientific/native acceptance remain separate work.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:31:37Z · Fourteen hybrid dressing-room views reviewed with targeted correction archives](events/visual-dressing-room-261-tested.json)
+
+- Never reuse or rename the historical standalone avatar IDs. New hybrid views get distinct stable IDs and retain their own branch/source/tool/date/dimension metadata.
+- Preserve first observations in immutable dated archives before replacing affected IDs. Untouched images retain their older source and review; a partial refresh is not a fresh full-project audit.
+- Use actual rendered gameplay as visual evidence. Environment plate art and owner reference concepts are not gameplay screenshots or proof of implemented features.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
+
+## [2026-12-16T17:41:55Z · Soft avatar appearance captured in 18 reviewed native views](events/avatar-soft-visual-265-tested.json)
+
+- Keep permanent screenshot IDs stable and preserve old archives and per-image provenance during targeted refreshes. Use the opt-in dressing_room group for this beta, rather than running superseded standalone-avatar scenarios against a changed UI.
+- Keep developer Item Creator access unrestricted and retain official version-controlled create/edit/duplicate/save behavior; use disposable catalog copies for audits.
+- Do not conflate rendered prototypes, automated assertions or Codex image review with owner art approval, full physical-device acceptance or main integration.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
+
+## [2026-12-16T18:11:17Z · Softer face/body visuals published in the 266-view inventory](events/avatar-face-body-visual-266-tested.json)
+
+- Keep IDs stable and retain original per-image branches/commits/dates during targeted refreshes. Never relabel older captures as new source evidence.
+- Use existing appearance/accessory controls and explicit inspection fixtures; one shared saved avatar identity remains. Developer Item Creator continues unrestricted official catalog create/edit/duplicate/save in its existing framework.
+- Codex image review and native assertions do not constitute owner art approval or production sculpt/expressions/finger rig/cloth/LOD/platform acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/131c72286b986f0268c13483ac93a77fda0d8e04)

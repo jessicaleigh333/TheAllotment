@@ -47,3 +47,48 @@
 - [Lantern](evidence/eden/lantern.png) and [matched movement frames](evidence/eden/edges.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- [Actual complete gallery](https://github.com/jessicaleigh333/TheAllotment/blob/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/latest/GALLERY.md)
+- [Actual playable garden](https://github.com/jessicaleigh333/TheAllotment/blob/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/latest/garden-courtyard.png)
+- [Actual greenhouse exterior](https://github.com/jessicaleigh333/TheAllotment/blob/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/latest/greenhouse-exterior.png)
+- [Actual avatar workshop (standalone)](https://github.com/jessicaleigh333/TheAllotment/blob/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/latest/avatar-workshop.png)
+- [Immutable dated archive](https://github.com/jessicaleigh333/TheAllotment/tree/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/archive/2026-12-15/162125-305b0c12b6a8)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- [Permanent-ID visual index](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/latest/VISUAL_REVIEW_INDEX.md)
+- [Dated archive](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/archive/2026-12-16/150531-inventory/README.md)
+- [Creator official save AL-06-007](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/latest/06-creators-development/AL-06-007.png)
+- [Harvest sale controls AL-04-034](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/latest/04-shops-economy/AL-04-034.png)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:31:37Z · Fourteen hybrid dressing-room views reviewed with targeted correction archives](events/visual-dressing-room-261-tested.json)
+
+- [Reviewed latest index](https://github.com/jessicaleigh333/TheAllotment/blob/1f4777b07b64853335e5d288c1e98b885d40f73a/docs/screenshots/latest/VISUAL_REVIEW_INDEX.md) — 261 native views with permanent IDs and exact individual provenance.
+- [Corrected inline color editor AL-01-058](https://github.com/jessicaleigh333/TheAllotment/blob/1f4777b07b64853335e5d288c1e98b885d40f73a/docs/screenshots/latest/01-starting/AL-01-058.png).
+- [Compact room AL-01-066](https://github.com/jessicaleigh333/TheAllotment/blob/1f4777b07b64853335e5d288c1e98b885d40f73a/docs/screenshots/latest/01-starting/AL-01-066.png).
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
+
+## [2026-12-16T17:41:55Z · Soft avatar appearance captured in 18 reviewed native views](events/avatar-soft-visual-265-tested.json)
+
+- [265-image permanent-ID index](https://github.com/jessicaleigh333/TheAllotment/blob/9fd964c481ba9c7765eb760e161b6ff2079b3804/docs/screenshots/latest/VISUAL_REVIEW_INDEX.md)
+- [Soft French cottage AL-01-054](https://github.com/jessicaleigh333/TheAllotment/blob/9fd964c481ba9c7765eb760e161b6ff2079b3804/docs/screenshots/latest/01-starting/AL-01-054.png)
+- [Corrected profile AL-01-069](https://github.com/jessicaleigh333/TheAllotment/blob/9fd964c481ba9c7765eb760e161b6ff2079b3804/docs/screenshots/latest/01-starting/AL-01-069.png)
+- [Final dated archive](https://github.com/jessicaleigh333/TheAllotment/blob/9fd964c481ba9c7765eb760e161b6ff2079b3804/docs/screenshots/archive/2026-12-16/173924-inventory/README.md)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
+
+## [2026-12-16T18:11:17Z · Softer face/body visuals published in the 266-view inventory](events/avatar-face-body-visual-266-tested.json)
+
+- [Permanent-ID index](https://github.com/jessicaleigh333/TheAllotment/blob/131c72286b986f0268c13483ac93a77fda0d8e04/docs/screenshots/latest/VISUAL_REVIEW_INDEX.md)
+- [Soft face close-up AL-01-057](https://github.com/jessicaleigh333/TheAllotment/blob/131c72286b986f0268c13483ac93a77fda0d8e04/docs/screenshots/latest/01-starting/AL-01-057.png)
+- [Clear torso/hands AL-01-072](https://github.com/jessicaleigh333/TheAllotment/blob/131c72286b986f0268c13483ac93a77fda0d8e04/docs/screenshots/latest/01-starting/AL-01-072.png)
+- [Dated final archive](https://github.com/jessicaleigh333/TheAllotment/blob/131c72286b986f0268c13483ac93a77fda0d8e04/docs/screenshots/archive/2026-12-16/180708-inventory/README.md)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/131c72286b986f0268c13483ac93a77fda0d8e04)

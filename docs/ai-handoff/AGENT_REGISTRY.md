@@ -79,3 +79,24 @@ The primary Codex session extended the existing creator to write the [official a
 The primary session combined existing #68/#70 code with current main and its growth/organ/mesh helpers, retained both event histories, and corrected living-size controls across editor, save, model and metadata/placement paths. See [the integration handoff](../CREATOR_CARE_INTEGRATION.md) and its live PR for verification/merge state. No subagents were delegated; native graphical acceptance and the larger #60/#74/studio backlog remain separate.
 
 The primary session subsequently verified PR #78 merged at `3a55bb2` after both final-head CI workflows passed, confirmed exact merge-tree equality and ancestry of both development/helper sources, and retained selected real acceptance logs. Main now includes the creator/care increment; future sessions should not rebuild or reintegrate it. No additional gameplay changes or delegated agents were introduced by this merge record.
+
+
+## 2026-12-15 · Reusable actual-game visual playtesting
+
+The primary Codex session confirmed native 1920×1080 Godot rendering before implementing the independent capture workflow, reused the existing playable build, and added isolated screenshot/metadata/archive tooling plus GitHub capture/publication jobs. No subagents were delegated. Shared-desktop click/type controls were unavailable; actual X11/OpenGL viewport rendering was verified on private graphical displays instead. See [the screenshot workflow](../screenshots/README.md), its reviewed latest gallery and the milestone for exact commits/checks/access limitations.
+
+## 2026-12-16 · Comprehensive visual gameplay inventory
+
+The primary Codex session expanded the existing workflow into 247 actual Full HD screenshots with permanent IDs, seven numbered categories, per-image source/version/date metadata and 22 explicit gap/limitation rows. It preserved the earlier archive, verified isolated official catalog writes in a separate temporary Git checkout, tested targeted regeneration and retrieved the published index/manifest/PNG through GitHub. No subagents were delegated. See [the visual index](../screenshots/latest/VISUAL_REVIEW_INDEX.md), [dated findings](../screenshots/AUDIT_NOTES_2026-12-16.md) and [PR #85](https://github.com/jessicaleigh333/TheAllotment/pull/85). Gameplay, original catalog and normal saves are unchanged; main integration, native Windows and owner art acceptance remain separate.
+
+## 2026-12-16 · Hybrid dressing-room visual refresh
+
+The primary Codex session reused this capture workflow against the separate #82 implementation in [PR #90](https://github.com/jessicaleigh333/TheAllotment/pull/90), reviewed 14 new native views, fixed RGB label spacing on that feature branch and regenerated four affected IDs. The latest mixed-source inventory now has 261 screenshots with immutable first/refresh archives; the older 24/247-view archives remain unchanged. No subagents were delegated. The supported targeted group is `dressing_room`; historical avatar scenarios remain identified by their original revision. The [milestone](events/visual-dressing-room-261-tested.json) records sources, review findings and remaining art/platform scope.
+
+## 2026-12-16 · Soft avatar screenshot refresh
+
+The primary Codex session extended the existing targeted workflow with AL-01-068–071 and refreshed the full 18-state dressing-room group after the owner-authorized lighting/framing/fit work in #90. No subagents were delegated. The mixed-source gallery contains 265 actual Full HD-or-higher images with per-image provenance; older images/archives retain their own dates and review status. Original saves and catalog data remain protected by disposable test copies. See [the workflow](../screenshots/README.md), [dated findings](../screenshots/AUDIT_NOTES_2026-12-16.md) and [PR #85](https://github.com/jessicaleigh333/TheAllotment/pull/85).
+
+## 2026-12-16 · Face/body screenshot refresh
+
+The primary Codex session continued the reusable #85 workflow after the owner-requested face/body improvements in #90. No subagents were delegated. AL-01-072 adds a labelled native torso/hand inspection fixture and the 19-state group refresh retains previous archives/provenance. The assembled inventory now has 266 actual Full HD-or-higher PNGs. Normal saves/catalog files remain protected by disposable copies; production character and owner art approval remain separate.

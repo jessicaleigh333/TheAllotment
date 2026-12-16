@@ -217,3 +217,63 @@
 - No new runtime work was introduced by this merge record; native graphical/physical acceptance remains outstanding.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- PASS — native 1920×1080 garden render and visual inspection before full workflow implementation: Godot 4.6.3 Compatibility/OpenGL, X11, Mesa llvmpipe.
+- PASS — final reusable command captured 24 actual Full HD viewports with fresh fixture profile/config/cache and unchanged tracked game-source fingerprint. Both game and tool source were clean/committed in the final manifest.
+- PASS — actual title/profile, gardens, greenhouse exterior/interior, avatar, shops/seeds, botanical catalog, Backpack, Creator, workshop, weather/rain/night, help, Diary, Settings, surface editor and explicit standalone/staging captures. Actual click-to-walk moved the avatar; the fixture basil was harvested through the existing store.
+- PASS — all 24 final PNGs inspected; full gallery and dated archive pass image decode/dimension/hash/source/coverage validation. No script/shader failure or missing-texture checkerboard observed; expected unsupported VSync warning retained.
+- PASS — six meaningful gallery tests: preserve old archive on refresh, reject overwrite, preserve latest after invalid capture, reject dirty/headless/missing-core/traversal inputs, preserve pending visual-review semantics, and refuse interrupted publication without inspection.
+- PASS — GitHub connector fetched the manifest and actual base64 PNGs, including the full-HD playable garden. Whitespace-normalized transport displayed correctly; returned blob SHAs matched committed files (atrium 7043f8084b69ce5d96daba235c7bb56f2827c05c, garden 9f9b76d90f33063020cdf4ffa587fb8cf6021490).
+- PASS — no changes to game project files relative to origin/main on this independent workflow branch; shell syntax, generated handoff and whitespace checks. Existing older screenshot evidence remains untouched.
+- Resolved setup limits: this Cloud image lacks Xvfb/sudo/package helper, so the reusable launcher successfully used its existing private Xorg/dummy stack. One preliminary standalone parser check hit a sandbox log error; final import/render checks use the isolated launcher and no player save was changed.
+- LIMIT — GitHub administration permission lookup returned 403; no repository settings were changed. Trusted-main automated publication cannot be exercised before workflow review/merge. Local publication/archive behavior is verified, and final PR CI must be checked separately.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- PASS — 11 Python archive/provenance/path/hash/partial-refresh tests.
+- PASS — all 247 final PNGs are native 1920x1080, nonblank, hash-verified, uniquely identified and from clean recorded source revisions; all capturable registry IDs are present.
+- PASS — actual Godot 4.6.3 X11/OpenGL Compatibility rendering; catalogue/wallet/care/placement/harvest/sale/editor and estate scenes exercised with isolated fixtures.
+- PASS — real official create/edit/duplicate/save verified through distinct/stable IDs, persisted recipe data and a tracked catalog diff in a separate temporary Git copy; checkout, stale-edit and self-ingredient guards captured.
+- PASS — estate free selection/acquisition, boundary opening and displayed-price atrium purchase/placement plus collision-based stair/mezzanine traversal.
+- PASS — individual-ID regeneration replayed settled UI states; previous source/catalog fingerprints and the December 15 archive remain unchanged.
+- Godot import and actual render failures in superseded audit fixtures were excluded; the initial missing temporary Git checkout, disabled walking, search signal and stale cached-stock fixtures were corrected before final selection.
+- Final-head GitHub checks are linked by PR #85; prior workflow head b8080ca had green capture and handoff checks. Native Windows and exhaustive manual playtesting are not claimed.
+- PASS — GitHub connector retrieved the new 269-row index, 247-image manifest and actual Full HD AL-06-007 PNG; remote blob SHAs matched committed local blobs.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:31:37Z · Fourteen hybrid dressing-room views reviewed with targeted correction archives](events/visual-dressing-room-261-tested.json)
+
+- PASS — 12 Python screenshot workflow tests, including source protection, permanent IDs, invalid/tampered metadata, archive/partial provenance and native larger-image dimensions.
+- PASS — 14 first-run and four targeted-refreshed actual X11/OpenGL PNGs; all opened at original resolution, with RGB spacing and settled lower face/body controls visibly corrected.
+- PASS — latest schema-2 integrity validation for 261 original native PNGs. Historical 24/247-image archives and the first 14-view assembly were unchanged by the targeted refresh.
+- PASS — actual capture assertions cover vault-backed garden entry, shared appearance changes, atomic Save and existing garden visual identity after Save & enter. Separate avatar acceptance/regression results are in PR #90.
+- OBSERVED — unsupported V-Sync was the only dedicated capture diagnostic. The initial 60-frame steady Full HD preview sample took 8.96 seconds on llvmpipe; this is not production-GPU acceptance. Final reporting-head Actions checks remain a live PR check.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
+
+## [2026-12-16T17:41:55Z · Soft avatar appearance captured in 18 reviewed native views](events/avatar-soft-visual-265-tested.json)
+
+- PASS — all 18 new PNGs individually viewed at original resolution; 17 are native 1920x1080 and AL-01-066 is native 1920x1440 with uniform 2x logical UI scaling. No PNG upscaling or retouching.
+- PASS — final capture 2026-12-16T17:37:44Z–17:39:26Z, actual Godot 4.6.3 Compatibility X11/Mesa llvmpipe, game b4ea73c2c20ca54b9ec599f593fa60d881fee4a2 and workflow eb2a29531a79f2759c1f2ea9cff032ac4cd21d25; clean unchanged source fingerprints.
+- PASS — 12 Python workflow/inventory tests, including immutable archives, partial refresh provenance, path traversal, tamper/hash/dimension checks and pending automatic review.
+- PASS — complete latest integrity validation: 265 unique actual Full HD-or-higher PNGs with matching hashes and original per-image provenance.
+- PASS — real garden/vault-backed entry, existing appearance controls and Save & enter retained one exact saved avatar identity; separate native fit/room acceptance is recorded in PR #90.
+- Observed 60 steady preview frames in 11.33 seconds on the cloud software renderer, not hardware performance acceptance. Only unsupported V-Sync warning in the final capture.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
+
+## [2026-12-16T18:11:17Z · Softer face/body visuals published in the 266-view inventory](events/avatar-face-body-visual-266-tested.json)
+
+- PASS — all 19 original images and the targeted bag-off replacement individually viewed at full resolution. Eighteen current views are native 1920x1080; compact AL-01-066 is native 1920x1440 with uniform 2x logical UI scaling. No PNG resizing or retouching.
+- PASS — main refresh captured 2026-12-16T18:01:32Z–18:03:19Z from game f1bb2a5d0c8b276871ab60a6eed07f801ef976be and workflow b110616c63886938ddbef2fceedc6def40d528d1. Targeted AL-01-072 captured 18:05:42Z–18:07:11Z from report head 698600b5ef7f3521108eadc14f6a564f99dcbd4b and workflow f27523fa4bf60138b5fc577e67eb01b0fb5ff238; game project fingerprints are identical across those commits. Clean source fingerprints stayed unchanged.
+- PASS — actual Godot 4.6.3 Compatibility native X11/Mesa llvmpipe rendering, existing controls and real profile/garden/vault Save & enter with exact appearance identity. Only unsupported V-Sync warning in final captures.
+- PASS — 12 existing workflow/inventory unit tests covering hashes, provenance, immutable archives, targeted refreshes, dimensions, paths and review status; native source fit/room/avatar regression evidence is in #90.
+- RECOVERED — temporary cloud storage exhaustion during latest copy triggered the existing rollback and retained the previous gallery. Complete new archive validated; content-hash consolidation of identical archival PNGs preserved every byte/capture and freed space. Latest was restored from the validated archive before the targeted body refresh. Earlier archive Git contents remain unchanged.
+- PASS — full latest gallery integrity: 266 unique actual Full HD-or-higher PNGs and matching original per-image hashes/source/date/version. Final-head CI is a live PR check.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/131c72286b986f0268c13483ac93a77fda0d8e04)

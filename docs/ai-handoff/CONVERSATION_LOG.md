@@ -108,3 +108,39 @@
 - Codex: reused the existing creator/care branch, fixed living-plant dimensions throughout effective paths, passed combined acceptance and merged #78 into main. Recorded the confirmed state and remaining priorities.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- Owner: establish reusable Cloud visual playtesting, confirm real Godot rendering first, capture implemented game features, publish high-resolution latest images with date/version/commit, retain dated archives, refresh after significant updates and document issues without interfering with gameplay or saves.
+- Codex: first rendered and inspected a real 1920×1080 garden on private X11/OpenGL. Shared-desktop click/type tools were unavailable, so no interactive shared-viewer control is claimed.
+- Codex: built independent isolated tools, captured and reviewed 24 final actual viewports from the newest tested development checkout, published the gallery/archive to GitHub and verified that the connector can retrieve and display the committed PNGs. Recorded concrete visual and access limitations rather than changing game code.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Owner requested a comprehensive visual inventory of existing screens, interactions, popups, empty/populated states and development tools, using isolated saves and permanent screenshot IDs; no new gameplay or redesign.
+- Codex reused the existing renderer and capture workflow, inspected actual scene access and development branches, captured the implemented UI, and documented missing/inaccessible features rather than fabricating images.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:31:37Z · Fourteen hybrid dressing-room views reviewed with targeted correction archives](events/visual-dressing-room-261-tested.json)
+
+- Owner: asked Codex to inspect available work and begin the next development assignment while retaining the existing screenshot workflow and persistent decisions.
+- Codex: implemented #82's two-room foundation separately in PR #90, then used this existing isolated native workflow to review and publish its actual gameplay, without relabeling the historical avatar captures.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
+
+## [2026-12-16T17:41:55Z · Soft avatar appearance captured in 18 reviewed native views](events/avatar-soft-visual-265-tested.json)
+
+- Owner asked for a soft, put-together avatar with better lighting, slightly farther framing and corrected existing details; the source implementation is in PR #90.
+- Primary Codex session used the reusable native X11 workflow with disposable project/catalog/profile copies and no subagents.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
+
+## [2026-12-16T18:11:17Z · Softer face/body visuals published in the 266-view inventory](events/avatar-face-body-visual-266-tested.json)
+
+- Owner requested less blocky, less plastic face/body forms. The implementation continues the existing shared rig in #90.
+- Primary Codex session reused native X11 capture, disposable project/catalog/profile copies and stable screenshot IDs; no subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/131c72286b986f0268c13483ac93a77fda0d8e04)

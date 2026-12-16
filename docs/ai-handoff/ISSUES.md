@@ -149,3 +149,46 @@
 - Linux Godot 4.6.3 is the verified runtime; native Windows/Godot 4.7 visual approval and physical-device verification were unavailable here. Umbrella issues remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- Observed visual follow-ups: wax/wick cards reuse lantern artwork; the default unlit night scene is very dark; weather overlay text remains partly visible behind the surface editor; lower-right HUD obscures inspection views; seed thumbnails are visually similar and long forms/harvest controls require scrolling.
+- Avatar appearance workshop lacks normal main-game entry. World Map/social/event/challenge destinations are placeholder panels. The multilevel atrium is a staging scene in this build; existing #45/#66 acquisition/estate integration is separate and unmerged.
+- Private X11 native rendering is verified; shared desktop interaction, native Windows, production GPU performance, final owner art approval and full scientific climate/soil behavior are not claimed.
+- Main-only automatic screenshot publication awaits this workflow merge and actual event. Its branch fallback preserves direct GitHub retrieval if Actions PR creation is unavailable; no repository policy change is required by this task.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Observed dark night scenes, low-contrast checkbox text, confusing mature Seed suffixes, stale editor hints/merchandise text and atrium scenery/floor overlap; see the dated audit notes and specific screenshot IDs.
+- Avatar workshop is standalone. Map/social/events/challenges are placeholders. Dedicated loading/auth/tutorial/Dino/pet/calendar/soil-mixing/sculpting/profile-editor/pause/save-slot/notification interfaces remain missing or partial as identified in the index.
+- Live city results/forecast were not exercised against the restricted service; no live response was fabricated.
+- Automatic trusted-main publication still needs the workflow to be reviewed/merged and its first actual publisher event verified. No automatic merge.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:31:37Z · Fourteen hybrid dressing-room views reviewed with targeted correction archives](events/visual-dressing-room-261-tested.json)
+
+- #82's broader wardrobe, production rig/garment art and LOD, remaining approved rooms, optional Dino/runes/ambient/cosmetic interactions and physical-device/platform acceptance remain unfinished.
+- Face zoom crops part of the hat crown; neck/hair joints and simplified trousers/apron remain visible. The side panel covers much of the waterfall. These are recorded for owner art/UI review.
+- For this new build, use the supported dressing_room targeted group. The older comprehensive standalone-avatar scenarios need a deliberate revision-aware migration before running a new full audit against the changed hybrid UI; their original sources remain supported.
+- The gallery is intentionally mixed-source. Weather/seed/estate screenshots from previous audits do not establish those unmerged branches are included in the focused avatar build.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
+
+## [2026-12-16T17:41:55Z · Soft avatar appearance captured in 18 reviewed native views](events/avatar-soft-visual-265-tested.json)
+
+- Existing procedural face/mouth/hair/sleeve forms remain visibly simpler than the room artwork; final production sculpt, garment seams, expressions, cloth physics and LOD remain separate.
+- The right panel covers much of the waterfall, and existing garden lighting casts stronger under-brim shadows than the independent preview. These observations are linked to specific screenshot IDs.
+- Native Windows/Godot 4.7, hardware performance and physical-device touch/gamepad acceptance remain open; automatic trusted-main publication requires workflow integration and its first publisher verification.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
+
+## [2026-12-16T18:11:17Z · Softer face/body visuals published in the 266-view inventory](events/avatar-face-body-visual-266-tested.json)
+
+- Existing procedural hair, production anatomy/topology/LOD, expressions and animated finger joints remain separate; new relaxed hands follow the existing forearm binds.
+- Right panel still obscures much of the waterfall and garden lighting has stronger under-brim shadows than the independent preview.
+- Native Windows/Godot 4.7, hardware performance and physical-device input acceptance remain open. Trusted-main automatic publication awaits workflow integration and its first publisher verification.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/131c72286b986f0268c13483ac93a77fda0d8e04)

@@ -181,3 +181,47 @@
 - Access on main: Inventory/Backpack -> + Create New Item; select listing -> Edit Item -> Save Changes or Save as New Item. The writer targets tracked data/items/catalog.authored.v1.json with stable IDs, safe-update guards and explicit exported-build limitation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- tools/visual_playtest provides actual Compatibility-renderer capture with disposable XDG data/config/cache, automatic private Xvfb or Xorg/dummy display cleanup, strict script/shader failure detection and game-source before/after fingerprints.
+- The external capture driver reuses actual scenes/buttons/menu handlers, checks avatar movement and fixture harvest, opens the official Item Creator without saving it, and distinguishes regular gameplay, inspection cameras, fictional fixture states, standalone avatar editor and staged atrium.
+- docs/screenshots/latest and archive/2026-12-15/162125-305b0c12b6a8 each contain 24 native 1920×1080 PNGs, README/GALLERY and manifest. Game commit 305b0c12b6a89e32acd00cb4bc8cdd0f4d597ff5; tooling commit 67bb97fe19f9ebec44ac0fb09e13de86cbb9f0ea; capture began 2026-12-15T16:21:25.887899Z; game v0.2 is an application-name label, not a formal release version.
+- The visual-playtest Actions workflow renders read-only PR snapshots/artifacts. Accepted main updates use a separate trusted-main job to commit only screenshot documents on docs/visual-playtest-latest and open/update a review PR; no force push or automatic merge. If PR creation is unavailable, committed images remain on that branch.
+- AGENTS.md now requires actual affected-area evidence after significant updates, while docs/screenshots/README.md explains captures, review status, GitHub retrieval, archives and privacy/source isolation. docs/ai-handoff/AGENT_REGISTRY.md records the primary assignment; no subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Extended PR #85 with a permanent-ID registry, targeted regeneration, mixed-source per-image metadata, complete dated archive publication and VISUAL_REVIEW_INDEX.md.
+- Preserved earlier screenshots unchanged and made trusted-main CI merge its actual smoke subset into the full inventory instead of discarding other IDs.
+- Added dated rendering/access findings and updated AGENT_REGISTRY.md; no subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:31:37Z · Fourteen hybrid dressing-room views reviewed with targeted correction archives](events/visual-dressing-room-261-tested.json)
+
+- Added permanent AL-01-054–067 scenarios for French cottage, waterfall terrace, live rotation/face zoom, inline skin colors, hair/current wardrobe/accessories, body/face controls, saved feedback, profile/garden entry, compact layout and saved garden appearance.
+- Archived the first 14-view run in 2026-12-16/162200-inventory, then fixed RGB spacing on the feature branch and settled the capture scroll before a four-ID refresh. Archived the refreshed 261-image assembly in 2026-12-16/162634-inventory.
+- Native Full HD screenshots remain 1920x1080; AL-01-066 is native 1920x1440 with an explicit 960x720 logical UI size and uniform 2x scaling. Added actual-file/manifest dimension verification and an integrity regression for larger images and mismatches.
+- The new revision-specific group is explicitly opt-in via --groups dressing_room or permanent IDs, preserving default older-build capture selection. Source project copies and all data/config/cache roots remain disposable; real player saves and official catalogs are unchanged.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
+
+## [2026-12-16T17:41:55Z · Soft avatar appearance captured in 18 reviewed native views](events/avatar-soft-visual-265-tested.json)
+
+- Expanded the opt-in dressing_room group from 14 to 18 states with stable AL-01-068–071 bare-head/profile/rear/walking inspection views.
+- Updated latest/VISUAL_REVIEW_INDEX.md and manifest with exact per-image source/version/date/dimensions/hashes/access/status/issues, and documented individual regeneration.
+- Preserved the first soft-avatar run at archive/2026-12-16/171519-inventory with its actual pending/selected review and observed defects. Final corrected assembly is archive/2026-12-16/173924-inventory. Older archives are unchanged.
+- Updated the screenshot workflow, dated rendering/art findings and primary-session registry. No gameplay changes in this PR.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
+
+## [2026-12-16T18:11:17Z · Softer face/body visuals published in the 266-view inventory](events/avatar-face-body-visual-266-tested.json)
+
+- Added opt-in AL-01-072 with a clearly labelled closer torso/hand camera fixture and the actual Leather satchel toggle off; restore the existing preview before Save & enter. No new player camera mode or finger animation.
+- Refreshed AL-01-054–071 for both rooms, face/profile/rear/body views, existing color/morph controls, save feedback, compact layout, walking pose and saved garden appearance.
+- Updated latest index/manifest, workflow documentation, dated findings and primary-session registry. Preserved earlier archives and the initial partly obscured body view in 180317-inventory; final assembly is 180708-inventory.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/131c72286b986f0268c13483ac93a77fda0d8e04)
