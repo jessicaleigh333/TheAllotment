@@ -93,6 +93,136 @@
           "review filtered and compressed silhouettes",
           "owner visual approval"
         ]
+      },
+      {
+        "comment_id": "7779037090",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7779037090",
+        "date": "2026-12-16",
+        "plant_record_ids": [],
+        "status": "candidate_spec_saved_registry_match_pending_not_implemented_or_tested",
+        "catalog_action": "Keep stationary catalog masters separate from runtime wind-petal effect; Akebono candidate only, not a canonical job. Match existing registry record before inserting into jobs or completed_spec_ids.",
+        "pending": [
+          "canonical plant ID and existence in registry",
+          "cultivar-specific measured flower and petal dimensions and contour",
+          "flower geometry and material integration",
+          "live organ transforms, wind units, petal motion and global pool integration",
+          "Godot compilation/tests and visual review"
+        ],
+        "checkpoint_key": "art:7779037090:prunus_x_yedoensis_akebono:petal-v1",
+        "art_spec_comment_id": "7779358065",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7779358065",
+        "candidate_spec": {
+          "key": "art:7779037090:prunus_x_yedoensis_akebono:petal-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "engine_comment_id": 7779037090,
+          "owner_request_comment_id": 7778440678,
+          "status": "proposed_unrendered_pending_registry_and_owner_review",
+          "source_checked": "2026-12-16",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar morphology, color, habit and dimensions"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis/",
+              "scope": "parent taxon reference only; do not impose parent petal counts or dimensions on cultivar"
+            }
+          ],
+          "documented": {
+            "mature_height_m": [
+              7.62,
+              10.668
+            ],
+            "mature_spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "young upright rounded crown becoming more horizontally spreading",
+            "bloom": "early spring before leaves; light pink buds, pale pink flowers becoming white at full opening; single, semi-double or double flowers possible",
+            "bark": "gray with conspicuous lenticels",
+            "leaf": "glossy dark green, serrate, ovate to elliptic"
+          },
+          "modeled": {
+            "sample_tree_height_m": 9,
+            "sample_tree_spread_m": 9,
+            "flower_variant": "single-flowered example, not exclusive cultivar trait",
+            "petal_palette_srgb": {
+              "early": "#F3C7D5",
+              "open": "#FFF9F8"
+            },
+            "petal_size_mm": null,
+            "petal_shape": "authored rounded curved blade, verify contour against cultivar reference before approval",
+            "petal_material": "thin translucent satin surface, no glitter; match actual source flower stage",
+            "emission": "candidate scheduler only; use real live-tree flower transforms and organ IDs; use matching petal palette at the emitter; no catalog preview emissions; no new phenology clock",
+            "wind_test_mps": [
+              0,
+              2,
+              6
+            ],
+            "engine_status": "comment-level GDScript proposal, not compiled or tested; rates and wind thresholds are artistic"
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7779037090_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70mm equivalent three-quarter whole crown and trunk, soft daylight, neutral gray seamless, full silhouette, no particles"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7779037090_bloom_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic branch close-up showing bud and fully opened flower, diffuse side light, neutral gray; scale bar only after calibration"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7779037090_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic front and oblique isolated petal views, neutral background and soft raking light; no invented measured scale"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7779037090_gust_review_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "proposed runtime scene capture, garden path at eye level, backlit petals, blooming tree visible; separate from catalog art"
+            }
+          ],
+          "acceptance": [
+            "same petal shape and color family on flower and airborne asset",
+            "no emitted petals for previews, calm, nonflowering, dead or immature plants",
+            "check gust, several trees, reduced motion and save/reopen; no catch-up burst or persistent litter",
+            "native 1:1 zoom on macro, preserve original pixels, no claimed extra detail from interpolation"
+          ],
+          "gaps": [
+            "canonical plant ID and existence in registry",
+            "cultivar-specific measured flower and petal dimensions and contour",
+            "flower geometry and material integration",
+            "live organ transforms, wind units, petal motion and global pool integration",
+            "Godot compilation/tests and visual review"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "engine_commit": null,
+            "source_photos": "reference only; no copied texture or claim of image license",
+            "render_version": null
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "automatic_publication": false
+          }
+        }
       }
     ]
   },
