@@ -501,6 +501,144 @@
             "automatic_publication": false
           }
         }
+      },
+      {
+        "comment_id": "7783836588",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7783836588",
+        "date": "2026-12-16",
+        "plant_record_ids": [],
+        "status": "candidate_spec_saved_registry_match_pending_not_implemented_or_tested",
+        "catalog_action": "Extend Akebono candidate with swept-contact diagnostic fixtures; retain static catalog masters; do not imply settled pose or water motion is implemented. No new canonical job.",
+        "pending": [
+          "canonical ID and branch queue match",
+          "cultivar petal contour, measured dimensions and materials",
+          "actual collision masks, water representation, mesh clearance, physics tick budget",
+          "settled orientation, floating, fading, pooling and runtime review"
+        ],
+        "checkpoint_key": "art:7783836588:prunus_x_yedoensis_akebono:contact-v1",
+        "art_spec_comment_id": "7784462728",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7784462728",
+        "candidate_spec": {
+          "key": "art:7783836588:prunus_x_yedoensis_akebono:contact-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "engine_comment_id": 7783836588,
+          "engine_commit": null,
+          "dependencies": [
+            7782268486,
+            7780540589,
+            7779037090,
+            7782831548
+          ],
+          "status": "proposed_unrendered_pending_registry_and_owner_review",
+          "source_checked": "2026-12-16",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar dimensions, crown habit, bloom color and timing relative to leaves"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "single flower example and petal-fall reference photographs; no contact measurements"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "rounded young crown, spreading with maturity",
+            "bloom": "soft pink fading white at full opening, before leaves",
+            "flower_form": "single example documented; semi-double and double also reported"
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "petal_dimensions_mm": null,
+            "engine_status": "comment-only candidate, no verified execution or integration",
+            "contact": "swept center ray from old to proposed world position, approved surface mask only; stop airborne velocity on first hit; capture pose at approximate chord-fraction age; no persistent litter",
+            "fixture_clearance_m": 0.01,
+            "clearance_note": "diagnostic exaggeration only; production clearance must derive from visual mesh thickness, not claimed botanical data",
+            "surface_cases": [
+              "flat path",
+              "sloped ground",
+              "thin approved water surface",
+              "excluded tree/player/Dino",
+              "inside-volume invalid recycle",
+              "miss"
+            ],
+            "settled_orientation": "not implemented by this handoff; do not depict final alignment, floating or fade as validated"
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7783836588_contact_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter whole crown, neutral gray, diffuse daylight; reuse prior crown; static catalog control"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7783836588_contact_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic front/reverse/oblique views, soft backlight and diffuse fill, neutral gray; reuse prior mesh, no calibrated scale bar"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7783836588_contact_fixture_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "fixed orthographic side view panels: flat path, slope, water, excluded obstacle; consistent scale, gray test materials and visible normal arrows; diagnostic only"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7783836588_contact_garden_review_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "low path-side camera, warm diffuse spring light, show airborne petals approaching path/water; contact frame only; no assertion of settled animation"
+            }
+          ],
+          "acceptance": [
+            "flat y=0 crossing from y=1 to -1 gives fraction .5, UP normal and center y=.01 in diagnostic fixture",
+            "slope offset follows normal, not world Y; nearer approved hit wins; excluded entities unaffected",
+            "zero normal from inside-volume hit recycles slot; miss advances to b; budget exhaustion defers or recycles rather than tunneling",
+            "capture contact pose once and stop airborne tumble; no floating/fading claim; center ray can miss footprint edges and curved path",
+            "catalog uses static whole and macro only; native 1:1 pixel zoom, no synthetic detail; diagnostics separate"
+          ],
+          "gaps": [
+            "canonical ID and branch queue match",
+            "cultivar petal contour, measured dimensions and materials",
+            "actual collision masks, water representation, mesh clearance, physics tick budget",
+            "settled orientation, floating, fading, pooling and runtime review"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "reference only; no copied textures",
+            "render_version": null
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "automatic_publication": false
+          }
+        }
       }
     ]
   },
