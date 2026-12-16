@@ -43,7 +43,10 @@ static func _vertex(tool: SurfaceTool, point: Vector3, normal: Vector3, uv: Vect
 	var first := "Hips"
 	var second := "Chest"
 	var fraction := smoothstep(.92,1.16,point.y)
-	if rigid.begins_with("pants:"):
+	if rigid.begins_with("arm:"):
+		var suffix := ".L" if rigid.ends_with("L") else ".R"
+		first = "UpperArm"+suffix; second = "Forearm"+suffix; fraction = 1-smoothstep(.975,1.055,point.y)
+	elif rigid.begins_with("pants:"):
 		var suffix := ".L" if rigid.ends_with("L") else ".R"
 		first = "Thigh"+suffix; second = "Shin"+suffix; fraction = 1-smoothstep(.40,.49,point.y)
 	elif not rigid.is_empty(): first = rigid; second = rigid; fraction = 0
@@ -74,7 +77,8 @@ static func _copy(source: Mesh, surface: int, mesh: ArrayMesh) -> void:
 	mesh.surface_set_material(mesh.get_surface_count()-1,source.surface_get_material(surface))
 
 static func _neck_point(point: Vector3) -> Vector3:
-	var blend := 1-smoothstep(1.355,1.415,point.y)
+	var end := lerpf(1.415,1.375,smoothstep(-.01,.05,point.z))
+	var blend := 1-smoothstep(1.355,end,point.y)
 	if blend <= 0: return point
 	var radial := Vector2(point.x/.050,(point.z+.005)/.052)
 	if radial.length() > 0: radial = radial.normalized()
@@ -98,7 +102,8 @@ static func _map_arrays(arrays: Array, part: String) -> Array:
 		if part == "Face":
 			points[index] = _neck_point(point)
 			if normals.size() == points.size():
-				var blend := 1-smoothstep(1.365,1.415,point.y)
+				var end := lerpf(1.415,1.380,smoothstep(-.01,.05,point.z))
+				var blend := 1-smoothstep(1.355,end,point.y)
 				var radial := Vector3(points[index].x/.050,0,(points[index].z+.005)/.052).normalized()
 				normals[index] = normals[index].lerp(radial,blend).normalized()
 		elif part == "Hat": points[index] = point-Vector3.UP*.025
@@ -441,7 +446,7 @@ static func _cuff(source: Mesh, skin: Skin, part: String) -> ArrayMesh:
 				var y: float = lerpf(.818,.867,float(pair[1])/3)
 				var angle: float = float(pair[0])/32*TAU
 				var x := sign_x*(.281-(y-.818)*.12)
-				points.append(Vector3(x+cos(angle)*.032,y,.034+sin(angle)*.033))
+				points.append(Vector3(x+cos(angle)*.025,y,.028+sin(angle)*.026))
 				normals.append(Vector3(cos(angle),0,sin(angle)))
 			_quad(leather,points,normals,skin,bone)
 	_finish(leather,mesh)
@@ -450,7 +455,7 @@ static func _cuff(source: Mesh, skin: Skin, part: String) -> ArrayMesh:
 		var line := PackedVector3Array()
 		for col in 33:
 			var angle := float(col)/32*TAU
-			line.append(Vector3(sign_x*(.281-(y-.818)*.12)+cos(angle)*.0325,y,.034+sin(angle)*.0335))
+			line.append(Vector3(sign_x*(.281-(y-.818)*.12)+cos(angle)*.0255,y,.028+sin(angle)*.0265))
 		_tube(thread,line,.00065,skin,bone)
 	_finish(thread,mesh)
 	return mesh

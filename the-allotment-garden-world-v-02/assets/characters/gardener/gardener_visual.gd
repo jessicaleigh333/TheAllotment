@@ -7,6 +7,7 @@ const STRAW := preload("res://assets/characters/gardener/straw.gdshader")
 const SKIN := preload("res://assets/characters/gardener/skin.gdshader")
 const IRIS := preload("res://assets/characters/gardener/iris.gdshader")
 const FITTED := preload("res://assets/characters/gardener/fitted_details.gd")
+const SOFT := preload("res://assets/characters/gardener/soft_forms.gd")
 const TEXTURE_DIR := "res://assets/characters/gardener/textures/"
 static var texture_cache: Dictionary = {}
 var appearance: Dictionary = Appearance.defaults()
@@ -36,6 +37,7 @@ func _collect(node: Node) -> void:
 	if node is MeshInstance3D:
 		if node.name == "Apron": apron_source = node.mesh
 		node.mesh = FITTED.prepare(str(node.name),node.mesh,node.skin,"dress",torso_sources)
+		node.mesh = SOFT.prepare(str(node.name),node.mesh,node.skin)
 		meshes[str(node.name)] = node
 		if str(node.name) in ["Nose","EyeWhites","Irises","Pupils","EyeGlints","Eyelids","LowerEyelids","Brows","Smile","Freckles"]:
 			# Facial relief shades through its normals; tiny shadow maps create
@@ -113,8 +115,12 @@ func apply_appearance(value: Dictionary) -> bool:
 				material.albedo_color = Color.html(appearance[color_key])
 				if name == "Hair_Highlight": material.albedo_color = material.albedo_color.lightened(.12)
 				if name == "Leather_Shadow" or name == "Hat_Weave": material.albedo_color = material.albedo_color.darkened(.16)
+			if name == "Eye_White":
+				material.albedo_color = Color("d8d5c8")
+				material.roughness = .52
+				material.metallic_specular = .18
 			if name == "Blush": material.albedo_color = Color.html(appearance.skin_color).lerp(Color("d69e91"),.32)
-			if name in ["Blush","Freckles","Lips"]:
+			if name in ["Blush","Freckles","Lips"] or (part.begins_with("Sleeve") and name == "Hem"):
 				material.metallic_specular = 0.0
 				material.roughness = .9
 			if name in ["Outfit","Blouse"]:
@@ -137,8 +143,9 @@ func apply_appearance(value: Dictionary) -> bool:
 				woven.set_shader_parameter("normal_strength",.22)
 				woven.set_shader_parameter("roughness_bias",.1)
 				mesh.set_surface_override_material(i,woven)
-			elif name == "Skin":
-				var skin := _textured(SKIN,material.albedo_color,"skin_brush_detail.png")
+			elif name == "Skin" or (part == "Face" and name == "Lips"):
+				var skin := _textured(SKIN,Color.html(appearance.skin_color),"skin_brush_detail.png")
+				skin.set_shader_parameter("lip_tint",Color.html(appearance.lip_color))
 				skin.set_shader_parameter("complexion_texture",_texture("face_complexion.png"))
 				skin.set_shader_parameter("face_detail",part in ["Face","Nose"])
 				skin.set_shader_parameter("portrait_softness",.35 if part == "Nose" else 0.0)

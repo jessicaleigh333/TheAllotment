@@ -67,12 +67,40 @@ func verify() -> void:
 	var cap_indices: PackedInt32Array = cap.surface_get_arrays(0)[Mesh.ARRAY_INDEX]
 	assert(cap_indices[cap_indices.size()-1] > cap.surface_get_arrays(0)[Mesh.ARRAY_VERTEX].size()-10,"Added hair lining has no render indices")
 	verify_strap_contact(first)
-	for name in ["Face","Neck","HairCap","BlouseBody","BodiceTrim","Hat","HatFlowers","Satchel","Apron","Forearm-1","Forearm1","TrouserUpper-1","TrouserUpper1","TrouserLower-1","TrouserLower1"]:
+	var soft = load("res://assets/characters/gardener/soft_forms.gd")
+	for left in [true,false]:
+		# Both independently skinned arm sections meet on exactly the same ring.
+		var suffix := "-1" if left else "1"
+		var upper: Mesh = first.meshes["UpperArm"+suffix].mesh
+		var lower: Mesh = first.meshes["Forearm"+suffix].mesh
+		var upper_ring := {}; var lower_ring := {}
+		for pair in [[upper,upper_ring],[lower,lower_ring]]:
+			var arrays: Array = pair[0].surface_get_arrays(0)
+			var vertices: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
+			for index in vertices.size():
+				if absf(vertices[index].y-1.01) < .00001:
+					pair[1][soft._normal_key(vertices[index])] = [arrays[Mesh.ARRAY_NORMAL][index],arrays[Mesh.ARRAY_WEIGHTS].slice(index*4,index*4+4)]
+		assert(upper_ring.size() >= 40 and upper_ring.size() == lower_ring.size(),"Open elbow seam")
+		for key in upper_ring:
+			assert(lower_ring.has(key) and upper_ring[key][0].dot(lower_ring[key][0]) > .999 and upper_ring[key][1] == lower_ring[key][1],"Elbow normals/skin weights diverged")
+		for y in [1.055,1.10,1.15,1.19]:
+			var t: float = (y-1.045)/.175
+			for angle in range(0,360,30):
+				var arm: Vector3 = soft._arm_point(y,deg_to_rad(angle),left)
+				var center: Vector3 = soft._sleeve_point(t,0,left).lerp(soft._sleeve_point(t,PI,left),.5)
+				var rx: float = absf(soft._sleeve_point(t,0,left).x-center.x)
+				var rz: float = absf(soft._sleeve_point(t,PI*.5,left).z-center.z)
+				assert(pow((arm.x-center.x)/rx,2)+pow((arm.z-center.z)/rz,2) < 1.0,"Skin clips through cloth sleeve")
+	var lip_material: ShaderMaterial = first.meshes.Face.get_surface_override_material(1)
+	assert(lip_material != null and lip_material.get_shader_parameter("face_detail") == true,"Lips lost shared feathered complexion shading")
+	assert(lip_material.get_shader_parameter("tint") == Color.html(Appearance.defaults().skin_color))
+
+	for name in ["UpperArm-1","UpperArm1","Hands-1","Hands1","Sleeve-1","Sleeve1","Face","Neck","HairCap","BlouseBody","BodiceTrim","Hat","HatFlowers","Satchel","Apron","Forearm-1","Forearm1","TrouserUpper-1","TrouserUpper1","TrouserLower-1","TrouserLower1"]:
 		var node: MeshInstance3D = first.meshes[name]
 		assert(node.mesh == second.meshes[name].mesh,"Immutable fit geometry was duplicated")
 		assert(node.skin != null and not node.skeleton.is_empty())
 		for surface in node.mesh.get_surface_count():
-			verify_surface(node.mesh,surface,node.skin,name in ["Neck","Apron"] or name.begins_with("Trouser") or (name.begins_with("Forearm") and surface > 0) or (name == "Satchel" and surface == 1),name+"/"+str(surface))
+			verify_surface(node.mesh,surface,node.skin,name in ["Neck","Apron","UpperArm-1","UpperArm1","Hands-1","Hands1","Sleeve-1","Sleeve1"] or name.begins_with("Trouser") or name.begins_with("Forearm") or (name == "Satchel" and surface == 1),name+"/"+str(surface))
 		for surface in node.mesh.get_surface_count():
 			for blend in node.mesh.surface_get_blend_shape_arrays(surface):
 				assert(blend[Mesh.ARRAY_VERTEX].size() == node.mesh.surface_get_arrays(surface)[Mesh.ARRAY_VERTEX].size(),"Fitted hair/headwear lost a morph surface")
@@ -82,9 +110,12 @@ func verify() -> void:
 	look.outfit_style = "trousers"
 	look.apron_enabled = true
 	look.skin_color = "65432fff"
+	look.lip_color = "8f424fff"
 	look.hair_color = "352c26ff"
 	look.hat_color = "cba76aff"
 	assert(first.apply_appearance(look))
+	assert(first.meshes.Face.get_surface_override_material(1).get_shader_parameter("lip_tint") == Color.html(look.lip_color))
+	assert(second.meshes.Face.get_surface_override_material(1).get_shader_parameter("lip_tint") == Color.html(Appearance.defaults().lip_color))
 	assert(first.meshes.Apron.mesh != dress_mesh and second.meshes.Apron.mesh == dress_mesh)
 	assert(first.meshes.Apron.mesh.get_aabb().size.z < dress_depth,"Apron did not refit from skirt to trousers")
 	assert(first.meshes.Apron.visible and first.meshes.TrouserUpper1.visible and not first.meshes.Skirt.visible)

@@ -99,3 +99,7 @@ The same primary session then reproduced and corrected a Tab focus trap in the p
 ## 2026-12-16 · Soft appearance and fitted existing details
 
 The primary Codex session implemented the owner's “soft and put together” direction using the existing rig: gentler room lighting, farther framing and corrected neck/hair, hat, pendant, wrist, satchel, apron and trouser fit. No subagents were delegated. Native mesh/rig/contact/continuity tests and the complete isolated room/profile/garden/vault acceptance suite are the verification gates. Full HD captures AL-01-054–071 retain their own source/date and prior archives in #85. See [the implementation and remaining production scope](../AVATAR_DRESSING_ROOM.md) and [PR #90](https://github.com/jessicaleigh333/TheAllotment/pull/90); owner art review and main integration remain separate.
+
+## 2026-12-16 · Face/body form and matte finish follow-up
+
+The primary Codex session continued #90's existing rig after the owner identified a blocky, plastic-doll appearance. No subagents were delegated. Work addresses the overextended chin/neck corrective, jaw/lip shape and shading, joined elbow geometry/weights, gathered sleeves, wrist fit and relaxed hand forms while retaining saved customization and Idle/Walk. Native fit/room and existing avatar/profile regressions provide technical gates; targeted actual Full HD captures in #85 provide visual evidence. Final owner art acceptance, production expressions/finger joints/topology/LOD and physical-device testing remain separate.
