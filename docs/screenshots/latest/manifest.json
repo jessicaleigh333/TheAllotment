@@ -1,16 +1,16 @@
 {
   "schema": 2,
-  "captured_at": "2026-12-16T18:03:17Z",
+  "captured_at": "2026-12-16T18:07:08Z",
   "game": {
-    "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
+    "commit": "698600b5ef7f3521108eadc14f6a564f99dcbd4b",
     "branch": "feat/82-hybrid-dressing-room",
     "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
     "dirty": false
   },
   "workflow": {
-    "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
+    "commit": "f27523fa4bf60138b5fc577e67eb01b0fb5ff238",
     "branch": "chore/visual-playtest-workflow",
-    "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
+    "fingerprint": "3520cdd87f24acc058ff2750e93aba067642242d33209b9fcf0f44435e494fda",
     "dirty": false
   },
   "game_version": "0.2 (application label)",
@@ -2022,13 +2022,13 @@
       }
     },
     {
-      "access": "Dressing room → Accessories; rotate and zoom the preview. This reproducible inspection uses an explicitly labelled closer torso/hand camera fixture.",
-      "captured_at": "2026-12-16T18:03:14Z",
+      "access": "Dressing room → Accessories → untick Leather satchel; rotate/zoom. The reproducible body/hand inspection uses a labelled closer camera fixture.",
+      "captured_at": "2026-12-16T18:07:08Z",
       "file": "01-starting/AL-01-072.png",
       "height": 1080,
       "id": "AL-01-072",
       "kind": "beta",
-      "notes": "Actual shared rig, closer torso/hand camera inspection fixture; no image resizing, new finger animation or gameplay camera mode. Closer camera fixture; left hand partially obscured by the satchel in this historical initial body inspection. Targeted bag-off inspection pending.",
+      "notes": "Actual shared rig, closer torso/hand camera inspection fixture; no image resizing, new finger animation or gameplay camera mode. Closer camera fixture, using the existing Leather satchel toggle off. Relaxed hands follow existing forearm binds; no finger-joint animation is claimed.",
       "title": "Avatar body: arms, gathered sleeves and relaxed hands",
       "width": 1920,
       "category": "01-starting",
@@ -2038,24 +2038,24 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "271b67228415390745ee5942ef94f883b0dea8c3b93cf95fa9287abd4d3ce554",
+      "sha256": "97402467ddea02aa1b2f2f2797ccdf8470bca67fded7bae3c0c8951390987a97",
       "game": {
-        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
+        "commit": "698600b5ef7f3521108eadc14f6a564f99dcbd4b",
         "branch": "feat/82-hybrid-dressing-room",
         "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
+        "commit": "f27523fa4bf60138b5fc577e67eb01b0fb5ff238",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
+        "fingerprint": "3520cdd87f24acc058ff2750e93aba067642242d33209b9fcf0f44435e494fda",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher views and the targeted bag-off AL-01-072 replacement. Combined with actual native rig/mesh/input/save tests and per-image source/hash checks; owner art approval remains separate."
       }
     },
     {
@@ -9616,7 +9616,7 @@
     }
   ],
   "checks": [
-    "Hybrid room: 60 steady preview frames in 11.83 seconds on the recorded software adapter at 1920x1080; not a production-GPU benchmark.",
+    "Hybrid room: 60 steady preview frames in 11.18 seconds on the recorded software adapter at 1920x1080; not a production-GPU benchmark.",
     "Hybrid room: actual garden vault-backed entry, room switch, existing hair/outfit/toggle/height/color controls, atomic appearance Save and real garden re-entry retained one appearance identity."
   ],
   "display": "X11",
@@ -9628,8 +9628,8 @@
   "diagnostics": [
     "WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver."
   ],
-  "finished_at": "2026-12-16T18:03:19.592753Z",
-  "assembled_at": "2026-12-16T18:06:08.887954Z",
+  "finished_at": "2026-12-16T18:07:11.054083Z",
+  "assembled_at": "2026-12-16T18:09:38.290512Z",
   "metadata_scope": "Per-image game/workflow/date fields are authoritative; top-level game/workflow identify the final input run in this mixed-source assembly.",
   "sources": [
     {
@@ -9644,6 +9644,14 @@
       "component": "primary",
       "game_version": "0.2 (application name label)",
       "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
+      "branch": "feat/82-hybrid-dressing-room",
+      "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
+      "dirty": false
+    },
+    {
+      "component": "primary",
+      "game_version": "0.2 (application name label)",
+      "commit": "698600b5ef7f3521108eadc14f6a564f99dcbd4b",
       "branch": "feat/82-hybrid-dressing-room",
       "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
       "dirty": false
@@ -9956,6 +9964,22 @@
       "diagnostics": [
         "WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver."
       ]
+    },
+    {
+      "game": {
+        "commit": "698600b5ef7f3521108eadc14f6a564f99dcbd4b",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
+        "dirty": false
+      },
+      "captured_at": "2026-12-16T18:05:42.849736Z",
+      "checks": [
+        "Hybrid room: 60 steady preview frames in 11.18 seconds on the recorded software adapter at 1920x1080; not a production-GPU benchmark.",
+        "Hybrid room: actual garden vault-backed entry, room switch, existing hair/outfit/toggle/height/color controls, atomic appearance Save and real garden re-entry retained one appearance identity."
+      ],
+      "diagnostics": [
+        "WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver."
+      ]
     }
   ],
   "findings": [
@@ -9963,25 +9987,25 @@
     "Joined elbow contours, gathered cloth sleeves, fitted cuffs and relaxed fingers replace the old separate oval forms. Source clearance tests and actual rendered views caught and corrected shoulder clipping and a buckle/palm overlap before this selection.",
     "The unchanged hair and room artwork remain visibly different in detail; full production anatomy/topology/expressions/LOD and owner art acceptance remain separate. The right panel still covers much of the waterfall.",
     "Actual profile/garden/vault routes retain one saved appearance. Original images and source fingerprints are preserved; only unsupported V-Sync warning was recorded.",
-    "AL-01-072 is a closer camera fixture showing torso/hands; the satchel partially obscures the left hand in this initial inspection pose. A targeted bag-off inspection will replace this ID while preserving this dated comparison."
+    "AL-01-072 is a closer torso/hand camera fixture with the actual Leather satchel option off so both relaxed hands are visible. The initial partly obscured inspection remains in the prior dated archive. Hands follow forearm bones; finger-joint animation, cloth physics and expressions are not claimed."
   ],
   "review": {
     "status": "reviewed",
     "reviewer": "Codex primary session",
-    "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate.",
+    "method": "Individually inspected all 19 original Full HD-or-higher views and the targeted bag-off AL-01-072 replacement. Combined with actual native rig/mesh/input/save tests and per-image source/hash checks; owner art approval remains separate.",
     "findings": [
       "Source f1bb2a5d0c8b276871ab60a6eed07f801ef976be shows the corrected rounder chin/jaw and softer continuous lip boundary, matte skin and restrained eye whites. Existing face/color controls still work.",
       "Joined elbow contours, gathered cloth sleeves, fitted cuffs and relaxed fingers replace the old separate oval forms. Source clearance tests and actual rendered views caught and corrected shoulder clipping and a buckle/palm overlap before this selection.",
       "The unchanged hair and room artwork remain visibly different in detail; full production anatomy/topology/expressions/LOD and owner art acceptance remain separate. The right panel still covers much of the waterfall.",
       "Actual profile/garden/vault routes retain one saved appearance. Original images and source fingerprints are preserved; only unsupported V-Sync warning was recorded.",
-      "AL-01-072 is a closer camera fixture showing torso/hands; the satchel partially obscures the left hand in this initial inspection pose. A targeted bag-off inspection will replace this ID while preserving this dated comparison."
+      "AL-01-072 is a closer torso/hand camera fixture with the actual Leather satchel option off so both relaxed hands are visible. The initial partly obscured inspection remains in the prior dated archive. Hands follow forearm bones; finger-joint animation, cloth physics and expressions are not claimed."
     ],
     "issues_by_id": {
       "AL-01-055": "Right panel still covers much of the waterfall.",
       "AL-01-067": "Existing garden lighting produces stronger under-brim shadows than the independent preview.",
       "AL-01-069": "Hair remains the existing procedural prototype; final hair art/expressions remain separate.",
       "AL-01-071": "An existing Walk frame is frozen for inspection; no cloth physics or finger-joint animation is claimed.",
-      "AL-01-072": "Closer camera fixture; left hand partially obscured by the satchel in this historical initial body inspection. Targeted bag-off inspection pending."
+      "AL-01-072": "Closer camera fixture, using the existing Leather satchel toggle off. Relaxed hands follow existing forearm binds; no finger-joint animation is claimed."
     }
   }
 }

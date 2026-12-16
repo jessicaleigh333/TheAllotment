@@ -332,7 +332,7 @@ Dressing room → Accessories; remove hat for head/neck inspection, rotate for s
 
 ## AL-01-072 — Avatar body: arms, gathered sleeves and relaxed hands
 
-Dressing room → Accessories; rotate and zoom the preview. This reproducible inspection uses an explicitly labelled closer torso/hand camera fixture.
+Dressing room → Accessories → untick Leather satchel; rotate/zoom. The reproducible body/hand inspection uses a labelled closer camera fixture.
 
 ![AL-01-072](01-starting/AL-01-072.png)
 
