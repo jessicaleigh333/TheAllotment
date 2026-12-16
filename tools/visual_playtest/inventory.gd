@@ -548,7 +548,8 @@ func creator() -> void:
 	var screen = hud.market_screen
 	screen._edit("")
 	var editor = screen.editor
-	assert(Store.Catalog.Authoring.availability().is_empty())
+	var audit_official = load("res://features/item_catalog/authoring_store.gd")
+	assert(audit_official.call("availability").is_empty())
 	await take("06-001")
 	await dropdown(editor.get_child(2),"06-002")
 	var materials: Array = editor.form.find_children("*","OptionButton",true,false)
@@ -573,14 +574,16 @@ func creator() -> void:
 	editor.save(true)
 	var saved: String = screen.selected
 	assert(saved.begins_with("design_") and screen.status.text.begins_with("Saved to official catalog"),screen.status.text)
-	assert(Store.new().official_snapshot.has(saved))
+	var verified_store = Store.new()
+	assert(verified_store.official_snapshot.has(saved))
 	await take("06-007")
 	screen._edit(saved)
 	await take("06-008")
 	screen.editor.draft.flavor = "Disposable audit catalog entry"
 	screen.editor.save(false)
 	assert(screen.selected==saved and screen.status.text.begins_with("Saved to official catalog"),screen.status.text)
-	assert(Store.new().official_snapshot[saved].flavor=="Disposable audit catalog entry")
+	verified_store = Store.new()
+	assert(verified_store.official_snapshot[saved].flavor=="Disposable audit catalog entry")
 	await take("06-009")
 	screen._edit(saved)
 	screen.editor.draft.name = "Visual audit candle duplicate"
@@ -605,10 +608,10 @@ func creator() -> void:
 		assert(DirAccess.rename_absolute(git_path+"-hidden",git_path)==OK)
 	if entries.has("AL-06-017"):
 		screen._edit(saved)
-		var concurrent := Store.new()
+		var concurrent = Store.new()
 		var recipe: Dictionary = concurrent.official_snapshot[saved].duplicate(true)
 		recipe.flavor = "Concurrent fixture revision"
-		assert(concurrent.save_design(recipe,saved,Store.Catalog.Authoring.revision(concurrent.official_snapshot[saved]))==saved)
+		assert(concurrent.save_design(recipe,saved,audit_official.call("revision",concurrent.official_snapshot[saved]))==saved)
 		screen.editor.save(false)
 		assert(screen.status.text.contains("changed after"))
 		await take("06-017")
