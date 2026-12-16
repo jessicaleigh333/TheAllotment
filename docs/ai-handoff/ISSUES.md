@@ -176,3 +176,9 @@
 - Current native tests use Godot 4.6.3 and software X11/OpenGL. Project 4.7 marker is preserved; native Windows, physical touch/gamepad, portrait layouts and final art remain separate.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)
+
+## [2026-12-16T16:39:44Z · Avatar preview Tab navigation corrected and native acceptance repeated](events/avatar-dressing-room-tab-tested.json)
+
+- The broader wardrobe/art/LOD/optional-layer/physical-device acceptance scope remains as recorded in the foundation milestone and #82. No automatic main merge.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e5a57171f44319e54d9c43292623e25725607ffd)

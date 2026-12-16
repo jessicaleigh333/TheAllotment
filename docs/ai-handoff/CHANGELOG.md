@@ -209,3 +209,10 @@
 - PR #85 adds permanent AL-01-054–067 scenarios and 1920x1440 compact-layout evidence alongside normal 1920x1080 captures. Its latest mixed-source gallery contains 261 images; original standalone IDs and earlier immutable archives remain unchanged.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)
+
+## [2026-12-16T16:39:44Z · Avatar preview Tab navigation corrected and native acceptance repeated](events/avatar-dressing-room-tab-tested.json)
+
+- avatar_section.gd leaves unassigned keys/default GUI events available for standard focus navigation; verify_dressing_room.gd asserts Tab leaves the preview after its assigned rotation key is tested.
+- Updated docs/AVATAR_DRESSING_ROOM.md and the actual primary-session agent registry; preserved all prior milestone history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e5a57171f44319e54d9c43292623e25725607ffd)

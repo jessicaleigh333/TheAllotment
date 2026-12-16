@@ -180,3 +180,10 @@
 - Existing #80 water/soil, #83 approximate rain/wind, #84 harvest-sale-seed loop, #85 visual workflow and #87 GardenScript are implemented branch work to inspect, not rebuild. Exact live weather is not required by the owner's current past-trend approximation instruction.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)
+
+## [2026-12-16T16:39:44Z · Avatar preview Tab navigation corrected and native acceptance repeated](events/avatar-dressing-room-tab-tested.json)
+
+- Keep keyboard focus navigation available around the preview. Do not consume every key or GUI event merely because the portrait has focus.
+- The keyboard-only correction does not relabel existing PNGs; each screenshot retains its recorded visual source and date.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e5a57171f44319e54d9c43292623e25725607ffd)

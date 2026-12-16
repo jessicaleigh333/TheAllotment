@@ -93,3 +93,5 @@ The primary Codex session expanded the existing workflow into 247 actual Full HD
 ## 2026-12-16 · Issue #82 hybrid dressing-room foundation
 
 The primary Codex session inspected the latest owner issue/design handoffs, existing local worktrees and remote development branches, then extended the existing avatar with two illustrated stages and independent preview controls. No subagents were delegated. The existing rig, appearance save, garden player and vault were reused. See [the foundation handoff](../AVATAR_DRESSING_ROOM.md), [PR #90](https://github.com/jessicaleigh333/TheAllotment/pull/90) and [the visual workflow PR #85](https://github.com/jessicaleigh333/TheAllotment/pull/85). Broader wardrobe/catalog garments, optional layers, production art and hardware/platform acceptance remain separate.
+
+The same primary session then reproduced and corrected a Tab focus trap in the preview, added a native regression, refreshed the local Godot import cache after removing generated descriptors, and reran the complete native acceptance suite successfully. No subagents were delegated; screenshot PNGs retain their original visual-source provenance.

@@ -256,3 +256,13 @@
 - OBSERVED — dedicated captures report unsupported V-Sync only. Existing native vault regression emitted two GL texture-cleanup leak diagnostics at shutdown. No real player files were opened or copied.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)
+
+## [2026-12-16T16:39:44Z · Avatar preview Tab navigation corrected and native acceptance repeated](events/avatar-dressing-room-tab-tested.json)
+
+- REPRODUCED — native preview focus remained RotateZoomAvatar after Tab before the correction.
+- PASS — after the correction, native Tab moved focus to a real UI button.
+- PASS — complete isolated native Godot 4.6.3 acceptance suite, including actual Login/Create Account entry, GUI drag/wheel/field isolation, RGB/hex, height/compact framing, injected touch logic, profile saves and real garden/vault round trip.
+- RECOVERED — clearing generated local descriptors required a fresh editor import before the full rerun; the fresh import and subsequent native suite passed.
+- PASS — final screenshot PR #85 head 6730514: native capture run 49847423833 and handoff run 49847423822 completed successfully; publisher correctly skipped for an ordinary PR.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e5a57171f44319e54d9c43292623e25725607ffd)

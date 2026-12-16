@@ -131,3 +131,9 @@
 - Owner decisions retained from #82: fixed illustrated 2D rooms, independently controlled live 3D avatar, one saved identity across preview/garden, first French interior and waterfall terrace; optional occasional Dino and cosmetic-only ambient/plant interactions later.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)
+
+## [2026-12-16T16:39:44Z · Avatar preview Tab navigation corrected and native acceptance repeated](events/avatar-dressing-room-tab-tested.json)
+
+- Codex: disclosed the reproduced Tab focus trap during final review, corrected it and added the missing regression before handing off the feature.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e5a57171f44319e54d9c43292623e25725607ffd)
