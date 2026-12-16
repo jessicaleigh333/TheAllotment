@@ -83,3 +83,12 @@
 - [Final dated archive](https://github.com/jessicaleigh333/TheAllotment/blob/9fd964c481ba9c7765eb760e161b6ff2079b3804/docs/screenshots/archive/2026-12-16/173924-inventory/README.md)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
+
+## [2026-12-16T18:11:17Z · Softer face/body visuals published in the 266-view inventory](events/avatar-face-body-visual-266-tested.json)
+
+- [Permanent-ID index](https://github.com/jessicaleigh333/TheAllotment/blob/131c72286b986f0268c13483ac93a77fda0d8e04/docs/screenshots/latest/VISUAL_REVIEW_INDEX.md)
+- [Soft face close-up AL-01-057](https://github.com/jessicaleigh333/TheAllotment/blob/131c72286b986f0268c13483ac93a77fda0d8e04/docs/screenshots/latest/01-starting/AL-01-057.png)
+- [Clear torso/hands AL-01-072](https://github.com/jessicaleigh333/TheAllotment/blob/131c72286b986f0268c13483ac93a77fda0d8e04/docs/screenshots/latest/01-starting/AL-01-072.png)
+- [Dated final archive](https://github.com/jessicaleigh333/TheAllotment/blob/131c72286b986f0268c13483ac93a77fda0d8e04/docs/screenshots/archive/2026-12-16/180708-inventory/README.md)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/131c72286b986f0268c13483ac93a77fda0d8e04)

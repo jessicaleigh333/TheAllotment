@@ -185,3 +185,11 @@
 - Do not conflate rendered prototypes, automated assertions or Codex image review with owner art approval, full physical-device acceptance or main integration.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
+
+## [2026-12-16T18:11:17Z · Softer face/body visuals published in the 266-view inventory](events/avatar-face-body-visual-266-tested.json)
+
+- Keep IDs stable and retain original per-image branches/commits/dates during targeted refreshes. Never relabel older captures as new source evidence.
+- Use existing appearance/accessory controls and explicit inspection fixtures; one shared saved avatar identity remains. Developer Item Creator continues unrestricted official catalog create/edit/duplicate/save in its existing framework.
+- Codex image review and native assertions do not constitute owner art approval or production sculpt/expressions/finger rig/cloth/LOD/platform acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/131c72286b986f0268c13483ac93a77fda0d8e04)

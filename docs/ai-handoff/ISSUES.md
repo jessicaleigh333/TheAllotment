@@ -184,3 +184,11 @@
 - Native Windows/Godot 4.7, hardware performance and physical-device touch/gamepad acceptance remain open; automatic trusted-main publication requires workflow integration and its first publisher verification.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
+
+## [2026-12-16T18:11:17Z · Softer face/body visuals published in the 266-view inventory](events/avatar-face-body-visual-266-tested.json)
+
+- Existing procedural hair, production anatomy/topology/LOD, expressions and animated finger joints remain separate; new relaxed hands follow the existing forearm binds.
+- Right panel still obscures much of the waterfall and garden lighting has stronger under-brim shadows than the independent preview.
+- Native Windows/Godot 4.7, hardware performance and physical-device input acceptance remain open. Trusted-main automatic publication awaits workflow integration and its first publisher verification.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/131c72286b986f0268c13483ac93a77fda0d8e04)

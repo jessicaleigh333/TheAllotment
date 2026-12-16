@@ -217,3 +217,11 @@
 - Updated the screenshot workflow, dated rendering/art findings and primary-session registry. No gameplay changes in this PR.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
+
+## [2026-12-16T18:11:17Z · Softer face/body visuals published in the 266-view inventory](events/avatar-face-body-visual-266-tested.json)
+
+- Added opt-in AL-01-072 with a clearly labelled closer torso/hand camera fixture and the actual Leather satchel toggle off; restore the existing preview before Save & enter. No new player camera mode or finger animation.
+- Refreshed AL-01-054–071 for both rooms, face/profile/rear/body views, existing color/morph controls, save feedback, compact layout, walking pose and saved garden appearance.
+- Updated latest index/manifest, workflow documentation, dated findings and primary-session registry. Preserved earlier archives and the initial partly obscured body view in 180317-inventory; final assembly is 180708-inventory.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/131c72286b986f0268c13483ac93a77fda0d8e04)

@@ -266,3 +266,14 @@
 - Observed 60 steady preview frames in 11.33 seconds on the cloud software renderer, not hardware performance acceptance. Only unsupported V-Sync warning in the final capture.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
+
+## [2026-12-16T18:11:17Z · Softer face/body visuals published in the 266-view inventory](events/avatar-face-body-visual-266-tested.json)
+
+- PASS — all 19 original images and the targeted bag-off replacement individually viewed at full resolution. Eighteen current views are native 1920x1080; compact AL-01-066 is native 1920x1440 with uniform 2x logical UI scaling. No PNG resizing or retouching.
+- PASS — main refresh captured 2026-12-16T18:01:32Z–18:03:19Z from game f1bb2a5d0c8b276871ab60a6eed07f801ef976be and workflow b110616c63886938ddbef2fceedc6def40d528d1. Targeted AL-01-072 captured 18:05:42Z–18:07:11Z from report head 698600b5ef7f3521108eadc14f6a564f99dcbd4b and workflow f27523fa4bf60138b5fc577e67eb01b0fb5ff238; game project fingerprints are identical across those commits. Clean source fingerprints stayed unchanged.
+- PASS — actual Godot 4.6.3 Compatibility native X11/Mesa llvmpipe rendering, existing controls and real profile/garden/vault Save & enter with exact appearance identity. Only unsupported V-Sync warning in final captures.
+- PASS — 12 existing workflow/inventory unit tests covering hashes, provenance, immutable archives, targeted refreshes, dimensions, paths and review status; native source fit/room/avatar regression evidence is in #90.
+- RECOVERED — temporary cloud storage exhaustion during latest copy triggered the existing rollback and retained the previous gallery. Complete new archive validated; content-hash consolidation of identical archival PNGs preserved every byte/capture and freed space. Latest was restored from the validated archive before the targeted body refresh. Earlier archive Git contents remain unchanged.
+- PASS — full latest gallery integrity: 266 unique actual Full HD-or-higher PNGs and matching original per-image hashes/source/date/version. Final-head CI is a live PR check.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/131c72286b986f0268c13483ac93a77fda0d8e04)

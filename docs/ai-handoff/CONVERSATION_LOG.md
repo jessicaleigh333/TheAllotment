@@ -137,3 +137,10 @@
 - Primary Codex session used the reusable native X11 workflow with disposable project/catalog/profile copies and no subagents.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
+
+## [2026-12-16T18:11:17Z · Softer face/body visuals published in the 266-view inventory](events/avatar-face-body-visual-266-tested.json)
+
+- Owner requested less blocky, less plastic face/body forms. The implementation continues the existing shared rig in #90.
+- Primary Codex session reused native X11 capture, disposable project/catalog/profile copies and stable screenshot IDs; no subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/131c72286b986f0268c13483ac93a77fda0d8e04)
