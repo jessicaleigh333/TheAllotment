@@ -49,6 +49,10 @@ def capture(args):
         if base.source(base.ROOT,['tools/visual_playtest','.github/workflows/visual-playtest.yml'])!=workflow:raise RuntimeError('Capture tooling changed while freezing driver snapshot.')
         # Creator saves exercise the real res:// writer, but only inside this copy.
         shutil.copytree(original,project,ignore=shutil.ignore_patterns('.godot','.git','*.tmp','core.*'))
+        git_env={k:v for k,v in os.environ.items() if not k.startswith('GIT_')}
+        subprocess.run(['git','-C',str(temp),'init','--quiet'],env=git_env,check=True)
+        catalog=project/'data/items/catalog.authored.v1.json'
+        if catalog.exists():subprocess.run(['git','-C',str(temp),'add','--','project/data/items/catalog.authored.v1.json'],env=git_env,check=True)
         env=dict(os.environ,ALLOTMENT_VISUAL_ISOLATED='1',LIBGL_ALWAYS_SOFTWARE='1',LP_NUM_THREADS='2')
         for name in ('DATA','CONFIG','CACHE'):
             folder=temp/name.lower();folder.mkdir();env[f'XDG_{name}_HOME']=str(folder)
@@ -69,6 +73,7 @@ def capture(args):
                 finally:
                     if proc.poll() is None: proc.kill();proc.wait()
         output=(out/'render.log').read_text()
+        if any(r['id']=='AL-06-007' for r in rows) and not subprocess.check_output(['git','-C',str(temp),'diff','--name-only'],env=git_env,text=True).strip():raise RuntimeError('Creator did not change the isolated tracked catalog.')
         if proc.returncode or 'PASS actual visual inventory' not in output or 'SCRIPT ERROR' in output:
             raise RuntimeError('Inventory render failed; no publication.\n'+output[-6000:])
     after=base.source(repo,[project_path]); after['branch']=before['branch']

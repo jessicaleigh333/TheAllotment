@@ -548,6 +548,7 @@ func creator() -> void:
 	var screen = hud.market_screen
 	screen._edit("")
 	var editor = screen.editor
+	assert(Store.Catalog.Authoring.availability().is_empty())
 	await take("06-001")
 	await dropdown(editor.get_child(2),"06-002")
 	var materials: Array = editor.form.find_children("*","OptionButton",true,false)
@@ -565,20 +566,26 @@ func creator() -> void:
 	name_field.text = ""
 	name_field.text_changed.emit("")
 	editor.save(true)
+	assert(not screen.status.text.begins_with("Saved to official catalog") and not screen.status.text.is_empty())
 	await take("06-006")
 	name_field.text = "Visual audit candle"
 	name_field.text_changed.emit(name_field.text)
 	editor.save(true)
 	var saved: String = screen.selected
+	assert(saved.begins_with("design_") and screen.status.text.begins_with("Saved to official catalog"),screen.status.text)
+	assert(Store.new().official_snapshot.has(saved))
 	await take("06-007")
 	screen._edit(saved)
 	await take("06-008")
 	screen.editor.draft.flavor = "Disposable audit catalog entry"
 	screen.editor.save(false)
+	assert(screen.selected==saved and screen.status.text.begins_with("Saved to official catalog"),screen.status.text)
+	assert(Store.new().official_snapshot[saved].flavor=="Disposable audit catalog entry")
 	await take("06-009")
 	screen._edit(saved)
 	screen.editor.draft.name = "Visual audit candle duplicate"
 	screen.editor.save(true)
+	assert(screen.selected!=saved and screen.selected.begins_with("design_") and screen.status.text.begins_with("Saved to official catalog"),screen.status.text)
 	await take("06-010")
 	screen._edit("candle")
 	await take("06-011")
@@ -588,6 +595,23 @@ func creator() -> void:
 	await take("06-013")
 	screen._edit("fountain")
 	await take("06-014")
+	if entries.has("AL-06-016"):
+		var git_path := ProjectSettings.globalize_path("res://").trim_suffix("/").get_base_dir().path_join(".git")
+		assert(DirAccess.rename_absolute(git_path,git_path+"-hidden")==OK)
+		screen._edit("candle")
+		screen.editor.save(false)
+		assert(screen.status.text.contains("checkout"))
+		await take("06-016")
+		assert(DirAccess.rename_absolute(git_path+"-hidden",git_path)==OK)
+	if entries.has("AL-06-017"):
+		screen._edit(saved)
+		var concurrent := Store.new()
+		var recipe: Dictionary = concurrent.official_snapshot[saved].duplicate(true)
+		recipe.flavor = "Concurrent fixture revision"
+		assert(concurrent.save_design(recipe,saved,Store.Catalog.Authoring.revision(concurrent.official_snapshot[saved]))==saved)
+		screen.editor.save(false)
+		assert(screen.status.text.contains("changed after"))
+		await take("06-017")
 	checks.append("Official catalog create/edit/duplicate/save executed using the unchanged official writer inside the disposable project COPY only; original catalog fingerprint unchanged.")
 	await end_world()
 
@@ -663,6 +687,11 @@ func estate() -> void:
 	await take("02-034")
 	assert(world.set_estate_boundary(2,true))
 	await take("02-035")
+	var atrium_wanted := false
+	for n in range(36,43): atrium_wanted = atrium_wanted or entries.has("AL-02-%03d" % n)
+	if not atrium_wanted:
+		await end_world()
+		return
 	var store := Store.new()
 	var fixture: Dictionary = store.data.duplicate(true)
 	fixture.runes = 40000
@@ -670,10 +699,12 @@ func estate() -> void:
 	await open_hud("shop")
 	var screen = hud.market_screen
 	var id := "greenhouse_atrium_multilevel_01"
+	var cost: int = Store.Catalog.rune_cost(Store.Catalog.by_id(id))
 	screen._select(id)
 	await take("02-036")
 	screen.details.get_node("Buy").pressed.emit()
-	await take("02-037")
+	assert(screen.store.data.runes==40000-cost and screen.store.count(id)==1)
+	await take("02-037","Charged %d Runes; canonical catalog 40000, this branch defaults to explicit TEST PRICES." % cost)
 	hud._close()
 	var garden = world.market_garden
 	assert(garden.begin(id,"garden_02"))
@@ -697,7 +728,7 @@ func estate() -> void:
 	assert(atrium.to_local(player.global_position).y>3.16)
 	pose(player.global_position+Vector3.UP*.8,4,.15,atrium.global_rotation.y+1.7)
 	await take("02-042")
-	checks.append("Separate estate branch: free selection/acquisition, hedge opening, canonical 40000-Rune atrium purchase/placement and actual collision-based stair/mezzanine traversal passed.")
+	checks.append("Separate estate branch: free selection/acquisition, hedge opening, atrium purchase/placement at the displayed price and actual collision-based stair/mezzanine traversal passed.")
 	await end_world()
 
 func walk_atrium(atrium: Node3D, direction: Vector3, ticks: int) -> void:

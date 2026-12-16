@@ -636,7 +636,7 @@
       "purpose": "Review garden selection: unclaimed appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -647,7 +647,7 @@
       "purpose": "Review garden ownership: free plot chosen appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -658,7 +658,7 @@
       "purpose": "Review garden acquisition: insufficient funds appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -669,7 +669,7 @@
       "purpose": "Review garden acquisition: purchased plot appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -680,7 +680,7 @@
       "purpose": "Review closed boundary hedge appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -691,7 +691,7 @@
       "purpose": "Review opened boundary hedge appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -702,7 +702,7 @@
       "purpose": "Review atrium purchase menu appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -713,7 +713,7 @@
       "purpose": "Review atrium purchased appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -724,7 +724,7 @@
       "purpose": "Review atrium placement appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -735,7 +735,7 @@
       "purpose": "Review atrium exterior appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -746,7 +746,7 @@
       "purpose": "Review atrium interior appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -757,7 +757,7 @@
       "purpose": "Review atrium stair landing appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -768,7 +768,7 @@
       "purpose": "Review atrium mezzanine appearance, controls and feedback",
       "access": "Run estate.tscn on estate branch; choose Garden 02, acquire Garden 03, open boundary; market \u2192 multilevel atrium.",
       "status": "playable",
-      "known_issues": "Separate unmerged estate build. Fictional wallet funds and inspection camera; ownership/traversal uses existing methods.",
+      "known_issues": "Separate unmerged estate build. Device-only land-test Runes; atrium canonical price 40000, branch defaults to labelled 450-Rune TEST PRICES. Fictional funds and inspection cameras.",
       "source": "estate",
       "group": "estate"
     },
@@ -2243,6 +2243,28 @@
       "access": "Backpack \u2192 + Create New Item; select template; Edit Item / Save Changes / Save as New Item.",
       "status": "development tool",
       "known_issues": "Unrestricted creator. Official version-controlled catalog writes are exercised ONLY inside a disposable project copy; no original catalog edits.",
+      "source": "primary",
+      "group": "06"
+    },
+    {
+      "id": "AL-06-016",
+      "category": "06-creators-development",
+      "title": "Official-save guard outside development checkout",
+      "purpose": "Review real official catalog error feedback and protected draft",
+      "access": "Item Creator \u2192 Save after unavailable checkout / concurrent fixture revision",
+      "status": "development tool",
+      "known_issues": "Fault injected only in disposable Git/project copy; original catalog remains unchanged.",
+      "source": "primary",
+      "group": "06"
+    },
+    {
+      "id": "AL-06-017",
+      "category": "06-creators-development",
+      "title": "Stale item edit conflict",
+      "purpose": "Review real official catalog error feedback and protected draft",
+      "access": "Item Creator \u2192 Save after unavailable checkout / concurrent fixture revision",
+      "status": "development tool",
+      "known_issues": "Fault injected only in disposable Git/project copy; original catalog remains unchanged.",
       "source": "primary",
       "group": "06"
     },
