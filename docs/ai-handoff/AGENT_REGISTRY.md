@@ -79,3 +79,17 @@ The primary Codex session extended the existing creator to write the [official a
 The primary session combined existing #68/#70 code with current main and its growth/organ/mesh helpers, retained both event histories, and corrected living-size controls across editor, save, model and metadata/placement paths. See [the integration handoff](../CREATOR_CARE_INTEGRATION.md) and its live PR for verification/merge state. No subagents were delegated; native graphical acceptance and the larger #60/#74/studio backlog remain separate.
 
 The primary session subsequently verified PR #78 merged at `3a55bb2` after both final-head CI workflows passed, confirmed exact merge-tree equality and ancestry of both development/helper sources, and retained selected real acceptance logs. Main now includes the creator/care increment; future sessions should not rebuild or reintegrate it. No additional gameplay changes or delegated agents were introduced by this merge record.
+
+
+## 2026-12-15 · Reusable actual-game visual playtesting
+
+The primary Codex session confirmed native 1920×1080 Godot rendering before implementing the independent capture workflow, reused the existing playable build, and added isolated screenshot/metadata/archive tooling plus GitHub capture/publication jobs. No subagents were delegated. Shared-desktop click/type controls were unavailable; actual X11/OpenGL viewport rendering was verified on private graphical displays instead. See [the screenshot workflow](../screenshots/README.md), its reviewed latest gallery and the milestone for exact commits/checks/access limitations.
+
+## 2026-12-16 · Comprehensive visual gameplay inventory
+
+The primary Codex session expanded the existing workflow into 247 actual Full HD screenshots with permanent IDs, seven numbered categories, per-image source/version/date metadata and 22 explicit gap/limitation rows. It preserved the earlier archive, verified isolated official catalog writes in a separate temporary Git checkout, tested targeted regeneration and retrieved the published index/manifest/PNG through GitHub. No subagents were delegated. See [the visual index](../screenshots/latest/VISUAL_REVIEW_INDEX.md), [dated findings](../screenshots/AUDIT_NOTES_2026-12-16.md) and [PR #85](https://github.com/jessicaleigh333/TheAllotment/pull/85). Gameplay, original catalog and normal saves are unchanged; main integration, native Windows and owner art acceptance remain separate.
+
+
+## 2026-12-16 · Issue #82 hybrid dressing-room foundation
+
+The primary Codex session inspected the latest owner issue/design handoffs, existing local worktrees and remote development branches, then extended the existing avatar with two illustrated stages and independent preview controls. No subagents were delegated. The existing rig, appearance save, garden player and vault were reused. See [the foundation handoff](../AVATAR_DRESSING_ROOM.md), [PR #90](https://github.com/jessicaleigh333/TheAllotment/pull/90) and [the visual workflow PR #85](https://github.com/jessicaleigh333/TheAllotment/pull/85). Broader wardrobe/catalog garments, optional layers, production art and hardware/platform acceptance remain separate.

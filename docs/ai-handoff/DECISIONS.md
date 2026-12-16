@@ -147,3 +147,36 @@
 - Continue #60/#74 next; starter moisture/greenhouse estimates and the local production loop are not a completed scientific simulation or full manufacturing/studio implementation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- Use actual original viewport exports, never generated art, altered screenshots or a headless assertion. Default Full HD; record exact game/tool commits, source fingerprints, UTC time, renderer, dimensions, file hashes and fixture context alongside each set.
+- Keep the capture workflow independent of gameplay code and use the selected existing checkout. Initial newest tested development build is #84 at 305b0c1; main remains a separate accepted baseline. Standalone/staging previews are explicitly labelled, not misrepresented as integrated routes.
+- Every coherent run is copied to immutable dated archive plus latest; invalid/dirty/incomplete runs never replace the old latest. Preserve existing historical evidence. Automated sets remain review pending until actually inspected; final owner art approval is separate.
+- Automatic jobs use read-only PR capture and a separate trusted-main publishing permission scope. No pull_request_target, automatic game merge, shared desktop modification, player-data copy or Actions-setting broadening.
+- After significant updates, refresh actual affected-area evidence with the task PR; CI artifacts alone do not silently update a feature branch gallery. Default-branch latest is the last merged gallery; docs/visual-playtest-latest can contain a newer automated/unreviewed set.
+- Future ChatGPT sessions should read manifest/README on the intended branch, retrieve PNGs using GitHub encoding=base64 and remove transport whitespace before image display, then compare dated archives and state observations separately from inferences.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Keep screenshot IDs permanent: never renumber/reuse an ID for a different screen; archive prior versions and retain per-image dates/commits during partial updates.
+- Continue the existing unrestricted developer Item Creator through Backpack → + Create New Item. Reuse its official version-controlled catalogue writer for create/edit/duplicate/save and future merchandise categories; do not replace it with personal-only design storage.
+- Exercise official writes only in a disposable Git/project copy and isolate all data/config/cache directories. Never copy fixtures back into normal saves or the original catalogue.
+- Keep primary, estate, standalone, staging, prototype and placeholder scopes explicit. The estate branch defaults to labelled 450-Rune test pricing for a canonically 40000-Rune atrium and a separate local land-test balance.
+- After significant visual/functional changes, regenerate affected IDs, inspect actual PNGs, publish the coherent latest inventory and dated archive, and update the handoff.
+- The current task is an audit. Missing gameplay, artwork revisions, integration/merge decisions and scientific/native acceptance remain separate work.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:30:15Z · Issue #82 hybrid dressing-room foundation tested with shared garden appearance](events/avatar-dressing-room-foundation-tested.json)
+
+- Do not model a walkable room or create a second wardrobe/save economy. Reuse one appearance identity, rig and future SKU catalog across the isolated preview and garden; production LOD is still future work.
+- Keep all approved dressing-room concepts in the queue; two clean stage plates are integrated first. The derivative French plate and existing procedural avatar remain for owner art approval, not declared final.
+- Future cultural clothing needs actual sourced silhouette/fit work and stable template/version/rig/layer/material/approval/source metadata, not recolors presented as completed collections.
+- Preserve unrestricted development Item Creator access, create/edit/duplicate/save to the official version-controlled authored catalog, and future merchandise categories beyond lighting.
+- Optional Dino should be occasional/peripheral. Future decorative plant watering/ambient/rune layers are cosmetic and must not change growth, inventory, Runes, ownership or rewards; respect offline/accessibility preferences.
+- Existing #80 water/soil, #83 approximate rain/wind, #84 harvest-sale-seed loop, #85 visual workflow and #87 GardenScript are implemented branch work to inspect, not rebuild. Exact live weather is not required by the owner's current past-trend approximation instruction.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)

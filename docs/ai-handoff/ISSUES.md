@@ -149,3 +149,30 @@
 - Linux Godot 4.6.3 is the verified runtime; native Windows/Godot 4.7 visual approval and physical-device verification were unavailable here. Umbrella issues remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- Observed visual follow-ups: wax/wick cards reuse lantern artwork; the default unlit night scene is very dark; weather overlay text remains partly visible behind the surface editor; lower-right HUD obscures inspection views; seed thumbnails are visually similar and long forms/harvest controls require scrolling.
+- Avatar appearance workshop lacks normal main-game entry. World Map/social/event/challenge destinations are placeholder panels. The multilevel atrium is a staging scene in this build; existing #45/#66 acquisition/estate integration is separate and unmerged.
+- Private X11 native rendering is verified; shared desktop interaction, native Windows, production GPU performance, final owner art approval and full scientific climate/soil behavior are not claimed.
+- Main-only automatic screenshot publication awaits this workflow merge and actual event. Its branch fallback preserves direct GitHub retrieval if Actions PR creation is unavailable; no repository policy change is required by this task.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Observed dark night scenes, low-contrast checkbox text, confusing mature Seed suffixes, stale editor hints/merchandise text and atrium scenery/floor overlap; see the dated audit notes and specific screenshot IDs.
+- Avatar workshop is standalone. Map/social/events/challenges are placeholders. Dedicated loading/auth/tutorial/Dino/pet/calendar/soil-mixing/sculpting/profile-editor/pause/save-slot/notification interfaces remain missing or partial as identified in the index.
+- Live city results/forecast were not exercised against the restricted service; no live response was fabricated.
+- Automatic trusted-main publication still needs the workflow to be reviewed/merged and its first actual publisher event verified. No automatic merge.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:30:15Z · Issue #82 hybrid dressing-room foundation tested with shared garden appearance](events/avatar-dressing-room-foundation-tested.json)
+
+- #82 stays open: expanded cultural wardrobe/SKUs/templates, production sculpt/animation/fit/LOD, remaining scenes, optional Dino/runes/ambient/cosmetic interactions and physical-device/platform acceptance are unfinished.
+- Visual review: face zoom crops the hat crown; existing neck/hair joints and simplified trousers/apron remain visible; the side panel covers much of the waterfall. The 60-frame Full HD software preview sample took 8.96 seconds, not hardware performance acceptance.
+- Main integration is not automatic. The feature branch retains the owner's newer seed-market and plant-care design documents without claiming those concepts or #88's new opening/onboarding flow are implemented.
+- Current native tests use Godot 4.6.3 and software X11/OpenGL. Project 4.7 marker is preserved; native Windows, physical touch/gamepad, portrait layouts and final art remain separate.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)

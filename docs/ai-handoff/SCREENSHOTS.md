@@ -47,3 +47,29 @@
 - [Lantern](evidence/eden/lantern.png) and [matched movement frames](evidence/eden/edges.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- [Actual complete gallery](https://github.com/jessicaleigh333/TheAllotment/blob/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/latest/GALLERY.md)
+- [Actual playable garden](https://github.com/jessicaleigh333/TheAllotment/blob/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/latest/garden-courtyard.png)
+- [Actual greenhouse exterior](https://github.com/jessicaleigh333/TheAllotment/blob/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/latest/greenhouse-exterior.png)
+- [Actual avatar workshop (standalone)](https://github.com/jessicaleigh333/TheAllotment/blob/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/latest/avatar-workshop.png)
+- [Immutable dated archive](https://github.com/jessicaleigh333/TheAllotment/tree/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/archive/2026-12-15/162125-305b0c12b6a8)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- [Permanent-ID visual index](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/latest/VISUAL_REVIEW_INDEX.md)
+- [Dated archive](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/archive/2026-12-16/150531-inventory/README.md)
+- [Creator official save AL-06-007](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/latest/06-creators-development/AL-06-007.png)
+- [Harvest sale controls AL-04-034](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/latest/04-shops-economy/AL-04-034.png)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:30:15Z · Issue #82 hybrid dressing-room foundation tested with shared garden appearance](events/avatar-dressing-room-foundation-tested.json)
+
+- [Latest visual review index on PR #85](https://github.com/jessicaleigh333/TheAllotment/blob/chore/visual-playtest-workflow/docs/screenshots/latest/VISUAL_REVIEW_INDEX.md): AL-01-054–067 identify the new room states; per-image branch/source/tool/date/dimensions/hashes are authoritative.
+- [First reviewed room capture archive](https://github.com/jessicaleigh333/TheAllotment/tree/chore/visual-playtest-workflow/docs/screenshots/archive/2026-12-16/162200-inventory): preserves the initial RGB spacing and capture-scroll observations before their targeted corrections.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)

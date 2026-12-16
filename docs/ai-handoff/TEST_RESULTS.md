@@ -217,3 +217,42 @@
 - No new runtime work was introduced by this merge record; native graphical/physical acceptance remains outstanding.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- PASS — native 1920×1080 garden render and visual inspection before full workflow implementation: Godot 4.6.3 Compatibility/OpenGL, X11, Mesa llvmpipe.
+- PASS — final reusable command captured 24 actual Full HD viewports with fresh fixture profile/config/cache and unchanged tracked game-source fingerprint. Both game and tool source were clean/committed in the final manifest.
+- PASS — actual title/profile, gardens, greenhouse exterior/interior, avatar, shops/seeds, botanical catalog, Backpack, Creator, workshop, weather/rain/night, help, Diary, Settings, surface editor and explicit standalone/staging captures. Actual click-to-walk moved the avatar; the fixture basil was harvested through the existing store.
+- PASS — all 24 final PNGs inspected; full gallery and dated archive pass image decode/dimension/hash/source/coverage validation. No script/shader failure or missing-texture checkerboard observed; expected unsupported VSync warning retained.
+- PASS — six meaningful gallery tests: preserve old archive on refresh, reject overwrite, preserve latest after invalid capture, reject dirty/headless/missing-core/traversal inputs, preserve pending visual-review semantics, and refuse interrupted publication without inspection.
+- PASS — GitHub connector fetched the manifest and actual base64 PNGs, including the full-HD playable garden. Whitespace-normalized transport displayed correctly; returned blob SHAs matched committed files (atrium 7043f8084b69ce5d96daba235c7bb56f2827c05c, garden 9f9b76d90f33063020cdf4ffa587fb8cf6021490).
+- PASS — no changes to game project files relative to origin/main on this independent workflow branch; shell syntax, generated handoff and whitespace checks. Existing older screenshot evidence remains untouched.
+- Resolved setup limits: this Cloud image lacks Xvfb/sudo/package helper, so the reusable launcher successfully used its existing private Xorg/dummy stack. One preliminary standalone parser check hit a sandbox log error; final import/render checks use the isolated launcher and no player save was changed.
+- LIMIT — GitHub administration permission lookup returned 403; no repository settings were changed. Trusted-main automated publication cannot be exercised before workflow review/merge. Local publication/archive behavior is verified, and final PR CI must be checked separately.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- PASS — 11 Python archive/provenance/path/hash/partial-refresh tests.
+- PASS — all 247 final PNGs are native 1920x1080, nonblank, hash-verified, uniquely identified and from clean recorded source revisions; all capturable registry IDs are present.
+- PASS — actual Godot 4.6.3 X11/OpenGL Compatibility rendering; catalogue/wallet/care/placement/harvest/sale/editor and estate scenes exercised with isolated fixtures.
+- PASS — real official create/edit/duplicate/save verified through distinct/stable IDs, persisted recipe data and a tracked catalog diff in a separate temporary Git copy; checkout, stale-edit and self-ingredient guards captured.
+- PASS — estate free selection/acquisition, boundary opening and displayed-price atrium purchase/placement plus collision-based stair/mezzanine traversal.
+- PASS — individual-ID regeneration replayed settled UI states; previous source/catalog fingerprints and the December 15 archive remain unchanged.
+- Godot import and actual render failures in superseded audit fixtures were excluded; the initial missing temporary Git checkout, disabled walking, search signal and stale cached-stock fixtures were corrected before final selection.
+- Final-head GitHub checks are linked by PR #85; prior workflow head b8080ca had green capture and handoff checks. Native Windows and exhaustive manual playtesting are not claimed.
+- PASS — GitHub connector retrieved the new 269-row index, 247-image manifest and actual Full HD AL-06-007 PNG; remote blob SHAs matched committed local blobs.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:30:15Z · Issue #82 hybrid dressing-room foundation tested with shared garden appearance](events/avatar-dressing-room-foundation-tested.json)
+
+- PASS — native Godot 4.6.3 Compatibility acceptance: viewport-dispatched drag/wheel and keyboard focus isolation, RGB/hex changes, camera zoom bounds, two height extremes, compact landscape layout and injected two-touch gesture logic.
+- PASS — actual Login and Create Account dressing-room buttons, per-profile save/reopen and independent room settings; existing player loaded the exact appearance dictionary; garden exit used the real vault and retained position/ZIP backup.
+- PASS — existing verify_avatar, verify_local_profiles, verify_profile_entry, verify_title, verify_layouts, verify_hud and verify_local_vault regressions in isolated saves.
+- PASS — 12 screenshot workflow integrity/source/archive/dimension tests; all 14 first-run and four targeted-refreshed PNGs were opened at original resolution. Refreshed RGB labels and settled face/body controls are visible.
+- PASS — native avatar acceptance run 49845575513 and catalog run 49845575518 on dc885c9. Final reporting head requires its own live checks; earlier CI gameplay assertions passed but the job failed only because rg was unavailable, now installed explicitly.
+- OBSERVED — dedicated captures report unsupported V-Sync only. Existing native vault regression emitted two GL texture-cleanup leak diagnostics at shutdown. No real player files were opened or copied.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)

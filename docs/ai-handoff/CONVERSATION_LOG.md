@@ -108,3 +108,26 @@
 - Codex: reused the existing creator/care branch, fixed living-plant dimensions throughout effective paths, passed combined acceptance and merged #78 into main. Recorded the confirmed state and remaining priorities.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- Owner: establish reusable Cloud visual playtesting, confirm real Godot rendering first, capture implemented game features, publish high-resolution latest images with date/version/commit, retain dated archives, refresh after significant updates and document issues without interfering with gameplay or saves.
+- Codex: first rendered and inspected a real 1920×1080 garden on private X11/OpenGL. Shared-desktop click/type tools were unavailable, so no interactive shared-viewer control is claimed.
+- Codex: built independent isolated tools, captured and reviewed 24 final actual viewports from the newest tested development checkout, published the gallery/archive to GitHub and verified that the connector can retrieve and display the committed PNGs. Recorded concrete visual and access limitations rather than changing game code.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Owner requested a comprehensive visual inventory of existing screens, interactions, popups, empty/populated states and development tools, using isolated saves and permanent screenshot IDs; no new gameplay or redesign.
+- Codex reused the existing renderer and capture workflow, inspected actual scene access and development branches, captured the implemented UI, and documented missing/inaccessible features rather than fabricating images.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:30:15Z · Issue #82 hybrid dressing-room foundation tested with shared garden appearance](events/avatar-dressing-room-foundation-tested.json)
+
+- Owner: asked Codex to review the latest available work and begin, preserving existing implementations and the reusable actual-game screenshot workflow.
+- Codex: inspected current issues, owner design handoffs, main/local branches and open PRs; selected #82's newest hybrid dressing-room foundation without rebuilding the existing rig, save, catalog, weather or seed-loop work.
+- Owner decisions retained from #82: fixed illustrated 2D rooms, independently controlled live 3D avatar, one saved identity across preview/garden, first French interior and waterfall terrace; optional occasional Dino and cosmetic-only ambient/plant interactions later.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)
