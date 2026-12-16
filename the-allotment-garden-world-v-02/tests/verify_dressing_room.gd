@@ -18,6 +18,12 @@ func key(code: Key) -> void:
 	event.keycode = code
 	event.pressed = true
 	root.push_input(event,true)
+func open_from_profile(title: Node) -> void:
+	for button in title.profile_panel.find_children("*","Button",true,false):
+		if button.text == "Your garden self · Dressing room":
+			button.pressed.emit()
+			return
+	assert(false,"Missing profile dressing-room entry")
 func verify() -> void:
 	assert(OS.get_environment("ALLOTMENT_AVATAR_TEST_ISOLATED") == "1","Run with isolated test saves")
 	var profiles := Profiles.new()
@@ -28,9 +34,13 @@ func verify() -> void:
 	look.hair_style = "bob"
 	look.skin_color = "865a42ff"
 	assert(Appearance.save(look))
-	room = load("res://features/avatar/screen.tscn").instantiate()
-	root.add_child(room)
-	current_scene = room
+	var title = load("res://features/title/title_screen.tscn").instantiate()
+	root.add_child(title)
+	current_scene = title
+	title._open_profiles(false)
+	open_from_profile(title)
+	await scene_changed
+	room = current_scene
 	await frames(12)
 	assert(room.look == look)
 	assert(room.preview.own_world_3d and room.preview.transparent_bg)
@@ -150,6 +160,20 @@ func verify() -> void:
 	assert(backup.open(Profiles.save_root()+"vault/latest.zip") == OK)
 	assert(backup.get_files().has("avatar/dressing_room.cfg"))
 	backup.close()
+	room.free()
+	await frames()
+	# The Create Account route uses the same editor without entering an existing profile.
+	title = load("res://features/title/title_screen.tscn").instantiate()
+	root.add_child(title)
+	current_scene = title
+	title._open_profiles(true)
+	title.profile_panel.find_child("ProfileName",true,false).text = "Dressing room C"
+	open_from_profile(title)
+	await scene_changed
+	room = current_scene
+	await frames(8)
+	assert(room.look == Appearance.defaults() and room.stage_id == "french_cottage")
+	assert(profiles.read().profiles.size() == 3)
 	room.free()
 	await frames()
 	print("PASS hybrid dressing room: actual GUI drag/wheel/focus isolation, RGB/hex, zoom bounds, touch logic, grounded heights, profile isolation, save/reopen and real garden/vault round trip")

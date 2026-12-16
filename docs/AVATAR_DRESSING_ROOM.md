@@ -1,0 +1,49 @@
+# Hybrid dressing-room foundation — issue #82
+
+This is the first playable two-room beta, on `feat/82-hybrid-dressing-room` in [PR #90](https://github.com/jessicaleigh333/TheAllotment/pull/90). It extends the existing avatar rather than implementing the full wardrobe collection in #82. Main integration and owner art approval are separate from tested behavior.
+
+## Access and working behavior
+
+- **Login / Create Account → Your garden self · Dressing room** selects or creates the local profile, then opens the room. Ordinary Enter garden remains available.
+- **Garden → lower-right exploration controls → Your garden self · Dressing room** saves through the existing local vault before leaving. A failed save keeps the garden open with its existing vault error feedback.
+- F6 on `features/avatar/screen.tscn` also opens the same room.
+- Appearance, Hair, Clothing, Accessories and Dressing room categories expose the existing four hairstyles, two outfit shapes, accessory toggles, freckles, eleven dye colors and body/face sliders. Eight skin presets plus inline RGB/hex controls keep the avatar visible. These are the existing appearance options, not newly completed cultural garments.
+- Drag horizontally over the preview to rotate; wheel or pinch zooms with clamped distances. Explicit rotate/zoom/reset buttons and a focused preview support keyboard use. Fields, sliders and panel scrolling do not orbit or zoom the avatar. Touch gesture logic is implemented; physical-device acceptance is still open.
+- **Save look** uses the existing validated, atomic appearance save. **Save & enter** saves, then opens the existing garden. Back to title leaves unsaved changes as a preview. Reset view preserves appearance and room choice.
+- French cottage and Waterfall terrace are available offline. Switching rooms preserves appearance. Room choice is remembered separately for each local profile and included in existing vault backups and first-profile migration.
+
+## Architecture and retained owner decisions
+
+The approved architecture is **illustrated 2D stage + independently rendered live 3D avatar**, not a walkable modeled room. `dressing_rooms.gd` supplies stable scene IDs, image paths, titles, floor anchors and lighting. `dressing_room_ui.gd` composes the fixed background, transparent independent SubViewport and real olive/gold controls. The preview has its own world/lighting, full-body grounding, camera framing and contact-shadow patch. A compact layout replaces the left category stack with a header selector; it keeps the contextual editor beside the avatar.
+
+`gardener_visual.tscn`, appearance validation/schema and the existing garden player remain shared. There is **one saved avatar identity**, not a separate dressing-room inventory or duplicate purchase/save system. This increment reuses the current rig/materials in both places. The future higher-detail preview / optimized in-game quality split still needs production LOD and performance work; it is not completed merely by using an isolated viewport.
+
+All approved scenes and distinct variants remain in [the design queue](design/avatar-dressing-rooms/README.md). The first French stage is a clean-plate derivative of the approved cottage reference; the waterfall stage reuses the approved empty-stage image. Source resolutions and provenance are recorded in the [asset notes](../the-allotment-garden-world-v-02/assets/dressing_rooms/README.md). These environment images are art assets; only the captured native viewport PNGs are gameplay evidence. Neither derivative art nor the existing procedural avatar is declared final approved production art.
+
+Future wardrobes must add real, appropriately sourced garment silhouettes, not represent cultural collections as recolors. Retain stable SKU/template/version/rig/fit/layer/material/source/approval metadata and inclusive eligibility. Extend the existing Clothing/Avatar Shop and official catalog; do not create a parallel store. The developer Item Creator remains unrestricted during development and must continue create/edit/duplicate/save directly into the official version-controlled authored catalog. Its framework is intended for merchandise beyond lighting.
+
+Optional Dino visits, restrained rune messages, ambient layers and decorative plant watering remain future work. Dino should be occasional and peripheral. Decorative plant interactions must stay cosmetic: no growth, inventory, Runes, ownership, rewards or other gameplay-state changes; offline and accessibility preferences must be respected. See #82's latest architecture/optional-layer comments rather than superseded fully modeled room suggestions.
+
+## Verification and visual evidence
+
+Godot 4.6.3 Compatibility rendered the actual game on native X11/Mesa llvmpipe with isolated test saves. The project's existing 4.7 feature marker was retained. The native `verify_dressing_room.gd` acceptance suite passed real GUI drag/wheel/focus isolation, RGB/hex updates, zoom bounds, two height extremes, compact layout, injected two-touch gesture logic, profile isolation, save/reopen, exact garden appearance loading and a real vault-backed garden/room round trip. The existing avatar, local-profile, profile-entry, title, layout, HUD and vault regressions also passed. The native vault regression emitted two GL texture-cleanup leak diagnostics on shutdown; the dedicated room acceptance/capture did not reproduce them.
+
+The dedicated Avatar dressing room CI job passed its gameplay assertions initially but failed its final log check because ripgrep was missing. The workflow now installs that dependency explicitly. Check the final PR head for the current CI result rather than treating that superseded runner dependency failure as a gameplay assertion failure.
+
+Permanent screenshots **AL-01-054–067** cover both rooms, rotation, face zoom, inline skin colors, hair, current wardrobe, accessories, body/face controls, save feedback, title/garden entry, compact layout and the saved look back in the garden. Thirteen are native 1920 × 1080; AL-01-066 is native 1920 × 1440 with an explicit isolated 960 × 720 logical UI size and uniform 2× scaling. Actual date, version label, source/tool commit, dimensions, hashes and observations are retained individually in the [visual workflow PR #85](https://github.com/jessicaleigh333/TheAllotment/pull/85), under `docs/screenshots/latest/` and dated archives. Earlier standalone avatar screenshots AL-01-040–053 keep their original source/date/meaning.
+
+The first run captured source `1825fd084f47aab122f40926f73b4ded4e2ed7bd` on 2026-12-16. It revealed cramped RGB labels and a capture driver that scrolled before the face-controls page settled. The focused fix and targeted refresh preserve that first reviewed archive; incoming screenshots replace only affected IDs with new provenance. The source application's label is v0.2, not a formal release number. The capture workflow belongs to its own PR; this feature does not silently merge the entire earlier screenshot gallery into gameplay.
+
+A 60-frame steady preview sample took 8.96 seconds on the cloud's software renderer at Full HD. This establishes rendered behavior and a reproducible observation, not hardware performance acceptance. Shared-desktop click/type controls were unavailable; native GUI event dispatch and original viewport exports were used. No real player save was opened or copied.
+
+## Explicitly unfinished
+
+- Expanded garment shapes, sourced cultural collections, wardrobe SKU purchases/try-on/equip and developer clothing templates/catalog integration.
+- Production sculpt/topology, expressions, material/animation/fit polish and measured hardware LOD. Existing neck/hair junctions and simplified trousers/apron remain visible.
+- Remaining approved room art, picker thumbnails, scene-specific foreground layers and presentation polish. The right panel covers much of the waterfall; face zoom crops part of the hat crown. These observations remain visible for art review.
+- Optional Dino, meaningful rune-language integration, animated atmosphere and cosmetic plant hotspots.
+- Production touch/gamepad UX, small portrait layouts, native Windows/Godot 4.7 and physical-device acceptance. The tested compact landscape layout is not blanket mobile certification.
+
+## Other existing work — inspect before rebuilding
+
+The live PRs remain the source of truth. #80 contains the water/soil foundation; #83 contains visible rain/wind and approximate weather work; #84 contains the tested seed → growth/harvest → sale for Runes → buy/plant loop; #85 contains the visual inventory/workflow. They are separate unmerged work, not missing implementations to rebuild. The owner's current weather instruction accepts past-trend approximation around Conover rather than exact live weather. #87 already contains draft GardenScript work. #88's living opening menu/first-run Louise flow, and the newer approved seed-market/plant-care concepts on main, remain separately tracked work. This avatar PR retains those design documents without claiming their screens are implemented.
