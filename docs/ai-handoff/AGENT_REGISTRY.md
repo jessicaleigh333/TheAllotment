@@ -92,3 +92,7 @@ The primary Codex session expanded the existing workflow into 247 actual Full HD
 ## 2026-12-16 · Hybrid dressing-room visual refresh
 
 The primary Codex session reused this capture workflow against the separate #82 implementation in [PR #90](https://github.com/jessicaleigh333/TheAllotment/pull/90), reviewed 14 new native views, fixed RGB label spacing on that feature branch and regenerated four affected IDs. The latest mixed-source inventory now has 261 screenshots with immutable first/refresh archives; the older 24/247-view archives remain unchanged. No subagents were delegated. The supported targeted group is `dressing_room`; historical avatar scenarios remain identified by their original revision. The [milestone](events/visual-dressing-room-261-tested.json) records sources, review findings and remaining art/platform scope.
+
+## 2026-12-16 · Soft avatar screenshot refresh
+
+The primary Codex session extended the existing targeted workflow with AL-01-068–071 and refreshed the full 18-state dressing-room group after the owner-authorized lighting/framing/fit work in #90. No subagents were delegated. The mixed-source gallery contains 265 actual Full HD-or-higher images with per-image provenance; older images/archives retain their own dates and review status. Original saves and catalog data remain protected by disposable test copies. See [the workflow](../screenshots/README.md), [dated findings](../screenshots/AUDIT_NOTES_2026-12-16.md) and [PR #85](https://github.com/jessicaleigh333/TheAllotment/pull/85).

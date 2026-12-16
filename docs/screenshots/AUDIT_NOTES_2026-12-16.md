@@ -39,3 +39,12 @@ Godot 4.6.3 rendered native 1920×1080 viewports through private X11/OpenGL Comp
 The review uses source/access inspection, automated resolution/hash/state assertions, contact sheets and selected Full HD images. It is not an exhaustive manual interaction/performance test or final owner art approval. Isolated synthetic funds, plant age/readiness, weather and camera/lighting states are labelled. Live weather was not fetched.
 
 The initial expanded Creator fixture lacked the `.git` development-checkout guard and did not save successfully; that set is excluded from publication. The corrected fixture initializes a separate temporary Git repository and tracks its own catalog copy. Actual create/edit/duplicate/save assertions verify IDs, persisted recipe data, status text and a tracked-file diff. Outside-checkout and stale-edit errors are captured separately. A first estate stair fixture had walking disabled by its inspection camera; it was corrected and the final traversal passed. These are audit-driver corrections, not gameplay fixes.
+
+
+## Soft avatar follow-up — AL-01-054–071
+
+The owner subsequently authorized actual avatar lighting/framing/fit improvements in separate PR #90. The targeted 18-state refresh is evidence of those changes, rather than a gameplay redesign in this screenshot branch. The exact final source revision is recorded per PNG. It retains the original shared rig and save/profile routes.
+
+The first soft-avatar capture is preserved in `archive/2026-12-16/171519-inventory/` with its actual pending/selected-review metadata. It still shows the hair-parting opening and excess strap clearance discovered during review. A later diagnostic exposed a kink where projection began hitting the tapered waist; the source now uses a smooth free span from the bag to the fitted torso, covered by a continuity regression. Rejected intermediate diagnostics are not substituted for final corrected evidence.
+
+Remaining visual limitations: the base face/mouth, hair and puffed-sleeve forms remain the existing procedural prototype, and the room artwork is more detailed than the character. These captures do not establish production sculpt/topology/cloth physics/LOD or owner art approval. The right panel still covers much of the waterfall. The walking view freezes an existing animation frame; it is not cloth simulation or physical-device acceptance. Native software-renderer timings are observations, not hardware performance targets.
