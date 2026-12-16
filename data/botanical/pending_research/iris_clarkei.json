@@ -1,0 +1,346 @@
+{
+  "scientific_name": "Iris clarkei",
+  "research_date": "2026-12-15",
+  "registry_status": "unmatched",
+  "modeled_values": false,
+  "fields": [
+    {
+      "field": "common_name",
+      "value": "Clarke's iris",
+      "unit": null,
+      "source_url": "https://www.rhs.org.uk/plants/9226/iris-clarkei/details",
+      "verification": "source_checked"
+    },
+    {
+      "field": "alternate_common_name",
+      "value": "Tibet iris",
+      "unit": null,
+      "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=20277",
+      "verification": "source_checked"
+    },
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/438490-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "taxonomic_author",
+      "value": "Baker ex Hook.f.",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/438490-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "taxonomic_status",
+      "value": "Accepted",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/438490-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "scientific_synonyms",
+      "value": [
+        "Limniris clarkei",
+        "Iris himalaica"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/438490-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "native_range",
+      "value": "Central Himalaya to western Yunnan",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/438490-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "life_cycle",
+      "value": "Perennial",
+      "unit": null,
+      "source_url": "https://www.rhs.org.uk/plants/9226/iris-clarkei/details",
+      "verification": "source_checked"
+    },
+    {
+      "field": "habit",
+      "value": "Upright clump-forming",
+      "unit": null,
+      "source_url": "https://www.rhs.org.uk/plants/9226/iris-clarkei/details",
+      "verification": "source_checked"
+    },
+    {
+      "field": "foliage_persistence",
+      "value": "Deciduous",
+      "unit": null,
+      "source_url": "https://www.rhs.org.uk/plants/9226/iris-clarkei/details",
+      "verification": "source_checked"
+    },
+    {
+      "field": "rhizome_habit",
+      "value": "Creeping cylindrical",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "mature_height",
+      "value": [
+        50,
+        100
+      ],
+      "unit": "cm",
+      "source_url": "https://www.rhs.org.uk/plants/9226/iris-clarkei/details",
+      "verification": "source_checked"
+    },
+    {
+      "field": "mature_spread",
+      "value": [
+        10,
+        50
+      ],
+      "unit": "cm",
+      "source_url": "https://www.rhs.org.uk/plants/9226/iris-clarkei/details",
+      "verification": "source_checked"
+    },
+    {
+      "field": "time_to_maturity",
+      "value": [
+        2,
+        5
+      ],
+      "unit": "years",
+      "source_url": "https://www.rhs.org.uk/plants/9226/iris-clarkei/details",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Sword-shaped",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_length",
+      "value": [
+        30,
+        60
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_width",
+      "value": [
+        0.8,
+        1.8
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_color",
+      "value": "Gray-green",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_stem_height",
+      "value": [
+        45,
+        90
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "stem_branch_count_china",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "stem_structure",
+      "value": "Solid",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowers_per_spathe",
+      "value": [
+        1,
+        2
+      ],
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_color",
+      "value": "Blue-violet",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        7.5,
+        8.5
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_markings",
+      "value": "Pale basal patch with darker mottling",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "falls_bearded",
+      "value": false,
+      "unit": null,
+      "source_url": "https://stories.rbge.org.uk/archives/25579",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_months_china",
+      "value": [
+        6,
+        7
+      ],
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "fruiting_months_china",
+      "value": [
+        8,
+        9
+      ],
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Three-angled capsule",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_length",
+      "value": [
+        3.5,
+        5
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "seed_shape",
+      "value": "Flat, D-shaped or round",
+      "unit": null,
+      "source_url": "https://biodiversity.bt/species/show/2279",
+      "verification": "source_checked"
+    },
+    {
+      "field": "seed_length_d_shaped",
+      "value": [
+        5,
+        7
+      ],
+      "unit": "mm",
+      "source_url": "https://biodiversity.bt/species/show/2279",
+      "verification": "source_checked"
+    },
+    {
+      "field": "seed_color",
+      "value": "Dark brown",
+      "unit": null,
+      "source_url": "https://biodiversity.bt/species/show/2279",
+      "verification": "source_checked"
+    },
+    {
+      "field": "light",
+      "value": [
+        "Full sun",
+        "Partial shade"
+      ],
+      "unit": null,
+      "source_url": "https://www.rhs.org.uk/plants/9226/iris-clarkei/details",
+      "verification": "source_checked"
+    },
+    {
+      "field": "soil_moisture",
+      "value": "Moist with good drainage",
+      "unit": null,
+      "source_url": "https://www.rhs.org.uk/plants/9226/iris-clarkei/details",
+      "verification": "source_checked"
+    },
+    {
+      "field": "soil_types",
+      "value": [
+        "Loam",
+        "Sand"
+      ],
+      "unit": null,
+      "source_url": "https://www.rhs.org.uk/plants/9226/iris-clarkei/details",
+      "verification": "source_checked"
+    },
+    {
+      "field": "soil_ph",
+      "value": [
+        "Acid",
+        "Neutral"
+      ],
+      "unit": null,
+      "source_url": "https://www.rhs.org.uk/plants/9226/iris-clarkei/details",
+      "verification": "source_checked"
+    },
+    {
+      "field": "natural_elevation",
+      "value": [
+        2300,
+        4300
+      ],
+      "unit": "m",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "natural_habitat",
+      "value": "Wet ground beside streams and lakes",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028159",
+      "verification": "source_checked"
+    },
+    {
+      "field": "hardiness_rhs",
+      "value": "H6",
+      "unit": null,
+      "source_url": "https://www.rhs.org.uk/plants/9226/iris-clarkei/details",
+      "verification": "source_checked"
+    }
+  ],
+  "review_flags": [
+    "Flora of Bhutan describes stems usually with one branch, unlike Flora of China; retain geographic variation.",
+    "RHS late spring flowering is cultivation-specific; China months are regional."
+  ]
+}
