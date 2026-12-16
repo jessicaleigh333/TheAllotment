@@ -779,6 +779,139 @@
             "automatic_publication": false
           }
         }
+      },
+      {
+        "comment_id": "7787139412",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7787139412",
+        "date": "2026-12-16",
+        "plant_record_ids": [],
+        "status": "candidate_spec_saved_registry_match_pending_not_implemented_or_tested",
+        "catalog_action": "Extend Akebono candidate with bounded visual lifetime, per-instance opacity and pool reuse diagnostics. Reuse static catalog masters; no new canonical job.",
+        "pending": [
+          "canonical cultivar ID",
+          "cultivar petal dimensions/contour and calibrated two-sided texture",
+          "runtime shader channel/renderer compatibility and allocator integration",
+          "actual code/test execution, water movement, owner review"
+        ],
+        "checkpoint_key": "art:7787139412:prunus_x_yedoensis_akebono:fade-v1",
+        "art_spec_comment_id": "7787710410",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7787710410",
+        "candidate_spec": {
+          "key": "art:7787139412:prunus_x_yedoensis_akebono:fade-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "engine_comment_id": 7787139412,
+          "engine_commit": null,
+          "dependencies": [
+            7785566592,
+            7786201814,
+            7783836588,
+            7780540589,
+            7782268486
+          ],
+          "status": "proposed_unrendered_pending_registry_and_owner_review",
+          "source_checked": "2026-12-16",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar crown size, flower colors and phenology"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "single-flower example, petal-fall reference, cultivar habit; no decay timing"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "young rounded crown becomes spreading with age",
+            "bloom": "spring before leaves, pale pink opening to white; single, semi-double or double forms reported"
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "petal_dimensions_mm": null,
+            "engine_status": "comment-level GDScript candidate, no compiled implementation or runtime tests verified",
+            "max_life_s": 12,
+            "rest_hold_s": 2,
+            "fade_duration_s": 1,
+            "clock": "same capped accepted visual age as drift; no offline aging; total age never resets on contact",
+            "opacity": "smoothstep of remaining hard lifetime or settled fade, whichever is lower; multiply baseline material opacity; no color bleaching or biological decomposition claim",
+            "shader": "per-instance alpha/custom data only after confirming unused channel and shader consumption; do not change shared material alpha; compare dither and transparent options in actual renderer; no approved shader yet",
+            "recycle": "hide immediately at expiry, release once, reset opacity and both ages on reuse; no persistence; reduced-motion disable clears pool"
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7787139412_fade_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70mm equivalent three-quarter full crown and trunk, diffuse spring daylight, neutral gray; static botanical control, reuse approved whole-tree master rather than create duplicate"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7787139412_fade_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic isolated front/reverse petal, soft raking light and fill, matte neutral background, full opacity, no scale bar until cultivar dimensions verified; reuse approved macro master"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7787139412_fade_opacity_fixture_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "locked orthographic camera and lighting, fixed petal orientation against split neutral dark/light backgrounds; airborne alpha 1/.5/0 at ages 10/11.5/12, early contact at 4 with samples 6/6.5/7, late contact at 11.5 with no alpha rebound; zero-alpha panel intentionally empty; label expected values as diagnostic only"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7787139412_fade_pool_review_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "fixed low garden path view in diffuse daylight, mixed pale pink and white resting petals; compare pre-expiry, expiry and recycled slot in identical lighting; diagnostic only"
+            }
+          ],
+          "acceptance": [
+            "Analytical expected values (not executed): airborne total age 10/11.5/12 returns alpha 1/.5/0, recycle at 12; contact at 4, age 6.5 returns .5 and age 7 recycles; contact at 11.5 never brightens alpha; zero duration no divide-by-zero.",
+            "At equal accepted visual ages compare 30/60/120 FPS; monotonic opacity across contact; test invalid values, hard deadline, pool saturation and exact-once release.",
+            "Inspect against dark and light surfaces for sorting, dithering noise, shadow persistence and unintended changes to neighboring petals; recycled slot fully opaque on first visible frame; no ghost instance.",
+            "No visual timing in plant science records, no offline visual litter, no gameplay or harvest writes. Preserve static botanical master, native 1:1 pixel zoom, no invented detail; diagnostic panels excluded from catalog."
+          ],
+          "gaps": [
+            "canonical cultivar ID",
+            "cultivar petal dimensions/contour and calibrated two-sided texture",
+            "runtime shader channel/renderer compatibility and allocator integration",
+            "actual code/test execution, water movement, owner review"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "reference only; license review before reuse; no copied texture",
+            "render_version": null,
+            "engine_commit": null
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "automatic_publication": false
+          }
+        }
       }
     ]
   },
