@@ -1,0 +1,219 @@
+{
+  "scientific_name": "Iris cathayensis",
+  "research_date": "2026-12-16",
+  "registry_status": "unmatched",
+  "modeled_values": false,
+  "fields": [
+    {
+      "field": "common_name_zh",
+      "value": "华夏鸢尾",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438464-1",
+      "verification": "source_reported"
+    },
+    {
+      "field": "taxonomic_author",
+      "value": "Migo",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438464-1",
+      "verification": "source_reported"
+    },
+    {
+      "field": "taxonomic_status",
+      "value": "accepted",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438464-1",
+      "verification": "source_reported"
+    },
+    {
+      "field": "native_range",
+      "value": "South-central and southeastern China",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438464-1",
+      "verification": "source_reported"
+    },
+    {
+      "field": "growth_habit",
+      "value": "rhizomatous geophyte",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438464-1",
+      "verification": "source_reported"
+    },
+    {
+      "field": "biome",
+      "value": "subtropical",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438464-1",
+      "verification": "source_reported"
+    },
+    {
+      "field": "life_cycle",
+      "value": "perennial",
+      "unit": null,
+      "source_url": "https://www.iflora.cn/search_result.aspx?p=F97036454D68E3B49557ADA90CA2DF00",
+      "verification": "source_reported"
+    },
+    {
+      "field": "clumping_habit",
+      "value": "dense clumps",
+      "unit": null,
+      "source_url": "https://www.iflora.cn/search_result.aspx?p=F97036454D68E3B49557ADA90CA2DF00",
+      "verification": "source_reported"
+    },
+    {
+      "field": "leaf_position",
+      "value": "basal",
+      "unit": null,
+      "source_url": "https://www.iflora.cn/search_result.aspx?p=F97036454D68E3B49557ADA90CA2DF00",
+      "verification": "source_reported"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "linear",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "leaf_color",
+      "value": "gray-green",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "leaf_length_flowering",
+      "value": [
+        15,
+        25
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "leaf_width_flowering",
+      "value": [
+        3,
+        4
+      ],
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "leaf_length_fruiting_approx",
+      "value": 45,
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "leaf_width_fruiting_approx",
+      "value": 6,
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "leaf_midrib_present",
+      "value": false,
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "flowering_stem_position",
+      "value": "below ground",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "spathe_count",
+      "value": [
+        3,
+        4
+      ],
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "flower_color",
+      "value": "violet",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        6,
+        7.5
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "perianth_tube_length",
+      "value": [
+        7,
+        9
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "flowering_months_china",
+      "value": [
+        4
+      ],
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "fruiting_months_china",
+      "value": [
+        6,
+        7,
+        8
+      ],
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "natural_habitat",
+      "value": [
+        "open slopes",
+        "grasslands"
+      ],
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028157",
+      "verification": "source_reported"
+    },
+    {
+      "field": "scientific_synonyms",
+      "value": [
+        "Cryptobasis cathayensis"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438464-1",
+      "verification": "source_reported"
+    }
+  ],
+  "review_flags": [
+    "Mature height and spread, branching, capsule and seed morphology, cultivation light, water and soil not verified."
+  ]
+}
