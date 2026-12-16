@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 171,
+  "record_count": 172,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -36846,6 +36846,158 @@
           "classification": "academically_verified",
           "accessed": "2026-12-16",
           "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        }
+      }
+    },
+    {
+      "id": "species-iris-koreana",
+      "scientific_name": "Iris koreana",
+      "name": "Dwarf woodland Korean iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1",
+        "https://www.forest.go.kr/kna/webzine/2015/vol_61/download/English_Names_for_Korean_Native_Plants.pdf#page=94",
+        "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/",
+        "https://www.nie.re.kr/nie/cmmn/file/fileDown.do?atchFileId=ec03fefe36c04bb8b94c5f7d8e85914a&fileSn=1#page=82",
+        "https://db.koreascholar.com/Article/Detail/316075",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1/general-information"
+      ],
+      "evidence_note": "Kew accepted name and two homotypic synonyms checked against both registries. Wild habitat observations are not cultivation requirements. Full morphology and measured light data retained in pending research; unknown mature dimensions and cultivation requirements remain null.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null,
+        "reported_flowering_height_m": [
+          0.05,
+          0.1
+        ]
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "family": "Iridaceae",
+      "native_range": "Central and southern Korea",
+      "natural_habitat": "lower slopes, woodland margins and valley surroundings",
+      "habit": "rhizomatous geophyte",
+      "life_cycle": "perennial herb",
+      "leaf_shape": "broadly linear",
+      "leaf_length_m": [
+        0.15,
+        0.4
+      ],
+      "flowering_season": "April (Korea)",
+      "flower_color": "yellow",
+      "fruit_type": "capsule",
+      "branching_pattern": "usually two branches",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild-plant description; not a cultivation prescription or runtime calibration."
+        },
+        "/name": {
+          "source_url": "https://www.forest.go.kr/kna/webzine/2015/vol_61/download/English_Names_for_Korean_Native_Plants.pdf#page=94",
+          "source_name": "Korea National Arboretum",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild-plant description; not a cultivation prescription or runtime calibration."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild-plant description; not a cultivation prescription or runtime calibration."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild-plant description; not a cultivation prescription or runtime calibration."
+        },
+        "/natural_habitat": {
+          "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+          "source_name": "National Institute of Biological Resources, Red Data Book",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild-plant description; not a cultivation prescription or runtime calibration."
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild-plant description; not a cultivation prescription or runtime calibration."
+        },
+        "/life_cycle": {
+          "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+          "source_name": "National Institute of Biological Resources, Red Data Book",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild-plant description; not a cultivation prescription or runtime calibration."
+        },
+        "/leaf_shape": {
+          "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+          "source_name": "National Institute of Biological Resources, Red Data Book",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild-plant description; not a cultivation prescription or runtime calibration."
+        },
+        "/flowering_season": {
+          "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+          "source_name": "National Institute of Biological Resources, Red Data Book",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild-plant description; not a cultivation prescription or runtime calibration."
+        },
+        "/flower_color": {
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/",
+          "source_name": "Park et al. (2022), International Journal of Molecular Sciences",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild-plant description; not a cultivation prescription or runtime calibration."
+        },
+        "/fruit_type": {
+          "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+          "source_name": "National Institute of Biological Resources, Red Data Book",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild-plant description; not a cultivation prescription or runtime calibration."
+        },
+        "/branching_pattern": {
+          "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/",
+          "source_name": "Park et al. (2022), International Journal of Molecular Sciences",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild-plant description; not a cultivation prescription or runtime calibration."
+        },
+        "/growth/reported_flowering_height_m": {
+          "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+          "source_name": "National Institute of Biological Resources, Red Data Book",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Reported flowering stem height, converted from cm to m; not mature plant height."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+          "source_name": "National Institute of Biological Resources, Red Data Book",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Reported leaf length range, converted from cm to m."
         }
       }
     }

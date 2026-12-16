@@ -60,7 +60,7 @@ class FoundationTests(unittest.TestCase):
         return path
 
     def test_expected_counts_and_foreign_keys(self):
-        self.assertEqual(self.report["counts"]["plant"],1004)
+        self.assertEqual(self.report["counts"]["plant"],1005)
         self.assertEqual(self.report["counts"]["source_record"],1020)
         with self.database() as db:
             self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(),[])
@@ -99,7 +99,7 @@ class FoundationTests(unittest.TestCase):
             for left,right in db.execute("SELECT left_id,right_id FROM duplicate_candidate"):
                 self.assertFalse("chandler" in left or "chandler" in right)
                 self.assertFalse("heritage" in left or "heritage" in right)
-            self.assertEqual(db.execute("SELECT count(*) FROM plant").fetchone()[0],1004)
+            self.assertEqual(db.execute("SELECT count(*) FROM plant").fetchone()[0],1005)
             self.assertEqual(db.execute("SELECT count(*) FROM source_record WHERE plant_id='rose-rosa-mundi'").fetchone()[0],2)
 
     def test_no_art_or_simulation_approval_inferred(self):
@@ -271,7 +271,7 @@ class FoundationTests(unittest.TestCase):
         workbook(self.build,out)
         book=load_workbook(out,read_only=True)
         self.assertTrue({"Plants","Fields","Sources","Assets","Changes","IdentityAssertions"}.issubset(book.sheetnames))
-        self.assertEqual(book["Plants"].max_row,1004)
+        self.assertEqual(book["Plants"].max_row,1005)
         for sheet in book:
             for row in sheet:
                 self.assertFalse(any(cell.data_type=="f" for cell in row))

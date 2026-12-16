@@ -1,7 +1,7 @@
 {
   "Iris koreana": {
     "research_date": "2026-12-16",
-    "registry_status": "unmatched_pending_review",
+    "registry_status": "integrated_review_only",
     "candidate_fields": {
       "scientific_name": {
         "value": "Iris koreana Nakai",
@@ -186,6 +186,7 @@
       "Light measurements are field observations from a 2015 survey, published 2016, not prescribed growing targets.",
       "Soil moisture is habitat description, not irrigation schedule. Mature spread, seed dimensions, soil pH and cultivation water requirements omitted.",
       "Kew recognizes two homotypic synonyms; proposed hybrid ancestry is not synonymy. Regional older Red Data Book VU classification is distinct from global IUCN EN reported by Kew."
-    ]
+    ],
+    "permanent_id": "species-iris-koreana"
   }
 }

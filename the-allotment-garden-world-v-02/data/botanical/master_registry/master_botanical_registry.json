@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1022,
-  "unique_id_count": 1004,
+  "source_record_rows": 1023,
+  "unique_id_count": 1005,
   "records": [
     {
       "plant_id": "apple",
@@ -44180,6 +44180,57 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Institutional flora and taxonomy evidence; owner review pending."
+      }
+    },
+    {
+      "plant_id": "species-iris-koreana",
+      "name": "Dwarf woodland Korean iris",
+      "scientific_name": "Iris koreana",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1",
+        "https://www.forest.go.kr/kna/webzine/2015/vol_61/download/English_Names_for_Korean_Native_Plants.pdf#page=94",
+        "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/",
+        "https://www.nie.re.kr/nie/cmmn/file/fileDown.do?atchFileId=ec03fefe36c04bb8b94c5f7d8e85914a&fileSn=1#page=82",
+        "https://db.koreascholar.com/Article/Detail/316075",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1/general-information"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Institutional flora, taxonomic and primary research evidence; owner review pending."
       }
     }
   ]
