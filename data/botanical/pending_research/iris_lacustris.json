@@ -1,0 +1,256 @@
+{
+  "Iris lacustris": {
+    "research_date": "2026-12-16",
+    "registry_status": "unmatched_pending_registry_check",
+    "verification": "source_checked",
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris lacustris Nutt.",
+        "source_url": "https://powo.science.kew.org/taxon/130094-2",
+        "verification": "source_supported"
+      },
+      "common_name": {
+        "value": "Dwarf lake iris",
+        "source_url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=43218",
+        "verification": "source_supported"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/130094-2",
+        "verification": "source_supported"
+      },
+      "taxonomic_status": {
+        "value": "accepted",
+        "source_url": "https://powo.science.kew.org/taxon/130094-2",
+        "verification": "source_supported"
+      },
+      "synonyms": {
+        "value": [
+          "Evansia lacustris (Nutt.) Klatt",
+          "Iris cristata subsp. lacustris (Nutt.) Iltis",
+          "Iris cristata var. lacustris (Nutt.) Dykes",
+          "Lophiris lacustris (Nutt.) M.B.Crespo, Mart.-Azorín & Mavrodiev",
+          "Iris lacustris f. albiflora Cruise & Catling"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/130094-2",
+        "verification": "source_supported"
+      },
+      "native_range": {
+        "value": [
+          "Ontario",
+          "Wisconsin",
+          "Michigan"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/130094-2",
+        "verification": "source_supported"
+      },
+      "habit": {
+        "value": "Low perennial forming interconnected colonies through creeping rhizomes",
+        "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+        "verification": "source_supported"
+      },
+      "reported_plant_height_max": {
+        "value": 20,
+        "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+        "verification": "source_supported",
+        "unit": "cm"
+      },
+      "regional_plant_height": {
+        "value": {
+          "min": 5,
+          "max": 15
+        },
+        "source_url": "https://apps.dnr.wi.gov/biodiversity/Home/detail/plants/8966",
+        "verification": "source_supported",
+        "unit": "cm"
+      },
+      "leaf_shape": {
+        "value": "Flat, strap-like",
+        "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+        "verification": "source_supported"
+      },
+      "leaf_arrangement": {
+        "value": "Single-plane fans",
+        "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+        "verification": "source_supported"
+      },
+      "leaf_length": {
+        "value": {
+          "min": 6,
+          "max": 18
+        },
+        "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+        "verification": "source_supported",
+        "unit": "cm"
+      },
+      "leaf_width": {
+        "value": {
+          "min": 0.5,
+          "max": 1
+        },
+        "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+        "verification": "source_supported",
+        "unit": "cm"
+      },
+      "rhizome_branching": {
+        "value": "Branching shallow rhizomes",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "annual_shoots_per_rhizome": {
+        "value": {
+          "min": 1,
+          "max": 5
+        },
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported",
+        "unit": "shoots"
+      },
+      "flowering_stalk_height_max": {
+        "value": 4,
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported",
+        "unit": "cm",
+        "notes": "USFWS reports short stalks; Canadian description calls blooms stalkless."
+      },
+      "flowers_per_flowering_shoot": {
+        "value": 1,
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported",
+        "unit": "flower"
+      },
+      "flower_color": {
+        "value": "Blue to lilac; occasional white form",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "flower_width": {
+        "value": {
+          "min": 2.5,
+          "max": 4
+        },
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported",
+        "unit": "cm",
+        "notes": "Wisconsin DNR reports 5–6 cm; Canada reports 3–5 cm; retain separate observations."
+      },
+      "regional_flower_width": {
+        "value": {
+          "min": 5,
+          "max": 6
+        },
+        "source_url": "https://apps.dnr.wi.gov/biodiversity/Home/detail/plants/8966",
+        "verification": "source_supported",
+        "unit": "cm"
+      },
+      "flower_height": {
+        "value": {
+          "min": 4,
+          "max": 6
+        },
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported",
+        "unit": "cm"
+      },
+      "outer_tepal_form": {
+        "value": "Three recurved sepals with pale ridged crests marked yellow; no beard per USFWS",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "inner_tepal_form": {
+        "value": "Three smaller upright blue petals",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "floral_tube_color": {
+        "value": "Yellow",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "flowering_season": {
+        "value": "Late April to early June; regional variation",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "flowering_duration": {
+        "value": {
+          "min": 1,
+          "max": 3
+        },
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported",
+        "unit": "days per flower"
+      },
+      "regional_fruiting_season": {
+        "value": "Late June to late July",
+        "source_url": "https://apps.dnr.wi.gov/biodiversity/Home/detail/plants/8966",
+        "verification": "source_supported"
+      },
+      "fruit_type": {
+        "value": "Rounded dry capsule",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "fruit_length": {
+        "value": 1.2,
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported",
+        "unit": "cm"
+      },
+      "seed_color": {
+        "value": "Brown",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "seed_shape": {
+        "value": "Oval with coiled white appendage",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "seeds_per_capsule": {
+        "value": {
+          "min": 20,
+          "max": 22
+        },
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported",
+        "unit": "seeds"
+      },
+      "seed_dispersal": {
+        "value": "Ant-mediated",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "light_habitat": {
+        "value": "Some direct light supports flowering; shade may help in drought",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "soil_habitat": {
+        "value": "Shallow, calcareous, freely draining sand or gravel and limestone crevices",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "water_habitat": {
+        "value": "Moist coastal substrates",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "conservation_status_us": {
+        "value": "Federally threatened, listed 1988-10-28",
+        "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "verification": "source_supported"
+      },
+      "colony_spread": {
+        "value": "Variable, from several square metres to several square kilometres; not individual mature spread",
+        "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+        "verification": "source_supported"
+      }
+    },
+    "modeled_fields": [],
+    "notes": [
+      "Habitat observations are not irrigation schedules or horticultural setpoints.",
+      "Canadian description differs on stalk and crest morphology; USFWS description retained for rendering, discrepancy flagged."
+    ]
+  }
+}
