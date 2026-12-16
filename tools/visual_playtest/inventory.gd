@@ -10,7 +10,9 @@ func frames(count: int = 2) -> void:
 
 func take(suffix: String, notes: String = "") -> void:
 	var id := "AL-"+suffix
-	if not entries.has(id): return
+	if not entries.has(id):
+		await frames(1)
+		return
 	var row: Dictionary = entries[id]
 	await snap(id,row.title,row.access,row.status,notes)
 
