@@ -1,7 +1,7 @@
 {
   "Iris minutoaurea": {
     "research_date": "2026-12-16",
-    "registry_status": "unmatched",
+    "registry_status": "integrated_review_only",
     "candidate_fields": {
       "scientific_name": {
         "value": "Iris minutoaurea Makino",
@@ -261,12 +261,49 @@
         "unit": "2n",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
         "verification": "verified_source_description"
+      },
+      "flowering_stem_branching": {
+        "value": "unbranched",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/",
+        "verification": "verified_source_description"
+      },
+      "flowers_per_stem": {
+        "value": 1,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/",
+        "verification": "verified_source_description",
+        "unit": "count"
+      },
+      "seed_color": {
+        "value": "brown",
+        "source_url": "https://www.nibr.go.kr/aiibook/access/ecatalogt.jsp?Dir=1316&callmode=admin&catimage=&eclang=ko&start=98&um=s",
+        "verification": "verified_source_description"
+      },
+      "korean_name": {
+        "value": "금붓꽃",
+        "source_url": "https://www.nibr.go.kr/aiibook/access/ecatalogt.jsp?Dir=1316&callmode=admin&catimage=&eclang=ko&start=98&um=s",
+        "verification": "verified_source_description"
+      },
+      "korean_flowering_months": {
+        "value": [
+          4,
+          5
+        ],
+        "source_url": "https://www.nibr.go.kr/aiibook/access/ecatalogt.jsp?Dir=1316&callmode=admin&catimage=&eclang=ko&start=98&um=s",
+        "verification": "verified_source_description",
+        "unit": "month"
+      },
+      "outer_tepal_basal_marking": {
+        "value": "brown",
+        "source_url": "https://www.nibr.go.kr/aiibook/access/ecatalogt.jsp?Dir=1316&callmode=admin&catimage=&eclang=ko&start=98&um=s",
+        "verification": "verified_source_description"
       }
     },
     "modeled_fields": [],
     "notes": [
       "Approximate dimensions in the flora are descriptive, not modeled. Flowering stem height is not mature overall height. Phenology reflects documented native range; cultivation needs not established.",
-      "Iris minuta without authorship is ambiguous; distinguish the earlier homonym."
-    ]
+      "Iris minuta without authorship is ambiguous; distinguish the earlier homonym.",
+      "Kew treats I. odaesanensis separately, despite an alternative 2014 checklist treatment; the 2022 primary study supports distinct morphology and chromosome counts (22 vs 28). Sources: https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438923-1 and https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/"
+    ],
+    "plant_id": "species-iris-minutoaurea"
   }
 }
