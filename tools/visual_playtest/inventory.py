@@ -27,6 +27,8 @@ def registry():
 
 def capture(args):
     rows=[r for r in registry() if r['source']==args.source and r['status'] not in NO_IMAGE]
+    # New revision-specific groups are explicit so older playable sources still audit.
+    if not args.ids and not args.groups:rows=[r for r in rows if not r.get('opt_in',False)]
     if args.ids:
         requested=set(args.ids.split(','))
         if requested-set(r['id'] for r in rows): raise ValueError('Unknown/non-capturable ID for chosen source: '+str(requested-set(r['id'] for r in rows)))

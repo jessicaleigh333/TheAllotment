@@ -2970,7 +2970,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     },
     {
       "id": "AL-01-055",
@@ -2981,7 +2982,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     },
     {
       "id": "AL-01-056",
@@ -2992,7 +2994,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     },
     {
       "id": "AL-01-057",
@@ -3003,7 +3006,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     },
     {
       "id": "AL-01-058",
@@ -3014,7 +3018,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     },
     {
       "id": "AL-01-059",
@@ -3025,7 +3030,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     },
     {
       "id": "AL-01-060",
@@ -3036,7 +3042,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     },
     {
       "id": "AL-01-061",
@@ -3047,7 +3054,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     },
     {
       "id": "AL-01-062",
@@ -3058,7 +3066,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     },
     {
       "id": "AL-01-063",
@@ -3069,7 +3078,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     },
     {
       "id": "AL-01-064",
@@ -3080,7 +3090,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     },
     {
       "id": "AL-01-065",
@@ -3091,7 +3102,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     },
     {
       "id": "AL-01-066",
@@ -3106,7 +3118,8 @@
       "resolution": [
         1920,
         1440
-      ]
+      ],
+      "opt_in": true
     },
     {
       "id": "AL-01-067",
@@ -3117,7 +3130,8 @@
       "status": "beta",
       "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
       "source": "primary",
-      "group": "dressing_room"
+      "group": "dressing_room",
+      "opt_in": true
     }
   ]
 }
