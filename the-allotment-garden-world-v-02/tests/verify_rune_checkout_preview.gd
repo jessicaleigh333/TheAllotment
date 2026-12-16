@@ -1,0 +1,33 @@
+extends SceneTree
+const Preview := preload("res://features/economy/rune_checkout_preview.gd")
+func _initialize() -> void:
+	var p := Preview.new()
+	root.add_child.call_deferred(p)
+	await process_frame
+	assert(p.demo_balance == 500000)
+	assert(not p.approve_order(100))
+	assert(p.start_order(0))
+	assert(not p.start_order(1))
+	assert(not p.approve_order(100))
+	assert(p.submit_order())
+	assert(not p.submit_order())
+	assert(not p.approve_order(99))
+	assert(p.hold_order())
+	assert(p.approve_order(100))
+	assert(p.demo_balance == 500002)
+	assert(not p.approve_order(100))
+	assert(p.history.size() == 1)
+	assert(p.start_order(1))
+	assert(p.cancel_order())
+	assert(not p.submit_order())
+	assert(p.start_order(2))
+	assert(p.submit_order())
+	assert(p.decline_order())
+	assert(not p.approve_order(2000))
+	assert(p.history.size() == 3)
+	assert(p.demo_balance == 500002)
+	p.owner_view = true
+	p._render()
+	await process_frame
+	print("PASS: simulated checkout lifecycle, amount mismatch, duplicate approval, cancel, decline, ledger and demo balance isolation.")
+	quit(0)
