@@ -226,3 +226,13 @@
 - Add native fit acceptance and CI script/shader-error guards; correct asset documentation about absent historical Blender sources. Updated primary-session registry and owner decisions.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b4ea73c2c20ca54b9ec599f593fa60d881fee4a2)
+
+## [2026-12-16T18:03:40Z · Softer face/body anatomy and matte skin finish verified](events/avatar-soft-face-body-tested.json)
+
+- Added cached soft_forms.gd correctives: rounded jaw/chin/cheek transitions, softened lip relief and shared normal treatment across material boundaries while retaining all five original face morph deltas.
+- Restricted the front neck correction to the actual neck junction; retain higher back/side fitting to close the imported boundary.
+- Use the existing portrait UVs for an antialiased lip boundary across skin/lip surfaces, with independent saved skin and lip tints. Skin roughness/specular and eye whites are restrained without replacing the existing lighting or save system.
+- Joined arm seam positions/normals/weights at the elbow, shaped gathered cloth sleeves, fitted narrower cuffs and created relaxed palm/finger silhouettes using the existing forearm binds. No finger-joint animation was added.
+- Extended native fit acceptance for elbow seam/weights/normals, arm/sleeve clearance, new surfaces, retained morph arrays and independent lip colors. Updated implementation/asset docs and primary-session registry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)

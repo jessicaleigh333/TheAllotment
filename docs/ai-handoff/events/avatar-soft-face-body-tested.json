@@ -1,0 +1,49 @@
+{
+  "title": "Softer face/body anatomy and matte skin finish verified",
+  "status": "tested",
+  "pr": 90,
+  "summary": "Continued the existing shared gardener in response to the owner identifying a blocky, plastic-doll appearance. Corrected the neck fit reaching into the chin, rounded jaw/cheek/lip transitions, feathered the lip color boundary, reduced skin shine and eye-white contrast, and replaced oval arms/sleeves/hands with joined contours, gathered cloth and relaxed fingers. The same rig, 44 parts, morph controls, colors, profile/save schema and garden identity are retained. Source glTF/buffers remain untouched. This is a further visual prototype for owner art review, not an automatic main merge or production character certification.",
+  "conversation": [
+    "Owner asked for better face and body forms because the character still looked blocky and plastic.",
+    "Primary Codex session inspected the existing mesh/materials and earlier fit corrections. The head already has dense geometry; the main causes were anatomical shaping, the lip material edge, the overextended neck correction, separate oval body parts and uniform skin highlights. No subagents were delegated."
+  ],
+  "changes": [
+    "Added cached soft_forms.gd correctives: rounded jaw/chin/cheek transitions, softened lip relief and shared normal treatment across material boundaries while retaining all five original face morph deltas.",
+    "Restricted the front neck correction to the actual neck junction; retain higher back/side fitting to close the imported boundary.",
+    "Use the existing portrait UVs for an antialiased lip boundary across skin/lip surfaces, with independent saved skin and lip tints. Skin roughness/specular and eye whites are restrained without replacing the existing lighting or save system.",
+    "Joined arm seam positions/normals/weights at the elbow, shaped gathered cloth sleeves, fitted narrower cuffs and created relaxed palm/finger silhouettes using the existing forearm binds. No finger-joint animation was added.",
+    "Extended native fit acceptance for elbow seam/weights/normals, arm/sleeve clearance, new surfaces, retained morph arrays and independent lip colors. Updated implementation/asset docs and primary-session registry."
+  ],
+  "tests": [
+    "PASS — native Godot 4.6.3 X11/OpenGL verify_avatar_fit.gd on final geometry: finite/outward/unit-normal surfaces, quantization-aware normalized skin weights, closed elbow seam with equal normals/weights, arm/sleeve clearance, retained morphs/dyes, fitted accessories and existing options/animation.",
+    "PASS — complete isolated native verify_dressing_room.gd: actual GUI drag/wheel/focus/Tab, RGB/hex, height/compact/zoom bounds, injected touch logic, profile save/reopen and real garden/vault round trip.",
+    "PASS — existing verify_avatar.gd, verify_local_profiles.gd, verify_profile_entry.gd, verify_title.gd, verify_layouts.gd and ui/verify_hud.gd with disposable data roots; includes real avatar movement, Idle/Walk, floor/hedge collision and all nine garden entrances.",
+    "RECOVERED — first body iteration exposed shoulder skin through the old oval sleeves and exceeded the established arm-depth limit; revised gathered sleeves/arm contour passed clearance and silhouette regressions before final selection.",
+    "Native diagnostic front/profile renders inspected during iteration. Fresh permanent-ID screenshots and final-head CI are reported separately in PR #85 and the live PR checks.",
+    "PASS — final palm/accessory clearance regression: rays through the palm show its front surface stays at least 5 mm ahead of the existing satchel buckle. The initial capture exposed this overlap and was rejected before publication."
+  ],
+  "decisions": [
+    "Reuse the shared gardener and saved appearance; do not add a duplicate avatar identity or alter existing profile data.",
+    "Retain independent skin/lip/custom colors across morphs; the lip mask depends on the existing portrait UVs. Recalibrate or remove correctives when replacing source art.",
+    "Developer Item Creator remains unrestricted during development with official version-controlled create/edit/duplicate/save; future merchandise categories remain extensible. No catalog behavior changed here.",
+    "Keep captures isolated and archive previous images with exact source/date metadata; use the new AL-01-072 body/hand camera fixture explicitly labelled as an inspection fixture."
+  ],
+  "issues": [
+    "Production retopology/LOD, expressions, detailed hand rig/finger animation, cloth physics, broader cultural wardrobe and native Windows/Godot 4.7/physical-device acceptance remain separate. Final owner visual approval is still required.",
+    "Historical Blender authoring sources remain absent; this work is reproducible Godot source over the available glTF."
+  ],
+  "next": [
+    "Review the refreshed actual Full HD face/profile/body views in PR #85 alongside PR #90. Check final-head CI before separately authorized main integration."
+  ],
+  "backlog": {
+    "avatar-dressing-room": "P1 · #90 tested: two-room foundation, fitted accessories plus softer face/body anatomy, joined elbow/sleeve/hand contours and matte complexion; owner art/main integration, broader wardrobe/catalog/LOD/expressions and platform acceptance remain"
+  },
+  "id": "avatar-soft-face-body-tested",
+  "timestamp": "2026-12-16T18:03:40Z",
+  "branch": "feat/82-hybrid-dressing-room",
+  "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
+  "files": [
+    "the-allotment-garden-world-v-02/assets/characters/gardener/soft_forms.gd",
+    "the-allotment-garden-world-v-02/tests/verify_avatar_fit.gd"
+  ]
+}

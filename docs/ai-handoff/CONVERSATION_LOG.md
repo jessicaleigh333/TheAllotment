@@ -144,3 +144,10 @@
 - Primary Codex session reused the current rig and inspected front/profile/back/walking views; observed strap clearance and missing hair-underlay indices were corrected before final capture. No subagents were delegated.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b4ea73c2c20ca54b9ec599f593fa60d881fee4a2)
+
+## [2026-12-16T18:03:40Z · Softer face/body anatomy and matte skin finish verified](events/avatar-soft-face-body-tested.json)
+
+- Owner asked for better face and body forms because the character still looked blocky and plastic.
+- Primary Codex session inspected the existing mesh/materials and earlier fit corrections. The head already has dense geometry; the main causes were anatomical shaping, the lip material edge, the overextended neck correction, separate oval body parts and uniform skin highlights. No subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)

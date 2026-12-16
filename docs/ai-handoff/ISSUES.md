@@ -188,3 +188,10 @@
 - Production sculpt/topology/expressions/cloth physics/LOD, new garment collections and catalog templates, optional room layers, physical-device and Windows/Godot 4.7 acceptance remain separate. Original historical Blender/texture-authoring sources are absent from this checkout.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b4ea73c2c20ca54b9ec599f593fa60d881fee4a2)
+
+## [2026-12-16T18:03:40Z · Softer face/body anatomy and matte skin finish verified](events/avatar-soft-face-body-tested.json)
+
+- Production retopology/LOD, expressions, detailed hand rig/finger animation, cloth physics, broader cultural wardrobe and native Windows/Godot 4.7/physical-device acceptance remain separate. Final owner visual approval is still required.
+- Historical Blender authoring sources remain absent; this work is reproducible Godot source over the available glTF.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)

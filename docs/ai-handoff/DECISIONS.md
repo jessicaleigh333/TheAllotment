@@ -196,3 +196,12 @@
 - Do not declare the procedural base final production art. When replacing it, recalibrate or bake/remove correctives rather than applying them twice.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b4ea73c2c20ca54b9ec599f593fa60d881fee4a2)
+
+## [2026-12-16T18:03:40Z · Softer face/body anatomy and matte skin finish verified](events/avatar-soft-face-body-tested.json)
+
+- Reuse the shared gardener and saved appearance; do not add a duplicate avatar identity or alter existing profile data.
+- Retain independent skin/lip/custom colors across morphs; the lip mask depends on the existing portrait UVs. Recalibrate or remove correctives when replacing source art.
+- Developer Item Creator remains unrestricted during development with official version-controlled create/edit/duplicate/save; future merchandise categories remain extensible. No catalog behavior changed here.
+- Keep captures isolated and archive previous images with exact source/date metadata; use the new AL-01-072 body/hand camera fixture explicitly labelled as an inspection fixture.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)

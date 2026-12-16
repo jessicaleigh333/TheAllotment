@@ -277,3 +277,14 @@
 - Final-head GitHub checks remain live PR evidence, separate from these local native results.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b4ea73c2c20ca54b9ec599f593fa60d881fee4a2)
+
+## [2026-12-16T18:03:40Z · Softer face/body anatomy and matte skin finish verified](events/avatar-soft-face-body-tested.json)
+
+- PASS — native Godot 4.6.3 X11/OpenGL verify_avatar_fit.gd on final geometry: finite/outward/unit-normal surfaces, quantization-aware normalized skin weights, closed elbow seam with equal normals/weights, arm/sleeve clearance, retained morphs/dyes, fitted accessories and existing options/animation.
+- PASS — complete isolated native verify_dressing_room.gd: actual GUI drag/wheel/focus/Tab, RGB/hex, height/compact/zoom bounds, injected touch logic, profile save/reopen and real garden/vault round trip.
+- PASS — existing verify_avatar.gd, verify_local_profiles.gd, verify_profile_entry.gd, verify_title.gd, verify_layouts.gd and ui/verify_hud.gd with disposable data roots; includes real avatar movement, Idle/Walk, floor/hedge collision and all nine garden entrances.
+- RECOVERED — first body iteration exposed shoulder skin through the old oval sleeves and exceeded the established arm-depth limit; revised gathered sleeves/arm contour passed clearance and silhouette regressions before final selection.
+- Native diagnostic front/profile renders inspected during iteration. Fresh permanent-ID screenshots and final-head CI are reported separately in PR #85 and the live PR checks.
+- PASS — final palm/accessory clearance regression: rays through the palm show its front surface stays at least 5 mm ahead of the existing satchel buckle. The initial capture exposed this overlap and was rejected before publication.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)
