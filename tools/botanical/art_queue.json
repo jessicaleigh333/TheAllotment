@@ -912,6 +912,141 @@
             "automatic_publication": false
           }
         }
+      },
+      {
+        "comment_id": "7788522764",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7788522764",
+        "date": "2026-12-16",
+        "plant_record_ids": [],
+        "status": "candidate_spec_saved_registry_match_pending_not_implemented_or_tested",
+        "catalog_action": "Extend Akebono candidate with lease-safe recycling and stale-release visual diagnostics; reuse static masters; no new canonical job.",
+        "pending": [
+          "canonical cultivar registry match",
+          "cultivar-specific measured petal contour and size",
+          "approved original petal mesh and texture/material; alpha channel validation",
+          "dense render mapping, custom data, controller lifecycle, water motion and actual Godot tests/profiling",
+          "owner approval"
+        ],
+        "checkpoint_key": "art:7788522764:prunus_x_yedoensis_akebono:lease-v1",
+        "art_spec_comment_id": "7789128672",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7789128672",
+        "candidate_spec": {
+          "key": "art:7788522764:prunus_x_yedoensis_akebono:lease-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "engine_comment_id": 7788522764,
+          "engine_commit": null,
+          "dependencies": [
+            7787139412,
+            7787710410,
+            7779037090
+          ],
+          "status": "proposed_unrendered_pending_registry_and_owner_review",
+          "source_checked": "2026-12-16",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar morphology and flowering"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar flowering form and petal fall reference"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "rounded upright when young, spreading with age",
+            "bloom": "soft pink opening to white before foliage in early spring; single to double forms reported"
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "petal_dimensions_mm": null,
+            "engine_status": "uncompiled comment-level allocator proposal; no tests or renderer integration verified",
+            "pool": {
+              "preview_capacity": 256,
+              "hard_ceiling": 4096,
+              "diagnostic_capacity": 2,
+              "scope": "one live garden controller; main-thread logical slot lease, no queued denied emissions",
+              "reset": "before publish reset pose, velocity, ages, opacity=1, seed and contact flags; hide before release; stale token cannot touch slot; controller identity required",
+              "render_mapping": "logical slots separate from dense render indices; use verified mapping or explicit hide; active_count alone is not sparse visible count; alpha alone not sufficient for opaque materials"
+            },
+            "timings": "reuse prior artistic fade defaults; no biological or measured performance interpretation"
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7788522764_lease_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70mm equivalent three-quarter full crown and trunk, soft daylight, neutral gray, no particles; reuse approved master if available"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7788522764_lease_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic isolated front/reverse petal at full opacity; soft side/backlight, neutral gray; preserve original pixels; no scale bar until verified; reuse approved master"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7788522764_lease_reuse_fixture_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "locked orthographic four-panel diagnostic with matte split dark/light background and diffuse fill; capacity 2; A pink and B white visible, A hidden on expiry, C white at new location reuses A slot at full opacity, late release A leaves C and B unchanged; label tokens/slots as diagnostic overlay only"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7788522764_lease_garden_review_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "fixed eye-level garden path, several blooming trees, diffuse daylight, compare saturation, one expiry/reuse and reduced-motion clear; no extra persistent litter; proposed runtime capture"
+            }
+          ],
+          "acceptance": [
+            "Capacity two: third acquisition denied, no burst debt; A expires and C reuses slot with new token; stale A release cannot move/hide C; B unchanged; duplicate release no extra free slot.",
+            "Clear hides all instances before releasing leases; new tokens never alias old ones; verify replacement controller identity; zero/negative capacity denies, clamp excessive capacity and fail closed on token exhaustion.",
+            "Check actual rendered count vs logical live count including holes, mapping swap-removal, reset alpha and transform; no ghost petals or one-frame flashes; renderer/shader tests required.",
+            "Verify reduced motion, multiple trees, bloom exit, save/reopen; no mutation of flowers, harvest or phenology. Benchmark representative hardware before tuning global cap.",
+            "Catalog images distinct from labeled diagnostic panels; native 1:1 zoom, preserve original master, no interpolated detail claim."
+          ],
+          "gaps": [
+            "canonical cultivar registry match",
+            "cultivar-specific measured petal contour and size",
+            "approved original petal mesh and texture/material; alpha channel validation",
+            "dense render mapping, custom data, controller lifecycle, water motion and actual Godot tests/profiling",
+            "owner approval"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_images": "reference only, no copied texture or photo",
+            "engine_commit": null
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "automatic_publication": false
+          }
+        }
       }
     ]
   },
