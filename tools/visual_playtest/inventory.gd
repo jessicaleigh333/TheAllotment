@@ -853,6 +853,9 @@ func dressing_rooms() -> void:
 	await take("01-058")
 	avatar.interface.hex_field.text = "865a42"
 	avatar.interface.hex_field.text_submitted.emit("865a42")
+	# The authored Woodland preset supplies a coordinated dark skin/lip palette.
+	avatar.apply_preset(2)
+	avatar.controls.apron_enabled.button_pressed = false
 	avatar.interface.show_category(1)
 	avatar.controls.hair_style.select(2)
 	avatar.controls.hair_style.item_selected.emit(2)
@@ -885,6 +888,33 @@ func dressing_rooms() -> void:
 		root.size = Vector2i(1920,1080)
 		root.content_scale_size = Vector2i(1280,720)
 		await frames(8)
+	var need_fit := false
+	for suffix in ["068","069","070","071"]: need_fit = need_fit or entries.has("AL-01-"+suffix)
+	if need_fit:
+		assert(prop(avatar.character,"apron_source")!=null,"Fitted inspection views require the avatar polish revision.")
+		var saved_preview: Dictionary = avatar.look.duplicate(true)
+		avatar.look.hat_enabled = false
+		avatar.look.hair_style = "bun"
+		avatar._sync()
+		avatar.interface.show_category(3)
+		avatar.zoom_by(-100)
+		await frames(50)
+		await take("01-068","Hat removed using the existing appearance option; closer camera inspects the actual fitted neck and hair lining.")
+		avatar.rotate_by(PI*.5)
+		await take("01-069","Live profile view of neck, hair, pendant and shoulder strap fit.")
+		avatar.reset_camera()
+		avatar.rotate_by(PI)
+		await take("01-070","Bun/hat-off inspection exposes the continuous rear shoulder strap.")
+		avatar.reset_camera()
+		avatar.rotate_by(.65)
+		avatar.character.set_motion(true)
+		avatar.character.animator.advance(.35)
+		avatar.character.animator.pause()
+		await take("01-071","Existing Walk animation paused on an actual rigged pose for trouser/apron inspection; no new animation or cloth physics is claimed.")
+		avatar.character.set_motion(false)
+		avatar.look = saved_preview
+		avatar._sync()
+		avatar.reset_camera()
 	var expected: Dictionary = avatar.look.duplicate(true)
 	press(avatar,"Save & enter")
 	await scene_changed

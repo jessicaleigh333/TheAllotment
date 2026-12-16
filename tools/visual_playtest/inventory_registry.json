@@ -3132,6 +3132,54 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true
+    },
+    {
+      "id": "AL-01-068",
+      "category": "01-starting",
+      "title": "Avatar fit: bare-head and neckline",
+      "purpose": "Inspect the shared fitted avatar geometry and softer appearance in actual gameplay",
+      "access": "Dressing room \u2192 Accessories; remove hat for head/neck inspection, rotate for side/rear, use Idle / walk for the existing animation.",
+      "status": "beta",
+      "known_issues": "Fitted existing avatar library; production sculpt/animation/LOD, full wardrobe collections and physical-device acceptance remain separate. These inspection poses use isolated test data.",
+      "source": "primary",
+      "group": "dressing_room",
+      "opt_in": true
+    },
+    {
+      "id": "AL-01-069",
+      "category": "01-starting",
+      "title": "Avatar fit: profile and shoulder",
+      "purpose": "Inspect the shared fitted avatar geometry and softer appearance in actual gameplay",
+      "access": "Dressing room \u2192 Accessories; remove hat for head/neck inspection, rotate for side/rear, use Idle / walk for the existing animation.",
+      "status": "beta",
+      "known_issues": "Fitted existing avatar library; production sculpt/animation/LOD, full wardrobe collections and physical-device acceptance remain separate. These inspection poses use isolated test data.",
+      "source": "primary",
+      "group": "dressing_room",
+      "opt_in": true
+    },
+    {
+      "id": "AL-01-070",
+      "category": "01-starting",
+      "title": "Avatar fit: rear shoulder strap",
+      "purpose": "Inspect the shared fitted avatar geometry and softer appearance in actual gameplay",
+      "access": "Dressing room \u2192 Accessories; remove hat for head/neck inspection, rotate for side/rear, use Idle / walk for the existing animation.",
+      "status": "beta",
+      "known_issues": "Fitted existing avatar library; production sculpt/animation/LOD, full wardrobe collections and physical-device acceptance remain separate. These inspection poses use isolated test data.",
+      "source": "primary",
+      "group": "dressing_room",
+      "opt_in": true
+    },
+    {
+      "id": "AL-01-071",
+      "category": "01-starting",
+      "title": "Avatar fit: walking trousers and apron",
+      "purpose": "Inspect the shared fitted avatar geometry and softer appearance in actual gameplay",
+      "access": "Dressing room \u2192 Accessories; remove hat for head/neck inspection, rotate for side/rear, use Idle / walk for the existing animation.",
+      "status": "beta",
+      "known_issues": "Fitted existing avatar library; production sculpt/animation/LOD, full wardrobe collections and physical-device acceptance remain separate. These inspection poses use isolated test data.",
+      "source": "primary",
+      "group": "dressing_room",
+      "opt_in": true
     }
   ]
 }
