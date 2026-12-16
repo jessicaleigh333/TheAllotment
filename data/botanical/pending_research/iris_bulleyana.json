@@ -1,0 +1,334 @@
+{
+  "scientific_name": "Iris bulleyana",
+  "research_date": "2026-12-15",
+  "registry_status": "unmatched",
+  "modeled_values": false,
+  "fields": [
+    {
+      "field": "common_name",
+      "value": "Southwest iris",
+      "unit": null,
+      "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=20267",
+      "verification": "source_checked"
+    },
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438442-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "taxonomic_author",
+      "value": "Dykes",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438442-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "publication_year",
+      "value": 1910,
+      "unit": "year",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438442-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "taxonomic_status",
+      "value": "accepted",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438442-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "native_range",
+      "value": [
+        "Tibet",
+        "South-central China",
+        "Myanmar"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438442-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "habit",
+      "value": "Rhizomatous geophyte",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438442-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "life_cycle",
+      "value": "Perennial",
+      "unit": null,
+      "source_url": "https://iflora.cn/search_result.aspx?p=3D5C7615FF14FBD1A35B1C0BB1B0F8E7",
+      "verification": "source_checked"
+    },
+    {
+      "field": "rhizome_habit",
+      "value": "Thick creeping rhizomes",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Basal",
+      "unit": null,
+      "source_url": "https://iflora.cn/search_result.aspx?p=3D5C7615FF14FBD1A35B1C0BB1B0F8E7",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_color",
+      "value": "Gray-green",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_length",
+      "value": [
+        15,
+        45
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_width",
+      "value": [
+        3,
+        10
+      ],
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_midrib_present",
+      "value": false,
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_base_color",
+      "value": "Reddish",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_stem_height_typical",
+      "value": [
+        10,
+        40
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_stem_height_exceptional_max",
+      "value": 70,
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "stem_branching",
+      "value": "Unbranched",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=116503",
+      "verification": "source_checked"
+    },
+    {
+      "field": "stem_structure",
+      "value": "Hollow",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "stem_leaf_count",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowers_per_spathe",
+      "value": [
+        1,
+        2
+      ],
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_colors",
+      "value": [
+        "Pale lilac",
+        "Blue-violet",
+        "Dark violet",
+        "Rarely white"
+      ],
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        6.5,
+        7.5
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "outer_tepal_shape",
+      "value": "Obovate",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "inner_tepal_shape",
+      "value": "Lanceolate",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_markings",
+      "value": "Dark veins over pale central patch",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_months_china",
+      "value": [
+        6,
+        7
+      ],
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "fruiting_months_china",
+      "value": [
+        8,
+        9,
+        10
+      ],
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Three-angled cylindrical capsule",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_length",
+      "value": [
+        4,
+        5.5
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_width",
+      "value": [
+        1.5,
+        1.8
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "seed_shape",
+      "value": "Flat semicircle",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "seed_color",
+      "value": "Brown",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "natural_habitat",
+      "value": [
+        "Moist slopes",
+        "Meadows",
+        "Stream margins"
+      ],
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "natural_elevation",
+      "value": [
+        2300,
+        4300
+      ],
+      "unit": "m",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028154",
+      "verification": "source_checked"
+    },
+    {
+      "field": "natural_elevation_study_2021",
+      "value": [
+        1800,
+        4800
+      ],
+      "unit": "m",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8621552/",
+      "verification": "source_checked"
+    },
+    {
+      "field": "scientific_synonyms",
+      "value": [
+        "Limniris bulleyana",
+        "Iris bulleyana f. alba"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438442-1",
+      "verification": "source_checked"
+    }
+  ],
+  "review_flags": [
+    {
+      "note": "2021 study treats Iris chrysographes as Iris bulleyana f. chrysographes; retain separate Kew accepted concepts pending review.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8621552/"
+    },
+    "Natural habitat is not a quantified cultivation requirement. Mature spread and irrigation omitted."
+  ]
+}
