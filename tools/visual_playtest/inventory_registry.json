@@ -1653,6 +1653,28 @@
       "group": "04"
     },
     {
+      "id": "AL-04-034",
+      "category": "04-shops-economy",
+      "title": "Harvest sell controls",
+      "purpose": "Review lower scrolling controls and economic feedback",
+      "access": "Backpack \u2192 Plants and harvest / Workshop & shop \u2192 scroll details down",
+      "status": "playable",
+      "known_issues": "Isolated stock/readiness fixture; actions use the existing local economy.",
+      "source": "primary",
+      "group": "04"
+    },
+    {
+      "id": "AL-04-035",
+      "category": "04-shops-economy",
+      "title": "Workshop sale, badges and receipt",
+      "purpose": "Review lower scrolling controls and economic feedback",
+      "access": "Backpack \u2192 Plants and harvest / Workshop & shop \u2192 scroll details down",
+      "status": "playable",
+      "known_issues": "Isolated stock/readiness fixture; actions use the existing local economy.",
+      "source": "primary",
+      "group": "04"
+    },
+    {
       "id": "AL-04-050",
       "category": "04-shops-economy",
       "title": "Garden 01 physical storefront",

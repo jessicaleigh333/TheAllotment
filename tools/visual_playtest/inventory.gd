@@ -407,8 +407,11 @@ func gardening() -> void:
 		await take("03-%03d" % (40+i))
 	await dropdown(editor.panel.category,"03-048")
 	editor.panel.search.text = "no-such-material"
+	editor.panel.search.text_changed.emit("no-such-material")
+	assert(editor.panel.catalog_grid.get_child_count()==0)
 	await take("03-049")
 	editor.panel.search.text = ""
+	editor.panel.search.text_changed.emit("")
 	await scroll_to(editor.panel.color_picker)
 	await take("03-050")
 	await scroll_to(editor.panel.border_toggle)
@@ -453,11 +456,14 @@ func economy() -> void:
 	screen.category = "All"
 	screen.query = "basil"
 	screen.find_child("Search",true,false).text = "basil"
+	screen.find_child("Search",true,false).text_changed.emit("basil")
 	screen.refresh()
 	await take("04-010")
 	screen.find_child("Search",true,false).text = "no-such-product"
+	screen.find_child("Search",true,false).text_changed.emit("no-such-product")
 	await take("04-011")
 	screen.find_child("Search",true,false).text = ""
+	screen.find_child("Search",true,false).text_changed.emit("")
 	screen.owned_toggle.button_pressed = true
 	await take("04-012")
 	screen.owned_toggle.button_pressed = false
@@ -486,6 +492,11 @@ func economy() -> void:
 	assert(store._commit(fixture) and store.water(store.data.placed.size()-1) and store.harvest(store.data.placed.size()-1))
 	screen._show_placed()
 	await take("04-018")
+	for control in screen.details.find_children("*","Button",true,false):
+		if control.text.contains("Sell one for"):
+			await scroll_to(control)
+			break
+	await take("04-034")
 	screen._sell_harvest("basil")
 	await take("04-019")
 	screen._root_cutting()
@@ -506,7 +517,7 @@ func economy() -> void:
 	await take("04-025")
 	if entries.has("AL-02-017"):
 		hud._close()
-		pose(world.market_garden.hive.global_position+Vector3.UP*.35,3,.25,.5)
+		pose(world.market_garden.hive.global_position+Vector3.UP*.35,2.4,.55,-PI/2)
 		await take("02-017","Actual apiary and bee models; dry June fixture, not a general wildlife system.")
 		await open_hud("inventory")
 		screen = hud.market_screen
@@ -518,6 +529,8 @@ func economy() -> void:
 	await take("04-027")
 	screen._trade("sale","candle")
 	await take("04-028")
+	await scroll_to(screen.details.get_child(screen.details.get_child_count()-1))
+	await take("04-035")
 	screen._set_mode("backpack")
 	screen._select("straw_hat")
 	screen._equip_hat()
