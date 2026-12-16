@@ -1,8 +1,8 @@
 {
   "Iris liupanshanensis": {
     "research_date": "2026-12-16",
-    "registry_status": "unmatched",
-    "integration_status": "pending",
+    "registry_status": "new_identity_added_on_review_branch",
+    "integration_status": "research_profile_and_registry_added_owner_review_pending",
     "source_publication_date": "2026-06-02",
     "sources": {
       "primary": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
@@ -46,7 +46,8 @@
           40
         ],
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
-        "verification": "primary_taxonomic_description"
+        "verification": "primary_taxonomic_description",
+        "scope_note": "Published table plant height; detailed description identifies 25–40 cm as flowering stem height; not a whole-plant mature maximum."
       },
       "leaf_width_mm": {
         "value": [
@@ -204,10 +205,52 @@
         "value": "Data Deficient (authors' preliminary assessment, not formal IUCN listing)",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
         "verification": "primary_taxonomic_description"
+      },
+      "leaf_shape": {
+        "value": "linear",
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      },
+      "leaf_color": {
+        "value": "gray-green",
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      },
+      "leaf_length_cm": {
+        "value": [
+          55,
+          75
+        ],
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      },
+      "flower_color": {
+        "value": "Deep pink with a cream to light-yellow patch on the outer segments",
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      },
+      "flower_form": {
+        "value": "Outer segments spread and bend downward, inner segments upright",
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      },
+      "flowers_per_stem": {
+        "value": 2,
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      },
+      "floral_tube_length_cm": {
+        "value": [
+          0.5,
+          0.7
+        ],
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
       }
     },
-    "synonym_check": "No synonyms established from consulted original description; registry check pending.",
+    "synonym_check": "Original 2026 description establishes new species; no synonym found in consulted sources. Name, IPNI identifier and proposed ID absent from main and review registries at read time.",
     "modeled_fields": [],
-    "notes": "Height is published plant height, not a verified cultivated mature maximum. Habitat openness is not a quantified light prescription. No cultivation requirements inferred."
+    "notes": "Height is published plant height, not a verified cultivated mature maximum. Habitat openness is not a quantified light prescription. No cultivation requirements inferred.",
+    "plant_id": "species-iris-liupanshanensis"
   }
 }

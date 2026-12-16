@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 167,
+  "record_count": 168,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -36327,6 +36327,144 @@
         "Pilar Bella",
         "Pink Form"
       ]
+    },
+    {
+      "id": "species-iris-liupanshanensis",
+      "scientific_name": "Iris liupanshanensis",
+      "name": "Iris liupanshanensis",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://phytokeys.pensoft.net/article/184036/",
+        "https://zenodo.org/records/20512822"
+      ],
+      "evidence_note": "Original species description published 2026-06-02. Scientific name used as display name; category is catalog classification. Cultivation and mature size unknown. No runtime approval.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null,
+        "reported_flowering_height_m": [
+          0.25,
+          0.4
+        ]
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "family": "Iridaceae",
+      "life_cycle": "Herbaceous perennial",
+      "native_range": "Liupan Mountains, eastern Gansu and southern Ningxia, China",
+      "natural_habitat": "Open or partly open mountain grassland",
+      "habit": "Tuft-forming perennial",
+      "leaf_shape": "Linear",
+      "leaf_color": "Gray-green",
+      "flowering_season": "June (native range)",
+      "flower_color": "Deep pink with a cream to light-yellow patch on the outer segments",
+      "flower_shape": "Outer segments spread and bend downward, inner segments upright",
+      "fruit_type": "Elongated ovoid capsule",
+      "fruiting_season": "July–August (native range)",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        },
+        "/life_cycle": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        },
+        "/native_range": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        },
+        "/natural_habitat": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        },
+        "/habit": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        },
+        "/leaf_shape": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        },
+        "/leaf_color": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        },
+        "/flowering_season": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        },
+        "/flower_color": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        },
+        "/flower_shape": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        },
+        "/fruit_type": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        },
+        "/fruiting_season": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        },
+        "/growth/reported_flowering_height_m": {
+          "source_url": "https://zenodo.org/records/20512822",
+          "source_name": "Zhang et al. (2026), original taxonomic treatment",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        }
+      }
     }
   ]
 }
