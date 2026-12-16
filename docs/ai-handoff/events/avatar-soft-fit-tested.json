@@ -1,0 +1,50 @@
+{
+  "title": "Soft avatar lighting, framing and fitted existing details verified",
+  "status": "tested",
+  "pr": 90,
+  "summary": "Implemented the owner-requested soft, put-together follow-up on the existing shared avatar and two-room beta. Neutral ambient fill and gentle key/fill/rim lighting, a 13% farther reset camera, continuous neck/hair joins and fitted existing accessories/apron/trousers are tested on native rendered surfaces. The original rig, glTF buffers, appearance schema, garden identity and official Item Creator behavior are retained. No automatic main merge or final production-art approval is claimed.",
+  "conversation": [
+    "Owner requested better lighting, a slightly farther camera and corrected appearance/accessories, clarifying: soft and put together.",
+    "Primary Codex session reused the current rig and inspected front/profile/back/walking views; observed strap clearance and missing hair-underlay indices were corrected before final capture. No subagents were delegated."
+  ],
+  "changes": [
+    "Added cached mesh correctives with the existing ProceduralMeshValidator before caching; preserve 44 named mesh parts, skin binds, normalized morphs, material roles, animations and per-avatar dye isolation.",
+    "Fit the shoulder strap to actual corrected garment triangles, including its edges; preserve the bag body/buckle. Use stitched cloth apron/pocket with distinct skirt/trouser drapes and continuous tapered trouser legs.",
+    "Lower hat/flowers together, turn flower detail outward, fit pendant, replace bulky wrist/collar details and close the head/neck and hair-parting junctions.",
+    "Set reset distance 3.95 m and closest zoom 1.95 m; coordinate the supplied Lavender/Woodland lip presets without changing saved/custom colors.",
+    "Add native fit acceptance and CI script/shader-error guards; correct asset documentation about absent historical Blender sources. Updated primary-session registry and owner decisions."
+  ],
+  "tests": [
+    "PASS — native Godot 4.6.3 X11/OpenGL Compatibility fitted-mesh suite: finite/unit normals, clockwise surfaces, quantization-aware normalized skin weights, retained morphs/dyes, actual front/back strap contact, indexed hair underlay, shared immutable meshes, outfit-specific apron and animations.",
+    "PASS — continuous centerline through the tapered waist and bag free spans; the final side-view render no longer has the lower strap kink observed in the rejected diagnostic capture.",
+    "PASS — complete isolated native dressing-room acceptance after final geometry fixes: actual GUI drag/wheel/focus/Tab behavior, RGB/hex, zoom/height/compact bounds, injected touch logic, profile save/reopen and real garden/vault round trip.",
+    "PASS — existing avatar, local-profile, profile-entry, title, layout and HUD regressions during this follow-up. Physical-device input and native Windows/Godot 4.7 remain unverified.",
+    "PASS — actual private native X11 Full HD diagnostic renders, including hat/face/profile/back/hair/walk and both room stages. Only unsupported V-Sync warning in final dedicated runs.",
+    "Final-head GitHub checks remain live PR evidence, separate from these local native results."
+  ],
+  "decisions": [
+    "Reuse the existing rig, appearance schema, shared garden identity and save routes; fitted source correctives are not a second avatar or wardrobe system.",
+    "Keep the developer Item Creator unrestricted during development and retain create/edit/duplicate/save into the official version-controlled catalog. Extend that framework beyond lighting for future merchandise; no catalog behavior changed here.",
+    "Use isolated saves and disposable project/catalog copies for captures; retain exact per-image source/date/version and immutable historical archives.",
+    "Do not declare the procedural base final production art. When replacing it, recalibrate or bake/remove correctives rather than applying them twice."
+  ],
+  "issues": [
+    "Production sculpt/topology/expressions/cloth physics/LOD, new garment collections and catalog templates, optional room layers, physical-device and Windows/Godot 4.7 acceptance remain separate. Original historical Blender/texture-authoring sources are absent from this checkout."
+  ],
+  "next": [
+    "Owner visual review of PR #90 and Full HD AL-01-054–071 in PR #85; check exact final-head CI before any separately authorized main integration."
+  ],
+  "backlog": {
+    "avatar-dressing-room": "P1 · #90 two-room foundation plus soft lighting/farther framing and fitted existing details tested; owner art/main integration, broader wardrobe/catalog/LOD/optional layers and physical/platform acceptance remain"
+  },
+  "id": "avatar-soft-fit-tested",
+  "timestamp": "2026-12-16T17:40:09Z",
+  "branch": "feat/82-hybrid-dressing-room",
+  "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+  "files": [
+    "docs/AVATAR_DRESSING_ROOM.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "the-allotment-garden-world-v-02/assets/characters/gardener/fitted_details.gd",
+    "the-allotment-garden-world-v-02/tests/verify_avatar_fit.gd"
+  ]
+}

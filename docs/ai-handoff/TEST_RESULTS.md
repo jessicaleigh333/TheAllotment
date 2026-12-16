@@ -266,3 +266,14 @@
 - PASS — final screenshot PR #85 head 6730514: native capture run 49847423833 and handoff run 49847423822 completed successfully; publisher correctly skipped for an ordinary PR.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e5a57171f44319e54d9c43292623e25725607ffd)
+
+## [2026-12-16T17:40:09Z · Soft avatar lighting, framing and fitted existing details verified](events/avatar-soft-fit-tested.json)
+
+- PASS — native Godot 4.6.3 X11/OpenGL Compatibility fitted-mesh suite: finite/unit normals, clockwise surfaces, quantization-aware normalized skin weights, retained morphs/dyes, actual front/back strap contact, indexed hair underlay, shared immutable meshes, outfit-specific apron and animations.
+- PASS — continuous centerline through the tapered waist and bag free spans; the final side-view render no longer has the lower strap kink observed in the rejected diagnostic capture.
+- PASS — complete isolated native dressing-room acceptance after final geometry fixes: actual GUI drag/wheel/focus/Tab behavior, RGB/hex, zoom/height/compact bounds, injected touch logic, profile save/reopen and real garden/vault round trip.
+- PASS — existing avatar, local-profile, profile-entry, title, layout and HUD regressions during this follow-up. Physical-device input and native Windows/Godot 4.7 remain unverified.
+- PASS — actual private native X11 Full HD diagnostic renders, including hat/face/profile/back/hair/walk and both room stages. Only unsupported V-Sync warning in final dedicated runs.
+- Final-head GitHub checks remain live PR evidence, separate from these local native results.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b4ea73c2c20ca54b9ec599f593fa60d881fee4a2)

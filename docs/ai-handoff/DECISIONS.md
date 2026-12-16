@@ -187,3 +187,12 @@
 - The keyboard-only correction does not relabel existing PNGs; each screenshot retains its recorded visual source and date.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e5a57171f44319e54d9c43292623e25725607ffd)
+
+## [2026-12-16T17:40:09Z · Soft avatar lighting, framing and fitted existing details verified](events/avatar-soft-fit-tested.json)
+
+- Reuse the existing rig, appearance schema, shared garden identity and save routes; fitted source correctives are not a second avatar or wardrobe system.
+- Keep the developer Item Creator unrestricted during development and retain create/edit/duplicate/save into the official version-controlled catalog. Extend that framework beyond lighting for future merchandise; no catalog behavior changed here.
+- Use isolated saves and disposable project/catalog copies for captures; retain exact per-image source/date/version and immutable historical archives.
+- Do not declare the procedural base final production art. When replacing it, recalibrate or bake/remove correctives rather than applying them twice.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b4ea73c2c20ca54b9ec599f593fa60d881fee4a2)

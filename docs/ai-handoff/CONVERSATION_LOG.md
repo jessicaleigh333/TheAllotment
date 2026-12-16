@@ -137,3 +137,10 @@
 - Codex: disclosed the reproduced Tab focus trap during final review, corrected it and added the missing regression before handing off the feature.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e5a57171f44319e54d9c43292623e25725607ffd)
+
+## [2026-12-16T17:40:09Z · Soft avatar lighting, framing and fitted existing details verified](events/avatar-soft-fit-tested.json)
+
+- Owner requested better lighting, a slightly farther camera and corrected appearance/accessories, clarifying: soft and put together.
+- Primary Codex session reused the current rig and inspected front/profile/back/walking views; observed strap clearance and missing hair-underlay indices were corrected before final capture. No subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b4ea73c2c20ca54b9ec599f593fa60d881fee4a2)

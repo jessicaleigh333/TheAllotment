@@ -216,3 +216,13 @@
 - Updated docs/AVATAR_DRESSING_ROOM.md and the actual primary-session agent registry; preserved all prior milestone history.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e5a57171f44319e54d9c43292623e25725607ffd)
+
+## [2026-12-16T17:40:09Z · Soft avatar lighting, framing and fitted existing details verified](events/avatar-soft-fit-tested.json)
+
+- Added cached mesh correctives with the existing ProceduralMeshValidator before caching; preserve 44 named mesh parts, skin binds, normalized morphs, material roles, animations and per-avatar dye isolation.
+- Fit the shoulder strap to actual corrected garment triangles, including its edges; preserve the bag body/buckle. Use stitched cloth apron/pocket with distinct skirt/trouser drapes and continuous tapered trouser legs.
+- Lower hat/flowers together, turn flower detail outward, fit pendant, replace bulky wrist/collar details and close the head/neck and hair-parting junctions.
+- Set reset distance 3.95 m and closest zoom 1.95 m; coordinate the supplied Lavender/Woodland lip presets without changing saved/custom colors.
+- Add native fit acceptance and CI script/shader-error guards; correct asset documentation about absent historical Blender sources. Updated primary-session registry and owner decisions.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b4ea73c2c20ca54b9ec599f593fa60d881fee4a2)
