@@ -147,3 +147,22 @@
 - Continue #60/#74 next; starter moisture/greenhouse estimates and the local production loop are not a completed scientific simulation or full manufacturing/studio implementation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T15:29:30Z · Rain and wind rendered; regional weather adapter verified with live-network gate open](events/weather-rain-wind-tested.json)
+
+- Both visible weather and an optional owner-selected real-world city feed are authorized. Keep the city/coordinates/cache device-local and out of public repository artifacts; use explicit selection rather than automatic location detection.
+- Use Open-Meteo regional MODEL data with attribution and primary units/provenance; distinguish live, cached forecast and simulated fallback, fetched time and weather time. Do not claim an on-site station measurement or measured garden wind.
+- Preserve unknown optional values and missing rainfall history. Synthetic rainfall is versioned artistic/unvalidated data. ET0, soil coefficients and biological effects are not manufactured from visuals.
+- Keep development previews unrestricted and appearance-only; preserve growth clocks, saved ages, terrain, original deterministic fields, official creator/catalog and existing preferences.
+- The owner approved network access; a second chat permission request cannot override a published Internet configuration. Environment-owner configuration must permit api.open-meteo.com and geocoding-api.open-meteo.com before external verification.
+- Reuse the independently existing #60 foundation in PR #80 (open at 6c84db2, default-off shadow mode) for a future reviewed adapter. Do not rebuild it or automatically merge either feature. #61/#68/#74 remain broader open scopes.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bc569a5992d224fb3c466bb25e00d25a08c1e792)
+
+## [2026-12-15T15:39:48Z · Owner chose approximate seasonal rain without a live-feed prerequisite](events/weather-seasonal-estimates-tested.json)
+
+- The live feed is optional and its network restriction no longer blocks the requested current weather behavior. Do not ask for network permission again to complete this offline mode.
+- Monthly rain/wet-day estimates are provisional humid-temperate tuning, not retrieved historical observations or calibrated soil/ET0 inputs. Real elapsed plant growth remains unchanged.
+- Reuse #44 seed-journey UI/test-clock work and #56 existing harvest types selectively; preserve newer creator/container changes. No subagents delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/58a17d104d0cafc7f44289a39a4f84237bb8015b)

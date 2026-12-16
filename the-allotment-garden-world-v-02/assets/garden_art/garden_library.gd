@@ -64,6 +64,7 @@ static func attach(root: Node3D, id: String, stage: int = 4, tint: Color = Color
 		node.visibility_range_end = [18,45,0][lod]
 		root.add_child(node)
 	root.set_meta("garden_asset","planter" if id == "open_pot" else id)
+	if id in ["shed","greenhouse","stall"]: root.add_to_group("weather_shelters")
 	if id in ["garden_gate","timber_gate"] or French.GATES.has(id) or Rustic.GATES.has(id):
 		var gate_type: String = Rustic.GATES.get(id,French.GATES.get(id,id))
 		root.set_meta("gate_timber",gate_type == "timber_gate")

@@ -1,0 +1,10 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+ERROR: Parse JSON failed. Error at line 0: Expected key
+   at: parse_string (core/io/json.cpp:624)
+   GDScript backtrace (most recent call first):
+       [0] _received (res://features/weather/live_weather_client.gd:122)
+       [1] verify (res://tests/verify_live_weather.gd:85)
+PASS fixture-based live weather: strict units/unknowns, current and cached/expired states, UTC forecast, preceding-hour rain, bounded gaps, location persistence, atomic cache, stale request guards and explicit offline fallback; no live network claim
+WARNING: ObjectDB instances leaked at exit (run with --verbose for details).
+   at: cleanup (core/object/object.cpp:2663)

@@ -47,3 +47,11 @@
 - [Lantern](evidence/eden/lantern.png) and [matched movement frames](evidence/eden/edges.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-15T15:29:30Z · Rain and wind rendered; regional weather adapter verified with live-network gate open](events/weather-rain-wind-tested.json)
+
+- [Actual rain/wind visual preview](https://github.com/jessicaleigh333/TheAllotment/blob/bc569a5992d224fb3c466bb25e00d25a08c1e792/docs/ai-handoff/evidence/weather-rain-wind/weather-rain.png)
+- [Actual clear visual preview](https://github.com/jessicaleigh333/TheAllotment/blob/bc569a5992d224fb3c466bb25e00d25a08c1e792/docs/ai-handoff/evidence/weather-rain-wind/weather-clear.png)
+- [Actual scrollable weather panel](https://github.com/jessicaleigh333/TheAllotment/blob/bc569a5992d224fb3c466bb25e00d25a08c1e792/docs/ai-handoff/evidence/weather-rain-wind/weather-panel.png)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bc569a5992d224fb3c466bb25e00d25a08c1e792)

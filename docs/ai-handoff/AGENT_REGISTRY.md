@@ -79,3 +79,8 @@ The primary Codex session extended the existing creator to write the [official a
 The primary session combined existing #68/#70 code with current main and its growth/organ/mesh helpers, retained both event histories, and corrected living-size controls across editor, save, model and metadata/placement paths. See [the integration handoff](../CREATOR_CARE_INTEGRATION.md) and its live PR for verification/merge state. No subagents were delegated; native graphical acceptance and the larger #60/#74/studio backlog remain separate.
 
 The primary session subsequently verified PR #78 merged at `3a55bb2` after both final-head CI workflows passed, confirmed exact merge-tree equality and ancestry of both development/helper sources, and retained selected real acceptance logs. Main now includes the creator/care increment; future sessions should not rebuild or reintegrate it. No additional gameplay changes or delegated agents were introduced by this merge record.
+
+
+## 2026-12-15 · Rain, wind and optional regional weather
+
+The primary Codex session extended the existing weather provider, implemented and rendered rain/wind/overcast/audio, tested city/model normalization and cache/fallback paths with offline fixtures, and preserved the private device-local city choice. No subagents were delegated. Owner network consent was received; the published environment policy refused the required hosts, so a successful external response is not claimed. See [the implementation and remaining gates](../WEATHER_RAIN_WIND.md) and the weather milestone for source/PR/checks. New visuals await owner acceptance; independent soil PR #80 and native/scientific integration remain separate.

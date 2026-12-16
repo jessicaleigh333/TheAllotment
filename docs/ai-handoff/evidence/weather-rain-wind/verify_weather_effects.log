@@ -1,0 +1,3 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+PASS weather: deterministic simulated rain rates/amounts, partial/bounded history, moving capped rain, authored roof shelter, wind/overcast/audio, preferences and unchanged clock/growth/save state

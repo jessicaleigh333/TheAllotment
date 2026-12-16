@@ -108,3 +108,18 @@
 - Codex: reused the existing creator/care branch, fixed living-plant dimensions throughout effective paths, passed combined acceptance and merged #78 into main. Recorded the confirmed state and remaining priorities.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T15:29:30Z · Rain and wind rendered; regional weather adapter verified with live-network gate open](events/weather-rain-wind-tested.json)
+
+- Owner: requested real rain and wind, clarified that both visible in-game weather and a real-world city feed are wanted, selected a city privately, and approved the requested network access.
+- Codex: reused the existing deterministic provider and current-main scene, implemented bounded effects and an optional model-data adapter, configured the requested city area only in local preferences, and tested offline fixtures plus actual game renders.
+- Codex: the environment rejected adding the approved hosts because its published configuration disallows that network access; kept the live-connection claim open and published the reviewable implementation without bypassing the restriction.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bc569a5992d224fb3c466bb25e00d25a08c1e792)
+
+## [2026-12-15T15:39:48Z · Owner chose approximate seasonal rain without a live-feed prerequisite](events/weather-seasonal-estimates-tested.json)
+
+- Owner: make rain follow approximate past trends; exact live weather is unnecessary for now. Then verify seed-to-maturity/harvest, Rune sales and seed repurchase/planting.
+- Codex: reused the existing effects/provider and added versioned monthly rain/wet-day estimates, set the device-local mode to simulation while preserving the saved city, and checked existing harvest branches before starting a focused loop follow-up.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/58a17d104d0cafc7f44289a39a4f84237bb8015b)

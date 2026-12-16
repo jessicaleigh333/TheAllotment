@@ -4,6 +4,7 @@ uniform int kind = 0;
 uniform float motion = 1.0;
 uniform float night_amount = 0.0;
 uniform float wind_strength = 0.012;
+uniform vec2 weather_wind = vec2(.012,.0054);
 uniform float roughness_value = 0.8;
 uniform float metallic_value = 0.0;
 varying vec3 object_position;
@@ -11,9 +12,11 @@ float hash(vec3 p) { return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453)
 void vertex() {
  object_position = VERTEX;
  vec3 world = (MODEL_MATRIX * vec4(VERTEX,1.0)).xyz;
- float bend = COLOR.a * wind_strength * motion * ((kind == 1 || kind == 2) ? 1.0 : 0.0);
- VERTEX.x += bend * sin(TIME*.85+world.x*.37+world.z*.23);
- VERTEX.z += bend*.45 * sin(TIME*1.13+world.z*.31);
+ float bend = COLOR.a * motion * ((kind == 1 || kind == 2) ? 1.0 : 0.0);
+ float gust = .7+.3*sin(TIME*.37+world.x*.025+world.z*.018);
+ float sway = sin(TIME*.85+world.x*.37+world.z*.23);
+ vec3 local_wind = transpose(MODEL_NORMAL_MATRIX)*vec3(weather_wind.x,0.0,weather_wind.y);
+ VERTEX += local_wind*(wind_strength/.012)*bend*gust*sway;
 }
 void fragment() {
  vec3 color = COLOR.rgb;

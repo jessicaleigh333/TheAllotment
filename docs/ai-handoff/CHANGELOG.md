@@ -181,3 +181,20 @@
 - Access on main: Inventory/Backpack -> + Create New Item; select listing -> Edit Item -> Save Changes or Save as New Item. The writer targets tracked data/items/catalog.authored.v1.json with stable IDs, safe-update guards and explicit exported-build limitation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T15:29:30Z · Rain and wind rendered; regional weather adapter verified with live-network gate open](events/weather-rain-wind-tested.json)
+
+- features/weather now includes a HTTPS client, response/model-grid/unit validation, explicit city selection, source/cache/fallback labels, six-hour cache expiry, bounded provenance-carrying preceding-hour rainfall history and preserved unknown values.
+- Main garden reuses existing art/shaders/day-night controls for moving capped rain/impacts, authored roof shelter, foliage wind, overcast lighting and deterministic original audio. Development preview and visuals/sounds preferences respect reduced motion, mute and volume.
+- Title-setting saves preserve weather preferences. Existing v1 weather draws, UTC garden time, biological ages, official creator/catalog, protected layout and save identities are preserved.
+- docs/WEATHER_RAIN_WIND.md, weather README, AGENTS.md, the owner-design addendum and docs/ai-handoff/AGENT_REGISTRY.md document access, decisions and remaining gates; no subagents were delegated.
+- Retained reviewed anonymous actual screenshots and fixture/effects/forecast/Python/official-writer logs under docs/ai-handoff/evidence/weather-rain-wind. The capture tool isolates all user data.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bc569a5992d224fb3c466bb25e00d25a08c1e792)
+
+## [2026-12-15T15:39:48Z · Owner chose approximate seasonal rain without a live-feed prerequisite](events/weather-seasonal-estimates-tested.json)
+
+- seasonal_rain.gd supplies deterministic monthly wet days, 3–10-hour rain episodes and amounts. The weather provider now labels approximate seasonal simulation and keeps temperature/wind RNG draws.
+- docs/WEATHER_RAIN_WIND.md, weather README and owner-design addendum document that monthly targets are provisional tuning, not imported station records.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/58a17d104d0cafc7f44289a39a4f84237bb8015b)

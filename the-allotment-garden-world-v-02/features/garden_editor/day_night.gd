@@ -16,6 +16,11 @@ var weather_clock
 var manual_override := false
 var last_minute := -1
 var effect_timer := 0.0
+var weather_cloud := 0.0
+
+func set_weather_cloud(amount: float) -> void:
+ weather_cloud = clampf(amount,0,1)
+ _apply_night(night_amount)
 
 func configure(target: Node3D) -> void:
  world = target
@@ -71,11 +76,11 @@ func _apply_night(amount: float) -> void:
  Builder.set_night(night_amount)
  for catalog in catalogs: catalog.set_night(night_amount)
  for item in suns:
-  item.node.light_energy = lerpf(item.energy,.009,night_amount)
+  item.node.light_energy = lerpf(item.energy,.009,night_amount)*lerpf(1.0,.55,weather_cloud)
   item.node.light_color = item.color.lerp(Color("8699d9"),night_amount)
  for item in environments:
   var env: Environment = item.resource
-  env.ambient_light_energy = lerpf(item.energy,.023,night_amount)
+  env.ambient_light_energy = lerpf(item.energy,.023,night_amount)*lerpf(1.0,.8,weather_cloud)
   env.ambient_light_color = item.color.lerp(Color("7185b0"),night_amount)
   env.ambient_light_source = item.source if night_amount < .001 else Environment.AMBIENT_SOURCE_COLOR
   if item.mode == Environment.BG_COLOR: env.background_color = item.background.lerp(Color("10172b"),night_amount)
@@ -84,7 +89,9 @@ func _apply_night(amount: float) -> void:
    env.glow_enabled = true
    env.glow_intensity = .65
  if world != null and world.has_node("StorybookBackdrop/Countryside"):
-  world.get_node("StorybookBackdrop/Countryside").modulate = Color.WHITE.lerp(Color("0d1426"),night_amount)
+  world.get_node("StorybookBackdrop/Countryside").modulate = Color.WHITE.lerp(Color("0d1426"),night_amount)*Color.WHITE.lerp(Color("bdc9d4"),weather_cloud)
+  var backdrop: CanvasItem = world.get_node("StorybookBackdrop/Countryside")
+  if backdrop.material is ShaderMaterial: backdrop.material.set_shader_parameter("cloud_cover",weather_cloud)
  update_decor_lights()
  phase_changed.emit(night_amount)
 

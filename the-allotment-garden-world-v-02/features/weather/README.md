@@ -1,27 +1,18 @@
 # Neighborhood weather
 
-[Actual game preview](forecast-preview.png)
+Click the upper-right weather icon/temperature in the garden to see current conditions, a five-day forecast, units, source status and city controls. Scroll down to **Find city**, choose a result and enable live regional weather. Without a usable live connection, the game explicitly labels its deterministic simulated fallback. Location and cache stay in device-local `user://` files.
 
-Click the weather icon/temperature at the upper right of the main garden screen. It opens today's conditions and the next five days (tomorrow through day five). Each forecast row shows weekday/date, condition, high/low temperatures and rain chance. Today's details also show wind speed. The module can switch between Fahrenheit and Celsius. Escape or Return to garden closes it and restores camera input.
+Moving rain/impacts, foliage wind, overcast lighting and original rain/wind audio follow the shared provider. **Weather preview** offers unrestricted development presets without changing provider data, saves or growth. **Settings → Weather visuals / Weather sounds**, global mute/volume and reduced motion apply. Escape or **Return to garden** restores camera input.
 
-This is **simulated garden weather**, not a real-world forecast or location service. It needs no API key or network access. Every garden in a neighborhood reads the same provider.
+Read [the weather implementation/handoff guide](../../../docs/WEATHER_RAIN_WIND.md) for contracts, screenshots, budgets, privacy, checks and unfinished work. The real external feed has **not** been verified in this environment: owner approval was received, but its published Internet configuration rejected the Open-Meteo hosts. Fixture checks and actual game rendering pass.
 
-`weather_system.gd` generates each day deterministically from the exported neighborhood seed, UTC day index and a versioned generator identifier. Temperate seasonal baselines determine high/low temperatures. Today's temperature follows a daily curve between those values; the HUD refreshes hourly. The same daily generation drives the forecast and later current conditions, so reopening the module does not reroll weather and tomorrow's forecast matches tomorrow's generated weather.
+- `weather_system.gd`: shared provider, preserved temperature/wind draws and a versioned approximate monthly rainfall profile, bounded history.
+- `live_weather_client.gd` / `live_weather_data.gd`: optional HTTPS city/model feed, strict normalization, provenance, cache and explicit fallback.
+- `weather_panel.gd` / `screen.tscn`: forecast, source labels, city selection, live refresh and development previews.
+- `weather_effects.gd` / `weather_audio.gd` / `overcast.gdshader`: bounded rain, authored shelter masks, wind, lighting and sound. Wired by `scripts/courtyard_world.gd`.
+- `tests/verify_weather.gd`, `verify_live_weather.gd`, `verify_weather_effects.gd`: existing forecast regression, offline live-client fixtures and actual effects state.
+- `tests/capture_weather.gd` and `tools/item_catalog/capture_weather.py`: isolated real renderer captures on an existing display.
 
-The default garden clock follows UTC system time. Future authoritative game-time integration can call `set_simulation_time(unix_seconds)`; all HUD/module subscribers refresh through `weather_changed`. A different persisted neighborhood can supply its own stable `neighborhood_seed` and display name. The shared UTC garden clock now also drives day/night lighting and enchanted decor emission. Generated weather conditions do not yet change plant growth, water soil or spawn rain particles. Lighting preview controls do not advance the weather clock or plant growth.
+The garden retains UTC time and real elapsed plant growth. Regional model weather is not an on-site measurement or a completed scientific soil/health model. Preview with F5 through the welcome flow, or F6 on the main scene. The verified runtime is Godot 4.6.3.
 
-Files:
-
-- `weather_system.gd`: shared neighborhood provider and deterministic generation.
-- `weather_panel.gd` / `screen.tscn`: current weather and forecast module.
-- `main.tscn`: GardenWeather node; `ui/game_hud.gd` subscribes the weather display and passes the provider to the module.
-- `tests/verify_weather.gd`: forecast consistency, year/date rollover, temperature conversion, main-screen updates, shared UI state and dismissal.
-
-Run from the project directory:
-
-```
-godot --headless --script res://tests/verify_weather.gd
-godot --headless --script res://ui/verify_hud.gd
-```
-
-Preview the main scene with F6, or use F5 and continue through the welcome-flow preview. The module uses the existing detailed weather illustration as its category icon; text identifies the actual generated condition. Validation was performed with Godot 4.6.3, including a capture of the running forecast module.
+The owner selected **approximate seasonal rain for now**. `seasonal_rain.gd` provides reproducible estimated wet days and amounts without any network requirement. Monthly targets are provisional humid-temperate tuning, not imported historical records. Source labels say approximate seasonal weather; live mode remains optional.

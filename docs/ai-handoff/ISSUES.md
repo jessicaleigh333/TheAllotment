@@ -149,3 +149,11 @@
 - Linux Godot 4.6.3 is the verified runtime; native Windows/Godot 4.7 visual approval and physical-device verification were unavailable here. Umbrella issues remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-15T15:29:30Z · Rain and wind rendered; regional weather adapter verified with live-network gate open](events/weather-rain-wind-tested.json)
+
+- Actual city lookup and fresh live-model response remain unverified because published environment egress policy blocks both required hosts despite owner consent. No bypass attempted.
+- Rain/wind artwork awaits owner visual acceptance. Custom future roofs require shelter adapters; current masks are approximate. No accumulated snow, lightning, wind damage or wet-surface shader is claimed.
+- Independent water/soil PR #80, reviewed weather-to-soil coupling/ET0, winter pots/root temperatures/heaters/germination, complete #61 visuals/performance acceptance, shared-neighborhood authority, native Windows and production service acceptance remain open.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bc569a5992d224fb3c466bb25e00d25a08c1e792)
