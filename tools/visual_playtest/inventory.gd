@@ -78,9 +78,12 @@ func starting() -> void:
 		await dropdown(title.settings.get_node("Options/"+field[0]),field[1])
 	title.settings.hide()
 	for i in 4:
+		title.settings.get_node("Options/Season").select(i+1)
 		title._choose_calendar(i+1,"Season")
+		title.settings.get_node("Options/Time").select(1)
 		title._choose_calendar(1,"Time")
 		await take("01-%03d" % (14+i))
+	title.settings.get_node("Options/Time").select(2)
 	title._choose_calendar(2,"Time")
 	await take("01-018")
 	title.settings.show()
@@ -528,12 +531,17 @@ func economy() -> void:
 	fixture = store.data.duplicate(true)
 	fixture.placed[-1].growth.started_at-=60*86400
 	assert(store._commit(fixture) and store.water(store.data.placed.size()-1) and store.harvest(store.data.placed.size()-1))
+	screen.store = Store.new()
+	screen.refresh()
 	screen._show_placed()
 	await take("04-018")
+	var sell_control_found := false
 	for control in screen.details.find_children("*","Button",true,false):
 		if control.text.contains("Sell one for"):
+			sell_control_found = true
 			await scroll_to(control)
 			break
+	assert(sell_control_found,"Expected actual harvested-stock sale control")
 	await take("04-034")
 	screen._sell_harvest("basil")
 	await take("04-019")

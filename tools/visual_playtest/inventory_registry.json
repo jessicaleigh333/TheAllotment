@@ -2907,6 +2907,17 @@
       "group": "07"
     },
     {
+      "id": "AL-07-095",
+      "category": "07-settings-system",
+      "title": "Live city-match results dropdown",
+      "purpose": "Review optional geocoding matches and a fetched live forecast",
+      "access": "Weather \u2192 Find city \u2192 choose a result",
+      "status": "partial",
+      "known_issues": "Implemented optional client/result selector was not exercised against the live service in this restricted-network audit. Simulated forecast and connection controls are captured; no fetched results are fabricated.",
+      "source": "primary",
+      "group": "07"
+    },
+    {
       "id": "AL-07-100",
       "title": "Launcher: offline / no installation",
       "purpose": "Review launcher: offline / no installation appearance, controls and feedback",
