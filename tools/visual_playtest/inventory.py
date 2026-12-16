@@ -141,8 +141,10 @@ def publish(args):
             validate(latest);m=old
             for s in old['captures']:shots[s['id']]=s;origins[s['id']]=latest
     observations=list(m.get('observations',[]))
+    finished_times=[m['finished_at']] if m.get('finished_at') else []
     for run,data in zip(runs,incoming):
         observations.append({'game':data['game'],'captured_at':data['captured_at'],'checks':data.get('checks',[]),'diagnostics':data.get('diagnostics',[])})
+        finished_times.append(data.get('finished_at',data['captured_at']))
         m=dict(data)
         for s in data['captures']:
             if s['id'] in incoming_ids:raise ValueError('Duplicate incoming screenshot ID; select one capture run per ID.')
@@ -152,6 +154,14 @@ def publish(args):
             shots[s['id']]=s;origins[s['id']]=run
     # Assembly timestamp is the newest actual capture, not time of publication.
     m['captured_at']=max(s['captured_at'] for s in shots.values())
+    m['finished_at']=max(finished_times+[m['captured_at']],key=lambda v:datetime.fromisoformat(v.replace('Z','+00:00')))
+    m['assembled_at']=datetime.now(timezone.utc).isoformat().replace('+00:00','Z')
+    m['metadata_scope']='Per-image game/workflow/date fields are authoritative; top-level game/workflow identify the final input run in this mixed-source assembly.'
+    unique_sources={}
+    for shot in shots.values():
+        key=(shot['source'],shot['game']['commit'],shot['game']['fingerprint'])
+        unique_sources[key]={'component':shot['source'],'game_version':shot.get('game_version','unspecified'),**shot['game']}
+    m['sources']=list(unique_sources.values())
     m['observations']=observations
     m['captures']=sorted(shots.values(),key=lambda s:s['id']);m['findings']=review.get('findings',[])
     stamp=datetime.fromisoformat(m['captured_at'].replace('Z','+00:00')).astimezone(timezone.utc)

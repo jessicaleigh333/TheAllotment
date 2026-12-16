@@ -32,6 +32,8 @@ class InventoryTests(unittest.TestCase):
         second=self.run_fixture('second','AL-01-002','2026-12-17T11:00:00Z');self.publish(second,True)
         data=inv.validate(self.root/'docs/latest')
         self.assertEqual(len(data['captures']),2)
+        self.assertLessEqual(data['captured_at'],data['finished_at'])
+        self.assertEqual(len(data['sources']),1)
         self.assertEqual(data['captures'][0]['captured_at'],'2026-12-16T10:00:00Z')
         self.assertEqual(len(list((self.root/'docs/archive').glob('*/*/manifest.json'))),2)
         with self.assertRaisesRegex(ValueError,'Immutable'):self.publish(second,True)
