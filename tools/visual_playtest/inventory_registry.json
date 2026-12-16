@@ -2582,7 +2582,7 @@
       "title": "World Map placeholder",
       "purpose": "Review world map placeholder appearance, controls and feedback",
       "access": "HUD settings/weather/other destination icons.",
-      "status": "playable",
+      "status": "placeholder",
       "known_issues": "No network weather requests; validation and save failures use disposable fixtures.",
       "source": "primary",
       "group": "07"
@@ -2593,7 +2593,7 @@
       "title": "Friends placeholder",
       "purpose": "Review friends placeholder appearance, controls and feedback",
       "access": "HUD settings/weather/other destination icons.",
-      "status": "playable",
+      "status": "placeholder",
       "known_issues": "No network weather requests; validation and save failures use disposable fixtures.",
       "source": "primary",
       "group": "07"
@@ -2604,7 +2604,7 @@
       "title": "Messages placeholder",
       "purpose": "Review messages placeholder appearance, controls and feedback",
       "access": "HUD settings/weather/other destination icons.",
-      "status": "playable",
+      "status": "placeholder",
       "known_issues": "No network weather requests; validation and save failures use disposable fixtures.",
       "source": "primary",
       "group": "07"
@@ -2615,7 +2615,7 @@
       "title": "Events placeholder",
       "purpose": "Review events placeholder appearance, controls and feedback",
       "access": "HUD settings/weather/other destination icons.",
-      "status": "playable",
+      "status": "placeholder",
       "known_issues": "No network weather requests; validation and save failures use disposable fixtures.",
       "source": "primary",
       "group": "07"
@@ -2626,7 +2626,7 @@
       "title": "Challenges placeholder",
       "purpose": "Review challenges placeholder appearance, controls and feedback",
       "access": "HUD settings/weather/other destination icons.",
-      "status": "playable",
+      "status": "placeholder",
       "known_issues": "No network weather requests; validation and save failures use disposable fixtures.",
       "source": "primary",
       "group": "07"

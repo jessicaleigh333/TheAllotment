@@ -699,7 +699,8 @@ func estate() -> void:
 	await open_hud("shop")
 	var screen = hud.market_screen
 	var id := "greenhouse_atrium_multilevel_01"
-	var cost: int = Store.Catalog.rune_cost(Store.Catalog.by_id(id))
+	var price_catalog = load("res://features/market/catalog.gd")
+	var cost: int = price_catalog.call("rune_cost",price_catalog.call("by_id",id))
 	screen._select(id)
 	await take("02-036")
 	screen.details.get_node("Buy").pressed.emit()
