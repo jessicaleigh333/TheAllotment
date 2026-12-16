@@ -33,3 +33,8 @@ Verification on Godot 4.6.3 Compatibility: avatar, layout, HUD, weather, ground-
 ## Hybrid dressing-room acceptance
 
 `tests/verify_dressing_room.gd` requires **empty isolated XDG data/config/cache roots** plus `ALLOTMENT_AVATAR_TEST_ISOLATED=1`. Use a real X11 renderer for the GUI checks; the `Avatar dressing room` Actions workflow provides Xvfb/Mesa and Godot 4.6.3. The test checks real viewport-dispatched mouse/keyboard input, panel/field isolation, color changes, zoom bounds, height framing, compact layout, touch gesture logic, independent profiles, atomic save/reopen, the existing garden visual and actual vault-backed garden exit. Injected touch logic is not physical-device acceptance. No real player profile should be used.
+
+
+## Fitted accessory geometry
+
+Run `tests/verify_avatar_fit.gd` after import, with the same isolated environment/native renderer as the room suite. Its assertions cover rig weights and clockwise surfaces as well as face/headwear morph counts, continuous neck edges, independent materials/options and the different apron drapes. Godot can log assertion failures without a nonzero process exit; require the PASS marker **and** reject SCRIPT ERROR / SHADER ERROR lines, as the CI workflow does. Visually check bare-head front/profile, hat flowers, rear shoulder strap and both outfits at rest and walking. Production art approval remains separate.

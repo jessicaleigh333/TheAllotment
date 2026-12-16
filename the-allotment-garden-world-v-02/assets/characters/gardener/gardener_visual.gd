@@ -6,6 +6,7 @@ const LEATHER := preload("res://assets/characters/gardener/leather.gdshader")
 const STRAW := preload("res://assets/characters/gardener/straw.gdshader")
 const SKIN := preload("res://assets/characters/gardener/skin.gdshader")
 const IRIS := preload("res://assets/characters/gardener/iris.gdshader")
+const FITTED := preload("res://assets/characters/gardener/fitted_details.gd")
 const TEXTURE_DIR := "res://assets/characters/gardener/textures/"
 static var texture_cache: Dictionary = {}
 var appearance: Dictionary = Appearance.defaults()
@@ -14,6 +15,7 @@ var originals: Dictionary = {}
 var animator: AnimationPlayer
 var animation_names: Dictionary = {}
 var current_motion := ""
+var apron_source: Mesh
 
 func _ready() -> void:
 	_collect($Model)
@@ -28,6 +30,8 @@ func _ready() -> void:
 
 func _collect(node: Node) -> void:
 	if node is MeshInstance3D:
+		if node.name == "Apron": apron_source = node.mesh
+		node.mesh = FITTED.prepare(str(node.name),node.mesh,node.skin)
 		meshes[str(node.name)] = node
 		if str(node.name) in ["Nose","EyeWhites","Irises","Pupils","EyeGlints","Eyelids","LowerEyelids","Brows","Smile","Freckles"]:
 			# Facial relief shades through its normals; tiny shadow maps create
@@ -65,6 +69,7 @@ func apply_appearance(value: Dictionary) -> bool:
 	appearance = validated
 	scale = Vector3(appearance.height*appearance.body_build,appearance.height,appearance.height)
 	if meshes.is_empty(): return true
+	meshes.Apron.mesh = FITTED.prepare("Apron",apron_source,meshes.Apron.skin,appearance.outfit_style)
 	for part in meshes:
 		var mesh: MeshInstance3D = meshes[part]
 		var show := true

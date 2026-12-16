@@ -2,8 +2,8 @@ extends RefCounted
 ## Stable stage IDs and profile-local presentation settings, separate from appearance.
 const Profiles := preload("res://features/profiles/local_profiles.gd")
 const SCENES := [
-	{"id":"french_cottage", "title":"French cottage", "image":"res://assets/dressing_rooms/french_cottage.png", "ground_anchor":Vector2(.5,.86), "key_color":Color("ffe9cf"), "key_energy":.42, "fill_energy":.18},
-	{"id":"waterfall_terrace", "title":"Waterfall terrace", "image":"res://assets/dressing_rooms/waterfall_terrace.jpg", "ground_anchor":Vector2(.5,.86), "key_color":Color("fff1df"), "key_energy":.40, "fill_energy":.20}
+	{"id":"french_cottage", "title":"French cottage", "image":"res://assets/dressing_rooms/french_cottage.png", "ground_anchor":Vector2(.5,.86), "key_color":Color("fff2e4"), "key_energy":.64, "fill_energy":.30},
+	{"id":"waterfall_terrace", "title":"Waterfall terrace", "image":"res://assets/dressing_rooms/waterfall_terrace.jpg", "ground_anchor":Vector2(.5,.86), "key_color":Color("fff8ef"), "key_energy":.62, "fill_energy":.32}
 ]
 
 static func find_scene(id: String) -> Dictionary:

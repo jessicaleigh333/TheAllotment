@@ -10,6 +10,7 @@ on:
       - 'the-allotment-garden-world-v-02/assets/dressing_rooms/**'
       - 'the-allotment-garden-world-v-02/assets/characters/**'
       - 'the-allotment-garden-world-v-02/tests/verify_dressing_room.gd'
+      - 'the-allotment-garden-world-v-02/tests/verify_avatar_fit.gd'
       - '.github/workflows/avatar-dressing-room.yml'
   workflow_dispatch:
 permissions:
@@ -41,6 +42,9 @@ jobs:
           mkdir -p "$XDG_DATA_HOME" "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME"
           godot --headless --path the-allotment-garden-world-v-02 --editor --import --quit 2>&1 | tee "$RUNNER_TEMP/avatar-import.log"
           ! rg 'SCRIPT ERROR|SHADER ERROR' "$RUNNER_TEMP/avatar-import.log"
+          timeout 120s xvfb-run -a --server-args='-screen 0 1920x1080x24' godot --path the-allotment-garden-world-v-02 --audio-driver Dummy --resolution 1920x1080 --script tests/verify_avatar_fit.gd 2>&1 | tee "$RUNNER_TEMP/avatar-fit.log"
+          ! rg 'SCRIPT ERROR|SHADER ERROR' "$RUNNER_TEMP/avatar-fit.log"
+          rg 'PASS avatar fit' "$RUNNER_TEMP/avatar-fit.log"
           timeout 240s xvfb-run -a --server-args='-screen 0 1920x1080x24' godot --path the-allotment-garden-world-v-02 --audio-driver Dummy --resolution 1920x1080 --script tests/verify_dressing_room.gd 2>&1 | tee "$RUNNER_TEMP/avatar-acceptance.log"
           ! rg 'SCRIPT ERROR|SHADER ERROR' "$RUNNER_TEMP/avatar-acceptance.log"
           rg 'PASS hybrid dressing room' "$RUNNER_TEMP/avatar-acceptance.log"

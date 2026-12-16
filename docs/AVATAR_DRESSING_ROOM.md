@@ -39,8 +39,8 @@ A 60-frame steady preview sample took 8.96 seconds on the cloud's software rende
 ## Explicitly unfinished
 
 - Expanded garment shapes, sourced cultural collections, wardrobe SKU purchases/try-on/equip and developer clothing templates/catalog integration.
-- Production sculpt/topology, expressions, material/animation/fit polish and measured hardware LOD. Existing neck/hair junctions and simplified trousers/apron remain visible.
-- Remaining approved room art, picker thumbnails, scene-specific foreground layers and presentation polish. The right panel covers much of the waterfall; face zoom crops part of the hat crown. These observations remain visible for art review.
+- Production sculpt/topology, expressions, material/animation/fit polish and measured hardware LOD. The imported base remains a procedural prototype; the follow-up fitted corrections below address its neck/hair junctions and existing accessory/trouser shapes.
+- Remaining approved room art, picker thumbnails, scene-specific foreground layers and presentation polish. The right panel covers much of the waterfall; composition and presentation still need owner art review. The follow-up camera/headwear pass gives the crown more room. These observations remain visible for art review.
 - Optional Dino, meaningful rune-language integration, animated atmosphere and cosmetic plant hotspots.
 - Production touch/gamepad UX, small portrait layouts, native Windows/Godot 4.7 and physical-device acceptance. The tested compact landscape layout is not blanket mobile certification.
 
@@ -49,3 +49,16 @@ A 60-frame steady preview sample took 8.96 seconds on the cloud's software rende
 The live PRs remain the source of truth. #80 contains the water/soil foundation; #83 contains visible rain/wind and approximate weather work; #84 contains the tested seed → growth/harvest → sale for Runes → buy/plant loop; #85 contains the visual inventory/workflow. They are separate unmerged work, not missing implementations to rebuild. The owner's current weather instruction accepts past-trend approximation around Conover rather than exact live weather. #87 already contains draft GardenScript work. #88's living opening menu/first-run Louise flow, and the newer approved seed-market/plant-care concepts on main, remain separately tracked work. This avatar PR retains those design documents without claiming their screens are implemented.
 
 A final keyboard check reproduced a Tab focus trap in the preview. The input handler now consumes its assigned preview commands and leaves Tab/default GUI navigation to Godot. A native regression confirms focus leaves the portrait; the complete acceptance suite passed again. This keyboard-only correction retains the existing screenshot source/date metadata.
+
+
+## Owner-requested soft appearance and fit follow-up
+
+The owner requested better lighting, a slightly more distant camera and corrected accessories/details, clarifying: **soft and put together**. The room now uses a neutral ambient fill, a gentle warm key, a cooler fill reaching beneath the brim and a restrained rim. The reset distance changes from 3.5 to 3.95 m (about 13% farther); closest zoom changes from 1.65 to 1.95 m. These are camera changes; saved body dimensions and appearance are retained.
+
+The existing rig receives cached fitted geometry in `assets/characters/gardener/fitted_details.gd`: a continuous neck/head join, a hair-parting underlay, hat/flower placement lowered together by 2.5 cm, outward-facing flower detail, a closer pendant, subtle cloth collar scallops, thinner rounded wrist wraps, a full curved shoulder/back strap, a stitched fabric apron/pocket fitted separately to skirt and trousers, and continuous tapered trouser legs with thigh/shin blending. The existing 44 mesh parts, named material roles, skin binds, face/headwear morphs, animations and independent dyes remain shared with the garden. Imported glTF/buffers remain untouched. New generated correctives pass the existing mesh-health validator before caching; failures report diagnostics and retain the source part.
+
+The supplied Lavender and Woodland presets now include coordinated lip colors. Existing saved/custom colors are not automatically changed. No new garment collection, catalog/purchase system, save schema or item-authoring restriction was added. The developer Item Creator continues to write the official version-controlled catalog with unrestricted development access.
+
+Native geometry/rig tests and the existing avatar/profile/title/layout/HUD regressions verify actual surfaces, bone-weight normalization with GPU quantization tolerance, outward winding, retained morphs/dyes, separate apron drapes and existing motion/options. The complete isolated native room suite still verifies profile and garden/vault round trips. Actual refreshed screenshots use the existing workflow and preserve older images in dated archives. AL-01-068–071 add bare-head, profile, rear-strap and walking inspection views alongside the refreshed AL-01-054–067.
+
+The available source asset in this checkout is glTF with two buffers; historical Blender/texture-authoring sources described by older README text are missing here. The asset README now states that accurately. Fitted corrections are explicit Godot source, ready for owner visual review; production sculpt/topology/cloth physics/LOD and broader cultural clothing remain separate. When replacing the imported base, recalibrate or bake/remove its correctives rather than applying them twice.

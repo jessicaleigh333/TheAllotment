@@ -3,8 +3,8 @@ extends Node3D
 const Appearance := preload("res://features/avatar/appearance.gd")
 const Rooms := preload("res://features/avatar/dressing_rooms.gd")
 const Interface := preload("res://features/avatar/dressing_room_ui.gd")
-const FULL_DISTANCE := 3.5
-const CLOSE_DISTANCE := 1.65
+const FULL_DISTANCE := 3.95
+const CLOSE_DISTANCE := 1.95
 var look := Appearance.defaults()
 var character
 var interface
@@ -57,24 +57,23 @@ func _build_stage() -> void:
 	sky.radiance_size = Sky.RADIANCE_SIZE_256
 	env.sky = sky
 	env.sky_rotation = Vector3(0,deg_to_rad(115),0)
-	env.ambient_light_source = Environment.AMBIENT_SOURCE_SKY
-	env.ambient_light_energy = .25
-	env.ambient_light_color = Color("e4dacb")
-	env.ambient_light_sky_contribution = .45
+	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+	env.ambient_light_energy = .32
+	env.ambient_light_color = Color("f2eee6")
 	env.reflected_light_source = Environment.REFLECTION_SOURCE_SKY
 	environment.environment = env
 	stage.add_child(environment)
 	key_light = DirectionalLight3D.new()
-	key_light.rotation_degrees = Vector3(-32,-45,0)
+	key_light.rotation_degrees = Vector3(-25,-28,0)
 	stage.add_child(key_light)
 	fill_light = DirectionalLight3D.new()
-	fill_light.rotation_degrees = Vector3(-8,20,0)
-	fill_light.light_color = Color("c9d7e5")
+	fill_light.rotation_degrees = Vector3(12,28,0)
+	fill_light.light_color = Color("e6edf7")
 	stage.add_child(fill_light)
 	var rim := DirectionalLight3D.new()
 	rim.rotation_degrees = Vector3(-26,145,0)
-	rim.light_energy = .22
-	rim.light_color = Color("ffd6ad")
+	rim.light_energy = .28
+	rim.light_color = Color("fff0dc")
 	stage.add_child(rim)
 	# Transparent contact patch grounds the rig without a 3D room or plinth.
 	var shadow := MeshInstance3D.new()
@@ -133,9 +132,9 @@ func _sync() -> void:
 func apply_preset(index: int) -> void:
 	look = Appearance.defaults()
 	if index == 1:
-		look.merge({"hair_style":"bob","hair_color":"442e29ff","brow_color":"442e29ff","skin_color":"ba8667ff","outfit_color":"a19ab8ff","ribbon_color":"cbb8c8ff","flower_color":"d8c4eaff"},true)
+		look.merge({"hair_style":"bob","hair_color":"442e29ff","brow_color":"442e29ff","skin_color":"ba8667ff","lip_color":"9e6b65ff","outfit_color":"a19ab8ff","ribbon_color":"cbb8c8ff","flower_color":"d8c4eaff"},true)
 	elif index == 2:
-		look.merge({"hair_style":"braids","skin_color":"865a42ff","outfit_style":"trousers","hair_color":"352c26ff","brow_color":"352c26ff","outfit_color":"8b765cff","ribbon_color":"9d9b7cff","eye_color":"735b3fff","apron_enabled":true},true)
+		look.merge({"hair_style":"braids","skin_color":"865a42ff","lip_color":"895c54ff","outfit_style":"trousers","hair_color":"352c26ff","brow_color":"352c26ff","outfit_color":"8b765cff","ribbon_color":"9d9b7cff","eye_color":"735b3fff","apron_enabled":true},true)
 	_sync()
 	interface.preset_choice.select(index+1)
 	status.text = "Preset previewed. Save this look to keep it."
