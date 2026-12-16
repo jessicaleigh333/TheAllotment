@@ -74,6 +74,8 @@ func verify() -> void:
 	ui.preview_input_area.grab_focus()
 	key(KEY_RIGHT)
 	assert(room.character.rotation.y != rotation,"Focused preview keyboard controls failed")
+	key(KEY_TAB)
+	assert(root.gui_get_focus_owner() != ui.preview_input_area,"Tab must leave the avatar preview")
 	ui.hex_field.text = "335577"
 	ui.hex_field.text_submitted.emit(ui.hex_field.text)
 	assert(room.look.skin_color == "335577ff")

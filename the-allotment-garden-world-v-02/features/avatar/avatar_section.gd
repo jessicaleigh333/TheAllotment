@@ -194,6 +194,10 @@ func preview_input(event: InputEvent) -> void:
 			KEY_UP, KEY_EQUAL, KEY_KP_ADD: zoom_by(-.22)
 			KEY_DOWN, KEY_MINUS, KEY_KP_SUBTRACT: zoom_by(.22)
 			KEY_R: reset_camera()
+			# Leave Tab and standard UI navigation to Godot's focus system.
+			_: return
+	else:
+		return
 	interface.preview_input_area.accept_event()
 
 func _touch_distance() -> float:
