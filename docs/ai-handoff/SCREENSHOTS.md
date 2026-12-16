@@ -57,3 +57,12 @@
 - [Immutable dated archive](https://github.com/jessicaleigh333/TheAllotment/tree/36968ab134ea7fe60b472d224e3093bf9ef13191/docs/screenshots/archive/2026-12-15/162125-305b0c12b6a8)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- [Permanent-ID visual index](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/latest/VISUAL_REVIEW_INDEX.md)
+- [Dated archive](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/archive/2026-12-16/150531-inventory/README.md)
+- [Creator official save AL-06-007](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/latest/06-creators-development/AL-06-007.png)
+- [Harvest sale controls AL-04-034](https://github.com/jessicaleigh333/TheAllotment/blob/212eff3323b42564883726f2ad57024a0b563841/docs/screenshots/latest/04-shops-economy/AL-04-034.png)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)

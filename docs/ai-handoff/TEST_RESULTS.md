@@ -231,3 +231,17 @@
 - LIMIT — GitHub administration permission lookup returned 403; no repository settings were changed. Trusted-main automated publication cannot be exercised before workflow review/merge. Local publication/archive behavior is verified, and final PR CI must be checked separately.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- PASS — 11 Python archive/provenance/path/hash/partial-refresh tests.
+- PASS — all 247 final PNGs are native 1920x1080, nonblank, hash-verified, uniquely identified and from clean recorded source revisions; all capturable registry IDs are present.
+- PASS — actual Godot 4.6.3 X11/OpenGL Compatibility rendering; catalogue/wallet/care/placement/harvest/sale/editor and estate scenes exercised with isolated fixtures.
+- PASS — real official create/edit/duplicate/save verified through distinct/stable IDs, persisted recipe data and a tracked catalog diff in a separate temporary Git copy; checkout, stale-edit and self-ingredient guards captured.
+- PASS — estate free selection/acquisition, boundary opening and displayed-price atrium purchase/placement plus collision-based stair/mezzanine traversal.
+- PASS — individual-ID regeneration replayed settled UI states; previous source/catalog fingerprints and the December 15 archive remain unchanged.
+- Godot import and actual render failures in superseded audit fixtures were excluded; the initial missing temporary Git checkout, disabled walking, search signal and stale cached-stock fixtures were corrected before final selection.
+- Final-head GitHub checks are linked by PR #85; prior workflow head b8080ca had green capture and handoff checks. Native Windows and exhaustive manual playtesting are not claimed.
+- PASS — GitHub connector retrieved the new 269-row index, 247-image manifest and actual Full HD AL-06-007 PNG; remote blob SHAs matched committed local blobs.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)

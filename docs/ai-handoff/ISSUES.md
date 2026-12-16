@@ -158,3 +158,12 @@
 - Main-only automatic screenshot publication awaits this workflow merge and actual event. Its branch fallback preserves direct GitHub retrieval if Actions PR creation is unavailable; no repository policy change is required by this task.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Observed dark night scenes, low-contrast checkbox text, confusing mature Seed suffixes, stale editor hints/merchandise text and atrium scenery/floor overlap; see the dated audit notes and specific screenshot IDs.
+- Avatar workshop is standalone. Map/social/events/challenges are placeholders. Dedicated loading/auth/tutorial/Dino/pet/calendar/soil-mixing/sculpting/profile-editor/pause/save-slot/notification interfaces remain missing or partial as identified in the index.
+- Live city results/forecast were not exercised against the restricted service; no live response was fabricated.
+- Automatic trusted-main publication still needs the workflow to be reviewed/merged and its first actual publisher event verified. No automatic merge.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)

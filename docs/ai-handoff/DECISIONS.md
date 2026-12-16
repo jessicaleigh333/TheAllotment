@@ -158,3 +158,14 @@
 - Future ChatGPT sessions should read manifest/README on the intended branch, retrieve PNGs using GitHub encoding=base64 and remove transport whitespace before image display, then compare dated archives and state observations separately from inferences.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Keep screenshot IDs permanent: never renumber/reuse an ID for a different screen; archive prior versions and retain per-image dates/commits during partial updates.
+- Continue the existing unrestricted developer Item Creator through Backpack → + Create New Item. Reuse its official version-controlled catalogue writer for create/edit/duplicate/save and future merchandise categories; do not replace it with personal-only design storage.
+- Exercise official writes only in a disposable Git/project copy and isolate all data/config/cache directories. Never copy fixtures back into normal saves or the original catalogue.
+- Keep primary, estate, standalone, staging, prototype and placeholder scopes explicit. The estate branch defaults to labelled 450-Rune test pricing for a canonically 40000-Rune atrium and a separate local land-test balance.
+- After significant visual/functional changes, regenerate affected IDs, inspect actual PNGs, publish the coherent latest inventory and dated archive, and update the handoff.
+- The current task is an audit. Missing gameplay, artwork revisions, integration/merge decisions and scientific/native acceptance remain separate work.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)

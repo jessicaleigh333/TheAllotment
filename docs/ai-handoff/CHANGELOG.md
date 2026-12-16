@@ -191,3 +191,11 @@
 - AGENTS.md now requires actual affected-area evidence after significant updates, while docs/screenshots/README.md explains captures, review status, GitHub retrieval, archives and privacy/source isolation. docs/ai-handoff/AGENT_REGISTRY.md records the primary assignment; no subagents were delegated.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Extended PR #85 with a permanent-ID registry, targeted regeneration, mixed-source per-image metadata, complete dated archive publication and VISUAL_REVIEW_INDEX.md.
+- Preserved earlier screenshots unchanged and made trusted-main CI merge its actual smoke subset into the full inventory instead of discarding other IDs.
+- Added dated rendering/access findings and updated AGENT_REGISTRY.md; no subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)

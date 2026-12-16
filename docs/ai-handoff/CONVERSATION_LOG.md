@@ -116,3 +116,10 @@
 - Codex: built independent isolated tools, captured and reviewed 24 final actual viewports from the newest tested development checkout, published the gallery/archive to GitHub and verified that the connector can retrieve and display the committed PNGs. Recorded concrete visual and access limitations rather than changing game code.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Owner requested a comprehensive visual inventory of existing screens, interactions, popups, empty/populated states and development tools, using isolated saves and permanent screenshot IDs; no new gameplay or redesign.
+- Codex reused the existing renderer and capture workflow, inspected actual scene access and development branches, captured the implemented UI, and documented missing/inaccessible features rather than fabricating images.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
