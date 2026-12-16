@@ -16,8 +16,12 @@ var animator: AnimationPlayer
 var animation_names: Dictionary = {}
 var current_motion := ""
 var apron_source: Mesh
+var torso_sources: Array[Mesh] = []
 
 func _ready() -> void:
+	for part in ["Bodice","BlouseBody"]:
+		var node := $Model.find_child(part,true,false) as MeshInstance3D
+		if node != null: torso_sources.append(FITTED.prepare(part,node.mesh,node.skin))
 	_collect($Model)
 	if animator != null:
 		for animation in animator.get_animation_list():
@@ -31,7 +35,7 @@ func _ready() -> void:
 func _collect(node: Node) -> void:
 	if node is MeshInstance3D:
 		if node.name == "Apron": apron_source = node.mesh
-		node.mesh = FITTED.prepare(str(node.name),node.mesh,node.skin)
+		node.mesh = FITTED.prepare(str(node.name),node.mesh,node.skin,"dress",torso_sources)
 		meshes[str(node.name)] = node
 		if str(node.name) in ["Nose","EyeWhites","Irises","Pupils","EyeGlints","Eyelids","LowerEyelids","Brows","Smile","Freckles"]:
 			# Facial relief shades through its normals; tiny shadow maps create

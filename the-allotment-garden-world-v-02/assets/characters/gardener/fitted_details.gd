@@ -4,7 +4,7 @@ extends RefCounted
 static var cache: Dictionary = {}
 const Validator := preload("res://assets/garden_art/procedural_mesh_validator.gd")
 
-static func prepare(part: String, source: Mesh, skin: Skin, outfit: String = "dress") -> Mesh:
+static func prepare(part: String, source: Mesh, skin: Skin, outfit: String = "dress", torso: Array[Mesh] = []) -> Mesh:
 	if part not in ["Face","Neck","HairCap","BlouseBody","BodiceTrim","Hat","HatFlowers","Satchel","Apron","Forearm-1","Forearm1"] and not part.begins_with("Trouser"): return source
 	var key := str(source.get_instance_id())+":"+part+":"+(outfit if part == "Apron" else "")
 	if cache.has(key): return cache[key]
@@ -16,7 +16,7 @@ static func prepare(part: String, source: Mesh, skin: Skin, outfit: String = "dr
 		"BlouseBody": mesh = _collar(source)
 		"BodiceTrim": mesh = _pendant(source)
 		"Apron": mesh = _apron(source,skin,outfit)
-		"Satchel": mesh = _satchel(source,skin)
+		"Satchel": mesh = _satchel(source,skin,torso)
 		_:
 			mesh = _trousers(source,skin,part) if part.begins_with("Trouser") else _cuff(source,skin,part)
 	var errors := Validator.validate(mesh,2.5)
@@ -59,10 +59,11 @@ static func _vertex(tool: SurfaceTool, point: Vector3, normal: Vector3, uv: Vect
 
 static func _quad(tool: SurfaceTool, points: Array, normals: Array, skin: Skin, rigid: String = "", uvs: Array = []) -> void:
 	var coords := uvs if not uvs.is_empty() else [Vector2(0,0),Vector2(1,0),Vector2(1,1),Vector2(0,1)]
-	var order := [0,1,2,0,2,3]
-	if (points[1]-points[0]).cross(points[2]-points[0]).dot(normals[0]+normals[1]+normals[2]) > 0:
-		order = [0,2,1,0,3,2]
-	for i in order: _vertex(tool,points[i],normals[i],coords[i],skin,rigid)
+	for triangle in [[0,1,2],[0,2,3]]:
+		var a: int = triangle[0]; var b: int = triangle[1]; var c: int = triangle[2]
+		if (points[b]-points[a]).cross(points[c]-points[a]).dot(normals[a]+normals[b]+normals[c]) > 0:
+			triangle = [a,c,b]
+		for i in triangle: _vertex(tool,points[i],normals[i],coords[i],skin,rigid)
 
 static func _finish(tool: SurfaceTool, mesh: ArrayMesh) -> void:
 	tool.generate_tangents()
@@ -229,7 +230,18 @@ static func _apron(source: Mesh, skin: Skin, outfit: String) -> ArrayMesh:
 
 static func _append_arrays(base: Array, extra: Array) -> Array:
 	var arrays := base.duplicate(true)
+	extra = extra.duplicate(true)
 	var offset: int = arrays[Mesh.ARRAY_VERTEX].size()
+	# Imported surfaces are indexed, while SurfaceTool details are non-indexed.
+	# Give both sets indices before merging so the added lining is actually drawn.
+	var indexed_base: bool = arrays[Mesh.ARRAY_INDEX] != null and not arrays[Mesh.ARRAY_INDEX].is_empty()
+	var indexed_extra: bool = extra[Mesh.ARRAY_INDEX] != null and not extra[Mesh.ARRAY_INDEX].is_empty()
+	if indexed_base != indexed_extra:
+		var indices := PackedInt32Array()
+		indices.resize(extra[Mesh.ARRAY_VERTEX].size() if indexed_base else offset)
+		for index in indices.size(): indices[index] = index
+		if indexed_base: extra[Mesh.ARRAY_INDEX] = indices
+		else: arrays[Mesh.ARRAY_INDEX] = indices
 	for channel in Mesh.ARRAY_MAX:
 		if extra[channel] == null: continue
 		if arrays[channel] == null: arrays[channel] = extra[channel].duplicate(); continue
@@ -251,7 +263,7 @@ static func _scalp(source: Mesh, skin: Skin) -> ArrayMesh:
 				var angle: float = float(pair[0])/40*TAU
 				var polar: float = lerpf(.003,1.05,float(pair[1])/10)
 				var normal := Vector3(sin(polar)*cos(angle),cos(polar),sin(polar)*sin(angle))
-				points.append(Vector3(normal.x*.14,1.555+normal.y*.132,-.012+normal.z*.13)); normals.append(normal); uvs.append(Vector2(float(pair[0])/40,float(pair[1])/10))
+				points.append(Vector3(normal.x*.14,1.565+normal.y*.132,.006+normal.z*.13)); normals.append(normal); uvs.append(Vector2(float(pair[0])/40,float(pair[1])/10))
 			_quad(tool,points,normals,skin,"Head",uvs)
 	_finish(tool,lining)
 	var mesh := ArrayMesh.new()
@@ -338,26 +350,62 @@ static func _tube(tool: SurfaceTool, line: PackedVector3Array, radius: float, sk
 				points.append(line[pair[1]]+normal*radius); normals.append(normal)
 			_quad(tool,points,normals,skin,rigid)
 
-static func _satchel(source: Mesh, skin: Skin) -> ArrayMesh:
+static func _torso_triangles(torso: Array[Mesh]) -> Array:
+	var triangles := []
+	for mesh in torso:
+		for surface in mesh.get_surface_count():
+			var arrays := mesh.surface_get_arrays(surface)
+			var points: PackedVector3Array = arrays[Mesh.ARRAY_VERTEX]
+			var indices: PackedInt32Array = arrays[Mesh.ARRAY_INDEX]
+			for index in range(0,indices.size(),3): triangles.append([points[indices[index]],points[indices[index+1]],points[indices[index+2]]])
+	return triangles
+
+static func _fit_strap(line: PackedVector3Array, triangles: Array, clearance: float = .004) -> PackedVector3Array:
+	for index in line.size():
+		var point := line[index]
+		if absf(point.x) > .181 or point.y < .855: continue # Free span to the bag.
+		# Sweep outward from the torso, turning upward over the shoulder.
+		# Project back onto the actual garment triangles instead of an ellipse.
+		var outward := Vector3(0,maxf(0,point.y-1.16)*2,point.z).normalized()
+		var origin := point+outward*.25
+		var closest := INF
+		var contact := point
+		for triangle in triangles:
+			var a: Vector3 = triangle[0]; var b: Vector3 = triangle[1]; var c: Vector3 = triangle[2]
+			if point.x < minf(a.x,minf(b.x,c.x)) or point.x > maxf(a.x,maxf(b.x,c.x)): continue
+			var hit = Geometry3D.ray_intersects_triangle(origin,-outward,a,b,c)
+			if hit == null: continue
+			var distance: float = origin.distance_squared_to(hit)
+			if distance < closest:
+				closest = distance
+				contact = hit
+		if is_finite(closest): line[index] = contact+outward*clearance
+	return line
+
+static func _satchel(source: Mesh, skin: Skin, torso: Array[Mesh]) -> ArrayMesh:
 	var mesh := ArrayMesh.new()
 	_copy(source,0,mesh)
 	var leather := _tool(source.surface_get_material(1))
 	# Keep the existing rounded bag/buckle; replace the truncated diagonal bar
 	# with one continuous, slim strap over the shoulder and around the back.
 	var line := _curve([Vector3(-.27,.844,.035),Vector3(-.20,.91,.145),Vector3(-.08,1.04,.155),Vector3(.055,1.17,.155),Vector3(.147,1.245,.075),Vector3(.153,1.246,-.025),Vector3(.115,1.20,-.126),Vector3(.015,1.10,-.148),Vector3(-.12,.97,-.146),Vector3(-.23,.87,-.10),Vector3(-.30,.844,-.065)])
+	var triangles := _torso_triangles(torso)
+	line = _fit_strap(line,triangles)
 	for index in line.size()-1:
 		var tangent := (line[index+1]-line[index]).normalized()
-		var outward := Vector3(line[index].x*.25,0,line[index].z).normalized()
+		var outward := Vector3(0,maxf(0,line[index].y-1.16)*2,line[index].z).normalized()
 		var side := tangent.cross(outward).normalized()
 		var depth := side.cross(tangent).normalized()
 		var p: Vector3 = line[index]
 		var q: Vector3 = line[index+1]
 		var across := side*.0105
 		var thickness := depth*.0015
-		_quad(leather,[p-across+thickness,p+across+thickness,q+across+thickness,q-across+thickness],[depth,depth,depth,depth],skin)
-		_quad(leather,[p+across-thickness,p-across-thickness,q-across-thickness,q+across-thickness],[-depth,-depth,-depth,-depth],skin)
-		_quad(leather,[p-across-thickness,p-across+thickness,q-across+thickness,q-across-thickness],[-side,-side,-side,-side],skin)
-		_quad(leather,[p+across+thickness,p+across-thickness,q+across-thickness,q+across+thickness],[side,side,side,side],skin)
+		var outer := _fit_strap(PackedVector3Array([p-across+thickness,p+across+thickness,q+across+thickness,q-across+thickness]),triangles,.0055)
+		var inner := _fit_strap(PackedVector3Array([p-across-thickness,p+across-thickness,q+across-thickness,q-across-thickness]),triangles,.0025)
+		_quad(leather,Array(outer),[depth,depth,depth,depth],skin)
+		_quad(leather,[inner[1],inner[0],inner[3],inner[2]],[-depth,-depth,-depth,-depth],skin)
+		_quad(leather,[inner[0],outer[0],outer[3],inner[3]],[-side,-side,-side,-side],skin)
+		_quad(leather,[outer[1],inner[1],inner[2],outer[2]],[side,side,side,side],skin)
 	_quad(leather,[Vector3(-.343,.842,.030),Vector3(-.202,.842,.030),Vector3(-.212,.766,.033),Vector3(-.333,.766,.033)],[Vector3.BACK,Vector3.BACK,Vector3.BACK,Vector3.BACK],skin,"Hips")
 	_finish(leather,mesh)
 	_copy(source,2,mesh)

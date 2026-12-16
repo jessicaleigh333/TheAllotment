@@ -30,6 +30,27 @@ func verify_surface(mesh: Mesh, surface: int, skin: Skin, clockwise: bool = fals
 			var a := indices[index]; var b := indices[index+1]; var c := indices[index+2]
 			var cross := (vertices[b]-vertices[a]).cross(vertices[c]-vertices[a])
 			assert(cross.dot(normals[a]+normals[b]+normals[c]) <= .000001,"Fitted surface faces inward: "+context+" triangle "+str(index/3))
+func verify_strap_contact(visual: Node3D) -> void:
+	var faces: PackedVector3Array = visual.meshes.Bodice.mesh.get_faces()
+	faces.append_array(visual.meshes.BlouseBody.mesh.get_faces())
+	var strap: PackedVector3Array = visual.meshes.Satchel.mesh.surface_get_arrays(1)[Mesh.ARRAY_VERTEX]
+	var checked := [0,0]
+	for index in range(0,strap.size(),24):
+		var point := strap[index]
+		if point.y < 1.0 or point.y > 1.13 or absf(point.x) > .1: continue
+		var front := point.z > 0
+		var origin := Vector3(point.x,point.y,.4 if front else -.4)
+		var direction := Vector3.FORWARD if front else Vector3.BACK
+		var depth := -INF if front else INF
+		for face in range(0,faces.size(),3):
+			var hit = Geometry3D.ray_intersects_triangle(origin,direction,faces[face],faces[face+1],faces[face+2])
+			if hit != null: depth = maxf(depth,hit.z) if front else minf(depth,hit.z)
+		assert(is_finite(depth))
+		assert(absf(point.z-depth) < .014,"Shoulder strap floats away from actual garment surface")
+		assert((point.z-depth)*(1 if front else -1) > -.0005,"Garment cuts through the shoulder strap")
+		checked[0 if front else 1] += 1
+	assert(checked[0] > 1 and checked[1] > 1,"Front and rear strap contacts were not inspected")
+
 func verify() -> void:
 	var scene := load("res://assets/characters/gardener/gardener_visual.tscn")
 	var first = scene.instantiate()
@@ -38,6 +59,10 @@ func verify() -> void:
 	root.add_child(second)
 	await process_frame
 	assert(first.meshes.size() == 44 and second.meshes.size() == 44)
+	var cap: Mesh = first.meshes.HairCap.mesh
+	var cap_indices: PackedInt32Array = cap.surface_get_arrays(0)[Mesh.ARRAY_INDEX]
+	assert(cap_indices[cap_indices.size()-1] > cap.surface_get_arrays(0)[Mesh.ARRAY_VERTEX].size()-10,"Added hair lining has no render indices")
+	verify_strap_contact(first)
 	for name in ["Face","Neck","HairCap","BlouseBody","BodiceTrim","Hat","HatFlowers","Satchel","Apron","Forearm-1","Forearm1","TrouserUpper-1","TrouserUpper1","TrouserLower-1","TrouserLower1"]:
 		var node: MeshInstance3D = first.meshes[name]
 		assert(node.mesh == second.meshes[name].mesh,"Immutable fit geometry was duplicated")
