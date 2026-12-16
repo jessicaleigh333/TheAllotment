@@ -3186,7 +3186,7 @@
       "category": "01-starting",
       "title": "Avatar body: arms, gathered sleeves and relaxed hands",
       "purpose": "Inspect actual softened body surfaces and the joined elbow/finger silhouette",
-      "access": "Dressing room \u2192 Accessories; rotate and zoom the preview. This reproducible inspection uses an explicitly labelled closer torso/hand camera fixture.",
+      "access": "Dressing room \u2192 Accessories \u2192 untick Leather satchel; rotate/zoom. The reproducible body/hand inspection uses a labelled closer camera fixture.",
       "status": "beta",
       "known_issues": "Requires the soft-face/body revision. Existing rig has forearm binds but no animated finger joints; hands have a relaxed static shape and follow the forearm. Camera is an isolated inspection fixture, not a new gameplay control.",
       "source": "primary",

@@ -914,6 +914,8 @@ func dressing_rooms() -> void:
 		avatar.character.set_motion(false)
 		if entries.has("AL-01-072"):
 			assert(ResourceLoader.exists("res://assets/characters/gardener/soft_forms.gd"),"Body inspection requires the soft-form revision.")
+			avatar.look.satchel_enabled = false
+			avatar._sync()
 			avatar.set_process(false)
 			avatar.character.rotation.y = .18
 			avatar.character.animator.advance(.15)
