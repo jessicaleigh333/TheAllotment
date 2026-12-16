@@ -1,7 +1,7 @@
 {
   "Iris anguifuga": {
     "research_date": "2026-12-16",
-    "registry_status": "pending_match",
+    "registry_status": "partially_integrated_review_only",
     "verification": "institutional_taxonomy_and_floras",
     "candidate_fields": {
       "scientific_name": {
@@ -312,6 +312,8 @@
     "notes": [
       "Flowering stem height is not mature foliage height or spread. Habitat is not a verified garden light/water/soil prescription.",
       "Flora of China reports 3–5 stem leaves; Chinese flora reports 4–5. Retained broader published range."
-    ]
+    ],
+    "plant_id": "species-iris-anguifuga",
+    "integration_note": "Core profile and registry added; detailed candidate fields retained here for subsequent schema mapping and review."
   }
 }

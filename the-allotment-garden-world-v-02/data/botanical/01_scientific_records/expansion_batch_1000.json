@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 168,
+  "record_count": 169,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -36463,6 +36463,144 @@
           "classification": "academically_verified",
           "accessed": "2026-12-16",
           "scope_note": "Wild material in the primary species description, not horticultural or simulation parameters."
+        }
+      }
+    },
+    {
+      "id": "species-iris-anguifuga",
+      "scientific_name": "Iris anguifuga",
+      "name": "Single-bract iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/438352-1",
+        "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428965",
+        "https://www.iplant.cn/z/frps/15530"
+      ],
+      "evidence_note": "Accepted name and two homotypic synonyms checked against Kew; common name from USDA GRIN. Detailed morphology retained in pending research. Cultivation and mature size unknown. No runtime approval.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null,
+        "reported_flowering_height_m": [
+          0.3,
+          0.5
+        ]
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "family": "Iridaceae",
+      "life_cycle": "Herbaceous perennial",
+      "native_range": "South-central and southeastern China",
+      "natural_habitat": "grassy hillsides",
+      "habit": "rhizomatous geophyte",
+      "leaf_shape": "linear",
+      "flowering_season": "March–April (native range)",
+      "flower_color": "violet",
+      "fruit_type": "spindle-shaped capsule, three angles, long beak",
+      "fruiting_season": "May–July (native range)",
+      "field_evidence": {
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/438352-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/438352-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/438352-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        },
+        "/life_cycle": {
+          "source_url": "https://www.iplant.cn/z/frps/15530",
+          "source_name": "Flora Reipublicae Popularis Sinicae",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        },
+        "/fruiting_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        },
+        "/growth/reported_flowering_height_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        },
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/438352-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
+        },
+        "/name": {
+          "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428965",
+          "source_name": "USDA GRIN",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Taxonomic or wild-plant description; not a cultivation recommendation or simulation calibration."
         }
       }
     }
