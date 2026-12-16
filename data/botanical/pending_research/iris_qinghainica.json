@@ -1,0 +1,261 @@
+{
+  "scientific_name": "Iris qinghainica",
+  "research_date": "2026-12-16",
+  "registry_status": "unmatched",
+  "modeled_values": false,
+  "fields": [
+    {
+      "field": "common_name",
+      "value": "Qinghai iris",
+      "unit": null,
+      "source": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428967",
+      "verification": "source_checked"
+    },
+    {
+      "field": "common_name_zh",
+      "value": "青海鸢尾",
+      "unit": null,
+      "source": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428967",
+      "verification": "source_checked"
+    },
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439017-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "taxonomic_author",
+      "value": "Y.T.Zhao",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439017-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "taxonomic_status",
+      "value": "accepted",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439017-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "publication_year",
+      "value": 1980,
+      "unit": "year",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439017-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "native_range",
+      "value": "Qinghai and north-central China",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439017-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "habit",
+      "value": "Rhizomatous geophyte",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439017-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "rhizome_shape",
+      "value": "Irregularly swollen",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_color",
+      "value": "Gray-green",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_length",
+      "value": [
+        5,
+        25
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_width",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_midrib_present",
+      "value": false,
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "basal_fiber_color",
+      "value": "Maroon-brown",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_stem_position",
+      "value": "Below ground",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "spathe_count",
+      "value": 3,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "spathe_length",
+      "value": [
+        6,
+        10
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "spathe_width",
+      "value": [
+        0.6,
+        1.8
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowers_per_spathe_group",
+      "value": [
+        1,
+        2
+      ],
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_color",
+      "value": "Violet",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        4.5,
+        5
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "perianth_tube_length",
+      "value": [
+        3,
+        6
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "outer_tepal_shape",
+      "value": "Narrowly oblanceolate",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "outer_tepal_width",
+      "value": [
+        5,
+        8
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_months_china",
+      "value": [
+        6,
+        7
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "fruiting_months_china",
+      "value": [
+        6,
+        7,
+        8
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "natural_habitat",
+      "value": [
+        "Open sunny grassland",
+        "Mountain slopes",
+        "Loess hills"
+      ],
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    },
+    {
+      "field": "natural_elevation",
+      "value": [
+        2500,
+        3100
+      ],
+      "unit": "m",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028202",
+      "verification": "source_checked"
+    }
+  ],
+  "scientific_synonyms": [
+    {
+      "value": "Cryptobasis qinghainica",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439017-1",
+      "verification": "source_checked"
+    }
+  ],
+  "review_flags": [
+    "Mature height and spread not established; leaf length is not plant height.",
+    "Capsule not observed in Flora of China; seed morphology unknown.",
+    "Habitat does not establish cultivation irrigation or soil requirements."
+  ]
+}
