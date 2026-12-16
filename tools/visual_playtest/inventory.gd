@@ -106,6 +106,7 @@ func starting() -> void:
 	await frames(3)
 	var avatar = mount("res://features/avatar/screen.tscn")
 	for i in 3:
+		avatar.find_children("*","OptionButton",true,false)[0].select(i)
 		avatar.apply_preset(i)
 		await take("01-%03d" % (40+i))
 	await dropdown(avatar.controls.hair_style,"01-043")
@@ -503,6 +504,13 @@ func economy() -> void:
 	await take("04-024","Apiary readiness seeded in disposable test data; no accelerated production feature is implied.")
 	screen._trade("collect")
 	await take("04-025")
+	if entries.has("AL-02-017"):
+		hud._close()
+		pose(world.market_garden.hive.global_position+Vector3.UP*.35,3,.25,.5)
+		await take("02-017","Actual apiary and bee models; dry June fixture, not a general wildlife system.")
+		await open_hud("inventory")
+		screen = hud.market_screen
+		screen._workshop()
 	screen._trade("wick")
 	screen._trade("pour")
 	await take("04-026")
@@ -553,10 +561,13 @@ func creator() -> void:
 	editor.refresh_inputs()
 	await scroll_to(editor.inputs)
 	await take("06-005")
-	editor.draft.name = ""
+	var name_field: LineEdit = editor.form.get_child(0).get_child(1)
+	name_field.text = ""
+	name_field.text_changed.emit("")
 	editor.save(true)
 	await take("06-006")
-	editor.draft.name = "Visual audit candle"
+	name_field.text = "Visual audit candle"
+	name_field.text_changed.emit(name_field.text)
 	editor.save(true)
 	var saved: String = screen.selected
 	await take("06-007")
@@ -647,7 +658,8 @@ func estate() -> void:
 	world.estate_panel.open()
 	await take("02-033")
 	world.estate_panel.close()
-	pose(Vector3.ZERO,360,1.15,.9)
+	var boundary: Vector3 = world.get_node("Garden_02").to_global(Vector3(sin(PI/9)*100,.6,cos(PI/9)*100))
+	pose(boundary,44,.8,1.1)
 	await take("02-034")
 	assert(world.set_estate_boundary(2,true))
 	await take("02-035")
