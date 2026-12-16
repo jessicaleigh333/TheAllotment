@@ -2960,6 +2960,164 @@
       "source": "launcher",
       "status": "standalone component",
       "known_issues": "Linux UI presentation only; does not verify native Windows installation/update acceptance. No network or game installation performed."
+    },
+    {
+      "id": "AL-01-054",
+      "category": "01-starting",
+      "title": "Dressing room: French cottage",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
+    },
+    {
+      "id": "AL-01-055",
+      "category": "01-starting",
+      "title": "Dressing room: Waterfall terrace",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
+    },
+    {
+      "id": "AL-01-056",
+      "category": "01-starting",
+      "title": "Dressing room: rotated avatar",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
+    },
+    {
+      "id": "AL-01-057",
+      "category": "01-starting",
+      "title": "Dressing room: face zoom",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
+    },
+    {
+      "id": "AL-01-058",
+      "category": "01-starting",
+      "title": "Dressing room: inline skin colors",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
+    },
+    {
+      "id": "AL-01-059",
+      "category": "01-starting",
+      "title": "Dressing room: hair controls",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
+    },
+    {
+      "id": "AL-01-060",
+      "category": "01-starting",
+      "title": "Dressing room: current wardrobe",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
+    },
+    {
+      "id": "AL-01-061",
+      "category": "01-starting",
+      "title": "Dressing room: accessories",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
+    },
+    {
+      "id": "AL-01-062",
+      "category": "01-starting",
+      "title": "Dressing room: body and face",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
+    },
+    {
+      "id": "AL-01-063",
+      "category": "01-starting",
+      "title": "Dressing room: saved-look feedback",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
+    },
+    {
+      "id": "AL-01-064",
+      "category": "01-starting",
+      "title": "Profile menu: dressing-room entry",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
+    },
+    {
+      "id": "AL-01-065",
+      "category": "01-starting",
+      "title": "Garden: dressing-room entry",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
+    },
+    {
+      "id": "AL-01-066",
+      "category": "01-starting",
+      "title": "Dressing room: compact layout",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room",
+      "resolution": [
+        1920,
+        1440
+      ]
+    },
+    {
+      "id": "AL-01-067",
+      "category": "01-starting",
+      "title": "Garden: saved dressing-room appearance",
+      "purpose": "Review the hybrid dressing-room beta and existing shared avatar identity",
+      "access": "Login / Create Account or garden exploration controls \u2192 Your garden self \u00b7 Dressing room. Choose the named category or room; Save & enter returns to the garden.",
+      "status": "beta",
+      "known_issues": "First two illustrated rooms and existing avatar library only. Broader wardrobe, production LOD, optional Dino/runes/ambient layers and physical-device acceptance remain unfinished.",
+      "source": "primary",
+      "group": "dressing_room"
     }
   ]
 }

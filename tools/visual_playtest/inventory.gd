@@ -301,6 +301,7 @@ func run() -> void:
 	layer.add_child(badge)
 	if groups.has("01"): await starting()
 	else: assert(not Profiles.new().create("Visual Playtest").is_empty())
+	if groups.has("dressing_room"): await dressing_rooms()
 	if groups.has("02"):
 		assert(not Profiles.new().create("Visual Environment").is_empty())
 		await environment()
@@ -815,3 +816,83 @@ func walk_atrium(atrium: Node3D, direction: Vector3, ticks: int) -> void:
 		world.player.requested_direction = Vector2(heading.x,heading.z)
 		await physics_frame
 	world.player.requested_direction = Vector2.ZERO
+
+
+func dressing_rooms() -> void:
+	var title = mount("res://features/title/title_screen.tscn")
+	title._open_profiles(false)
+	await take("01-064")
+	title.free()
+	await frames(3)
+	await new_world()
+	current_scene = world
+	await take("01-065")
+	press(world.get_node("ExplorationControls"),"Your garden self · Dressing room")
+	await scene_changed
+	world = null
+	hud = null
+	var avatar = current_scene
+	assert(prop(avatar,"interface")!=null,"This revision predates the hybrid room; use its legacy avatar IDs instead.")
+	await frames(10)
+	avatar.select_stage("french_cottage",false)
+	avatar.apply_preset(0)
+	await take("01-054")
+	avatar.interface.show_category(4)
+	avatar.interface.stage_choice.select(1)
+	avatar.interface.stage_choice.item_selected.emit(1)
+	await take("01-055")
+	avatar.rotate_by(.8)
+	await take("01-056","Rotation controller command applied to the live rig; 2D artwork remains fixed.")
+	avatar.reset_camera()
+	avatar.zoom_by(-100)
+	await frames(60)
+	await take("01-057","Camera moved to its closest clamped distance; avatar mesh scale unchanged.")
+	avatar.reset_camera()
+	avatar.interface.show_category(0)
+	avatar.interface.edit_color("skin_color","Skin tone")
+	await take("01-058")
+	avatar.interface.hex_field.text = "865a42"
+	avatar.interface.hex_field.text_submitted.emit("865a42")
+	avatar.interface.show_category(1)
+	avatar.controls.hair_style.select(2)
+	avatar.controls.hair_style.item_selected.emit(2)
+	await take("01-059")
+	avatar.interface.show_category(2)
+	avatar.controls.outfit_style.select(1)
+	avatar.controls.outfit_style.item_selected.emit(1)
+	await take("01-060")
+	avatar.interface.show_category(3)
+	avatar.controls.apron_enabled.button_pressed = true
+	await take("01-061")
+	avatar.interface.show_category(0)
+	avatar.controls.height.value = 1.1
+	avatar.controls.face_width.value = .35
+	await scroll_to(avatar.controls.eye_spacing)
+	await take("01-062")
+	press(avatar,"Save look")
+	assert(avatar.Appearance.load_saved()==avatar.look)
+	await take("01-063")
+	var started := Time.get_ticks_usec()
+	await frames(60)
+	checks.append("Hybrid room: 60 steady preview frames in %.2f seconds on the recorded software adapter at 1920x1080; not a production-GPU benchmark." % ((Time.get_ticks_usec()-started)/1000000.0))
+	if entries.has("AL-01-066"):
+		root.size = Vector2i(1920,1440)
+		root.content_scale_size = Vector2i(960,720)
+		await frames(12)
+		assert(avatar.interface.category_choice.visible and not avatar.interface.navigation.visible)
+		await take("01-066","Actual 1920x1440 window; isolated logical UI size 960x720 to exercise the compact layout, with uniform 2x scaling. No PNG resizing.")
+		root.size = Vector2i(1920,1080)
+		root.content_scale_size = Vector2i(1280,720)
+		await frames(8)
+	var expected: Dictionary = avatar.look.duplicate(true)
+	press(avatar,"Save & enter")
+	await scene_changed
+	world = current_scene
+	for index in 12: await physics_frame
+	assert(world.player.get_node("Visual").appearance == expected)
+	world.garden_lighting.set_night_amount(0)
+	world.set_walking_mode(false)
+	pose(world.player.global_position+Vector3.UP,3.8,.12,.2)
+	await take("01-067","Actual Save & enter route; the existing garden player loaded the exact saved appearance dictionary. Garden camera/lighting are inspection fixtures.")
+	checks.append("Hybrid room: actual garden vault-backed entry, room switch, existing hair/outfit/toggle/height/color controls, atomic appearance Save and real garden re-entry retained one appearance identity.")
+	await end_world()

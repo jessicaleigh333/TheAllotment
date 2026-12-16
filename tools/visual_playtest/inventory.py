@@ -59,7 +59,7 @@ def capture(args):
         job=out/'job.json';base.dump(job,{'entries':rows,'source':args.source})
         imported=subprocess.run(['godot','--headless','--path',str(project),'--editor','--import','--quit'],env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,timeout=240)
         if imported.returncode or 'SCRIPT ERROR' in imported.stdout: raise RuntimeError('Import failed: '+imported.stdout[-5000:])
-        with base.graphics(env,1920,1080) as (display_env,display_kind):
+        with base.graphics(env,max(r.get('resolution',[1920,1080])[0] for r in rows),max(r.get('resolution',[1920,1080])[1] for r in rows)) as (display_env,display_kind):
             with (out/'render.log').open('w') as log:
                 proc=subprocess.Popen(['godot','--path',str(project),'--rendering-method','gl_compatibility','--audio-driver','Dummy','--resolution','1920x1080','--script',str(driver/('launcher_inventory.gd' if args.source=='launcher' else 'inventory.gd')),'--',str(out),str(job)],env=display_env,stdout=log,stderr=subprocess.STDOUT)
                 deadline=time.monotonic()+args.timeout
@@ -85,8 +85,9 @@ def capture(args):
         row=next(r for r in rows if r['id']==shot['id'])
         file=f'{row["category"]}/{row["id"]}.png'; (out/file).parent.mkdir(exist_ok=True)
         (out/shot['file']).rename(out/file)
-        base.png(out/file,1920,1080)
-        shot.update(row,file=file,width=1920,height=1080,sha256=base.digest(out/file),game=before,workflow=workflow,captured_at=shot.get('captured_at',started),game_version='1.0.0' if args.source=='launcher' else '0.2 (application name label)',review={'status':'pending'})
+        dimensions=base.png(out/file)
+        if dimensions!=tuple(row.get('resolution',[1920,1080])):raise ValueError('Capture resolution differs from permanent scenario.')
+        shot.update(row,file=file,width=dimensions[0],height=dimensions[1],sha256=base.digest(out/file),game=before,workflow=workflow,captured_at=shot.get('captured_at',started),game_version='1.0.0' if args.source=='launcher' else '0.2 (application name label)',review={'status':'pending'})
     manifest=dict(schema=2,captured_at=started,game=before,workflow=workflow,game_version='1.0.0' if args.source=='launcher' else '0.2 (application label)',isolated_saves=True,project_copy=True,display_kind=display_kind,**runtime)
     manifest['diagnostics']=[line.strip() for line in output.splitlines() if line.startswith(('ERROR:','WARNING:'))]
     manifest['finished_at']=datetime.now(timezone.utc).isoformat().replace('+00:00','Z')
@@ -105,13 +106,14 @@ def validate(folder,allow_dirty=False):
         for kind in ('game','workflow'):
             if not base.SHA.fullmatch(s[kind]['commit']) or (s[kind]['dirty'] and not allow_dirty): raise ValueError('Source not committed/clean.')
         datetime.fromisoformat(s['captured_at'].replace('Z','+00:00'))
-        base.png(folder/s['file'],1920,1080)
+        dimensions=base.png(folder/s['file'])
+        if dimensions!=(s['width'],s['height']) or dimensions[0]<1920 or dimensions[1]<1080:raise ValueError('Invalid Full HD-or-higher capture dimensions.')
         if base.digest(folder/s['file'])!=s['sha256']:raise ValueError('Inventory PNG hash mismatch.')
     return m
 
 def documents(m):
     shots={s['id']:s for s in m['captures']}
-    lines=['# The Allotment — visual review inventory','',f'Published capture assembly: **{m["captured_at"]}**. {len(shots)} actual **1920 × 1080** PNGs. Each row retains its own source branch, full commit, capture date and review status; partial refreshes do not relabel old images.','', 'Use permanent IDs in revision requests. Numbered categories and IDs never change; missing features have reserved IDs and no fabricated PNG. Screens are actual game viewports exported without resizing/retouching. Test saves and the project copy are disposable. Mature plants, money, camera, lighting and weather are explicit fixtures; a screenshot alone does not establish end-to-end acceptance.','',f'Godot {m["engine"]} · {m["renderer"]} · {m["adapter"]} · {m["display_kind"]}. Garden label: v0.2, not a formal release version; standalone launcher: v1.0.0.','', f'[Manifest / per-image hashes](manifest.json) · [Workflow](https://github.com/jessicaleigh333/TheAllotment/blob/{m["workflow"]["commit"]}/docs/screenshots/README.md) · Archives are preserved alongside latest in docs/screenshots/archive','']
+    lines=['# The Allotment — visual review inventory','',f'Published capture assembly: **{m["captured_at"]}**. {len(shots)} actual **1920 × 1080 or higher** PNGs. Each row retains its own source branch, full commit, capture date and review status; partial refreshes do not relabel old images.','', 'Use permanent IDs in revision requests. Numbered categories and IDs never change; missing features have reserved IDs and no fabricated PNG. Screens are actual game viewports exported without resizing/retouching. Test saves and the project copy are disposable. Mature plants, money, camera, lighting and weather are explicit fixtures; a screenshot alone does not establish end-to-end acceptance.','',f'Godot {m["engine"]} · {m["renderer"]} · {m["adapter"]} · {m["display_kind"]}. Garden label: v0.2, not a formal release version; standalone launcher: v1.0.0.','', f'[Manifest / per-image hashes](manifest.json) · [Workflow](https://github.com/jessicaleigh333/TheAllotment/blob/{m["workflow"]["commit"]}/docs/screenshots/README.md) · Archives are preserved alongside latest in docs/screenshots/archive','']
     for category in dict.fromkeys(r['category'] for r in registry()):
         lines += ['## '+category,'','| ID | Filename | Screen / purpose | Access | Implementation | Known issues / fixture scope | Source / version / captured UTC |','| --- | --- | --- | --- | --- | --- | --- |']
         for r in registry():
@@ -121,7 +123,7 @@ def documents(m):
             notes=r['known_issues']
             if s:
                 notes += (' '+s.get('notes','')).rstrip()
-                provenance=f'`{s["game"]["branch"]}`<br>[`{s["game"]["commit"]}`](https://github.com/jessicaleigh333/TheAllotment/commit/{s["game"]["commit"]})<br>{s["captured_at"]}<br>Version: {s.get("game_version","unspecified")}<br>Review: {s["review"]["status"]}'
+                provenance=f'`{s["game"]["branch"]}`<br>[`{s["game"]["commit"]}`](https://github.com/jessicaleigh333/TheAllotment/commit/{s["game"]["commit"]})<br>{s["captured_at"]}<br>Version: {s.get("game_version","unspecified")}<br>Resolution: {s["width"]} × {s["height"]}<br>Review: {s["review"]["status"]}'
             else: provenance='No screenshot'
             def cell(v):return str(v).replace('|','/').replace('\n',' ')
             lines.append('| '+' | '.join(map(cell,[label,'`'+s['file']+'`' if s else '—',r['title']+' — '+r['purpose'],r['access'],state,notes,provenance]))+' |')

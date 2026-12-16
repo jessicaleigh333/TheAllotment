@@ -49,6 +49,14 @@ class InventoryTests(unittest.TestCase):
         for mutate in [lambda m:m['captures'][0].update(file='../secret.png'),lambda m:m['captures'].append(copy.deepcopy(m['captures'][0])),lambda m:m['captures'][0].update(sha256='0'*64)]:
             data=copy.deepcopy(original);mutate(data);base.dump(run/'manifest.json',data)
             with self.assertRaises(ValueError):inv.validate(run)
+    def test_native_larger_image_and_dimension_mismatch(self):
+        run=self.run_fixture('larger','AL-01-066')
+        data=json.loads((run/'manifest.json').read_text());shot=data['captures'][0]
+        picture=Image.new('RGB',(1920,1440),'#bbaa88');picture.putpixel((0,0),(0,0,0));picture.save(run/shot['file'])
+        shot.update(width=1920,height=1440,sha256=base.digest(run/shot['file']))
+        base.dump(run/'manifest.json',data);self.assertEqual(inv.validate(run)['captures'][0]['height'],1440)
+        shot['height']=1080;base.dump(run/'manifest.json',data)
+        with self.assertRaisesRegex(ValueError,'dimensions'):inv.validate(run)
     def test_index_discloses_missing_and_image_specific_source(self):
         run=self.run_fixture('first');self.publish(run)
         index=(self.root/'docs/latest/VISUAL_REVIEW_INDEX.md').read_text()
