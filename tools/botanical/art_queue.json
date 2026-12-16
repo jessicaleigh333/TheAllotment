@@ -355,6 +355,152 @@
             "automatic_publication": false
           }
         }
+      },
+      {
+        "comment_id": "7782268486",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7782268486",
+        "date": "2026-12-16",
+        "plant_record_ids": [],
+        "status": "candidate_spec_saved_registry_match_pending_not_implemented_or_tested",
+        "catalog_action": "Extend Akebono candidate with deterministic orientation QA; reuse stationary catalog masters and keep runtime diagnostics separate. No new canonical job.",
+        "pending": [
+          "canonical plant ID and registry match",
+          "cultivar-specific petal contour/dimensions and reverse material calibration",
+          "actual mesh axes and release transforms",
+          "integration, contact settling, pooling, LOD, Godot tests and owner review"
+        ],
+        "checkpoint_key": "art:7782268486:prunus_x_yedoensis_akebono:tumble-v1",
+        "art_spec_comment_id": "7782831548",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7782831548",
+        "candidate_spec": {
+          "key": "art:7782268486:prunus_x_yedoensis_akebono:tumble-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "engine_comment_id": 7782268486,
+          "dependencies": [
+            7780540589,
+            7779037090,
+            7781286873
+          ],
+          "engine_commit": null,
+          "status": "proposed_unrendered_pending_registry_and_owner_review",
+          "source_checked": "2026-12-16",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar crown dimensions, pink-to-white bloom before foliage"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar habit, single-flower example, reference views including petal fall; no aerodynamic measurements"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "rounded young crown becoming spreading",
+            "bloom": "soft pink opening blossoms fading white at full opening; before leaves",
+            "flower_form": "single example documented; semi-double and double also reported"
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "petal_palette_srgb": {
+              "pink": "#F3C7D5",
+              "white": "#FFF9F8"
+            },
+            "petal_dimensions_mm": null,
+            "mesh": "reuse prior approved curved petal with distinguishable front and reverse, local XY plane with +Z normal; no camera billboard; actual mesh axis unverified",
+            "spin_hz_signed_magnitude": [
+              0.25,
+              0.65
+            ],
+            "rock_hz": 0.6,
+            "rock_amplitude_rad": 0.25,
+            "phase_rad": "stable once per particle in [0,2pi)",
+            "preview_fixture": {
+              "spin_hz": 0.5,
+              "rock_hz": 0,
+              "rock_amplitude_rad": 0,
+              "ages_s": [
+                0,
+                0.5,
+                1,
+                1.5,
+                2
+              ]
+            },
+            "engine_status": "comment-only GDScript candidate, not compiled or executed",
+            "motion": "same capped visual age as drift; retain release world quaternion; apply scale separately; world-to-instance conversion once; stop airborne pose at contact; recycle reset; no save or gameplay effects"
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7782268486_tumble_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70mm equivalent full crown and trunk, three-quarter, neutral gray seamless, broad diffuse daylight; calm catalog control; reuse prior crown"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7782268486_tumble_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "fixed orthographic top, reverse and oblique views of identical petal, soft raking light plus backlight, neutral gray; no measured scale until calibrated"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7782268486_tumble_pose_strip_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "fixed orthographic diagnostic, five equal panels at ages 0/.5/1/1.5/2 s; identity release; spin-only fixture; hold translation fixed to isolate orientation; same light and gray background"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7782268486_tumble_garden_review_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "fixed eye-level path view, soft side/backlight; existing wind drift plus varied tumble, no confetti; runtime review only"
+            }
+          ],
+          "acceptance": [
+            "at age zero release pose continuous for all phases; 0.5 Hz spin flips normal at 1 s and restores at 2 s; edge-on at .5 and 1.5 s in identity fixture viewed along +Z",
+            "compare same capped visual age at 30/60/120 Hz; abs quaternion dot >= .99999, no parent/camera dependence",
+            "check underside lighting and silhouette during full rotation; no apparent disappearance except natural edge-on view; no mirrored/sheared basis or double world transform",
+            "rock relative to release bounded by twice amplitude; no random phase each frame; pooled slot resets; no airborne pose after contact; reduced-motion policy respected",
+            "only static whole and macro in catalog; native 1:1 pixels, preserve original resolution, no synthetic zoom detail"
+          ],
+          "gaps": [
+            "canonical plant ID and registry match",
+            "cultivar-specific petal contour/dimensions and reverse material calibration",
+            "actual mesh axes and release transforms",
+            "integration, contact settling, pooling, LOD, Godot tests and owner review"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "reference only; no copied textures",
+            "render_version": null
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "automatic_publication": false
+          }
+        }
       }
     ]
   },
