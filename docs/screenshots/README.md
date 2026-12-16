@@ -70,7 +70,7 @@ A verified GitHub-connector retrieval uses `fetch_file` with repository `jessica
 
 ## Save and gameplay protection
 
-Every import and game process launched by the tool receives disposable `XDG_DATA_HOME`, `XDG_CONFIG_HOME` and `XDG_CACHE_HOME`. Fixtures create an anonymous local profile there. No real profile, location, vault, avatar or title preferences are opened or copied. The driver never presses the official Item Creator save button. Tracked game-source fingerprints are checked before and after capture, including the official catalog. No gameplay scripts, scenes, terrain or growth clocks are patched for screenshots.
+Every import and game process launched by the tool receives disposable `XDG_DATA_HOME`, `XDG_CONFIG_HOME` and `XDG_CACHE_HOME`. Fixtures create an anonymous local profile there. No real profile, location, vault, avatar or title preferences are opened or copied. The legacy smoke driver only opens the Item Creator. The comprehensive inventory exercises its actual Save buttons inside a disposable project copy, as described below. Tracked game-source fingerprints are checked before and after capture, including the official catalog. No gameplay scripts, scenes, terrain or growth clocks are patched for screenshots.
 
 Only the launcher sets the required isolation marker; invoking `scenes.gd` against normal saves is unsupported. The automated publisher is limited to screenshot documents and never publishes a release or changes main gameplay. Unexpected script/shader failures stop capture; renderer warnings and unavailable features are recorded. The task's reviewed gallery documents observed visual issues without quietly fixing them or claiming unrelated systems complete.
 
@@ -88,7 +88,7 @@ python -m tools.visual_playtest.inventory capture \
   --out /workspace/capture-primary-NEW
 ```
 
-Use an explicit source checkout; this branch contains capture tooling, not an integration of every development branch. The initial expanded audit uses primary `feat/seed-harvest-rune-loop` at `305b0c12b6a89e32acd00cb4bc8cdd0f4d597ff5`, plus **separately labelled** estate `dev/tonight-unified-2026-12-12` at `d82ccbbd03ddbfca1f6222f02968597848089bb8`. Fetch/recheck live revisions for later audits. Never imply the estate UI is in the primary build. The source provenance of each PNG is retained in schema-2 metadata, including when latest contains multiple sources/dates.
+Use an explicit source checkout; this branch contains capture tooling, not an integration of every development branch. The expanded audit contains **247 actual Full HD PNGs**, with **22 explicit gap/limitation rows**. The initial expanded audit uses primary `feat/seed-harvest-rune-loop` at `305b0c12b6a89e32acd00cb4bc8cdd0f4d597ff5`, plus **separately labelled** estate `dev/tonight-unified-2026-12-12` at `d82ccbbd03ddbfca1f6222f02968597848089bb8`. Fetch/recheck live revisions for later audits. Never imply the estate UI is in the primary build. The source provenance of each PNG is retained in schema-2 metadata, including when latest contains multiple sources/dates.
 
 ```sh
 python -m tools.visual_playtest.inventory capture \
@@ -114,7 +114,7 @@ python -m tools.visual_playtest.inventory publish \
 python -m tools.visual_playtest.inventory check docs/screenshots/latest
 ```
 
-A category's fixture interactions replay even when only one output ID is requested. They use a **disposable project copy** and fresh isolated data/config/cache folders. This lets the actual official catalog writer exercise create, edit, duplicate and save without changing the real version-controlled catalog. No original project files or personal save files are copied back. Plant age, wallet funds, readiness, camera and lighting fixtures are explicit. They do not accelerate normal gameplay or constitute evidence of real-world biological/weather accuracy. Original source fingerprints are checked before and after rendering. Failed scripts or missing required captures prevent publication.
+A category's fixture interactions replay even when only one output ID is requested. They use a **disposable project copy** and fresh isolated data/config/cache folders. This lets the actual official catalog writer exercise create, edit, duplicate and save without changing the real version-controlled catalog. The copy has its own temporary Git repository with its catalog tracked, so the existing development-checkout guard is exercised normally. No original project files or personal save files are copied back. Plant age, wallet funds, readiness, camera and lighting fixtures are explicit. They do not accelerate normal gameplay or constitute evidence of real-world biological/weather accuracy. Original source fingerprints are checked before and after rendering. Failed scripts or missing required captures prevent publication.
 
 To assemble a full audit, pass all disjoint run directories to one `inventory publish` invocation. `--merge` replaces only incoming IDs, retains other PNGs with their **original** dates/commits, and writes a complete immutable dated assembly archive before updating latest. Duplicate IDs among incoming runs are rejected. Omitting `--merge` deliberately creates a fresh inventory from the supplied runs; missing capture rows remain visible. Never relabel an older image as captured on a newer commit. The legacy schema-1 gallery/archive remains readable.
 

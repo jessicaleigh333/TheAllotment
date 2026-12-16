@@ -113,7 +113,7 @@ def documents(m):
     shots={s['id']:s for s in m['captures']}
     lines=['# The Allotment — visual review inventory','',f'Published capture assembly: **{m["captured_at"]}**. {len(shots)} actual **1920 × 1080** PNGs. Each row retains its own source branch, full commit, capture date and review status; partial refreshes do not relabel old images.','', 'Use permanent IDs in revision requests. Numbered categories and IDs never change; missing features have reserved IDs and no fabricated PNG. Screens are actual game viewports exported without resizing/retouching. Test saves and the project copy are disposable. Mature plants, money, camera, lighting and weather are explicit fixtures; a screenshot alone does not establish end-to-end acceptance.','',f'Godot {m["engine"]} · {m["renderer"]} · {m["adapter"]} · {m["display_kind"]}. Garden label: v0.2, not a formal release version; standalone launcher: v1.0.0.','', f'[Manifest / per-image hashes](manifest.json) · [Workflow](https://github.com/jessicaleigh333/TheAllotment/blob/{m["workflow"]["commit"]}/docs/screenshots/README.md) · Archives are preserved alongside latest in docs/screenshots/archive','']
     for category in dict.fromkeys(r['category'] for r in registry()):
-        lines += ['## '+category,'','| ID / image | Screen / purpose | Access | Implementation | Known issues / fixture scope | Source / captured UTC |','| --- | --- | --- | --- | --- | --- |']
+        lines += ['## '+category,'','| ID | Filename | Screen / purpose | Access | Implementation | Known issues / fixture scope | Source / version / captured UTC |','| --- | --- | --- | --- | --- | --- | --- |']
         for r in registry():
             if r['category']!=category: continue
             s=shots.get(r['id']); label=f'[{r["id"]}]({s["file"]})' if s else r['id']
@@ -121,10 +121,10 @@ def documents(m):
             notes=r['known_issues']
             if s:
                 notes += (' '+s.get('notes','')).rstrip()
-                provenance=f'`{s["game"]["branch"]}`<br>[`{s["game"]["commit"]}`](https://github.com/jessicaleigh333/TheAllotment/commit/{s["game"]["commit"]})<br>{s["captured_at"]}<br>Review: {s["review"]["status"]}'
+                provenance=f'`{s["game"]["branch"]}`<br>[`{s["game"]["commit"]}`](https://github.com/jessicaleigh333/TheAllotment/commit/{s["game"]["commit"]})<br>{s["captured_at"]}<br>Version: {s.get("game_version","unspecified")}<br>Review: {s["review"]["status"]}'
             else: provenance='No screenshot'
             def cell(v):return str(v).replace('|','/').replace('\n',' ')
-            lines.append('| '+' | '.join(map(cell,[label,r['title']+' — '+r['purpose'],r['access'],state,notes,provenance]))+' |')
+            lines.append('| '+' | '.join(map(cell,[label,'`'+s['file']+'`' if s else '—',r['title']+' — '+r['purpose'],r['access'],state,notes,provenance]))+' |')
     lines += ['','## Observed audit findings','']+[('- '+v) for v in m.get('findings',[])]
     return '\n'.join(lines)+'\n'
 
@@ -149,7 +149,7 @@ def publish(args):
         for s in data['captures']:
             if s['id'] in incoming_ids:raise ValueError('Duplicate incoming screenshot ID; select one capture run per ID.')
             incoming_ids.add(s['id'])
-            s['review']=dict(review)
+            s['review']={key:review[key] for key in ('status','reviewer','method') if key in review}
             if review.get('issues_by_id',{}).get(s['id']):s['notes']=s.get('notes','')+' '+review['issues_by_id'][s['id']]
             shots[s['id']]=s;origins[s['id']]=run
     # Assembly timestamp is the newest actual capture, not time of publication.
@@ -164,6 +164,7 @@ def publish(args):
     m['sources']=list(unique_sources.values())
     m['observations']=observations
     m['captures']=sorted(shots.values(),key=lambda s:s['id']);m['findings']=review.get('findings',[])
+    m['review']=review
     stamp=datetime.fromisoformat(m['captured_at'].replace('Z','+00:00')).astimezone(timezone.utc)
     archive=dest/'archive'/stamp.strftime('%Y-%m-%d/%H%M%S-inventory')
     if archive.exists():raise ValueError('Immutable inventory archive exists.')
