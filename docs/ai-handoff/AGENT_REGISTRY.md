@@ -96,3 +96,7 @@ The primary Codex session reused this capture workflow against the separate #82 
 ## 2026-12-16 · Soft avatar screenshot refresh
 
 The primary Codex session extended the existing targeted workflow with AL-01-068–071 and refreshed the full 18-state dressing-room group after the owner-authorized lighting/framing/fit work in #90. No subagents were delegated. The mixed-source gallery contains 265 actual Full HD-or-higher images with per-image provenance; older images/archives retain their own dates and review status. Original saves and catalog data remain protected by disposable test copies. See [the workflow](../screenshots/README.md), [dated findings](../screenshots/AUDIT_NOTES_2026-12-16.md) and [PR #85](https://github.com/jessicaleigh333/TheAllotment/pull/85).
+
+## 2026-12-16 · Face/body screenshot refresh
+
+The primary Codex session continued the reusable #85 workflow after the owner-requested face/body improvements in #90. No subagents were delegated. AL-01-072 adds a labelled native torso/hand inspection fixture and the 19-state group refresh retains previous archives/provenance. The assembled inventory now has 266 actual Full HD-or-higher PNGs. Normal saves/catalog files remain protected by disposable copies; production character and owner art approval remain separate.

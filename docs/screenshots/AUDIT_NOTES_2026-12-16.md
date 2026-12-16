@@ -48,3 +48,10 @@ The owner subsequently authorized actual avatar lighting/framing/fit improvement
 The first soft-avatar capture is preserved in `archive/2026-12-16/171519-inventory/` with its actual pending/selected-review metadata. It still shows the hair-parting opening and excess strap clearance discovered during review. A later diagnostic exposed a kink where projection began hitting the tapered waist; the source now uses a smooth free span from the bag to the fitted torso, covered by a continuity regression. Rejected intermediate diagnostics are not substituted for final corrected evidence.
 
 Remaining visual limitations: the base face/mouth, hair and puffed-sleeve forms remain the existing procedural prototype, and the room artwork is more detailed than the character. These captures do not establish production sculpt/topology/cloth physics/LOD or owner art approval. The right panel still covers much of the waterfall. The walking view freezes an existing animation frame; it is not cloth simulation or physical-device acceptance. Native software-renderer timings are observations, not hardware performance targets.
+
+
+## Face/body form follow-up — AL-01-054–072
+
+After reviewing the previous pass, the owner requested less blocky, less plastic face/body forms. Separate PR #90 now corrects the neck fit pulling into the chin, rounds jaw/cheek/lip relief, feathers the colored lip boundary and reduces skin/eye contrast. Joined arm contours, gathered sleeves, fitted cuffs and relaxed palms/fingers replace the previous oval forms. Existing skin/lip colors, morphs, rig/animations and saved identity are retained.
+
+AL-01-072 adds an actual closer torso/hand camera fixture; the screen/index labels that explicitly. The hands follow the forearm because the existing skeleton has no individual finger joints. It is not a new finger animation, cloth simulation or gameplay camera mode. Production expressions, detailed hair, full production anatomy/topology/LOD and owner art approval remain separate. Earlier images retain their original date, source and observed lip/sleeve issues; they are historical comparison evidence, not descriptions of the new source.

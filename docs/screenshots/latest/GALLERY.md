@@ -330,6 +330,12 @@ Dressing room → Accessories; remove hat for head/neck inspection, rotate for s
 
 ![AL-01-071](01-starting/AL-01-071.png)
 
+## AL-01-072 — Avatar body: arms, gathered sleeves and relaxed hands
+
+Dressing room → Accessories; rotate and zoom the preview. This reproducible inspection uses an explicitly labelled closer torso/hand camera fixture.
+
+![AL-01-072](01-starting/AL-01-072.png)
+
 ## AL-02-001 — Entire allotment overhead
 
 Enter main.tscn; garden camera / lighting / weather preview.

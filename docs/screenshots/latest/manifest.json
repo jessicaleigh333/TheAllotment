@@ -1,16 +1,16 @@
 {
   "schema": 2,
-  "captured_at": "2026-12-16T17:39:24Z",
+  "captured_at": "2026-12-16T18:03:17Z",
   "game": {
-    "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+    "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
     "branch": "feat/82-hybrid-dressing-room",
-    "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+    "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
     "dirty": false
   },
   "workflow": {
-    "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+    "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
     "branch": "chore/visual-playtest-workflow",
-    "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+    "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
     "dirty": false
   },
   "game_version": "0.2 (application label)",
@@ -1353,7 +1353,7 @@
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:38:23Z",
+      "captured_at": "2026-12-16T18:02:11Z",
       "file": "01-starting/AL-01-054.png",
       "height": 1080,
       "id": "AL-01-054",
@@ -1368,34 +1368,34 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "fb10f1f9ee5817142ec41992dc52ca627d6352ccd8006332bd06a33229fc5f69",
+      "sha256": "4d8ae2daebdf2ed98a971b7d63fdcc37250fe0bcf1f2eaab1d3505fbe40752fe",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:38:24Z",
+      "captured_at": "2026-12-16T18:02:13Z",
       "file": "01-starting/AL-01-055.png",
       "height": 1080,
       "id": "AL-01-055",
       "kind": "beta",
-      "notes": " Right panel still covers much of the waterfall; owner composition/art review remains open.",
+      "notes": " Right panel still covers much of the waterfall.",
       "title": "Dressing room: Waterfall terrace",
       "width": 1920,
       "category": "01-starting",
@@ -1405,29 +1405,29 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "6dc3505e5e83c3b1f3edc90ed283ad8b2ca5f4907f12a9a5510ecd8c81d1f6c3",
+      "sha256": "8cdc4f3b4d3decf940b71bd786f7b912ca36a0860d9b57feb2269945d012d300",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:38:26Z",
+      "captured_at": "2026-12-16T18:02:14Z",
       "file": "01-starting/AL-01-056.png",
       "height": 1080,
       "id": "AL-01-056",
@@ -1442,34 +1442,34 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "4884953318d4ba2c2cb20f09bf11b693fd0ff15a0a5e2c5cc46d17faced945cd",
+      "sha256": "e2beb02071e073cbfbfa2b734bdb9e5db7c484e98fb8b98d4db99a9be32dc328",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:38:43Z",
+      "captured_at": "2026-12-16T18:02:33Z",
       "file": "01-starting/AL-01-057.png",
       "height": 1080,
       "id": "AL-01-057",
       "kind": "beta",
-      "notes": "Camera moved to its closest clamped distance; avatar mesh scale unchanged. Existing procedural mouth/lip outline remains angular in close-up; final facial sculpt/expressions remain production art work.",
+      "notes": "Camera moved to its closest clamped distance; avatar mesh scale unchanged.",
       "title": "Dressing room: face zoom",
       "width": 1920,
       "category": "01-starting",
@@ -1479,29 +1479,29 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "4d3c7f70f4146c9b4a0adc8226d9c23a337799c00092690fb841c7bdcac369f1",
+      "sha256": "6b82f861b61ad62906a7f49d41d70b0db219bfc292e989de6ebe1cbac81149fb",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:38:44Z",
+      "captured_at": "2026-12-16T18:02:35Z",
       "file": "01-starting/AL-01-058.png",
       "height": 1080,
       "id": "AL-01-058",
@@ -1516,29 +1516,29 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "435f3fe8f33942a5c04b4348af61da6bfd239a86979d47ff807873551b075f21",
+      "sha256": "9adb61184a1b80561a5367c0b47231f2b680d053b30defac8caf6260c3ce701a",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:38:46Z",
+      "captured_at": "2026-12-16T18:02:36Z",
       "file": "01-starting/AL-01-059.png",
       "height": 1080,
       "id": "AL-01-059",
@@ -1553,29 +1553,29 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "d02ad84d4b18aaec41b1f00e0d91f972a41dee25605182b404d6da25e04ea756",
+      "sha256": "c17f4c9c6962f16cf9340425fd736c748e89b7790c8ed1b2950da2411b9dac0f",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:38:47Z",
+      "captured_at": "2026-12-16T18:02:37Z",
       "file": "01-starting/AL-01-060.png",
       "height": 1080,
       "id": "AL-01-060",
@@ -1590,29 +1590,29 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "db69d917080046990c479e91bb448e12a3f4369eb70cbb2c06c3b5039f5bd94f",
+      "sha256": "a23bb309777227187f9b5ce7f185336e8c8d5a711b676c6093b21fd04efd56db",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:38:48Z",
+      "captured_at": "2026-12-16T18:02:38Z",
       "file": "01-starting/AL-01-061.png",
       "height": 1080,
       "id": "AL-01-061",
@@ -1627,29 +1627,29 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "4342e873ff2d9c311191f86f6801e1b6574241085a2be9e8f405f9635e91cabf",
+      "sha256": "06ed499b3bbcc92f2e305b8b1a60952af8c3d1365f894b986c176c9cbd50e7d8",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:38:50Z",
+      "captured_at": "2026-12-16T18:02:40Z",
       "file": "01-starting/AL-01-062.png",
       "height": 1080,
       "id": "AL-01-062",
@@ -1664,29 +1664,29 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "81025feac562b28605f8d5b58c0f5fccb6cc79fc61c698e458f3ad74d9daaf56",
+      "sha256": "c966983f8431f85dc4b18d7f3f606b6c6077cf2c35a27a62385a9c8cd9637482",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:38:51Z",
+      "captured_at": "2026-12-16T18:02:41Z",
       "file": "01-starting/AL-01-063.png",
       "height": 1080,
       "id": "AL-01-063",
@@ -1701,29 +1701,29 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "c93d28a158b7c9b8390b57b550c80ac371eb6b7a158233a3062ff6798ba34104",
+      "sha256": "6f0ea70486a19f4cfccc5511b5e80e822e01d77b73600d52f1cf1348ae77a946",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:38:01Z",
+      "captured_at": "2026-12-16T18:01:47Z",
       "file": "01-starting/AL-01-064.png",
       "height": 1080,
       "id": "AL-01-064",
@@ -1738,29 +1738,29 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "e83d8cf7012ae1789e6f3abc9977e226f96d3845b334eded2cbbd9415c95fae1",
+      "sha256": "90d7a8dbfaff6e4ddf40d247870d71e8d956040e984e70377a4412feafe4ef25",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:38:17Z",
+      "captured_at": "2026-12-16T18:02:04Z",
       "file": "01-starting/AL-01-065.png",
       "height": 1080,
       "id": "AL-01-065",
@@ -1775,29 +1775,29 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "3de858e5b6f5e7764154d75de17fe12b0180ffa843d7e33e9dedb5acd91201ae",
+      "sha256": "3e35cc894d40b61a70b7b4784eda35740331af582d1c7094a25af1ee5d5cedaf",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:39:06Z",
+      "captured_at": "2026-12-16T18:02:57Z",
       "file": "01-starting/AL-01-066.png",
       "height": 1440,
       "id": "AL-01-066",
@@ -1816,34 +1816,34 @@
         1440
       ],
       "opt_in": true,
-      "sha256": "f7af0af44e42ad1366c947b5989e5632423ed5bbdce40e0cb3d3750abc798589",
+      "sha256": "3f110ff23d590b6339add43b1f34a737fa6c1fe43966e6ce7124d53afa5344a9",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Login / Create Account or garden exploration controls → Your garden self · Dressing room. Choose the named category or room; Save & enter returns to the garden.",
-      "captured_at": "2026-12-16T17:39:24Z",
+      "captured_at": "2026-12-16T18:03:17Z",
       "file": "01-starting/AL-01-067.png",
       "height": 1080,
       "id": "AL-01-067",
       "kind": "beta",
-      "notes": "Actual Save & enter route; the existing garden player loaded the exact saved appearance dictionary. Garden camera/lighting are inspection fixtures. Existing garden lighting casts stronger under-brim face shadows than the independent dressing-room preview.",
+      "notes": "Actual Save & enter route; the existing garden player loaded the exact saved appearance dictionary. Garden camera/lighting are inspection fixtures. Existing garden lighting produces stronger under-brim shadows than the independent preview.",
       "title": "Garden: saved dressing-room appearance",
       "width": 1920,
       "category": "01-starting",
@@ -1853,29 +1853,29 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "b08d82a413b95192b7eeb65e552da2c9e848d7a26dfe7d4bd06dbb286f020589",
+      "sha256": "398952b324054c9929bd3e1b1a92e05b33e0e3c855a943b74551d96e4d81b6e8",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Dressing room → Accessories; remove hat for head/neck inspection, rotate for side/rear, use Idle / walk for the existing animation.",
-      "captured_at": "2026-12-16T17:39:18Z",
+      "captured_at": "2026-12-16T18:03:10Z",
       "file": "01-starting/AL-01-068.png",
       "height": 1080,
       "id": "AL-01-068",
@@ -1890,34 +1890,34 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "a64283660864ba2685f2528734d2e98ff2fb5d021c0276ed8553c58a8f0d1e36",
+      "sha256": "eb3aada4424d3992704cd11e4025f553d1fc6d80dc9d203545b3213d913dfce1",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Dressing room → Accessories; remove hat for head/neck inspection, rotate for side/rear, use Idle / walk for the existing animation.",
-      "captured_at": "2026-12-16T17:39:19Z",
+      "captured_at": "2026-12-16T18:03:11Z",
       "file": "01-starting/AL-01-069.png",
       "height": 1080,
       "id": "AL-01-069",
       "kind": "beta",
-      "notes": "Live profile view of neck, hair, pendant and shoulder strap fit. Profile retains stylized procedural hair/sleeve forms; final sculpt and garment seams remain production art work.",
+      "notes": "Live profile view of neck, hair, pendant and shoulder strap fit. Hair remains the existing procedural prototype; final hair art/expressions remain separate.",
       "title": "Avatar fit: profile and shoulder",
       "width": 1920,
       "category": "01-starting",
@@ -1927,29 +1927,29 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "38c3e274519e924195983f30fea9008ab98a77c0335e8a4b504b525b6da13962",
+      "sha256": "5600793312b08097c6126000db96207edd02f583d990800c2e0dfd046bc5ac54",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Dressing room → Accessories; remove hat for head/neck inspection, rotate for side/rear, use Idle / walk for the existing animation.",
-      "captured_at": "2026-12-16T17:39:20Z",
+      "captured_at": "2026-12-16T18:03:12Z",
       "file": "01-starting/AL-01-070.png",
       "height": 1080,
       "id": "AL-01-070",
@@ -1964,34 +1964,34 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "75e94fe607ed1e1871609eeade2e276abdf65462c5754af122d0db1b45d8fbab",
+      "sha256": "ebe153c58ca7649492eb30ee9ff0cc00a07d789afec1d9b04961546253391824",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
       "access": "Dressing room → Accessories; remove hat for head/neck inspection, rotate for side/rear, use Idle / walk for the existing animation.",
-      "captured_at": "2026-12-16T17:39:21Z",
+      "captured_at": "2026-12-16T18:03:13Z",
       "file": "01-starting/AL-01-071.png",
       "height": 1080,
       "id": "AL-01-071",
       "kind": "beta",
-      "notes": "Existing Walk animation paused on an actual rigged pose for trouser/apron inspection; no new animation or cloth physics is claimed. Existing Walk pose frozen for inspection; no cloth physics or physical-device acceptance claimed.",
+      "notes": "Existing Walk animation paused on an actual rigged pose for trouser/apron inspection; no new animation or cloth physics is claimed. An existing Walk frame is frozen for inspection; no cloth physics or finger-joint animation is claimed.",
       "title": "Avatar fit: walking trousers and apron",
       "width": 1920,
       "category": "01-starting",
@@ -2001,24 +2001,61 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true,
-      "sha256": "03d857c180279b11ca731068cb980d3ee392470ea64d67af606110d8ee7556f4",
+      "sha256": "3798750f3a551182992ffef4f7bbc9f872c532c7a025e1fcab4813120911cee8",
       "game": {
-        "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
         "branch": "feat/82-hybrid-dressing-room",
-        "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
         "dirty": false
       },
       "workflow": {
-        "commit": "eb2a29531a79f2759c1f2ea9cff032ac4cd21d25",
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
         "branch": "chore/visual-playtest-workflow",
-        "fingerprint": "8442c20edd633885204076c36cca6b31117a48913c78b075a4465b985d2d5b5e",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
         "dirty": false
       },
       "game_version": "0.2 (application name label)",
       "review": {
         "status": "reviewed",
         "reviewer": "Codex primary session",
-        "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate."
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
+      }
+    },
+    {
+      "access": "Dressing room → Accessories; rotate and zoom the preview. This reproducible inspection uses an explicitly labelled closer torso/hand camera fixture.",
+      "captured_at": "2026-12-16T18:03:14Z",
+      "file": "01-starting/AL-01-072.png",
+      "height": 1080,
+      "id": "AL-01-072",
+      "kind": "beta",
+      "notes": "Actual shared rig, closer torso/hand camera inspection fixture; no image resizing, new finger animation or gameplay camera mode. Closer camera fixture; left hand partially obscured by the satchel in this historical initial body inspection. Targeted bag-off inspection pending.",
+      "title": "Avatar body: arms, gathered sleeves and relaxed hands",
+      "width": 1920,
+      "category": "01-starting",
+      "purpose": "Inspect actual softened body surfaces and the joined elbow/finger silhouette",
+      "status": "beta",
+      "known_issues": "Requires the soft-face/body revision. Existing rig has forearm binds but no animated finger joints; hands have a relaxed static shape and follow the forearm. Camera is an isolated inspection fixture, not a new gameplay control.",
+      "source": "primary",
+      "group": "dressing_room",
+      "opt_in": true,
+      "sha256": "271b67228415390745ee5942ef94f883b0dea8c3b93cf95fa9287abd4d3ce554",
+      "game": {
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
+        "dirty": false
+      },
+      "workflow": {
+        "commit": "b110616c63886938ddbef2fceedc6def40d528d1",
+        "branch": "chore/visual-playtest-workflow",
+        "fingerprint": "78452360da03ad4295b8bcd5e243a41a7e824e9ad0da2cbe2013fec123b5e359",
+        "dirty": false
+      },
+      "game_version": "0.2 (application name label)",
+      "review": {
+        "status": "reviewed",
+        "reviewer": "Codex primary session",
+        "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate."
       }
     },
     {
@@ -9579,7 +9616,7 @@
     }
   ],
   "checks": [
-    "Hybrid room: 60 steady preview frames in 11.33 seconds on the recorded software adapter at 1920x1080; not a production-GPU benchmark.",
+    "Hybrid room: 60 steady preview frames in 11.83 seconds on the recorded software adapter at 1920x1080; not a production-GPU benchmark.",
     "Hybrid room: actual garden vault-backed entry, room switch, existing hair/outfit/toggle/height/color controls, atomic appearance Save and real garden re-entry retained one appearance identity."
   ],
   "display": "X11",
@@ -9591,8 +9628,8 @@
   "diagnostics": [
     "WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver."
   ],
-  "finished_at": "2026-12-16T17:39:26.343946Z",
-  "assembled_at": "2026-12-16T17:40:25.675882Z",
+  "finished_at": "2026-12-16T18:03:19.592753Z",
+  "assembled_at": "2026-12-16T18:06:08.887954Z",
   "metadata_scope": "Per-image game/workflow/date fields are authoritative; top-level game/workflow identify the final input run in this mixed-source assembly.",
   "sources": [
     {
@@ -9606,9 +9643,9 @@
     {
       "component": "primary",
       "game_version": "0.2 (application name label)",
-      "commit": "b4ea73c2c20ca54b9ec599f593fa60d881fee4a2",
+      "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
       "branch": "feat/82-hybrid-dressing-room",
-      "fingerprint": "de48ac8c88bf5696033d0ffe22fc8794ac4f9ffbd901f4be7c21b88c0a620cf1",
+      "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
       "dirty": false
     },
     {
@@ -9903,32 +9940,48 @@
       "diagnostics": [
         "WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver."
       ]
+    },
+    {
+      "game": {
+        "commit": "f1bb2a5d0c8b276871ab60a6eed07f801ef976be",
+        "branch": "feat/82-hybrid-dressing-room",
+        "fingerprint": "28f4e7aaa5609bbe1d300c4d5331ca2f9c667a6534cf31e144832ec426b425fd",
+        "dirty": false
+      },
+      "captured_at": "2026-12-16T18:01:32.786310Z",
+      "checks": [
+        "Hybrid room: 60 steady preview frames in 11.83 seconds on the recorded software adapter at 1920x1080; not a production-GPU benchmark.",
+        "Hybrid room: actual garden vault-backed entry, room switch, existing hair/outfit/toggle/height/color controls, atomic appearance Save and real garden re-entry retained one appearance identity."
+      ],
+      "diagnostics": [
+        "WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver."
+      ]
     }
   ],
   "findings": [
-    "Softer neutral/warm/cool room lighting and farther full-body/close framing are visible in both rooms. The existing shared avatar, controls and save/garden entry remain accessible.",
-    "Final source b4ea73c2c20ca54b9ec599f593fa60d881fee4a2 closes the hair-parting opening and fits the neck, hat, pendant, cuffs, apron and trousers. Upper satchel strap follows the actual garment; smooth lower free spans remove the kink found in the rejected diagnostic run.",
-    "All 18 views were individually inspected at their original resolution. The base procedural face/mouth, hair and puffed-sleeve forms still need production art review; this is a fitted prototype, not a final sculpt or cloth simulation.",
-    "The right panel covers much of the waterfall. The garden uses its existing lighting, so the hat still casts stronger face shadows there than in the dressing room.",
-    "AL-01-066 is native 1920x1440 with a 960x720 logical UI and uniform 2x scaling; remaining views are native 1920x1080. Only the unsupported V-Sync warning was recorded. Test saves/project/catalog copies are disposable; source fingerprints are unchanged."
+    "Source f1bb2a5d0c8b276871ab60a6eed07f801ef976be shows the corrected rounder chin/jaw and softer continuous lip boundary, matte skin and restrained eye whites. Existing face/color controls still work.",
+    "Joined elbow contours, gathered cloth sleeves, fitted cuffs and relaxed fingers replace the old separate oval forms. Source clearance tests and actual rendered views caught and corrected shoulder clipping and a buckle/palm overlap before this selection.",
+    "The unchanged hair and room artwork remain visibly different in detail; full production anatomy/topology/expressions/LOD and owner art acceptance remain separate. The right panel still covers much of the waterfall.",
+    "Actual profile/garden/vault routes retain one saved appearance. Original images and source fingerprints are preserved; only unsupported V-Sync warning was recorded.",
+    "AL-01-072 is a closer camera fixture showing torso/hands; the satchel partially obscures the left hand in this initial inspection pose. A targeted bag-off inspection will replace this ID while preserving this dated comparison."
   ],
   "review": {
     "status": "reviewed",
     "reviewer": "Codex primary session",
-    "method": "Individually inspected all 18 original full-resolution PNGs AL-01-054–071 with the image viewer; combined with native geometry/rig/input/save acceptance and per-PNG provenance checks. Owner art approval remains separate.",
+    "method": "Individually inspected all 19 original Full HD-or-higher PNGs AL-01-054–072 in the image viewer, with native mesh/rig/input/save tests and source/hash checks. Owner art approval remains separate.",
     "findings": [
-      "Softer neutral/warm/cool room lighting and farther full-body/close framing are visible in both rooms. The existing shared avatar, controls and save/garden entry remain accessible.",
-      "Final source b4ea73c2c20ca54b9ec599f593fa60d881fee4a2 closes the hair-parting opening and fits the neck, hat, pendant, cuffs, apron and trousers. Upper satchel strap follows the actual garment; smooth lower free spans remove the kink found in the rejected diagnostic run.",
-      "All 18 views were individually inspected at their original resolution. The base procedural face/mouth, hair and puffed-sleeve forms still need production art review; this is a fitted prototype, not a final sculpt or cloth simulation.",
-      "The right panel covers much of the waterfall. The garden uses its existing lighting, so the hat still casts stronger face shadows there than in the dressing room.",
-      "AL-01-066 is native 1920x1440 with a 960x720 logical UI and uniform 2x scaling; remaining views are native 1920x1080. Only the unsupported V-Sync warning was recorded. Test saves/project/catalog copies are disposable; source fingerprints are unchanged."
+      "Source f1bb2a5d0c8b276871ab60a6eed07f801ef976be shows the corrected rounder chin/jaw and softer continuous lip boundary, matte skin and restrained eye whites. Existing face/color controls still work.",
+      "Joined elbow contours, gathered cloth sleeves, fitted cuffs and relaxed fingers replace the old separate oval forms. Source clearance tests and actual rendered views caught and corrected shoulder clipping and a buckle/palm overlap before this selection.",
+      "The unchanged hair and room artwork remain visibly different in detail; full production anatomy/topology/expressions/LOD and owner art acceptance remain separate. The right panel still covers much of the waterfall.",
+      "Actual profile/garden/vault routes retain one saved appearance. Original images and source fingerprints are preserved; only unsupported V-Sync warning was recorded.",
+      "AL-01-072 is a closer camera fixture showing torso/hands; the satchel partially obscures the left hand in this initial inspection pose. A targeted bag-off inspection will replace this ID while preserving this dated comparison."
     ],
     "issues_by_id": {
-      "AL-01-055": "Right panel still covers much of the waterfall; owner composition/art review remains open.",
-      "AL-01-057": "Existing procedural mouth/lip outline remains angular in close-up; final facial sculpt/expressions remain production art work.",
-      "AL-01-067": "Existing garden lighting casts stronger under-brim face shadows than the independent dressing-room preview.",
-      "AL-01-069": "Profile retains stylized procedural hair/sleeve forms; final sculpt and garment seams remain production art work.",
-      "AL-01-071": "Existing Walk pose frozen for inspection; no cloth physics or physical-device acceptance claimed."
+      "AL-01-055": "Right panel still covers much of the waterfall.",
+      "AL-01-067": "Existing garden lighting produces stronger under-brim shadows than the independent preview.",
+      "AL-01-069": "Hair remains the existing procedural prototype; final hair art/expressions remain separate.",
+      "AL-01-071": "An existing Walk frame is frozen for inspection; no cloth physics or finger-joint animation is claimed.",
+      "AL-01-072": "Closer camera fixture; left hand partially obscured by the satchel in this historical initial body inspection. Targeted bag-off inspection pending."
     }
   }
 }
