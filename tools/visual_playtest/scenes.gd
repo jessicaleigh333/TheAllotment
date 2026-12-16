@@ -23,12 +23,12 @@ func prop(object: Object, key: String):
 	return null
 
 func snap(id: String, title: String, access: String, kind: String = "playable", notes: String = "") -> void:
-	badge.text = "Visual playtest · isolated fixture · "+kind
+	badge.text = id+" · isolated visual test · "+kind
 	await frames()
 	var picture := root.get_texture().get_image()
 	assert(not picture.is_empty() and picture.get_width()>=1280)
 	assert(picture.save_png(out.path_join(id+".png"))==OK)
-	captures.append({"id":id,"title":title,"file":id+".png","access":access,"kind":kind,"notes":notes,"width":picture.get_width(),"height":picture.get_height()})
+	captures.append({"id":id,"title":title,"file":id+".png","access":access,"kind":kind,"notes":notes,"width":picture.get_width(),"height":picture.get_height(),"captured_at":Time.get_datetime_string_from_system(true)+"Z"})
 	print("CAPTURE ",id)
 
 func missing(id: String, reason: String) -> void:

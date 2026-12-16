@@ -36,7 +36,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install 'Pillow>=10,<13'
-      - run: python -m unittest tools.visual_playtest.test_workflow -v
+      - run: python -m unittest tools.visual_playtest.test_workflow tools.visual_playtest.test_inventory -v
       - name: Install graphical software renderer and tested Godot
         run: |
           sudo apt-get update
@@ -48,7 +48,9 @@ jobs:
           chmod +x "$RUNNER_TEMP/godot/godot"
           echo "$RUNNER_TEMP/godot" >> "$GITHUB_PATH"
       - name: Capture actual Full HD game viewports with disposable saves
-        run: python -m tools.visual_playtest capture --out .visual-playtest/run
+        run: |
+          python -m tools.visual_playtest capture --out .visual-playtest/smoke
+          python -m tools.visual_playtest.inventory refresh-smoke .visual-playtest/smoke --out .visual-playtest/run
       - name: Validate the committed gallery when present
         run: |
           if test -f docs/screenshots/latest/manifest.json; then

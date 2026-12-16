@@ -75,3 +75,49 @@ Every import and game process launched by the tool receives disposable `XDG_DATA
 Only the launcher sets the required isolation marker; invoking `scenes.gd` against normal saves is unsupported. The automated publisher is limited to screenshot documents and never publishes a release or changes main gameplay. Unexpected script/shader failures stop capture; renderer warnings and unavailable features are recorded. The task's reviewed gallery documents observed visual issues without quietly fixing them or claiming unrelated systems complete.
 
 Earlier evidence under `docs/ai-handoff/evidence/` remains untouched. The [historical screenshot index](../ai-handoff/SCREENSHOTS.md) links those original source revisions; they are not relabelled as new captures.
+
+## Comprehensive permanent-ID inventory
+
+The expanded audit uses [VISUAL_REVIEW_INDEX.md](latest/VISUAL_REVIEW_INDEX.md), numbered categories `01` through `07`, and permanent identifiers such as **AL-06-001** (Item Creator). The registry is `tools/visual_playtest/inventory_registry.json`. Never renumber or reuse an ID, even after a feature is removed. Add a new ID for a distinct new screen/state. Requested features that do not exist retain reserved rows and have no PNG. Repeated item/color combinations do not each require a new screen ID; distinct record pages, categories, control families, popups and meaningful error/empty/populated states do.
+
+Run the existing primary game build with the full audit driver:
+
+```sh
+python -m tools.visual_playtest.inventory capture \
+  --game-repo /workspace/allotment-seed-loop \
+  --out /workspace/capture-primary-NEW
+```
+
+Use an explicit source checkout; this branch contains capture tooling, not an integration of every development branch. The initial expanded audit uses primary `feat/seed-harvest-rune-loop` at `305b0c12b6a89e32acd00cb4bc8cdd0f4d597ff5`, plus **separately labelled** estate `dev/tonight-unified-2026-12-12` at `d82ccbbd03ddbfca1f6222f02968597848089bb8`. Fetch/recheck live revisions for later audits. Never imply the estate UI is in the primary build. The source provenance of each PNG is retained in schema-2 metadata, including when latest contains multiple sources/dates.
+
+```sh
+python -m tools.visual_playtest.inventory capture \
+  --game-repo /workspace/allotment-visual-estate --source estate \
+  --branch-label dev/tonight-unified-2026-12-12 \
+  --out /workspace/capture-estate-NEW
+python -m tools.visual_playtest.inventory capture \
+  --game-repo /workspace/allotment-seed-loop --source launcher \
+  --out /workspace/capture-launcher-NEW
+```
+
+`--branch-label` is only for identifying the known remote branch of a detached checkout; the actual commit and content fingerprint are always read from Git. The standalone launcher is a separate component, shown at an audit window size of 1920×1080. Linux screenshots do not establish Windows installation/update acceptance. Automatic update checks and installation stay off.
+
+For a requested revision, regenerate just its stable IDs or categories:
+
+```sh
+python -m tools.visual_playtest.inventory capture \
+  --game-repo /workspace/allotment-seed-loop \
+  --ids AL-06-001,AL-06-008 --out /workspace/capture-creator-NEW
+# Or --groups 03,07; standalone staging scenes use --groups staging.
+python -m tools.visual_playtest.inventory publish \
+  /workspace/capture-creator-NEW --merge --review /workspace/visual-review.json
+python -m tools.visual_playtest.inventory check docs/screenshots/latest
+```
+
+A category's fixture interactions replay even when only one output ID is requested. They use a **disposable project copy** and fresh isolated data/config/cache folders. This lets the actual official catalog writer exercise create, edit, duplicate and save without changing the real version-controlled catalog. No original project files or personal save files are copied back. Plant age, wallet funds, readiness, camera and lighting fixtures are explicit. They do not accelerate normal gameplay or constitute evidence of real-world biological/weather accuracy. Original source fingerprints are checked before and after rendering. Failed scripts or missing required captures prevent publication.
+
+To assemble a full audit, pass all disjoint run directories to one `inventory publish` invocation. `--merge` replaces only incoming IDs, retains other PNGs with their **original** dates/commits, and writes a complete immutable dated assembly archive before updating latest. Duplicate IDs among incoming runs are rejected. Omitting `--merge` deliberately creates a fresh inventory from the supplied runs; missing capture rows remain visible. Never relabel an older image as captured on a newer commit. The legacy schema-1 gallery/archive remains readable.
+
+Review JSON accepts `status` (`pending` or `reviewed`), `reviewer`, `findings` and optional `issues_by_id`. State the actual review method (for example, all-image contact sheets plus named Full HD inspections); do not claim detailed manual playtesting based on automated capture alone. Only publish original PNGs as game evidence; contact sheets may assist review but do not replace full-resolution files. Native dropdown/color/confirmation popups are embedded into the capture viewport so they are included.
+
+CI continues to render the existing tested smoke scenario against its own checkout. `inventory refresh-smoke` converts those same actual PNGs to permanent IDs without changing pixels. Trusted-main publication **merges that subset**, preserving the full audit and its per-image provenance. Automated images stay `pending` review. This is smoke coverage, not an automatic comprehensive audit of every new feature. After significant changes, the developer must capture/review the affected IDs and add new registry entries for new screens. CI validates both historical and expanded gallery schemas and tests archive, path, hash, source and partial-refresh safeguards.

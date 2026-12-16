@@ -178,6 +178,9 @@ def capture(args):
 
 def validate(folder, reviewed=False):
     manifest = json.loads((folder/'manifest.json').read_text())
+    if manifest.get('schema') == 2:
+        from .inventory import validate as validate_inventory
+        return validate_inventory(folder)
     if manifest.get('schema') != SCHEMA or not manifest.get('isolated_saves'): raise ValueError('Unsupported or non-isolated capture.')
     for kind in ('game','workflow'):
         if not SHA.fullmatch(manifest[kind]['commit']): raise ValueError('Invalid commit provenance.')

@@ -21,7 +21,7 @@ else
 fi
 # The publishing branch must contain no private code changes beyond screenshot files.
 git diff --exit-code "$GITHUB_SHA" -- . ':!docs/screenshots/**'
-python -m tools.visual_playtest publish "$capture_run"
+python -m tools.visual_playtest.inventory publish "$capture_run" --merge
 python -m tools.visual_playtest check docs/screenshots/latest
 git add docs/screenshots
 if git diff --cached --quiet; then exit 0; fi
