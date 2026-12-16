@@ -1,0 +1,277 @@
+{
+  "scientific_name": "Iris typhifolia",
+  "research_date": "2026-12-16",
+  "registry_status": "unmatched",
+  "fields": [
+    {
+      "field": "common_name",
+      "value": "North Tombs iris",
+      "unit": null,
+      "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428963",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439216-1",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "author",
+      "value": "Kitag.",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439216-1",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "publication_year",
+      "value": 1934,
+      "unit": "year",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439216-1",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "taxonomic_status",
+      "value": "accepted",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439216-1",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "native_range",
+      "value": "Northern China",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439216-1",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "habit",
+      "value": "Rhizomatous geophyte",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439216-1",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "rhizome_habit",
+      "value": "Creeping",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear, twisted",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "leaf_length_at_flowering",
+      "value": [
+        30,
+        40
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "leaf_width_at_flowering",
+      "value": 2,
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "leaf_length_at_fruiting",
+      "value": 90,
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "leaf_width_at_fruiting",
+      "value": 6,
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "leaf_midrib",
+      "value": "Distinct",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "leaf_tip",
+      "value": "Long tapered",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "flowering_stem_height",
+      "value": [
+        50,
+        60
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "stem_structure",
+      "value": "Hollow",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "stem_leaf_count",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "flowers_per_spathe",
+      "value": 2,
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "flower_color",
+      "value": "Dark violet",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        6,
+        7
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "outer_perianth_shape",
+      "value": "Obovate",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "inner_perianth_shape",
+      "value": "Oblanceolate, upright",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "flowering_months_china",
+      "value": [
+        5,
+        6
+      ],
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "fruiting_months_china",
+      "value": [
+        7,
+        8,
+        9
+      ],
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "fruit_shape",
+      "value": "Ellipsoid capsule, three angles",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "capsule_length",
+      "value": [
+        4.5,
+        5
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "capsule_width",
+      "value": [
+        1.2,
+        1.5
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "natural_habitat",
+      "value": "Damp lakeside areas",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028223",
+      "verification": "source_checked",
+      "modeled": false
+    },
+    {
+      "field": "scientific_synonyms",
+      "value": [
+        "Limniris typhifolia"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439216-1",
+      "verification": "source_checked",
+      "modeled": false
+    }
+  ],
+  "review_flags": [
+    "Leaf dimensions are stage-specific; fruiting values and flowering width approximate. Habitat is not a quantitative cultivation prescription."
+  ]
+}
