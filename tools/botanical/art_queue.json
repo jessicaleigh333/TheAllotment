@@ -639,6 +639,146 @@
             "automatic_publication": false
           }
         }
+      },
+      {
+        "comment_id": "7785566592",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7785566592",
+        "date": "2026-12-16",
+        "plant_record_ids": [],
+        "status": "candidate_spec_saved_registry_match_pending_not_implemented_or_tested",
+        "catalog_action": "Extend Akebono candidate with settled orientation and conservative plane support diagnostics. Reuse static catalog masters; no new canonical job.",
+        "pending": [
+          "canonical cultivar registry match",
+          "measured petal dimensions, contour and approved two-sided material",
+          "actual runtime implementation, bounds/pivot, collision masks and test execution",
+          "terrain curvature, floating water, fading, pooling and owner review"
+        ],
+        "checkpoint_key": "art:7785566592:prunus_x_yedoensis_akebono:settle-v1",
+        "art_spec_comment_id": "7786201814",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7786201814",
+        "candidate_spec": {
+          "key": "art:7785566592:prunus_x_yedoensis_akebono:settle-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "engine_comment_id": 7785566592,
+          "engine_commit": null,
+          "dependencies": [
+            7783836588,
+            7784462728,
+            7782268486
+          ],
+          "status": "proposed_unrendered_pending_registry_and_owner_review",
+          "source_checked": "2026-12-16",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "height, spread, flower color, spring phenology, crown habit"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "single-flower example and petal-fall reference, not settling dynamics"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "rounded young crown, more horizontal at maturity",
+            "bloom": "soft pink, fading white at full opening, before leaves; single to double forms reported"
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "petal_dimensions_mm": null,
+            "engine_status": "comment-level GDScript only; no implementation or execution verified",
+            "local_axes": "XY blade plane, +Y long axis, +Z front normal",
+            "settle": "capture first approved static ground contact; align nearest face to slope, preserve projected long axis; smoothstep quaternion slerp at absolute settled visual age",
+            "duration_s": [
+              0.15,
+              0.35
+            ],
+            "fixture_half_extents_m": [
+              0.01,
+              0.02,
+              0.001
+            ],
+            "fixture_epsilon_m": 0.0001,
+            "fixture_note": "diagnostic box only; NOT measured petal dimensions; production uses scaled bounds centered at pivot",
+            "clearance": "from original surface_point + unit normal * support height; not previous offset center; use conservative box, may hover; no moving water or fade in this handoff"
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7785566592_settle_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent whole crown three-quarter, diffuse daylight, neutral gray; static catalog control; reuse previous crown rather than generate redundant asset when approved"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7785566592_settle_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic front and reverse, softly backlit with fill, neutral gray; reuse bloom-stage petal material, inspect curved contour, no scale bar until calibrated"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7785566592_settle_fixture_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "fixed orthographic side and oblique panels for flat and 45-degree slope, both contact faces, start/mid/end of 0.25 s artistic trial; neutral matte substrate, raking light, diagnostic plane and corner markers only"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7785566592_settle_garden_review_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "low path-side camera, diffuse spring daylight, a few resting white and pale-pink petals on flat stone and sloped soil; proposed runtime capture, not catalog image"
+            }
+          ],
+          "acceptance": [
+            "test both impact faces without forced flip, projected long-axis preservation or +X fallback, right-handed frame",
+            "same pose at equal age for 30/60/120 FPS; zero duration immediate",
+            "fixture aligned clearance .0011 m and long-axis-normal .0201 m; all 8 box corners above plane within tolerance throughout interpolation; no double offset",
+            "inspect hover from conservative box, centered pivot and nonuniform scale; sloped/curved terrain not presumed solved",
+            "invalid input recycles; reduced motion may snap or disable; no save or gameplay mutations",
+            "static catalog native 1:1 pixel zoom, original master retained, no interpolation claimed as detail; diagnostics separate"
+          ],
+          "gaps": [
+            "canonical cultivar registry match",
+            "measured petal dimensions, contour and approved two-sided material",
+            "actual runtime implementation, bounds/pivot, collision masks and test execution",
+            "terrain curvature, floating water, fading, pooling and owner review"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "reference only; no copied textures; verify license before reuse",
+            "render_version": null,
+            "engine_commit": null
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "automatic_publication": false
+          }
+        }
       }
     ]
   },
