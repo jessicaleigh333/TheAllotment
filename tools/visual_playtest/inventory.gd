@@ -218,6 +218,14 @@ func staging() -> void:
 	var scenes := ["ground_cover_demo","ground_cover_night","asset_staging","plant_scale_studio","garden_art_gallery","woody_growth_showcase","french_garden_showcase","roman_building_showcase","enchanted_garden_showcase","rustic_garden_showcase","woodland_gathering_showcase","climbing_vine_showcase","greenhouse_atrium_study"]
 	for i in scenes.size():
 		var wanted := entries.has("AL-06-%03d" % (30+i))
+		if scenes[i]=="garden_art_gallery":
+			for n in [54,55,65,66]: wanted = wanted or entries.has("AL-06-%03d" % n)
+		if scenes[i]=="roman_building_showcase": wanted = wanted or entries.has("AL-06-056")
+		if scenes[i]=="enchanted_garden_showcase": wanted = wanted or entries.has("AL-06-057") or entries.has("AL-06-058")
+		if scenes[i]=="rustic_garden_showcase": wanted = wanted or entries.has("AL-06-059")
+		if scenes[i]=="woodland_gathering_showcase": wanted = wanted or entries.has("AL-06-060")
+		if scenes[i]=="climbing_vine_showcase":
+			for n in range(61,65): wanted = wanted or entries.has("AL-06-%03d" % n)
 		if scenes[i]=="woody_growth_showcase":
 			for suffix in ["050","051","052"]: wanted = wanted or entries.has("AL-06-"+suffix)
 		if not wanted: continue
@@ -230,6 +238,34 @@ func staging() -> void:
 			node.leaf_retention.value = .3
 			await take("06-051")
 			await dropdown(node.stage_choice,"06-052")
+		if scenes[i]=="garden_art_gallery":
+			await dropdown(node.asset_choice,"06-054")
+			await dropdown(node.stage_choice,"06-055")
+			node.show_asset("garden_gate")
+			await take("06-065")
+			node.gate_control.pressed.emit()
+			await create_timer(.8).timeout
+			await take("06-066")
+		if scenes[i]=="roman_building_showcase":
+			node.show_assembly()
+			await take("06-056")
+		if scenes[i]=="enchanted_garden_showcase":
+			node.cycle.set_night_amount(0)
+			await take("06-057")
+			node.cycle.set_night_amount(1)
+			node.show_garden()
+			await take("06-058")
+		if scenes[i] in ["rustic_garden_showcase","woodland_gathering_showcase"]:
+			node.cycle.set_night_amount(1)
+			await take("06-059" if scenes[i]=="rustic_garden_showcase" else "06-060")
+		if scenes[i]=="climbing_vine_showcase":
+			await dropdown(node.plant_choice,"06-061")
+			await dropdown(node.support_choice,"06-062")
+			var stage_control: OptionButton = node.find_children("*","OptionButton",true,false)[2]
+			await dropdown(stage_control,"06-063")
+			stage_control.select(0)
+			stage_control.item_selected.emit(0)
+			await take("06-064")
 		node.free()
 		await frames(3)
 	if entries.has("AL-06-053"):
@@ -611,6 +647,19 @@ func creator() -> void:
 	await take("06-013")
 	screen._edit("fountain")
 	await take("06-014")
+	if entries.has("AL-06-020"):
+		await scroll_to(screen.editor.inputs)
+		await take("06-020")
+	if entries.has("AL-06-018") or entries.has("AL-06-019"):
+		screen._edit(saved)
+		var ingredient: OptionButton = screen.editor.form.find_children("*","OptionButton",true,false)[1]
+		await dropdown(ingredient,"06-018")
+		for n in ingredient.item_count:
+			if ingredient.get_item_metadata(n)==saved: ingredient.select(n); break
+		await scroll_to(ingredient)
+		press(screen.editor.form,"Set")
+		assert(screen.status.text=="An item cannot be its own ingredient.")
+		await take("06-019")
 	if entries.has("AL-06-016"):
 		var git_path := ProjectSettings.globalize_path("res://").trim_suffix("/").get_base_dir().path_join(".git")
 		assert(DirAccess.rename_absolute(git_path,git_path+"-hidden")==OK)
