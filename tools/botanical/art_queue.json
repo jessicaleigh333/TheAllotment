@@ -76,6 +76,23 @@
           "mirrored UV and double-sided leaf review",
           "owner visual approval"
         ]
+      },
+      {
+        "comment_id": "7756449980",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7756449980",
+        "date": "2026-12-15",
+        "plant_record_ids": [
+          "starter_brassicas_lacinato_kale",
+          "starter_brassicas_redbor_kale"
+        ],
+        "status": "proposal_reviewed_not_implemented_or_tested",
+        "catalog_action": "Preserve existing 4096px habit, leaf and surface masters; for optional gameplay cutout derivatives compare base and mip coverage and inspect silhouettes on light and dark backgrounds. Lacinato embossed relief and Redbor ruffled edges remain geometry requirements; threshold correction cannot generate anatomy. Record threshold byte, achieved coverage, absolute error, mip level and source texture hash. Threshold 256 requires explicit discard-all; implicit trilinear sampling is not validated.",
+        "pending": [
+          "verify actual cutout material usage",
+          "execute engine fixtures",
+          "review filtered and compressed silhouettes",
+          "owner visual approval"
+        ]
       }
     ]
   },
@@ -118,7 +135,8 @@
       "Label edible cucumber harvest stage separately from seed maturity; distinguish trained vine habit from intrinsic vine length and require calibrated spine macro scale.",
       "For round cucumber color stages retain source-specific descriptions; distinguish harvest-size zucchini from mature fruit and do not infer plant height from spacing.",
       "For normal-mapped leaf macros, retain undeformed master geometry and compare front/back relief under neutral lighting; reject UV seam artifacts and do not substitute normal-map shading for silhouette-scale puckering or curled margins.",
-      "For wind-capable foliage, compare the stationary full-resolution master against zero-wind gameplay geometry; record CPU fixture, GPU parity and visual review independently, with unexecuted checks marked pending."
+      "For wind-capable foliage, compare the stationary full-resolution master against zero-wind gameplay geometry; record CPU fixture, GPU parity and visual review independently, with unexecuted checks marked pending.",
+      "Keep alpha-cutout coverage correction confined to gameplay derivatives; retain unmodified catalog masters and document per-mip coverage evidence separately from botanical morphology."
     ]
   },
   "jobs": [
