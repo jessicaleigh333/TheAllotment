@@ -91,6 +91,18 @@ func verify() -> void:
 				var rx: float = absf(soft._sleeve_point(t,0,left).x-center.x)
 				var rz: float = absf(soft._sleeve_point(t,PI*.5,left).z-center.z)
 				assert(pow((arm.x-center.x)/rx,2)+pow((arm.z-center.z)/rz,2) < 1.0,"Skin clips through cloth sleeve")
+	# Front-on accessory overlap: the satchel buckle must stay behind the palm.
+	var palm_faces: PackedVector3Array = first.meshes["Hands-1"].mesh.get_faces()
+	var brass_arrays: Array = first.meshes.Satchel.mesh.surface_get_arrays(2)
+	var brass_points: PackedVector3Array = brass_arrays[Mesh.ARRAY_VERTEX]
+	var buckle_front := -INF
+	for point in brass_points: buckle_front = maxf(buckle_front,point.z)
+	for x in [-.278,-.272,-.266]:
+		var palm_front := -INF
+		for face_index in range(0,palm_faces.size(),3):
+			var hit = Geometry3D.ray_intersects_triangle(Vector3(x,.789,.20),Vector3.FORWARD,palm_faces[face_index],palm_faces[face_index+1],palm_faces[face_index+2])
+			if hit != null: palm_front = maxf(palm_front,hit.z)
+		assert(palm_front > buckle_front+.005,"Satchel buckle protrudes through relaxed palm")
 	var lip_material: ShaderMaterial = first.meshes.Face.get_surface_override_material(1)
 	assert(lip_material != null and lip_material.get_shader_parameter("face_detail") == true,"Lips lost shared feathered complexion shading")
 	assert(lip_material.get_shader_parameter("tint") == Color.html(Appearance.defaults().skin_color))

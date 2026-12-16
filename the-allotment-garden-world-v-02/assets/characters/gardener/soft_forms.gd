@@ -140,13 +140,13 @@ static func _hand(source: Mesh, skin: Skin, left: bool) -> ArrayMesh:
 	var sign_x := -1.0 if left else 1.0
 	var bone := "Forearm.L" if left else "Forearm.R"
 	# A flattened palm with a relaxed finger silhouette replaces the oval fist.
-	_ellipsoid(tool,Vector3(sign_x*.280,.786,.030),Vector3(.024,.039,.015),skin,bone)
+	_ellipsoid(tool,Vector3(sign_x*.280,.786,.057),Vector3(.024,.039,.015),skin,bone)
 	var lengths := [.032,.043,.040,.032]
 	for finger in 4:
 		var x := sign_x*(.261+float(finger)*.012)
 		var length: float = lengths[finger]
-		_ellipsoid(tool,Vector3(x,.759-length*.33,.037),Vector3(.006,length*.65,.010),skin,bone)
-	_ellipsoid(tool,Vector3(sign_x*.251,.781,.039),Vector3(.010,.022,.012),skin,bone)
+		_ellipsoid(tool,Vector3(x,.759-length*.33,.064),Vector3(.006,length*.65,.010),skin,bone)
+	_ellipsoid(tool,Vector3(sign_x*.251,.781,.066),Vector3(.010,.022,.012),skin,bone)
 	Fit._finish(tool,mesh)
 	return mesh
 
