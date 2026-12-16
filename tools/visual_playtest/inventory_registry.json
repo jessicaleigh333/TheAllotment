@@ -3180,6 +3180,18 @@
       "source": "primary",
       "group": "dressing_room",
       "opt_in": true
+    },
+    {
+      "id": "AL-01-072",
+      "category": "01-starting",
+      "title": "Avatar body: arms, gathered sleeves and relaxed hands",
+      "purpose": "Inspect actual softened body surfaces and the joined elbow/finger silhouette",
+      "access": "Dressing room \u2192 Accessories; rotate and zoom the preview. This reproducible inspection uses an explicitly labelled closer torso/hand camera fixture.",
+      "status": "beta",
+      "known_issues": "Requires the soft-face/body revision. Existing rig has forearm binds but no animated finger joints; hands have a relaxed static shape and follow the forearm. Camera is an isolated inspection fixture, not a new gameplay control.",
+      "source": "primary",
+      "group": "dressing_room",
+      "opt_in": true
     }
   ]
 }

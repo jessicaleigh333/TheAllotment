@@ -889,7 +889,7 @@ func dressing_rooms() -> void:
 		root.content_scale_size = Vector2i(1280,720)
 		await frames(8)
 	var need_fit := false
-	for suffix in ["068","069","070","071"]: need_fit = need_fit or entries.has("AL-01-"+suffix)
+	for suffix in ["068","069","070","071","072"]: need_fit = need_fit or entries.has("AL-01-"+suffix)
 	if need_fit:
 		assert(prop(avatar.character,"apron_source")!=null,"Fitted inspection views require the avatar polish revision.")
 		var saved_preview: Dictionary = avatar.look.duplicate(true)
@@ -912,6 +912,18 @@ func dressing_rooms() -> void:
 		avatar.character.animator.pause()
 		await take("01-071","Existing Walk animation paused on an actual rigged pose for trouser/apron inspection; no new animation or cloth physics is claimed.")
 		avatar.character.set_motion(false)
+		if entries.has("AL-01-072"):
+			assert(ResourceLoader.exists("res://assets/characters/gardener/soft_forms.gd"),"Body inspection requires the soft-form revision.")
+			avatar.set_process(false)
+			avatar.character.rotation.y = .18
+			avatar.character.animator.advance(.15)
+			avatar.character.animator.pause()
+			avatar.camera.position = Vector3(.025,1.02,1.60)
+			avatar.camera.look_at(Vector3(0,1.0,0))
+			await take("01-072","Actual shared rig, closer torso/hand camera inspection fixture; no image resizing, new finger animation or gameplay camera mode.")
+			avatar.set_process(true)
+			avatar.character.set_motion(true)
+			avatar.character.set_motion(false)
 		avatar.look = saved_preview
 		avatar._sync()
 		avatar.reset_camera()
