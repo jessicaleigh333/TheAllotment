@@ -4,10 +4,13 @@ extends Control
 signal close_requested
 
 const GardenTheme := preload("res://features/garden_theme.gd")
+# Original artwork from the owner's approved French market concept; no payment data.
+const ART := preload("res://features/economy/rune_art_kit.jpg")
+const ART_REGIONS := [Rect2(0, 490, 555, 451), Rect2(557, 490, 557, 451), Rect2(1116, 490, 556, 451)]
 const PACKS := [
-	{"name": "A little seed", "cents": 100, "runes": 2},
-	{"name": "A basket of blooms", "cents": 500, "runes": 10},
-	{"name": "A garden of dreams", "cents": 2000, "runes": 40},
+	{"name": "A Little Seed", "cents": 100, "runes": 2},
+	{"name": "Basket of Blooms", "cents": 500, "runes": 10},
+	{"name": "Garden of Dreams", "cents": 2000, "runes": 40},
 ]
 # Static non-payment QR encodes only plain text: THE ALLOTMENT - CHECKOUT DEMO ONLY - NO PAYMENT.
 const DEMO_QR := [
@@ -62,8 +65,16 @@ func _ready() -> void:
 	theme = GardenTheme.build()
 	serif = SystemFont.new()
 	serif.font_names = PackedStringArray(["Georgia", "DejaVu Serif"])
+	var background := TextureRect.new()
+	background.texture = _art_region(Rect2(0, 0, 1672, 488))
+	background.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	background.stretch_mode = TextureRect.STRETCH_SCALE
+	background.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(background)
+	background.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var shade := ColorRect.new()
-	shade.color = Color("17372d")
+	shade.color = Color(0.06, 0.10, 0.025, 0.22)
+	shade.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(shade)
 	shade.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	var margin := MarginContainer.new()
@@ -74,8 +85,11 @@ func _ready() -> void:
 	var layout := VBoxContainer.new()
 	layout.add_theme_constant_override("separation", 12)
 	margin.add_child(layout)
+	var top_frame := PanelContainer.new()
+	top_frame.add_theme_stylebox_override("panel", _frame(Color("20290fea")))
+	layout.add_child(top_frame)
 	var top := HBoxContainer.new()
-	layout.add_child(top)
+	top_frame.add_child(top)
 	var title := _label("The Allotment · Get Runes", 28)
 	title.add_theme_font_override("font", serif)
 	title.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -83,7 +97,11 @@ func _ready() -> void:
 	balance_label = _label("", 18)
 	top.add_child(balance_label)
 	top.add_child(_button("Return", func(): close_requested.emit()))
-	layout.add_child(_label("BETA SIMULATION · No money is accepted or transferred.", 15))
+	var notice := _label("BETA SIMULATION · No money is accepted or transferred.", 15)
+	notice.add_theme_color_override("font_shadow_color", Color("122015"))
+	notice.add_theme_constant_override("shadow_offset_x", 1)
+	notice.add_theme_constant_override("shadow_offset_y", 2)
+	layout.add_child(notice)
 	var nav := HBoxContainer.new()
 	layout.add_child(nav)
 	nav.add_child(_button("Player checkout", func(): owner_view = false; _render()))
@@ -108,27 +126,42 @@ func _label(value: String, font_size := 16, ink := Color("fff0cb")) -> Label:
 	label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	return label
 
+func _art_region(region: Rect2) -> AtlasTexture:
+	var texture := AtlasTexture.new()
+	texture.atlas = ART
+	texture.region = region
+	texture.filter_clip = true
+	return texture
+
+func _frame(fill: Color, selected := false) -> StyleBoxFlat:
+	var frame := StyleBoxFlat.new()
+	frame.bg_color = fill
+	frame.border_color = Color("f4d58d") if selected else Color("d2ae6d")
+	frame.set_border_width_all(2 if selected else 1)
+	frame.set_corner_radius_all(9)
+	for side in [SIDE_LEFT, SIDE_TOP, SIDE_RIGHT, SIDE_BOTTOM]:
+		frame.set_content_margin(side, 12.0)
+	return frame
+
 func _button(value: String, action: Callable) -> Button:
 	var button := Button.new()
 	button.text = value
 	button.custom_minimum_size.y = 40
+	button.add_theme_font_override("font", serif)
+	button.add_theme_font_size_override("font_size", 17)
+	button.add_theme_stylebox_override("normal", _frame(Color("424e20")))
+	button.add_theme_stylebox_override("hover", _frame(Color("53612a"), true))
+	button.add_theme_stylebox_override("pressed", _frame(Color("69522e"), true))
 	button.pressed.connect(action)
 	return button
 
-func _panel(parent: Node, parchment := false) -> VBoxContainer:
+func _panel(parent: Node, selected := false) -> VBoxContainer:
 	var panel := PanelContainer.new()
-	var frame := StyleBoxFlat.new()
-	frame.bg_color = Color("eee0bd") if parchment else Color("243e33")
-	frame.border_color = Color("b3975e")
-	frame.set_border_width_all(1)
-	frame.set_corner_radius_all(9)
-	for side in [SIDE_LEFT, SIDE_TOP, SIDE_RIGHT, SIDE_BOTTOM]:
-		frame.set_content_margin(side, 18.0)
-	panel.add_theme_stylebox_override("panel", frame)
+	panel.add_theme_stylebox_override("panel", _frame(Color("282f13f5"), selected))
 	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	parent.add_child(panel)
 	var box := VBoxContainer.new()
-	box.add_theme_constant_override("separation", 10)
+	box.add_theme_constant_override("separation", 9)
 	panel.add_child(box)
 	return box
 
@@ -197,24 +230,46 @@ func _render() -> void:
 	else:
 		_render_player()
 
+func _center_text(value: String, font_size: int, gold := false) -> Label:
+	var label := _label(value, font_size, Color("f4d58d") if gold else Color("fff0cb"))
+	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	label.add_theme_font_override("font", serif)
+	return label
+
 func _render_player() -> void:
-	var ink := Color("354532")
 	var columns := HBoxContainer.new()
 	columns.add_theme_constant_override("separation", 12)
 	content.add_child(columns)
-	var box := _panel(columns, true)
-	var heading := _label("Choose a Rune package", 24, ink)
+	var packages := _panel(columns)
+	packages.get_parent().size_flags_stretch_ratio = 2.0
+	var heading := _label("Choose your Rune package", 26)
 	heading.add_theme_font_override("font", serif)
-	box.add_child(heading)
+	packages.add_child(heading)
+	packages.add_child(_label("Choose a package to preview the total.", 15))
+	var cards := HBoxContainer.new()
+	cards.add_theme_constant_override("separation", 9)
+	packages.add_child(cards)
 	for index in range(PACKS.size()):
 		var pack: Dictionary = PACKS[index]
-		var button := _button("%s  ·  %d Runes  ·  %s%s" % [pack.name, pack.runes, _usd(pack.cents), "  ✓" if selected_pack == index else ""],
-			func(): selected_pack = index; _render())
+		var card := _panel(cards, selected_pack == index)
+		var picture := TextureRect.new()
+		picture.texture = _art_region(ART_REGIONS[index])
+		picture.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		picture.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+		picture.custom_minimum_size = Vector2(0, 155)
+		card.add_child(picture)
+		card.add_child(_center_text(pack.name, 18))
+		card.add_child(_center_text("%d Runes" % pack.runes, 18))
+		card.add_child(_center_text(_usd(pack.cents), 26, true))
+		var button := _button("Selected" if selected_pack == index else "Choose", func():
+			selected_pack = index
+			_render())
 		button.disabled = _is_pending()
-		box.add_child(button)
+		card.add_child(button)
+	packages.add_child(_center_text("Illustrative package prices · subject to approval", 15))
 	var pay := _panel(columns)
-	pay.add_child(_label("Venmo Business · The Allotment", 20))
-	pay.add_child(_label("QR PAYMENT PREVIEW", 14))
+	pay.add_child(_center_text("Pay with Venmo", 26))
+	pay.add_child(_center_text("The Allotment · demo checkout", 16))
 	var qr := TextureRect.new()
 	var pixels := Image.create(41, 41, false, Image.FORMAT_RGB8)
 	pixels.fill(Color.WHITE)
@@ -226,10 +281,13 @@ func _render_player() -> void:
 	qr.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	qr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	qr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-	qr.custom_minimum_size = Vector2(205, 205)
+	qr.custom_minimum_size = Vector2(180, 180)
 	pay.add_child(qr)
-	pay.add_child(_label("Scan this demo code to see a test message. It has no payment destination.", 14))
-	pay.add_child(_label("Real QR hidden until the owner enables an authorized provider.", 14))
+	pay.add_child(_center_text("Non-payment QR · demo message only", 14))
+	var selected: Dictionary = PACKS[selected_pack]
+	pay.add_child(_center_text("Selected: " + str(selected.name), 18))
+	pay.add_child(_center_text("Order total  " + _usd(selected.cents), 24, true))
+	pay.add_child(_label("No money is collected in this preview.", 14))
 	if not _is_pending():
 		pay.add_child(_button("Create simulated order", func(): start_order(selected_pack); _render()))
 	if not order.is_empty():
