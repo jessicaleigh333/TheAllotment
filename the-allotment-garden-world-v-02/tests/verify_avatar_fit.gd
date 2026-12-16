@@ -31,13 +31,17 @@ func verify_surface(mesh: Mesh, surface: int, skin: Skin, clockwise: bool = fals
 			var cross := (vertices[b]-vertices[a]).cross(vertices[c]-vertices[a])
 			assert(cross.dot(normals[a]+normals[b]+normals[c]) <= .000001,"Fitted surface faces inward: "+context+" triangle "+str(index/3))
 func verify_strap_contact(visual: Node3D) -> void:
+	var fitter = load("res://assets/characters/gardener/fitted_details.gd")
+	var centerline: PackedVector3Array = fitter._strap_line(fitter._torso_triangles(visual.torso_sources))
+	for index in range(1,centerline.size()):
+		assert(centerline[index].distance_to(centerline[index-1]) < .025,"Strap jumps at the tapered waist/free span")
 	var faces: PackedVector3Array = visual.meshes.Bodice.mesh.get_faces()
 	faces.append_array(visual.meshes.BlouseBody.mesh.get_faces())
 	var strap: PackedVector3Array = visual.meshes.Satchel.mesh.surface_get_arrays(1)[Mesh.ARRAY_VERTEX]
 	var checked := [0,0]
 	for index in range(0,strap.size(),24):
 		var point := strap[index]
-		if point.y < 1.0 or point.y > 1.13 or absf(point.x) > .1: continue
+		if point.y < 1.035 or point.y > 1.13 or absf(point.x) > .1: continue
 		var front := point.z > 0
 		var origin := Vector3(point.x,point.y,.4 if front else -.4)
 		var direction := Vector3.FORWARD if front else Vector3.BACK

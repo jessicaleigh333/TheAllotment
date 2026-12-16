@@ -363,7 +363,7 @@ static func _torso_triangles(torso: Array[Mesh]) -> Array:
 static func _fit_strap(line: PackedVector3Array, triangles: Array, clearance: float = .004) -> PackedVector3Array:
 	for index in line.size():
 		var point := line[index]
-		if absf(point.x) > .181 or point.y < .855: continue # Free span to the bag.
+		if absf(point.x) > .181 or point.y < 1.01: continue # Free span to the bag.
 		# Sweep outward from the torso, turning upward over the shoulder.
 		# Project back onto the actual garment triangles instead of an ellipse.
 		var outward := Vector3(0,maxf(0,point.y-1.16)*2,point.z).normalized()
@@ -382,15 +382,31 @@ static func _fit_strap(line: PackedVector3Array, triangles: Array, clearance: fl
 		if is_finite(closest): line[index] = contact+outward*clearance
 	return line
 
+static func _strap_line(triangles: Array) -> PackedVector3Array:
+	var line := _curve([Vector3(-.27,.844,.035),Vector3(-.20,.91,.075),Vector3(-.08,1.04,.155),Vector3(.055,1.17,.155),Vector3(.147,1.245,.075),Vector3(.153,1.246,-.025),Vector3(.115,1.20,-.126),Vector3(.015,1.10,-.148),Vector3(-.12,.97,-.09),Vector3(-.23,.87,-.075),Vector3(-.30,.844,-.065)])
+	line = _fit_strap(line,triangles)
+	# At the tapered waist a projection can suddenly begin hitting the garment.
+	# Bridge the free spans to their fitted endpoints instead of snapping them
+	# across the side silhouette. The upper section still follows the garment.
+	var first := 0; var last := line.size()-1
+	while line[first].y < 1.01: first += 1
+	while line[last].y < 1.01: last -= 1
+	for index in first:
+		var t := (line[index].y-line[0].y)/(line[first].y-line[0].y)
+		line[index].z = lerpf(line[0].z,line[first].z,smoothstep(0,1,t))
+	for index in range(last+1,line.size()):
+		var t := (line[index].y-line[-1].y)/(line[last].y-line[-1].y)
+		line[index].z = lerpf(line[-1].z,line[last].z,smoothstep(0,1,t))
+	return line
+
 static func _satchel(source: Mesh, skin: Skin, torso: Array[Mesh]) -> ArrayMesh:
 	var mesh := ArrayMesh.new()
 	_copy(source,0,mesh)
 	var leather := _tool(source.surface_get_material(1))
 	# Keep the existing rounded bag/buckle; replace the truncated diagonal bar
 	# with one continuous, slim strap over the shoulder and around the back.
-	var line := _curve([Vector3(-.27,.844,.035),Vector3(-.20,.91,.145),Vector3(-.08,1.04,.155),Vector3(.055,1.17,.155),Vector3(.147,1.245,.075),Vector3(.153,1.246,-.025),Vector3(.115,1.20,-.126),Vector3(.015,1.10,-.148),Vector3(-.12,.97,-.146),Vector3(-.23,.87,-.10),Vector3(-.30,.844,-.065)])
 	var triangles := _torso_triangles(torso)
-	line = _fit_strap(line,triangles)
+	var line := _strap_line(triangles)
 	for index in line.size()-1:
 		var tangent := (line[index+1]-line[index]).normalized()
 		var outward := Vector3(0,maxf(0,line[index].y-1.16)*2,line[index].z).normalized()
