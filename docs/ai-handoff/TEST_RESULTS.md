@@ -255,3 +255,14 @@
 - OBSERVED — unsupported V-Sync was the only dedicated capture diagnostic. The initial 60-frame steady Full HD preview sample took 8.96 seconds on llvmpipe; this is not production-GPU acceptance. Final reporting-head Actions checks remain a live PR check.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
+
+## [2026-12-16T17:41:55Z · Soft avatar appearance captured in 18 reviewed native views](events/avatar-soft-visual-265-tested.json)
+
+- PASS — all 18 new PNGs individually viewed at original resolution; 17 are native 1920x1080 and AL-01-066 is native 1920x1440 with uniform 2x logical UI scaling. No PNG upscaling or retouching.
+- PASS — final capture 2026-12-16T17:37:44Z–17:39:26Z, actual Godot 4.6.3 Compatibility X11/Mesa llvmpipe, game b4ea73c2c20ca54b9ec599f593fa60d881fee4a2 and workflow eb2a29531a79f2759c1f2ea9cff032ac4cd21d25; clean unchanged source fingerprints.
+- PASS — 12 Python workflow/inventory tests, including immutable archives, partial refresh provenance, path traversal, tamper/hash/dimension checks and pending automatic review.
+- PASS — complete latest integrity validation: 265 unique actual Full HD-or-higher PNGs with matching hashes and original per-image provenance.
+- PASS — real garden/vault-backed entry, existing appearance controls and Save & enter retained one exact saved avatar identity; separate native fit/room acceptance is recorded in PR #90.
+- Observed 60 steady preview frames in 11.33 seconds on the cloud software renderer, not hardware performance acceptance. Only unsupported V-Sync warning in the final capture.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)

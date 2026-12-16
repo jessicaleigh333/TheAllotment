@@ -208,3 +208,12 @@
 - The new revision-specific group is explicitly opt-in via --groups dressing_room or permanent IDs, preserving default older-build capture selection. Source project copies and all data/config/cache roots remain disposable; real player saves and official catalogs are unchanged.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
+
+## [2026-12-16T17:41:55Z · Soft avatar appearance captured in 18 reviewed native views](events/avatar-soft-visual-265-tested.json)
+
+- Expanded the opt-in dressing_room group from 14 to 18 states with stable AL-01-068–071 bare-head/profile/rear/walking inspection views.
+- Updated latest/VISUAL_REVIEW_INDEX.md and manifest with exact per-image source/version/date/dimensions/hashes/access/status/issues, and documented individual regeneration.
+- Preserved the first soft-avatar run at archive/2026-12-16/171519-inventory with its actual pending/selected review and observed defects. Final corrected assembly is archive/2026-12-16/173924-inventory. Older archives are unchanged.
+- Updated the screenshot workflow, dated rendering/art findings and primary-session registry. No gameplay changes in this PR.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)

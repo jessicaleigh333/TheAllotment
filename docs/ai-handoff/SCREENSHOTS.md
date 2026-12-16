@@ -74,3 +74,12 @@
 - [Compact room AL-01-066](https://github.com/jessicaleigh333/TheAllotment/blob/1f4777b07b64853335e5d288c1e98b885d40f73a/docs/screenshots/latest/01-starting/AL-01-066.png).
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
+
+## [2026-12-16T17:41:55Z · Soft avatar appearance captured in 18 reviewed native views](events/avatar-soft-visual-265-tested.json)
+
+- [265-image permanent-ID index](https://github.com/jessicaleigh333/TheAllotment/blob/9fd964c481ba9c7765eb760e161b6ff2079b3804/docs/screenshots/latest/VISUAL_REVIEW_INDEX.md)
+- [Soft French cottage AL-01-054](https://github.com/jessicaleigh333/TheAllotment/blob/9fd964c481ba9c7765eb760e161b6ff2079b3804/docs/screenshots/latest/01-starting/AL-01-054.png)
+- [Corrected profile AL-01-069](https://github.com/jessicaleigh333/TheAllotment/blob/9fd964c481ba9c7765eb760e161b6ff2079b3804/docs/screenshots/latest/01-starting/AL-01-069.png)
+- [Final dated archive](https://github.com/jessicaleigh333/TheAllotment/blob/9fd964c481ba9c7765eb760e161b6ff2079b3804/docs/screenshots/archive/2026-12-16/173924-inventory/README.md)
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)

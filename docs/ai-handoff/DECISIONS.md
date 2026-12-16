@@ -177,3 +177,11 @@
 - Use actual rendered gameplay as visual evidence. Environment plate art and owner reference concepts are not gameplay screenshots or proof of implemented features.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
+
+## [2026-12-16T17:41:55Z · Soft avatar appearance captured in 18 reviewed native views](events/avatar-soft-visual-265-tested.json)
+
+- Keep permanent screenshot IDs stable and preserve old archives and per-image provenance during targeted refreshes. Use the opt-in dressing_room group for this beta, rather than running superseded standalone-avatar scenarios against a changed UI.
+- Keep developer Item Creator access unrestricted and retain official version-controlled create/edit/duplicate/save behavior; use disposable catalog copies for audits.
+- Do not conflate rendered prototypes, automated assertions or Codex image review with owner art approval, full physical-device acceptance or main integration.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)

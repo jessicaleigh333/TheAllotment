@@ -176,3 +176,11 @@
 - The gallery is intentionally mixed-source. Weather/seed/estate screenshots from previous audits do not establish those unmerged branches are included in the focused avatar build.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
+
+## [2026-12-16T17:41:55Z · Soft avatar appearance captured in 18 reviewed native views](events/avatar-soft-visual-265-tested.json)
+
+- Existing procedural face/mouth/hair/sleeve forms remain visibly simpler than the room artwork; final production sculpt, garment seams, expressions, cloth physics and LOD remain separate.
+- The right panel covers much of the waterfall, and existing garden lighting casts stronger under-brim shadows than the independent preview. These observations are linked to specific screenshot IDs.
+- Native Windows/Godot 4.7, hardware performance and physical-device touch/gamepad acceptance remain open; automatic trusted-main publication requires workflow integration and its first publisher verification.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)

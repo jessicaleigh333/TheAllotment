@@ -130,3 +130,10 @@
 - Codex: implemented #82's two-room foundation separately in PR #90, then used this existing isolated native workflow to review and publish its actual gameplay, without relabeling the historical avatar captures.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/1f4777b07b64853335e5d288c1e98b885d40f73a)
+
+## [2026-12-16T17:41:55Z · Soft avatar appearance captured in 18 reviewed native views](events/avatar-soft-visual-265-tested.json)
+
+- Owner asked for a soft, put-together avatar with better lighting, slightly farther framing and corrected existing details; the source implementation is in PR #90.
+- Primary Codex session used the reusable native X11 workflow with disposable project/catalog/profile copies and no subagents.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/9fd964c481ba9c7765eb760e161b6ff2079b3804)
