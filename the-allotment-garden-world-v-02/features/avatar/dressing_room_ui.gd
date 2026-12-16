@@ -262,7 +262,9 @@ func _build_color_editor(parent: Node) -> void:
 	for index in 3:
 		var row := HBoxContainer.new()
 		color_box.add_child(row)
-		_label(row,["R","G","B"][index],14)
+		var channel := _label(row,["R","G","B"][index],14)
+		channel.autowrap_mode = TextServer.AUTOWRAP_OFF
+		channel.custom_minimum_size.x = 20
 		var slider := HSlider.new()
 		slider.max_value = 255
 		slider.step = 1
