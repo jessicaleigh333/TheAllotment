@@ -1,0 +1,243 @@
+{
+  "scientific_name": "Iris kobayashii",
+  "research_date": "2026-12-16",
+  "registry_status": "unmatched",
+  "modeled_values": false,
+  "fields": [
+    {
+      "field": "common_name",
+      "value": "tiny iris",
+      "unit": null,
+      "source": "https://grin-global.warwick.ac.uk/gringlobal/taxon/taxonomydetail?id=428819",
+      "verification": "source_checked"
+    },
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438761-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "taxonomic_status",
+      "value": "accepted",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438761-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "native_range",
+      "value": "southern Liaoning, northeastern China",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438761-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "habit",
+      "value": "rhizomatous geophyte",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438761-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "biome",
+      "value": "temperate",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438761-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "rhizome",
+      "value": "short, thick, woody",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "linear, slightly twisted",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_length",
+      "value": [
+        10,
+        20
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_width",
+      "value": 3,
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_midvein_present",
+      "value": false,
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_sheath_color",
+      "value": "yellow-brown",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_stem_position",
+      "value": "below ground",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "spathe_count",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "spathe_length",
+      "value": [
+        6,
+        8
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "spathe_width",
+      "value": [
+        8,
+        10
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_color",
+      "value": "yellow with purple spots",
+      "unit": null,
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        3,
+        5
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "floral_tube_length",
+      "value": [
+        4,
+        5
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "outer_segment_orientation",
+      "value": "spreading",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "inner_segment_orientation",
+      "value": "erect",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_months_china",
+      "value": [
+        5
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "fruiting_months_china",
+      "value": [
+        6,
+        7,
+        8
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_shape",
+      "value": "ellipsoid",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_length",
+      "value": 2,
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_width",
+      "value": [
+        7,
+        8
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_ribs",
+      "value": 6,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    },
+    {
+      "field": "habitat",
+      "value": "dry hillsides",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028181",
+      "verification": "source_checked"
+    }
+  ],
+  "scientific_synonyms": [
+    {
+      "name": "Cryptobasis kobayashii",
+      "source": "https://powo.science.kew.org/taxon/438761-1",
+      "verification": "source_checked"
+    }
+  ],
+  "review_flags": [
+    "Approximate single measurements are not exact constants.",
+    "Habitat is not a quantified cultivation requirement.",
+    "Flora of China describes this species as endangered; do not infer a current formal IUCN category."
+  ]
+}
