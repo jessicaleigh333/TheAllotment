@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "checkpoint_key": "seed-art:basil:v1",
+  "plant_id": "basil",
+  "common_name": "Sweet basil",
+  "scientific_name": "Ocimum basilicum",
+  "registry_ref": "3e9fbc7a5e0756d466075a8163c1a36116743557",
+  "registry_path": "the-allotment-garden-world-v-02/data/botanical/master_registry/master_botanical_registry.json",
+  "propagation_unit": "dry nutlet (conventionally sold as seed)",
+  "created_date": "2026-12-16",
+  "assets": {
+    "seed": {
+      "path": "seed.jpg",
+      "dimensions_px": [
+        1448,
+        1086
+      ],
+      "sha256": "029d43835c97c6646b2bf3f3da0765371541cd5235e542ab3b3992118bf53193",
+      "bytes": 348343,
+      "original_png_sha256": "9899f4017f33882f126e945f6eb079b025f599089293a95a9d2fc75f87048836"
+    },
+    "mature": {
+      "path": "mature.jpg",
+      "dimensions_px": [
+        1448,
+        1086
+      ],
+      "sha256": "591f4f58c02dfe4fbbec0c451c34b8d1f2d53ff341e8a7ab6f446afaadccac6e",
+      "bytes": 275590,
+      "original_png_sha256": "b70ba864bb0ae51087ed18112b772a970245b7bd563ced0629dc981cf196d5b2"
+    }
+  },
+  "art_method": "original generated illustrations; source-informed, not specimen photographs",
+  "rights_note": "Original AI-generated artwork commissioned for The Allotment; source pages used for factual reference only, no source photos copied.",
+  "sources": [
+    {
+      "url": "https://idtools.org/seedimages/index.cfm?entityID=61283&packageID=2289",
+      "scope": "nutlet diagnostic morphology; approximately 2.0–2.2 mm long, 1.3–1.5 mm wide; black-brown, ovate, small surface bumps, scar and slight dorsal ridge"
+    },
+    {
+      "url": "https://plants.ces.ncsu.edu/plants/ocimum-basilicum/",
+      "scope": "sweet basil identification, herb growth form, seeding and plant characteristics"
+    }
+  ],
+  "scale_note": "Magnified seed illustration, no measurable image scale bar; use documented size in UI only with attribution, not pixels-to-mm scale inferred from generated art.",
+  "review_status": "draft_source_informed_needs_botanical_and_owner_review",
+  "visual_review": "Broadly matches documented dark ovate nutlets and raised texture; scar/ridge and relative geometry may be exaggerated, exact specimen fidelity not validated; mature green broad-leaf flowering herb recognizable, exact cultivar and flower detail unverified. Do not present as diagnostic photos.",
+  "integration_status": "not integrated; candidate art for Seed Market and Botanical Catalog",
+  "approved": false
+}
