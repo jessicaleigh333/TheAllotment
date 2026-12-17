@@ -1496,6 +1496,146 @@
             "automatic_publication": false
           }
         }
+      },
+      {
+        "comment_id": "7793542596",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7793542596",
+        "date": "2026-12-16",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Extend Akebono with rotating water-query admission diagnostics, reuse verified masters; no new canonical job.",
+        "pending": [
+          "canonical ID registry check; owner authorizes assignment only if absent",
+          "measured cultivar petal contour, thickness and dimensions; calibrated two-sided texture and original licensed references",
+          "actual water provider integration, renderer/shader, performance and visible smoothness validation"
+        ],
+        "checkpoint_key": "art:7793542596:prunus_x_yedoensis_akebono:admission-v1",
+        "art_spec_comment_id": "7793936326",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7793936326",
+        "candidate_spec": {
+          "key": "art:7793542596:prunus_x_yedoensis_akebono:admission-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "proposed_id": "starter_trees_akebono_cherry",
+          "engine_comment_id": 7793542596,
+          "engine_commit": null,
+          "dependencies": [
+            7792286505,
+            7792781378,
+            7791173514,
+            7788522764,
+            7791364564
+          ],
+          "status": "owner_approved_direction_unrendered_pending_registry_and_asset_review",
+          "source_checked": "2026-12-16",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "crown size, bark, bloom before foliage, flower color"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "single-flower reference, alternate serrate leaves, petal fall reference"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "deciduous; rounded upright juvenile crown, mature spreading branching",
+            "bloom": "soft pink to white as flowers open, before leaves; single, semi-double and double forms reported",
+            "bark": "gray with conspicuous lenticels"
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "petal_dimensions_mm": null,
+            "engine_status": "comment-level GDScript candidate; no compiled implementation or executed tests verified",
+            "admission": {
+              "budget_calls_per_render_frame": 256,
+              "proposal_reservation_calls": 19,
+              "max_path_intervals": 16,
+              "stable_fixture_leases": 256,
+              "max_grants_per_frame": 13,
+              "max_reserved_for_grants": 247,
+              "conditional_admission_bound_frames": 20,
+              "rule": "rotate sorted unique live lease IDs after last grant, once per rendered frame; reserve complete worst-case call allowance; revalidate before moving; no refunds or movement debt; denied petals remain at last checked position while lifetime and fade continue",
+              "limitations": "20-frame bound is analytical only for stable membership, 13 available grants each frame, not motion or frame-time guarantee; changing membership, competing queries and failures may delay movement",
+              "visual_review": "look for intermittent stepping under saturation; never invent unchecked interpolation or alter petal shape/color by lease ID; use reduced visual density only as a proposed quality option requiring review"
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7793542596_admission_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70mm equivalent, three-quarter whole trunk/crown in full bloom, diffuse daylight, neutral matte background; reuse approved master if available"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7793542596_admission_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic isolated front and reverse petal, soft raking key and fill, neutral background, native pixel inspection; no scale bar until cultivar dimensions measured; reuse macro master if available"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7793542596_admission_rotation_fixture_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "locked overhead orthographic view of four floating petals on a bounded water patch, diffuse sky light, three adjacent frame panels 10/11/12, debug-only labels for leases 1–4 and granted pairs [1,2]/[3,4]/[1,2]; ungranted petals keep prior verified positions; do not imply actual capture"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7793542596_admission_saturation_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "locked oblique stream view with two flowering trees, identical neutral daylight and exposure across low load and 256 stable leases; debug overlays show per-frame grants, reserved and actual provider calls, stale denials, last verified pose, expiry and frame duration; compare 20 funded frames; actual values must come from future instrumented capture"
+            }
+          ],
+          "acceptance": [
+            "Proposed analytical fixture: grants [1,2], [3,4], [1,2]; removing last granted lease 2 admits next higher 3, duplicate leases grant once, zero funding preserves cursor, duplicate/older frame gives no grants.",
+            "At 256 calls/frame and 19 reserved per grant, at most 13 proposals and 247 reserved for these proposals; stable 256-token set admitted within 20 fully funded frames, not a guarantee of completed movement.",
+            "Revalidate controller identity, lease, floating state and path before publication; stale lease spends reservation but cannot modify new petal; unserved petals fade and expire normally; no accumulated catch-up jump.",
+            "Review at 30/60/120 FPS and competing query load for stepping, shoreline crossing, starvation, ghosts and measured frame times; do not publish diagnostic panels as botanical imagery.",
+            "No simulation settings in scientific records; no persistent litter, inventory, harvest or wildlife changes."
+          ],
+          "gaps": [
+            "canonical ID registry check; owner authorizes assignment only if absent",
+            "measured cultivar petal contour, thickness and dimensions; calibrated two-sided texture and original licensed references",
+            "actual water provider integration, renderer/shader, performance and visible smoothness validation"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "reference only; verify license before reuse; no copied textures",
+            "native_zoom": "4096 square native 1:1 detail; no fabricated upscaled details",
+            "render_version": null,
+            "engine_commit": null
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "automatic_publication": false
+          }
+        }
       }
     ]
   },
