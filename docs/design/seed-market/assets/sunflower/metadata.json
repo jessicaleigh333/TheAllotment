@@ -1,0 +1,80 @@
+{
+  "checkpoint_key": "seed-art:sunflower:v1",
+  "plant_id": "sunflower",
+  "canonical_registry_path": "the-allotment-garden-world-v-02/data/botanical/master_registry/master_botanical_registry.json",
+  "canonical_registry_blob_sha": "ebc89a48cee5dd4325309e40c99ead29f2979b12",
+  "common_name": "Sunflower",
+  "scientific_name": "Helianthus annuus",
+  "cultivar": null,
+  "catalog_items_verified": [
+    "sunflower",
+    "sunflower@seed",
+    "sunflower@seedling",
+    "sunflower@young",
+    "sunflower_seeds"
+  ],
+  "propagule": {
+    "type": "achene (dry one-seeded fruit used as the planting unit)",
+    "cultivated_dimensions_mm": {
+      "length": [9, 13],
+      "width": [5, 7],
+      "thickness": [4, 6]
+    },
+    "verified_morphology": "Obovate and smooth; white to black with variable striping; rounded basal scar and apical shoulders.",
+    "scale_treatment": "Magnified macro composition without a scale bar. Dimensions are metadata only; the illustration does not assert calibrated relative scale."
+  },
+  "assets": [
+    {
+      "role": "seed_macro",
+      "filename": "seed.jpg",
+      "media_type": "image/jpeg",
+      "pixels": [1254, 1254],
+      "sha256": "efed3440d3bcf93e1753801929571b365ea3ff8b14b02ef3210653d768df4a87",
+      "method": "Original generated draft botanical illustration using the built-in ChatGPT image generator; no source image supplied or copied.",
+      "rights": "Generated original draft for project use; no third-party photograph embedded. Retain generated-draft label and review against current OpenAI output terms before distribution.",
+      "status": "draft_needs_botanical_and_owner_review",
+      "validation_notes": "Matches the documented cultivated achene type, obovate outline, striped color range, basal scar and apical shoulders. Surface relief and proportions are illustrative rather than calibrated; verify at native zoom before production."
+    },
+    {
+      "role": "mature_identification",
+      "filename": "mature.jpg",
+      "media_type": "image/jpeg",
+      "pixels": [1254, 1254],
+      "sha256": "82001b9634dca969c31ecc45f4c90bf327d923fbcc659379f183ed87c26e3529",
+      "method": "Original generated draft botanical illustration using the built-in ChatGPT image generator; no source image supplied or copied.",
+      "rights": "Generated original draft for project use; no third-party photograph embedded. Retain generated-draft label and review against current OpenAI output terms before distribution.",
+      "status": "draft_needs_botanical_and_owner_review",
+      "validation_notes": "Recognizable annual sunflower with hairy upright stem, serrate cordate-to-ovate leaves, lower opposed/upper alternating tendency, and a yellow-rayed brown-disc terminal head. It is not a cultivar-verified portrait; branch and leaf arrangement need botanical review."
+    }
+  ],
+  "morphology_sources": [
+    {
+      "url": "https://idtools.org/seedimages/index.cfm?entityID=61397&packageID=2289",
+      "publisher": "SeedImages / USDA ITP",
+      "scope": "Cultivated Helianthus annuus planting unit, shape, dimensions, color, texture, basal scar and apical shoulders.",
+      "checked_utc": "2026-12-17"
+    },
+    {
+      "url": "https://plants.ces.ncsu.edu/plants/helianthus-annuus/common-name/sunflower/",
+      "publisher": "NC State Extension",
+      "scope": "Taxon and mature plant/fruit identification reference.",
+      "checked_utc": "2026-12-17"
+    },
+    {
+      "url": "https://inspection.canada.ca/en/plant-health/plant-varieties/novel-traits/applicants/directive-94-08/biology-documents/helianthus-annuus",
+      "publisher": "Canadian Food Inspection Agency",
+      "scope": "Sunflower biology and distinction between achene/hull and seed/kernel.",
+      "checked_utc": "2026-12-17"
+    }
+  ],
+  "coordination": {
+    "issue_89_prior_checkpoint_checked": "seed-art:basil:v1",
+    "duplicate_avoided": true,
+    "issue_61": "No reusable validated Helianthus annuus mature asset found in the latest returned #61 checkpoints; #61 current art work is Akebono cherry and remains unrendered.",
+    "scientific_data_edited": false,
+    "economics_edited": false,
+    "merged_to_main": false
+  },
+  "review_status": "generated_draft_saved_isolated_branch",
+  "created_utc": "2026-12-17"
+}
