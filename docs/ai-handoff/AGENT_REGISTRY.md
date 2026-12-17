@@ -101,3 +101,7 @@ Codex primary applied the owner's requested lighter, less blue-green water on `f
 ### Peaceful water publication approved
 
 The owner accepted the rendered palette and explicitly approved GitHub publication. Codex primary published `feat/92-peaceful-water` and opened draft PR #100 above #99. The earlier automatic publication blocker is resolved. No subagents, merges or releases.
+
+## 2026-12-17 owner-authorized integration
+
+Codex primary verified all four final PR heads and their successful CI, then merged #97 → #98 → #99 → #100 into main in dependency order using merge commits and expected head SHAs. Final main `f294308` has exactly the same tree as checked palette head `52f003f`; all source histories are retained. No subagents were delegated. No beta release, deployment or unrelated PR merge occurred.

@@ -1,5 +1,7 @@
 # Compact plant care — #68
 
+**Merged into main:** [PR #99](https://github.com/jessicaleigh333/TheAllotment/pull/99), following explicit owner authorization. Earlier draft/development wording below is historical; native beta acceptance remains separate.
+
 Selecting a living plant now opens three or four small, circular olive/gold icons around its screen position: **Water**, **Inspect**, **Move**, and **Harvest** when the existing harvest handler is ready and has room in stock. The original vector pictograms have one-word hover/focus labels, accessible names/descriptions, soft focus rings and companion status marks. The selected plant's small name/marker remains visible. Icons retain their screen-space size as the garden camera zooms.
 
 Inspect opens the existing care readout with stage, planted/last-watered dates, estimated moisture and outdoor/greenhouse context. Botanical details/portrait, transplant and confirmed Return to Backpack remain available. The larger card is an explicit choice rather than the default. Outside click or Escape closes the menu. Tab/Shift+Tab and directional focus cycle through the icons; menu input does not toggle the walking camera, pan it via keyboard or move the gardener. Native button input consumes clicks before ground-walking selection. Mouse orbit/zoom can still adjust the view and the menu follows/clamps to the selected plant's projection.
@@ -22,4 +24,4 @@ Icons are static with no forced fan animation. Reduced motion also suppresses th
 - Actual captures: [ready harvest](ai-handoff/evidence/compact-care-68/care-harvest.png), [water estimate](ai-handoff/evidence/compact-care-68/care-water-estimate.png), [Inspect](ai-handoff/evidence/compact-care-68/care-inspect.png), [night](ai-handoff/evidence/compact-care-68/care-night.png), [960×540 viewport](ai-handoff/evidence/compact-care-68/care-compact.png). Original Godot Compatibility PNGs from a fictional fixture; injected age is test-only, never production acceleration. The full views are 1920×1080.
 - Native Windows, physical touch/gamepad and screen-reader acceptance, crowded-canopy selection/occlusion polish, representative hardware performance and owner visual approval remain open. The existing stem-projection picker is reused; this is not a new occlusion-aware 3D picking engine.
 
-The review stack is terrain #97 → ponds #98 → this care branch. No automatic merge, public beta distribution or online deployment is part of this increment.
+Terrain #97, ponds #98, care #99 and palette #100 are now merged through explicit owner authorization. No public beta distribution or online deployment has occurred.

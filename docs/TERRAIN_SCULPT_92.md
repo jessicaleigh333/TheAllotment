@@ -1,5 +1,7 @@
 # Terrain sculpting: first playable increment for #92
 
+**Merged into main:** [PR #97](https://github.com/jessicaleigh333/TheAllotment/pull/97), following explicit owner authorization. Earlier draft/development wording below is historical; native beta acceptance remains separate.
+
 Garden Editor → **Terrain & Water** opens Raise, Lower, Smooth and Level in the current local Garden 01 scope. Choose a radius (1–12 m), strength (0.05–2 m/s), and absolute Level elevation. Hold/drag left mouse to sculpt, release to commit one undo step. Ctrl+Z / Ctrl+Y undo/redo, Escape cancels the pending stroke then returns to surfaces, and Save checkpoints landscaping. Collapse the panel to see more garden. The existing surface/path tools remain available.
 
 This is terrain geometry, picking, collision and persistence, not a water simulation. Fill/drain, ponds, streams and waterfalls remain the next #92 increment; no placeholder controls pretend to perform them. Art requires owner review. No changes are merged or released by this branch.

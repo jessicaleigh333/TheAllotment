@@ -143,3 +143,10 @@
 - Codex: pushed the existing tested branch and opened draft PR #100.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:44:36Z · Terrain, ponds, compact care and approved water palette verified merged into main](events/terrain-pond-care-palette-merged.json)
+
+- Owner: explicitly authorized merging the prepared stack.
+- Codex: checked PR states/reviews and CI, converted drafts, retargeted dependencies to main, merged with expected head SHAs and verified remote merge state and ancestry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)

@@ -183,3 +183,11 @@
 - Owner approval applies to the displayed water palette and GitHub publication; keep the terrain/pond/care/palette stack in draft review without automatic merging.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:44:36Z · Terrain, ponds, compact care and approved water palette verified merged into main](events/terrain-pond-care-palette-merged.json)
+
+- Owner authorization supersedes the earlier draft-only/no-automatic-merge task restriction for these four reviewed increments.
+- Use merge commits to retain ancestry across the PR stack; no unrelated PRs, branches, records or saves altered.
+- No subagents delegated, no release artifacts published and no live service activation.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)

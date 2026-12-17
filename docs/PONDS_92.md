@@ -1,5 +1,7 @@
 # Contained ponds — #92 follow-up
 
+**Merged into main:** [PR #98](https://github.com/jessicaleigh333/TheAllotment/pull/98), following explicit owner authorization. Earlier draft/development wording below is historical; native beta acceptance remains separate.
+
 This branch builds on terrain PR #97. Garden Editor → Terrain & Water now provides **Dig pond**, **Fill** and **Drain**. Dig follows the existing protected brush toward water level minus dig depth; it only lowers ground. Fill selects the connected basin under the cursor at the chosen absolute metre level. A translucent preview appears before **Apply water preview** commits anything. Drain highlights the selected pond for the same confirmation. Cancel/Escape abandons the preview; undo/redo covers dig, fill, level changes and drain.
 
 Water is clipped against the actual terrain triangles, giving a shoreline and depth-dependent color. Gentle shader ripples and restrained highlights are cosmetic; reduced motion freezes them. There is no water collision floor: ordinary avatar physics still follows the dug ground. Ordinary plants/objects and ground covers cannot be placed on submerged ground. Aquatic placement, swimming, rainfall volume, evaporation, water consumption, streams and waterfalls remain future work.
@@ -22,4 +24,4 @@ Records (stable random ID, seed point and level) are additive within the existin
 
 ## Softer water palette — owner refinement
 
-The owner requested more peaceful water with less dark blue/green. `feat/92-peaceful-water` uses lighter desaturated blue-grey shallow/deep colors, a gentler depth gradient, smaller/slower surface ripples and softer highlights. This changes the pond material only. [Day preview](ai-handoff/evidence/peaceful-water-92/day.png) and [night preview](ai-handoff/evidence/peaceful-water-92/night.png) are fresh 1920×1080 Godot Compatibility renders. Editor import and the actual pond capture fixture passed. The owner approved this palette preview and GitHub publication; broader integration review remains open in draft PR #100.
+The owner requested more peaceful water with less dark blue/green. `feat/92-peaceful-water` uses lighter desaturated blue-grey shallow/deep colors, a gentler depth gradient, smaller/slower surface ripples and softer highlights. This changes the pond material only. [Day preview](ai-handoff/evidence/peaceful-water-92/day.png) and [night preview](ai-handoff/evidence/peaceful-water-92/night.png) are fresh 1920×1080 Godot Compatibility renders. Editor import and the actual pond capture fixture passed. The owner approved this palette preview and GitHub publication; the palette is merged through PR #100.

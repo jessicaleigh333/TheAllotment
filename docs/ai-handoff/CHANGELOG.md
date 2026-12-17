@@ -224,3 +224,13 @@
 - Updated pond documentation and the primary-only agent registry with owner approval and the resolved publication blocker.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:44:36Z · Terrain, ponds, compact care and approved water palette verified merged into main](events/terrain-pond-care-palette-merged.json)
+
+- [#97](https://github.com/jessicaleigh333/TheAllotment/pull/97) merged at d49379c: protected terrain sculpting, history, physics and saved heights.
+- [#98](https://github.com/jessicaleigh333/TheAllotment/pull/98) merged at 8106e6f: confirmed basin fill/drain, shoreline clipping and stable pond persistence.
+- [#99](https://github.com/jessicaleigh333/TheAllotment/pull/99) merged at 3382ccd: compact care with existing stable-ID actions and input protection.
+- [#100](https://github.com/jessicaleigh333/TheAllotment/pull/100) merged at f294308: owner-approved peaceful lighter pond palette.
+- Living feature docs, beta checklist and primary-only agent registry updated to distinguish merged implementation from remaining beta acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)
