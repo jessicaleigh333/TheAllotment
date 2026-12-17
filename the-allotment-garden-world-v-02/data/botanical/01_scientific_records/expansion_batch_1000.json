@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 197,
+  "record_count": 198,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -41960,6 +41960,159 @@
       "flowering_season": "April–May in cultivation; April in Chinese flora",
       "branching_pattern": "5–7 short branches near flowering stem tip",
       "fruit_type": "Cylindrical capsule with a short point, not beaked"
+    },
+    {
+      "id": "species-iris-milesii",
+      "scientific_name": "Iris milesii",
+      "name": "Red flower iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/438873-1",
+        "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+        "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=6477",
+        "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191"
+      ],
+      "evidence_note": "Research only. Flora of China questions the identity of Chinese material; its morphological details remain in the pending research file and are not promoted as definitive species-wide facts. RHS cultivation is UK-scoped and is not runtime calibration.",
+      "environment": {
+        "light": "Full sun to partial shade",
+        "soil": "Fertile loam or clay with good drainage",
+        "ph_range": "Acid to neutral (qualitative)",
+        "water": "Moist but well drained",
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": [
+          0.5,
+          1
+        ],
+        "mature_width_m": [
+          0.1,
+          0.5
+        ],
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/438873-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment; Flora of China caveat retained."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/438873-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment; Flora of China caveat retained."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/438873-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment; Flora of China caveat retained."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/438873-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment; Flora of China caveat retained."
+        },
+        "/name": {
+          "source_url": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=6477",
+          "source_name": "India Flora Online, IISc Herbarium JCB",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Common name only."
+        },
+        "/habit": {
+          "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Cultivated plants in UK context; not a runtime coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Cultivated plants in UK context; not a runtime coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Cultivated plants in UK context; not a runtime coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Cultivated plants in UK context; not a runtime coefficient."
+        },
+        "/environment/light": {
+          "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Cultivated plants in UK context; not a runtime coefficient."
+        },
+        "/environment/soil": {
+          "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Cultivated plants in UK context; not a runtime coefficient."
+        },
+        "/environment/ph_range": {
+          "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Cultivated plants in UK context; not a runtime coefficient."
+        },
+        "/environment/water": {
+          "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Cultivated plants in UK context; not a runtime coefficient."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Cultivated plants in UK context; not a runtime coefficient."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Cultivated plants in UK context; not a runtime coefficient."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Tectiris milesii"
+      ],
+      "native_range": "Western Himalaya, Tibet and south-central China (Kew accepted range; Chinese identification questioned by Flora of China)",
+      "habit": "Deciduous rhizomatous perennial forming spreading clumps",
+      "flower_color": "Pink-purple with mottled falls and orange-yellow crests",
+      "flower_shape": "Crested flowers with wavy margins",
+      "flowering_season": "Late spring into summer in cultivation"
     }
   ]
 }
