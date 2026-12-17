@@ -1,0 +1,503 @@
+{
+  "scientific_name": "Iris savannarum",
+  "scientific_name_key": "iris_savannarum",
+  "research_date": "2026-12-17",
+  "status": "pending_integration",
+  "registry_match_status": "unmatched",
+  "modeled_values": {},
+  "candidate_fields": {
+    "scientific_name": {
+      "value": "Iris savannarum Small",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130139-2",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=432668"
+      ],
+      "verification": "source_verified"
+    },
+    "common_names": {
+      "value": [
+        "Prairie iris",
+        "Savanna iris"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=432668",
+        "https://www.fnps.org/plant/iris-savannarum"
+      ],
+      "verification": "source_verified"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130139-2"
+      ],
+      "verification": "source_verified"
+    },
+    "synonyms": {
+      "value": [
+        "Iris hexagona var. savannarum",
+        "Phaeiris savannarum",
+        "Iris albispiritus",
+        "Iris kimballiae",
+        "Iris rivularis",
+        "Iris savannarum f. albispiritus",
+        "Iris savannarum var. kimballiae",
+        "Phaeiris albispiritus"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130139-2"
+      ],
+      "verification": "source_verified"
+    },
+    "habit": {
+      "value": "Rhizomatous herbaceous perennial with open colonies",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130139-2",
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+        "https://www.fnps.org/plant/iris-savannarum"
+      ],
+      "verification": "source_verified"
+    },
+    "native_range": {
+      "value": [
+        "Alabama",
+        "Florida",
+        "Georgia"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130139-2",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=432668"
+      ],
+      "verification": "source_verified"
+    },
+    "mature_garden_height": {
+      "value": {
+        "min": 3,
+        "max": 4
+      },
+      "units": "ft",
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum"
+      ],
+      "verification": "source_verified",
+      "context": "FNPS horticultural dimensions; another regional source reports 2–3+ ft."
+    },
+    "mature_garden_height_alternative": {
+      "value": "2–3+",
+      "units": "ft",
+      "source_urls": [
+        "https://www.flawildflowers.org/flower-friday-iris-savannarum/"
+      ],
+      "verification": "source_verified"
+    },
+    "mature_garden_spread": {
+      "value": {
+        "min": 0.5,
+        "max": 1
+      },
+      "units": "ft",
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum"
+      ],
+      "verification": "source_verified",
+      "context": "Individual garden plant; colony spread not quantified."
+    },
+    "flowering_stem_height": {
+      "value": {
+        "min": 30,
+        "max": 100
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified",
+      "context": "Converted from 3–10 dm."
+    },
+    "stem_branch_count": {
+      "value": 1,
+      "units": "count",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "stem_structure": {
+      "value": "Solid",
+      "units": null,
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "rhizome_diameter": {
+      "value": {
+        "min": 2,
+        "max": 2.5
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "rhizome_branching": {
+      "value": "Freely branches; open clumps",
+      "units": null,
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 60,
+        "max": 100
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "basal_leaf_width": {
+      "value": {
+        "min": 0.8,
+        "max": 2
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "basal_leaf_color": {
+      "value": "Bright green; sometimes glaucous",
+      "units": null,
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_shape": {
+      "value": "Swordlike, upright",
+      "units": null,
+      "source_urls": [
+        "https://www.flawildflowers.org/flower-friday-iris-savannarum/"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_arrangement": {
+      "value": "Basal leaves overlap at base",
+      "units": null,
+      "source_urls": [
+        "https://www.flawildflowers.org/flower-friday-iris-savannarum/"
+      ],
+      "verification": "source_verified"
+    },
+    "basal_leaf_phenology": {
+      "value": "Usually senesces soon after flowering",
+      "units": null,
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "stem_leaf_length": {
+      "value": {
+        "min": 15,
+        "max": 20
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "stem_leaf_shape": {
+      "value": "Elongated and tapering, linear",
+      "units": null,
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "flower_color": {
+      "value": [
+        "Blue",
+        "Blue-violet",
+        "White (white-flowered form)"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "flower_form": {
+      "value": "Three upright or outward-tilted petals, three broader downward-curving sepals; yellow markings on falls",
+      "units": null,
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+        "https://www.flawildflowers.org/flower-friday-iris-savannarum/"
+      ],
+      "verification": "source_verified"
+    },
+    "inflorescence_unit_flower_count": {
+      "value": {
+        "min": 1,
+        "max": 3
+      },
+      "units": "count",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "branch_unit_flower_count": {
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "units": "count",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 7,
+        "max": 8
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified",
+      "context": "Taxonomic description; regional source gives larger measurements."
+    },
+    "petal_length": {
+      "value": {
+        "min": 6,
+        "max": 7.5
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "floral_tube_length": {
+      "value": {
+        "min": 1.2,
+        "max": 1.5
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "flowering_season": {
+      "value": "Spring",
+      "units": null,
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum",
+        "https://www.flawildflowers.org/flower-friday-iris-savannarum/"
+      ],
+      "verification": "source_verified"
+    },
+    "fruit_type": {
+      "value": "Capsule",
+      "units": null,
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "fruit_shape": {
+      "value": "Ellipsoid with six raised ridges converging at the tip",
+      "units": null,
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 6,
+        "max": 10
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "fruit_color": {
+      "value": "Brown at maturity",
+      "units": null,
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum"
+      ],
+      "verification": "source_verified"
+    },
+    "fruit_season": {
+      "value": "Ripens by summer",
+      "units": null,
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_diameter": {
+      "value": {
+        "min": 8,
+        "max": 12
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_shape": {
+      "value": "Flattened, rounded to irregular",
+      "units": null,
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_color": {
+      "value": "Brown",
+      "units": null,
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_texture": {
+      "value": "Corky",
+      "units": null,
+      "source_urls": [
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830"
+      ],
+      "verification": "source_verified"
+    },
+    "light": {
+      "value": "Full sun to partial shade",
+      "units": null,
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum",
+        "https://www.flawildflowers.org/flower-friday-iris-savannarum/"
+      ],
+      "verification": "source_verified"
+    },
+    "water": {
+      "value": "Moist to wet freshwater soils; tolerates periodic inundation",
+      "units": null,
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum",
+        "https://www.flawildflowers.org/flower-friday-iris-savannarum/"
+      ],
+      "verification": "source_verified",
+      "context": "Qualitative cultivation; no numeric irrigation target."
+    },
+    "soil_texture": {
+      "value": [
+        "Sand",
+        "Loam",
+        "Organic substrate"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum"
+      ],
+      "verification": "source_verified"
+    },
+    "soil_ph": {
+      "value": "Acidic",
+      "units": null,
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum",
+        "https://www.flawildflowers.org/flower-friday-iris-savannarum/"
+      ],
+      "verification": "source_verified"
+    },
+    "soil_fertility": {
+      "value": "Rich",
+      "units": null,
+      "source_urls": [
+        "https://www.flawildflowers.org/flower-friday-iris-savannarum/"
+      ],
+      "verification": "source_verified"
+    },
+    "habitat": {
+      "value": [
+        "Marshes",
+        "Wet prairies",
+        "Swamp openings",
+        "Water margins"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum",
+        "https://www.flawildflowers.org/flower-friday-iris-savannarum/"
+      ],
+      "verification": "source_verified"
+    },
+    "saltwater_flood_tolerance": {
+      "value": "Not tolerant",
+      "units": null,
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum"
+      ],
+      "verification": "source_verified"
+    },
+    "propagation": {
+      "value": [
+        "Division",
+        "Seed"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://www.flawildflowers.org/flower-friday-iris-savannarum/"
+      ],
+      "verification": "source_verified"
+    },
+    "pollinators": {
+      "value": "Bees, notably bumblebees",
+      "units": null,
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum"
+      ],
+      "verification": "source_verified"
+    },
+    "hardiness_zones": {
+      "value": [
+        "8a",
+        "8b",
+        "9a",
+        "9b"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://www.fnps.org/plant/iris-savannarum"
+      ],
+      "verification": "source_verified",
+      "context": "FNPS Florida suitability, not global hardiness limits."
+    }
+  },
+  "notes": [
+    "Kew recognizes this species separately from Iris hexagona; do not merge the bare species names.",
+    "FNA description retrieved through World Flora Online; direct eFloras page inaccessible.",
+    "FNPS and Florida Wildflower Foundation horticultural observations are supplementary; dimensions differ by source. No simulation targets inferred."
+  ]
+}
