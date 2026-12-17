@@ -65,3 +65,15 @@
 - [Care menu](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-harvest.png) · [Inspect](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-inspect.png) · [Night](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-night.png) · [960x540](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-compact.png) — actual isolated fixture captures.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)
+
+## [2026-12-17T15:35:49Z · Peaceful pond palette rendered; publication awaiting approval](events/peaceful-water-palette-local-tested.json)
+
+- Local original captures: docs/ai-handoff/evidence/peaceful-water-92/day.png and night.png. No public artifact links exist until publication.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:39:46Z · Owner-approved peaceful water palette published in draft PR 100](events/peaceful-water-palette-approved-published.json)
+
+- [Approved day preview](https://github.com/jessicaleigh333/TheAllotment/blob/e7aa140/docs/ai-handoff/evidence/peaceful-water-92/day.png) · [Night](https://github.com/jessicaleigh333/TheAllotment/blob/e7aa140/docs/ai-handoff/evidence/peaceful-water-92/night.png) — actual original game captures.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
