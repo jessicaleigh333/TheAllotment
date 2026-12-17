@@ -3289,6 +3289,165 @@
           },
           "validation_limits": "No new engine code, rendering, tests, benchmark, registry mutation, paid API, Blender or merge. Numerical fixtures, camera and geometry choices are provisional."
         }
+      },
+      {
+        "comment_id": "7806908443",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7806908443",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Specify filament and anther instances, macro center and join diagnostics; reuse verified botanical master; no canonical job created.",
+        "pending": [
+          "No measured cultivar count, arrangement, filament curvature, anther lobes, pollen grains, color or surface texture; pistil, stigma, receptacle and calyx not supplied by this handoff.",
+          "Petaloid stamen variant noted in source but not modeled or assigned frequency; requires cultivar reference and owner review.",
+          "No verified tangent/texture detail, actual engine screenshots, compilation, integration, performance or LOD benchmark."
+        ],
+        "checkpoint_key": "art:7806908443:prunus_x_yedoensis_akebono:stamen-poses-v1",
+        "art_spec_comment_id": "7807268192",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7807268192",
+        "candidate_spec": {
+          "key": "art:7806908443:prunus_x_yedoensis_akebono:stamen-poses-v1",
+          "engine_comment_id": 7806908443,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "registry_status": "Unverified; no new registry entry; reconcile Daybreak/Amerika aliases.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7805360272,
+            7805819276,
+            7803767092
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "Cultivar habit, pink to white spring flowers before leaves, single/double/semi-double variation"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar habit, soft pink single flowers with variant reports; aliases"
+            },
+            {
+              "url": "https://trees.stanford.edu/ENCYC/PRUNUSyeo.htm",
+              "scope": "Cultivar-specific observation of occasional reduced petal-like stamen in flower center; not a universal frequency model"
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "Cultivar bud and mature flower coloration"
+            }
+          ],
+          "documented": {
+            "habit": "Deciduous, rounded upright when young and spreading when older; gray lenticellate bark; NC State height 25–35 ft and width 25–40 ft.",
+            "flower": "Soft pink fading to white, prior to foliage; single form reported by OSU with double/semi-double reports acknowledged. Stanford observes occasional reduced petal-like stamen; no measured cultivar stamen count or dimensions verified.",
+            "stamen_count": null,
+            "filament_length_m": null,
+            "anther_dimensions_m": null,
+            "anther_color_calibrated": null,
+            "petaloid_frequency": null
+          },
+          "modeled": {
+            "engine_status": "Candidate issue-comment code only; no compiled, implemented or tested feature verified.",
+            "tree_size_m": [
+              9,
+              9
+            ],
+            "flower_profile": "Single-form illustrative existing radial petal model; retain variant uncertainty.",
+            "diagnostic_fixture": {
+              "count": 4,
+              "ring_m": 0.001,
+              "height_m": 0.004,
+              "lean_m": 0.002,
+              "filament_diameter_m": 0.0002,
+              "anther_size_m": [
+                0.0005,
+                0.001,
+                0.0005
+              ],
+              "phase_rad": 0
+            },
+            "illustrative_center_profile": {
+              "count": 24,
+              "ring_m": 0.0015,
+              "height_m": 0.006,
+              "lean_m": 0.003,
+              "filament_diameter_m": 0.00015,
+              "anther_size_m": [
+                0.0006,
+                0.001,
+                0.0005
+              ],
+              "phase_rad": 0.12,
+              "palette_srgb": {
+                "filament": "#F6E9E1",
+                "anther": "#D9B55D"
+              },
+              "note": "24 and all dimensions/colors are artistic placeholders; never use as botanical record or assert actual cultivar appearance. Omit until reviewed if needed."
+            },
+            "geometry": "Flower XY plane +Z outward; centered unit cylinder +Y longitudinal and unit sphere scaled into ellipsoid. Pair matching stable slots. Compose flower_world once; lower anther pole contacts filament tip. Two reusable geometry/material batches; no node per stamen. No change to pollen, fruit, harvest, save or biological clock. Distant LOD omission only after visual review."
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7806908443_stamen_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter view, whole crown and trunk, 10% framing margin, diffuse neutral spring daylight key/fill, fixed exposure; reuse approved master if available."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7806908443_stamen_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "100 mm equivalent macro, oblique 25 degrees from flower normal, frame complete corolla and center, native detail, neutral gray backdrop, soft raking key and diffuse fill, focus stack if available; no artificial scale bar. Use separately reviewed detailed geometry, not four-rod fixture as catalog image."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7806908443_stamen_join_diag_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic front and side contact sheet; locked diffuse lighting and scale; overlay actual base, tip, lower pole and slot index in diagnostic only; four-slot fixture plus zero/negative lean cases, transformed parent; clean copy."
+            }
+          ],
+          "acceptance": [
+            "Expected fixture slot 0 base (.001,0,0), tip (.003,0,.004); cylinder endpoints map to base and tip, anther negative-Y pole maps to tip; filament length sqrt(.004²+.002²), positive determinants. Point contact may look fragile at macro; inspect silhouette and no visible gap; no hidden geometry changes to engine.",
+            "Check identical builds, phase wrap, count=1, negative lean with ring+lean>=0, transformed parent composed once; reject count 0/129, nonfinite input, zero height/diameter/anther axis and negative tip radius. These are proposed tests only.",
+            "At native 1:1 inspect center/petal intersection, aliasing, excessive gloss, floating heads and symmetry; preserve pistil and other floral organs in reviewed master; do not imply their absence from simplified runtime mesh."
+          ],
+          "gaps": [
+            "No measured cultivar count, arrangement, filament curvature, anther lobes, pollen grains, color or surface texture; pistil, stigma, receptacle and calyx not supplied by this handoff.",
+            "Petaloid stamen variant noted in source but not modeled or assigned frequency; requires cultivar reference and owner review.",
+            "No verified tangent/texture detail, actual engine screenshots, compilation, integration, performance or LOD benchmark."
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "reference_photos": "Reference only; no copying absent verified license/permission.",
+            "zoom": "Native 4096 PNG master, retain originals and 1:1 inspection; no invented detail from upscaling.",
+            "record_on_import": [
+              "creator",
+              "generator/version",
+              "seed",
+              "mesh/texture source and license",
+              "checksum",
+              "native dimensions",
+              "render settings",
+              "engine commit"
+            ],
+            "master_reuse": "Reuse approved master rather than duplicate plant record."
+          },
+          "community_review": {
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "submission": "Private owner review, sources and asset provenance required; explicit owner approval before integration or publication.",
+            "auto_publication": false,
+            "scientific_records": "read-only"
+          },
+          "validation_limits": "Static specification only. No new engine code, images, tests, benchmark, registry changes, paid API, Blender or merges. Numerical fixture and illustrative profile, palette and cameras are artistic choices."
+        }
       }
     ]
   },
