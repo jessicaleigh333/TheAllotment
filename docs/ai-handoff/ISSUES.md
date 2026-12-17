@@ -185,3 +185,10 @@
 - Broader beta/native Windows and integration acceptance remain tracked separately.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:44:36Z · Terrain, ponds, compact care and approved water palette verified merged into main](events/terrain-pond-care-palette-merged.json)
+
+- Native Windows install/update/interruption/rollback, final beta playthrough, representative hardware performance and physical accessibility acceptance remain open.
+- Water remains bounded visual basins, not hydrology; streams/waterfalls, approved soil bands and winter propagation are separate work.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)

@@ -261,3 +261,13 @@
 - PASS — local handoff validation and whitespace checks. GitHub CI status is tracked on PR #100.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:44:36Z · Terrain, ponds, compact care and approved water palette verified merged into main](events/terrain-pond-care-palette-merged.json)
+
+- PASS — both final-head Master item catalog and AI handoff workflows for every PR #97 through #100.
+- PASS — verified all four PRs closed/merged via GitHub; source heads reachable from fetched origin/main.
+- PASS — git diff --exit-code 52f003f f294308: exact tree match, including code and data.
+- Existing final-stack evidence includes 20 Godot suites plus care/pond/terrain separate-process restarts, official creator acceptance and 48 Python tests; this integration reuses that evidence, not a newly claimed runtime rerun.
+- PASS — local generated handoff validation and whitespace checks for the merged-status update.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)
