@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 193,
+  "record_count": 194,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -41099,6 +41099,242 @@
       "branching_pattern": "One to two flowering stem branches; many-branched rhizomes",
       "fruit_type": "Rounded three-angled capsule",
       "flowering_season": "July–August (North American flora)"
+    },
+    {
+      "id": "species-iris-missouriensis",
+      "scientific_name": "Iris missouriensis",
+      "name": "Rocky Mountain iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438880-1",
+        "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=west&isprofile=0&taxonid=281159",
+        "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?noTransfer=1&sciname=Iris+missouriensis",
+        "https://burkeherbarium.org/waflora/checklist.php?Taxon=Iris+missouriensis"
+      ],
+      "evidence_note": "Research only; garden dimensions converted from feet to metres, wild measurements kept in pending research. Regional moisture observations are not irrigation coefficients. Missouri Botanical Garden indexed profile was accessible although direct opening failed. No runtime approval.",
+      "environment": {
+        "light": "Full sun to partial shade",
+        "soil": "Well-drained soil; avoid stagnant conditions in cultivation",
+        "ph_range": null,
+        "water": "Medium to wet; consistent moisture spring through six weeks after flowering",
+        "hardiness_zones": [
+          "3",
+          "8"
+        ]
+      },
+      "growth": {
+        "mature_height_m": [
+          0.3048,
+          0.6096
+        ],
+        "mature_width_m": [
+          0.2286,
+          0.3048
+        ],
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438880-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/name": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?noTransfer=1&sciname=Iris+missouriensis",
+          "source_name": "E-Flora BC, University of British Columbia",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438880-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438880-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438880-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/habit": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?noTransfer=1&sciname=Iris+missouriensis",
+          "source_name": "E-Flora BC, University of British Columbia",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+          "source_name": "University of Washington Burke Herbarium (Flora of North America treatment)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+          "source_name": "University of Washington Burke Herbarium (Flora of North America treatment)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/leaf_color": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+          "source_name": "University of Washington Burke Herbarium (Flora of North America treatment)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/leaf_shape": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+          "source_name": "University of Washington Burke Herbarium (Flora of North America treatment)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+          "source_name": "University of Washington Burke Herbarium (Flora of North America treatment)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+          "source_name": "University of Washington Burke Herbarium (Flora of North America treatment)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+          "source_name": "University of Washington Burke Herbarium (Flora of North America treatment)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+          "source_name": "University of Washington Burke Herbarium (Flora of North America treatment)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+          "source_name": "University of Washington Burke Herbarium (Flora of North America treatment)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=west&isprofile=0&taxonid=281159",
+          "source_name": "Missouri Botanical Garden Plant Finder (indexed profile)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed horticultural profile; garden ranges not runtime targets."
+        },
+        "/environment/light": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=west&isprofile=0&taxonid=281159",
+          "source_name": "Missouri Botanical Garden Plant Finder (indexed profile)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed horticultural profile; garden ranges not runtime targets."
+        },
+        "/environment/soil": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=west&isprofile=0&taxonid=281159",
+          "source_name": "Missouri Botanical Garden Plant Finder (indexed profile)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed horticultural profile; garden ranges not runtime targets."
+        },
+        "/environment/water": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=west&isprofile=0&taxonid=281159",
+          "source_name": "Missouri Botanical Garden Plant Finder (indexed profile)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed horticultural profile; garden ranges not runtime targets."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=west&isprofile=0&taxonid=281159",
+          "source_name": "Missouri Botanical Garden Plant Finder (indexed profile)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed horticultural profile; garden ranges not runtime targets."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=west&isprofile=0&taxonid=281159",
+          "source_name": "Missouri Botanical Garden Plant Finder (indexed profile)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed horticultural profile; garden ranges not runtime targets."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?basic=west&isprofile=0&taxonid=281159",
+          "source_name": "Missouri Botanical Garden Plant Finder (indexed profile)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed horticultural profile; garden ranges not runtime targets."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Dielsiris missouriensis",
+        "Limniris missouriensis",
+        "Dielsiris arizonica",
+        "Dielsiris pariensis",
+        "Dielsiris pelogonus",
+        "Iris arizonica",
+        "Iris haematophylla var. valametica",
+        "Iris longipetala var. montana",
+        "Iris missouriensis f. alba",
+        "Iris missouriensis var. albiflora",
+        "Iris missouriensis f. angustispatha",
+        "Iris missouriensis var. arizonica",
+        "Iris missouriensis var. pelogonus",
+        "Iris missuriensis",
+        "Iris montana",
+        "Iris pariensis",
+        "Iris pelogonus",
+        "Iris tolmieana"
+      ],
+      "native_range": "Western Canada, western and west-central USA, northeastern Mexico",
+      "habit": "Rhizomatous perennial herb",
+      "leaf_length_m": [
+        0.45,
+        0.6
+      ],
+      "leaf_width_m": [
+        0.003,
+        0.012
+      ],
+      "leaf_color": "Light green with waxy bloom",
+      "leaf_shape": "Linear, pointed",
+      "leaf_arrangement": "Predominantly basal, with 2–3 stem leaves",
+      "flower_color": "Blue, lavender or white; darker violet veins",
+      "flower_shape": "Broad recurved outer segments with pale basal markings; narrow inner segments",
+      "branching_pattern": "Stems unbranched or with 1–2 branches; freely branching rhizomes",
+      "fruit_type": "Six-ridged capsule",
+      "flowering_season": "May–June (Missouri Botanical Garden cultivation profile)"
     }
   ]
 }
