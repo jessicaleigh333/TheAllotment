@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 190,
+  "record_count": 191,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -40509,6 +40509,224 @@
       "flower_shape": "Large pendant flowers",
       "fruit_type": "Capsule tapering at both ends",
       "flowering_season": "April–May in Louisiana"
+    },
+    {
+      "id": "species-iris-hexagona",
+      "scientific_name": "Iris hexagona",
+      "name": "Dixie iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/438698-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "evidence_note": "Research only. Kew and FNA use a narrower native range than NC State's distribution list. NC State narrative and structured mature height/spread disagree; preserve both in pending research and leave mature dimensions unset. Rare wetland taxon; no wild collection or gameplay/shop approval.",
+      "environment": {
+        "light": "Full sun preferred; some shade tolerated",
+        "soil": "Organic-rich acidic soil",
+        "ph_range": "Acidic (below pH 6, extension category)",
+        "water": "Moist to wet; tolerates shallow standing water",
+        "hardiness_zones": [
+          "7a",
+          "7b",
+          "8a",
+          "8b",
+          "9a",
+          "9b"
+        ]
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": [
+        "rhizome division"
+      ],
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/438698-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/438698-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/438698-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/438698-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/habit": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/name": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-hexagona/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/leaf_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-hexagona/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/propagation": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-hexagona/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-hexagona/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-hexagona/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-hexagona/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-hexagona/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-hexagona/",
+          "source_name": "NC State Extension Gardener Plant Toolbox",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Limniris hexagona",
+        "Phaeiris hexagona"
+      ],
+      "native_range": "Eastern South Carolina to northern Florida",
+      "habit": "Erect rhizomatous perennial forming dispersed colonies",
+      "natural_habitat": "Wetland edges and low roadsides",
+      "leaf_length_m": [
+        0.8,
+        0.9
+      ],
+      "leaf_width_m": [
+        0.02,
+        0.03
+      ],
+      "leaf_shape": "Narrow lance-shaped, entire margin",
+      "leaf_arrangement": "Upright basal foliage with 1–2 stem leaves",
+      "flower_color": "Blue to violet; rarely white",
+      "flower_shape": "Spreading falls with yellow signal and narrower erect standards",
+      "branching_pattern": "Solid flowering stems with 1–2 branches; rhizome branches originate from older buds behind growing tip",
+      "fruit_type": "Six-sided capsule",
+      "flowering_season": "April–May"
     }
   ]
 }
