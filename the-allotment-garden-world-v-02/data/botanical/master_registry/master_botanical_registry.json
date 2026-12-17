@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1043,
-  "unique_id_count": 1025,
+  "source_record_rows": 1044,
+  "unique_id_count": 1026,
   "records": [
     {
       "plant_id": "apple",
@@ -45201,6 +45201,54 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only. Kew recognizes Iris savannarum separately from I. hexagona. Regional mature dimensions differ; left unset pending review. Regional horticultural observations are not runtime coefficients."
+      }
+    },
+    {
+      "plant_id": "species-iris-setosa",
+      "name": "Bristle-pointed iris",
+      "scientific_name": "Iris setosa",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/439084-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=43195&source=to_print"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. Kew recognizes Iris setosa and Iris hookeri as separate species; historical I. setosa var. canadensis belongs to I. hookeri. RHS UK cultivated dimensions are source observations, not simulation targets. Wild wetland habitat and garden drainage guidance are distinct. Leaf length omitted due to questionable indexed flora units."
       }
     }
   ]
