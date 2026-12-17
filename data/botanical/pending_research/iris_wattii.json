@@ -1,0 +1,428 @@
+{
+  "scientific_name": "Iris wattii",
+  "status": "pending_registry_match",
+  "research_date": "2026-12-17",
+  "modeled_values": {},
+  "fields": {
+    "scientific_name": {
+      "value": "Iris wattii",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439258-1",
+      "verification": "verified_source",
+      "context": "accepted"
+    },
+    "authority": {
+      "value": "Baker ex Hook.f.",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439258-1",
+      "verification": "verified_source",
+      "context": "accepted"
+    },
+    "synonyms": {
+      "value": [
+        "Evansia wattii"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439258-1",
+      "verification": "verified_source",
+      "context": "homotypic"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439258-1",
+      "verification": "verified_source",
+      "context": "taxonomy"
+    },
+    "common_name": {
+      "value": "bamboo iris",
+      "unit": null,
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "shared common name with I. confusa; not an identity key"
+    },
+    "habit": {
+      "value": "Herbaceous rhizomatous perennial",
+      "unit": null,
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "garden"
+    },
+    "mature_height": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "ft",
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "garden"
+    },
+    "mature_spread": {
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "ft",
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "garden"
+    },
+    "hardiness": {
+      "value": {
+        "min": 8,
+        "max": 10
+      },
+      "unit": "USDA zone",
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "garden"
+    },
+    "light": {
+      "value": [
+        "full sun",
+        "partial shade"
+      ],
+      "unit": null,
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "garden"
+    },
+    "water": {
+      "value": "Moderate; evenly moist",
+      "unit": null,
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "garden"
+    },
+    "soil": {
+      "value": "Rich, well drained",
+      "unit": null,
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "garden"
+    },
+    "winter_moisture_risk": {
+      "value": "Root rot possible in wet winter conditions",
+      "unit": null,
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "garden"
+    },
+    "rhizome_growth": {
+      "value": "Creeping; forms colonies",
+      "unit": null,
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "garden"
+    },
+    "garden_bloom_months": {
+      "value": [
+        4,
+        5
+      ],
+      "unit": "month",
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "garden"
+    },
+    "garden_flower_color": {
+      "value": "Lavender-blue with white crests and orange-yellow spots",
+      "unit": null,
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "garden"
+    },
+    "flowers_per_branched_stalk": {
+      "value": {
+        "min": 40,
+        "max": 50
+      },
+      "unit": "count",
+      "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+      "verification": "verified_source",
+      "context": "garden"
+    },
+    "native_range": {
+      "value": [
+        "Assam",
+        "south-central China",
+        "Myanmar",
+        "Tibet"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439258-1",
+      "verification": "verified_source",
+      "context": "native"
+    },
+    "rhizome_diameter": {
+      "value": 1,
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "approximate wild description"
+    },
+    "stem_height": {
+      "value": {
+        "min": 50,
+        "max": 100
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild stem, not total height"
+    },
+    "stem_width": {
+      "value": {
+        "min": 1,
+        "max": 1.5
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "stem_form": {
+      "value": "Flattened, with conspicuous old leaf scars",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "leaf_arrangement": {
+      "value": "Terminal fan",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "leaves_per_fan": {
+      "value": {
+        "min": 10
+      },
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "leaf_shape": {
+      "value": "Broad swordlike blade, tapering to a point",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "leaf_color": {
+      "value": "Yellow-green",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "leaf_length": {
+      "value": {
+        "min": 50,
+        "max": 70
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "leaf_width": {
+      "value": {
+        "min": 5,
+        "max": 7
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "leaf_veins": {
+      "value": 10,
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "approximate"
+    },
+    "flowering_stem_branches": {
+      "value": {
+        "min": 5,
+        "max": 7
+      },
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "short distal branches"
+    },
+    "flowering_stem_length": {
+      "value": {
+        "min": 30,
+        "max": 50,
+        "exceptional_max": 100
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "flower_diameter": {
+      "value": {
+        "min": 7.5,
+        "max": 8
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "flower_color": {
+      "value": "Blue-violet",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "flower_form": {
+      "value": "Crested; broad obovate outer segments with wavy edges, narrower spreading inner segments",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "outer_segment_length": {
+      "value": {
+        "min": 4.5,
+        "max": 6
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "outer_segment_width": {
+      "value": {
+        "min": 2.4,
+        "max": 4
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "inner_segment_length": {
+      "value": {
+        "min": 3.5,
+        "max": 4
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "inner_segment_width": {
+      "value": {
+        "min": 1,
+        "max": 1.3
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "fruit_type": {
+      "value": "Cylindrical capsule with a short point, not beaked",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 2.8,
+        "max": 4.5
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "fruit_width": {
+      "value": {
+        "min": 1.3,
+        "max": 1.5
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "seed_color": {
+      "value": "Brown",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "seed_shape": {
+      "value": "Semicircular",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "wild_bloom_months": {
+      "value": [
+        4
+      ],
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "China flora"
+    },
+    "wild_fruit_months": {
+      "value": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "China flora"
+    },
+    "habitat": {
+      "value": [
+        "grassland near woodland edges",
+        "wet riverbanks"
+      ],
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "elevation": {
+      "value": {
+        "min": 1800,
+        "max": 2200
+      },
+      "unit": "m",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    },
+    "chromosome_count": {
+      "value": 30,
+      "unit": "2n",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+      "verification": "verified_source",
+      "context": "wild"
+    }
+  },
+  "notes": [
+    "Keep garden measurements separate from wild morphology. Common name is shared with Iris confusa; match scientific names only.",
+    "No quantitative irrigation, pH or seed dimensions inferred."
+  ]
+}
