@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1039,
-  "unique_id_count": 1021,
+  "source_record_rows": 1040,
+  "unique_id_count": 1022,
   "records": [
     {
       "plant_id": "apple",
@@ -45006,6 +45006,56 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Institutional botanical descriptions; owner review pending."
+      }
+    },
+    {
+      "plant_id": "species-iris-giganticaerulea",
+      "name": "Giant blue iris",
+      "scientific_name": "Iris giganticaerulea",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130075-2",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702",
+        "https://www.wildflower.org/plants/result.php?id_plant=IRGI",
+        "https://warcapps.usgs.gov/PlantID/Species/Details/678",
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.1286886/Iris_giganticaerulea",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=43208&source=to_print"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only; NatureServe GX assessment is unresolved against USGS occurrence data and Wildflower Center account. Do not approve wild availability or gameplay until taxon concept is reviewed. Source-specific leaf dimensions and additional synonym leads in pending research."
       }
     }
   ]
