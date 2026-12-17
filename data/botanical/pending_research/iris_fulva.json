@@ -1,0 +1,338 @@
+{
+  "Iris fulva": {
+    "scientific_name": "Iris fulva",
+    "research_date": "2026-12-17",
+    "status": "pending_research",
+    "registry_match_status": "unmatched_at_intake",
+    "fields": {
+      "scientific_name": {
+        "value": "Iris fulva",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438620-1",
+        "verification": "source_verified"
+      },
+      "authority": {
+        "value": "Ker Gawl.",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438620-1",
+        "verification": "source_verified"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438620-1",
+        "verification": "source_verified"
+      },
+      "synonyms": {
+        "value": [
+          "Limniris fulva",
+          "Neubeckia fulva",
+          "Phaeiris fulva",
+          "Iris cupraea",
+          "Iris ecristata",
+          "Iris fulva f. fulvaurea",
+          "Iris fulvaurea",
+          "Iris rubescens"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438620-1",
+        "verification": "source_verified"
+      },
+      "common_names": {
+        "value": [
+          "copper iris"
+        ],
+        "source_url": "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+        "verification": "source_verified"
+      },
+      "habit": {
+        "value": "Rhizomatous herbaceous perennial",
+        "source_url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/container-gardening-with-native-plants/mibextid/zxz2cz",
+        "verification": "source_verified",
+        "context": "Rhizome confirmed by FNA"
+      },
+      "native_range": {
+        "value": [
+          "Alabama",
+          "Arkansas",
+          "Illinois",
+          "Kentucky",
+          "Louisiana",
+          "Mississippi",
+          "Missouri",
+          "Tennessee"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438620-1",
+        "verification": "source_verified"
+      },
+      "mature_height": {
+        "value": [
+          2,
+          3
+        ],
+        "source_url": "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+        "verification": "source_verified",
+        "unit": "ft",
+        "context": "Missouri field guide"
+      },
+      "mature_spread": {
+        "value": [
+          1,
+          2
+        ],
+        "source_url": "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+        "verification": "source_verified",
+        "unit": "ft"
+      },
+      "stem_length": {
+        "value": [
+          30,
+          90
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "cm",
+        "context": "Converted from dm"
+      },
+      "stem_branch_count": {
+        "value": [
+          0,
+          2
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "count",
+        "context": "Usually unbranched"
+      },
+      "rhizome_diameter": {
+        "value": [
+          1.5,
+          2
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "rhizome_branching": {
+        "value": "Compact, extensively branched",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified"
+      },
+      "basal_leaf_length": {
+        "value": [
+          60,
+          100
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "cm",
+        "context": "Converted from dm"
+      },
+      "basal_leaf_width": {
+        "value": [
+          1.5,
+          2.5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "stem_leaf_length": {
+        "value": [
+          45,
+          60
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "cm",
+        "context": "Converted from dm"
+      },
+      "leaf_shape": {
+        "value": "Narrow swordlike blades, curving toward tips",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified"
+      },
+      "leaf_arrangement": {
+        "value": "Basal leaves and stem leaves below branches",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified"
+      },
+      "leaf_color": {
+        "value": "Bright green",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified"
+      },
+      "leaf_venation": {
+        "value": "Weakly ribbed",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified"
+      },
+      "flower_color": {
+        "value": [
+          "copper",
+          "reddish brown"
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified"
+      },
+      "flower_color_variants": {
+        "value": [
+          "yellow"
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "context": "Yellow form historically called forma fulvaurea"
+      },
+      "flower_form": {
+        "value": "Beardless, three broad outer segments descending or spreading and three narrower inner segments",
+        "source_url": "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+        "verification": "source_verified"
+      },
+      "flowering_months": {
+        "value": [
+          4,
+          5,
+          6
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "month"
+      },
+      "flowers_per_inflorescence_unit": {
+        "value": [
+          1,
+          2
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "count"
+      },
+      "floral_tube_length": {
+        "value": [
+          2,
+          2.5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "sepal_length": {
+        "value": [
+          4.5,
+          5.5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "petal_length": {
+        "value": [
+          4,
+          5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "petal_width": {
+        "value": [
+          1.5,
+          2
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "fruit_type": {
+        "value": "Elongated capsule, six ribs, green at seed maturity",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified"
+      },
+      "fruit_length": {
+        "value": [
+          4.5,
+          8
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "fruit_width": {
+        "value": 2.5,
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "seed_length": {
+        "value": [
+          10,
+          15
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified",
+        "unit": "mm"
+      },
+      "seed_shape": {
+        "value": "Irregular and flat",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified"
+      },
+      "seed_texture": {
+        "value": "Corky",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified"
+      },
+      "seed_arrangement": {
+        "value": "Two rows in each locule",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified"
+      },
+      "light": {
+        "value": [
+          "full sun",
+          "partial shade"
+        ],
+        "source_url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/container-gardening-with-native-plants/mibextid/zxz2cz",
+        "verification": "source_verified"
+      },
+      "water": {
+        "value": "Medium to wet; consistently moist",
+        "source_url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/container-gardening-with-native-plants/mibextid/zxz2cz",
+        "verification": "source_verified"
+      },
+      "soil": {
+        "value": "Fertile and slightly acidic",
+        "source_url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/container-gardening-with-native-plants/mibextid/zxz2cz",
+        "verification": "source_verified"
+      },
+      "natural_habitat": {
+        "value": "Wet lowlands, swamps, pond margins and shallow water",
+        "source_url": "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+        "verification": "source_verified"
+      },
+      "pollinator_attraction": {
+        "value": [
+          "butterflies",
+          "hummingbirds"
+        ],
+        "source_url": "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+        "verification": "source_verified"
+      },
+      "hybridization": {
+        "value": [
+          {
+            "partner": "Iris brevicaulis",
+            "hybrid": "Iris × fulvala"
+          },
+          {
+            "partner": "Iris giganticaerulea",
+            "hybrid": "Iris × vinicolor"
+          },
+          {
+            "partner": "Iris savannarum",
+            "hybrid": "Iris × cacique"
+          }
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+        "verification": "source_verified"
+      }
+    },
+    "modeled_values": {}
+  }
+}
