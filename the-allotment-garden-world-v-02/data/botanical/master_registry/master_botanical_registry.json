@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1029,
-  "unique_id_count": 1011,
+  "source_record_rows": 1030,
+  "unique_id_count": 1012,
   "records": [
     {
       "plant_id": "apple",
@@ -44503,6 +44503,54 @@
         "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719",
         "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=20430",
         "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=43231"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Institutional botanical descriptions; owner review pending."
+      }
+    },
+    {
+      "plant_id": "species-iris-purdyi",
+      "name": "Purdy's iris",
+      "scientific_name": "Iris purdyi",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/130124-2",
+        "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428718"
       ],
       "duplicate_source_count": 0,
       "artwork": {
