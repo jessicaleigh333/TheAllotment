@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1031,
-  "unique_id_count": 1013,
+  "source_record_rows": 1033,
+  "unique_id_count": 1015,
   "records": [
     {
       "plant_id": "apple",
@@ -44597,6 +44597,100 @@
       "reference_urls": [
         "https://powo.science.kew.org/taxon/130111-2",
         "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Institutional botanical descriptions; owner review pending."
+      }
+    },
+    {
+      "plant_id": "species-iris-bracteata",
+      "name": "Siskiyou iris",
+      "scientific_name": "Iris bracteata",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/438433-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "https://oregonflora.org/taxa/index.php?taxon=5736"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Institutional botanical descriptions; owner review pending."
+      }
+    },
+    {
+      "plant_id": "species-iris-macrosiphon",
+      "name": "Bowltube iris",
+      "scientific_name": "Iris macrosiphon",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+        "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "https://www.ncbi.nlm.nih.gov/bioproject/777183"
       ],
       "duplicate_source_count": 0,
       "artwork": {

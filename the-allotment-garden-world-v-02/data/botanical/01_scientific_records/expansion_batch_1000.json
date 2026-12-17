@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 180,
+  "record_count": 182,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -38495,6 +38495,342 @@
           "classification": "academically_verified",
           "accessed": "2026-12-17",
           "scope_note": "Basal leaf measurements converted to metres."
+        }
+      }
+    },
+    {
+      "id": "species-iris-bracteata",
+      "scientific_name": "Iris bracteata",
+      "name": "Siskiyou iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/438433-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "https://oregonflora.org/taxa/index.php?taxon=5736"
+      ],
+      "evidence_note": "Accepted name and Kew synonyms checked against main and review registry and expansion. Stalk heights are not mature dimensions; see pending research for source-specific values. Habitat observations are not calibrated garden targets.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": [],
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Iris tenax subsp. bracteata",
+        "Limniris bracteata"
+      ],
+      "native_range": "Southern Oregon to northern California",
+      "natural_habitat": "Shaded woodland, particularly ponderosa pine",
+      "habit": "Rhizomatous geophyte",
+      "leaf_length_m": [
+        0.4,
+        0.6
+      ],
+      "leaf_width_m": [
+        0.008,
+        0.01
+      ],
+      "leaf_arrangement": "Basal fans; overlapping, clasping stem leaves",
+      "leaf_color": "Glossy green, paler on the opposite fan side; pink or red base",
+      "flowering_season": "May–June (April–June in Flora of Oregon)",
+      "flower_color": "Cream to buff yellow; deeper yellow signal with purple or brown veins",
+      "flower_shape": "Funnel-shaped tube; obovate-lanceolate sepals and narrow oblanceolate petals",
+      "branching_pattern": "Unbranched aerial stem",
+      "fruit_type": "Barrel-shaped capsule",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/438433-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/438433-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/438433-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/438433-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/438433-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/name": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/leaf_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+          "source_name": "OregonFlora / Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Basal leaf dimensions converted to metres."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Basal leaf dimensions converted to metres."
+        }
+      }
+    },
+    {
+      "id": "species-iris-macrosiphon",
+      "scientific_name": "Iris macrosiphon",
+      "name": "Bowltube iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+        "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "https://www.ncbi.nlm.nih.gov/bioproject/777183"
+      ],
+      "evidence_note": "Accepted name and Kew synonyms checked against main and review registry and expansion. Stalk heights are not mature dimensions; see pending research for source-specific values. Habitat observations are not calibrated garden targets.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": [],
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Limniris macrosiphon",
+        "Iris amabilis",
+        "Iris californica",
+        "Iris macrosiphon var. elata"
+      ],
+      "native_range": "California",
+      "natural_habitat": "Sunny hillsides, meadows and roadsides",
+      "habit": "Rhizomatous geophyte",
+      "leaf_length_m": [
+        0.3,
+        0.4
+      ],
+      "leaf_width_m": [
+        0.004,
+        0.006
+      ],
+      "leaf_arrangement": "Basal blades longer than stalk; one or two stem leaves",
+      "leaf_color": "Light green, glaucous",
+      "flowering_season": "April–June",
+      "flower_color": "Indigo, purple, lavender, white, cream or yellow",
+      "flower_shape": "Long floral tube; three sepals, three petals and three petaloid style branches",
+      "branching_pattern": "Unbranched aerial stem; many-branched rhizomes",
+      "fruit_type": "Oblong to ovoid capsule, slightly three-angled",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/name": {
+          "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+          "source_name": "Flora of North America via NEON Biorepository",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/natural_habitat": {
+          "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+          "source_name": "Flora of North America via NEON Biorepository",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+          "source_name": "Flora of North America via NEON Biorepository",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/leaf_color": {
+          "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+          "source_name": "Flora of North America via NEON Biorepository",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+          "source_name": "Flora of North America via NEON Biorepository",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+          "source_name": "Flora of North America via NEON Biorepository",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+          "source_name": "Flora of North America via NEON Biorepository",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+          "source_name": "Flora of North America via NEON Biorepository",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://www.ncbi.nlm.nih.gov/bioproject/777183",
+          "source_name": "California Conservation Genomics Project, NCBI",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+          "source_name": "Flora of North America via NEON Biorepository",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Basal leaf dimensions converted to metres."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+          "source_name": "Flora of North America via NEON Biorepository",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Basal leaf dimensions converted to metres."
         }
       }
     }
