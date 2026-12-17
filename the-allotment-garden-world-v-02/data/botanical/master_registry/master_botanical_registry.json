@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1040,
-  "unique_id_count": 1022,
+  "source_record_rows": 1041,
+  "unique_id_count": 1023,
   "records": [
     {
       "plant_id": "apple",
@@ -45056,6 +45056,56 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only; NatureServe GX assessment is unresolved against USGS occurrence data and Wildflower Center account. Do not approve wild availability or gameplay until taxon concept is reviewed. Source-specific leaf dimensions and additional synonym leads in pending research."
+      }
+    },
+    {
+      "plant_id": "species-iris-nelsonii",
+      "name": "Abbeville red iris",
+      "scientific_name": "Iris × nelsonii",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/130112-2",
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+        "https://warcapps.usgs.gov/PlantID/Species/Details/1883",
+        "https://pubmed.ncbi.nlm.nih.gov/30139150/",
+        "https://www.nature.com/articles/hdy201262",
+        "https://www.ipni.org/n/130112-2"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only; Kew accepts a hybrid taxon, primary literature treats it as a stabilized hybrid species. Rare wetland plant; no wild collection or shop/gameplay approval. Pending research includes source conflicts."
       }
     }
   ]
