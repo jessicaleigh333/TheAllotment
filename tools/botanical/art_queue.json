@@ -5157,6 +5157,196 @@
           },
           "limits": "No render, test, engine code, scientific record update, purchase or merge performed."
         }
+      },
+      {
+        "comment_id": "7823894825",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7823894825",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Exterior hair-root sampling and proposed microfilament macro artwork; whole-tree and diagnostic masters; no canonical job created.",
+        "pending": [
+          "No cultivar micrograph measurements, hair density, length, diameter, pigmentation, distribution gradients or gland/hair distinction verified; values are preview choices only.",
+          "Actual organ meshes, normals, UVs, vein and hair materials, hair topology and performance unknown. Normal interpolation is not proof of exterior orientation; duplicate triangles bias sampling.",
+          "No render, compilation, runtime tests, collision checks, wind simulation or LOD integration executed; root sampler does not generate strands."
+        ],
+        "checkpoint_key": "art:7823894825:prunus_x_yedoensis_akebono:exterior-hair-roots-v1",
+        "art_spec_comment_id": "7824390866",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7824390866",
+        "candidate_spec": {
+          "key": "art:7823894825:prunus_x_yedoensis_akebono:exterior-hair-roots-v1",
+          "engine_comment_id": 7823894825,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases, no new plant record",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7810128175,
+            7812026690,
+            7813808145,
+            7820916103,
+            7822465909,
+            7823060300
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "species organ surface hair distribution and dimensions"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar spreading habit, flower form variability"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar pre-leaf bloom, pink fading toward white"
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "cultivar mature flower retains trace of pink"
+            }
+          ],
+          "documented": {
+            "cultivar": "Spreading deciduous tree; OSU reports approximately 8 m high and wide. Flower buds pink, expanded flowers pale; single versus double/semi-double accounts vary.",
+            "species": {
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "hypanthium_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ],
+              "flowers_per_corymb": [
+                2,
+                6
+              ],
+              "hair_distribution": {
+                "pedicel": "hairy",
+                "hypanthium_exterior": "hairy",
+                "sepal_abaxial": "hairy",
+                "sepal_adaxial": "sparsely hairy",
+                "ovary": "glabrous"
+              }
+            },
+            "cultivar_hair_density_per_mm2": null,
+            "cultivar_hair_length_mm": null,
+            "cultivar_hair_color": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "cluster_flowers": 4,
+            "flower_variant": "illustrative single form, not invariant cultivar trait",
+            "units": "local meters; hair dimensions below in mm",
+            "eligible_surfaces": [
+              "pedicel exterior",
+              "hypanthium exterior",
+              "sepal abaxial surface; separate optional adaxial sparse pass only after author review"
+            ],
+            "excluded_surfaces": [
+              "ovary",
+              "inner cup",
+              "cut faces",
+              "unverified petal surfaces",
+              "sepal rim unless separately authorized"
+            ],
+            "root_sampling": {
+              "algorithm": "engine candidate area-weighted triangles, sqrt barycentric sample; full-resolution authored exterior only",
+              "seed_per_organ": "freeze explicit distinct integer seed per organ ID; sample illustration seeds 17 cup, 19 stalk, 23 outer sepal",
+              "preview_counts": {
+                "cup": 128,
+                "pedicel": 96,
+                "outer_sepal_each": 32,
+                "inner_sepal_each": 0
+              },
+              "preview_length_mm": [
+                0.08,
+                0.25
+              ],
+              "preview_diameter_mm": 0.012,
+              "preview_material": "subtle ivory translucent matte; not measured",
+              "slot_identity": "organ ID plus root index; freeze root arrays, triangle ordering and engine build; LOD uses prefix (25%, 50%, 100%) of same roots, never resample",
+              "limits": {
+                "max_roots_per_call": 4096,
+                "max_vertices": 250000,
+                "max_indices": 750000
+              }
+            },
+            "geometry": "Proposed tapered microfilament curves or mesh at high zoom; base roots sit on eligible exterior, tips extend outward along validated normal with optional slight bend; no inside-cup strands or ovary fuzz. Ensure hairs included in future full-resolution enclosure/vertex audit and independent component manifest, separate diagnostic from clean geometry."
+          },
+          "shots": [
+            {
+              "file": "akebono_7823894825_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter view, 10% margin",
+              "lighting": "5500 K soft daylight, fill, neutral background",
+              "zoom": "native master, no overlays; hairs not artificially enlarged"
+            },
+            {
+              "file": "akebono_7823894825_calyx_hair_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic macro, 12 mm horizontal field, oblique underside of blossom; calibrated scale bar only after metric verification",
+              "lighting": "5500 K diffuse key, gentle grazing rim and fill to reveal hairs without bloom",
+              "zoom": "native full-resolution exterior and proposed microfilaments; crop rather than upscale"
+            },
+            {
+              "file": "akebono_7823894825_hair_root_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "locked macro view with side inset; matched 25/50/100% LOD panels",
+              "lighting": "neutral fixed exposure",
+              "zoom": "cyan roots, amber outward normal ticks, magenta excluded surfaces; labels expected until actual audit; no debug overlays in catalog"
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue-comment code candidate and proposed synthetic fixtures; not compiled or run",
+            "required": [
+              "Single 2 mm right triangle seed 17: roots on surface to proposed 1e-8 m tolerance and normals UP; verify repeatability, 16-prefix of 128, valid count 0.",
+              "Disjoint 1:4 area triangles with 4096 roots: proposed large triangle share 75–85%; reject all-degenerate, invalid indices, nonfinite/missing/non-unit normals, ambiguous interpolants and count 4097.",
+              "Inspect face winding and normals independently: unit normals alone do not establish outward direction. Reject duplicate/overlapping eligible triangles; ensure separate masks prevent roots on noneligible organs.",
+              "Review actual tip extent, intersections and spacing; area-weighting does not enforce minimum distance. Compare frozen root positions across LOD, preserve IDs, source mesh hashes, array order and seeds; do not treat changed topology as same revision.",
+              "For deformed geometry and nonuniform scaling, independently validate normals and surface attachment after transforms; local area sampling is not necessarily world-area uniform."
+            ]
+          },
+          "gaps": [
+            "No cultivar micrograph measurements, hair density, length, diameter, pigmentation, distribution gradients or gland/hair distinction verified; values are preview choices only.",
+            "Actual organ meshes, normals, UVs, vein and hair materials, hair topology and performance unknown. Normal interpolation is not proof of exterior orientation; duplicate triangles bias sampling.",
+            "No render, compilation, runtime tests, collision checks, wind simulation or LOD integration executed; root sampler does not generate strands."
+          ],
+          "provenance": {
+            "asset_origin": "planned original procedural geometry",
+            "source_photos": "reference only; verify license before copying",
+            "geometry_hash": null,
+            "root_array_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "zoom_policy": "native 4096 masters; record author/license, sources, exact metric scale, mesh/texture/root hashes, engine version and render settings; no unverified zoom claims"
+          },
+          "review": {
+            "owner": "pending asset approval",
+            "community": "private contribution review only; owner approval required for scientific and asset changes; no auto-publication",
+            "publish": false
+          },
+          "limits": "No scientific records changed; no engine code, rendering, testing, paid APIs, purchases or merges."
+        }
       }
     ]
   },
