@@ -1636,6 +1636,153 @@
             "automatic_publication": false
           }
         }
+      },
+      {
+        "comment_id": "7794707701",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7794707701",
+        "date": "2026-12-16",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Extend Akebono with independent detached-petal fade material diagnostics; reuse approved masters; no new canonical job.",
+        "pending": [
+          "canonical registry match; owner authorizes assignment only if absent",
+          "original licensed petal texture with alpha/mipmap edge validation; measured petal contour, thickness and two-sided geometry",
+          "renderer-specific shader compilation, normals, shadow/reflection passes, custom-data precision, batch AABB and profiling"
+        ],
+        "checkpoint_key": "art:7794707701:prunus_x_yedoensis_akebono:shader-v1",
+        "art_spec_comment_id": "7794959338",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7794959338",
+        "candidate_spec": {
+          "key": "art:7794707701:prunus_x_yedoensis_akebono:shader-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "reserved_id": "starter_trees_akebono_cherry",
+          "engine_comment_id": 7794707701,
+          "engine_commit": null,
+          "dependencies": [
+            7787139412,
+            7788522764,
+            7791364564
+          ],
+          "status": "owner_approved_direction_unrendered_pending_registry_and_asset_review",
+          "source_checked": "2026-12-16",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "crown, bark, flower color and phenology"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "single-flower reference and leaf morphology"
+            },
+            {
+              "url": "https://docs.godotengine.org/en/latest/tutorials/shaders/shader_reference/spatial_shader.html",
+              "scope": "INSTANCE_CUSTOM, ALPHA and ALPHA_HASH_SCALE reference only"
+            },
+            {
+              "url": "https://docs.godotengine.org/en/latest/classes/class_multimesh.html",
+              "scope": "custom data and renderer-dependent precision reference only"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "deciduous, young rounded upright crown becoming spreading; gray bark with lenticels",
+            "bloom": "soft pink fading to white, before leaves; single form selected for art, semi-double/double also reported",
+            "petal_dimensions_mm": null,
+            "physical_translucency": null
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "shader": {
+              "roughness": 0.8,
+              "hash_scale": 1,
+              "opacity_fixture": [
+                1,
+                0.5,
+                0
+              ],
+              "coverage": "texture alpha × tint alpha × CPU lease opacity; zero coverage discarded; alpha hash is dithered coverage not physical translucency",
+              "custom_data": "dedicated detached-petal batch R=opacity, GBA zero, never attached-plant material",
+              "lease_lifecycle": "initialize hidden zero custom data, enable custom data before allocation, validate current lease before writes, reset transform and full opacity on reuse, clear before release; interpolation disabled initially"
+            },
+            "engine_status": "candidate shader in issue comment only; no compiled, rendered or tested feature verified"
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7794707701_shader_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70mm equivalent three-quarter full crown and trunk, diffuse daylight, neutral gray background, no detached particles; reuse approved master if available"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7794707701_shader_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic front and reverse isolated petal at opacity 1, soft raking key and backlight, neutral gray; preserve native detail; no unverified scale bar"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7794707701_shader_coverage_fixture_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "locked orthographic 3 by 3 diagnostic: opacity columns 1, .5, 0; background rows dark soil, bright stone, water; identical exposure and neutral diffuse key; retain zero-opacity empty region, label values in diagnostic only; inspect edge/mip alpha and shadow pass"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7794707701_shader_reuse_review_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "locked low oblique garden view, soft daylight, overlapping petals; paired before/after lease reuse frames with renderer and frame-rate labels from future captures; compare Forward+ and Compatibility, close zoom and shadows"
+            }
+          ],
+          "acceptance": [
+            "Independent opacity: one petal fades without changing neighbors or attached blossoms; zero opacity produces no visible fragments or shadows; texture cutouts remain clear at every tested mip.",
+            "Reuse changes pose and opacity together, stale lease cannot hide new occupant; verify first frame initialization and reduced-motion/unload/reopen clear; no saved effect state.",
+            "Compare Forward+ and Compatibility at 30/60/120 FPS, dark/bright/water backgrounds; inspect hash stipple, temporal shimmer, edge halos, reflections and two-sided normals; record actual captures rather than mock results.",
+            "Profile allocated vs active slot counts and overdraw; no performance improvement claimed merely from discarding fragments.",
+            "Keep scientific facts separate from modeled materials and diagnostic screenshots; native 1:1 zoom and no fabricated upscaled detail."
+          ],
+          "gaps": [
+            "canonical registry match; owner authorizes assignment only if absent",
+            "original licensed petal texture with alpha/mipmap edge validation; measured petal contour, thickness and two-sided geometry",
+            "renderer-specific shader compilation, normals, shadow/reflection passes, custom-data precision, batch AABB and profiling"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "reference only; no copied images or textures; record license and author for any future asset",
+            "native_zoom": "4096 square master at 1:1; retain original and render metadata",
+            "render_version": null,
+            "engine_commit": null
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "automatic_publication": false,
+            "approval_scope": "visual direction approved in 7791364564; actual assets and individual submissions still require review"
+          }
+        }
       }
     ]
   },
