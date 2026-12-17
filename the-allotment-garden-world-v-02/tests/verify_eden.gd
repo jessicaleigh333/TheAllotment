@@ -35,7 +35,7 @@ func verify() -> void:
 	assert(actions.pick(world.camera.unproject_position(model.global_position)))
 	var store = session.Store.new()
 	assert(store.favorite("rose"))
-	actions.column.get_child(1).pressed.emit()
+	actions.icons.water.pressed.emit()
 	store = session.Store.new()
 	assert(store.data.placed[0].has("last_watered_at"))
 	assert("rose" in store.data.favorites)

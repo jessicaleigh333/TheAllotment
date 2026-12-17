@@ -180,6 +180,9 @@ func _process(delta: float) -> void:
 	var editing: bool = ground_editor_session != null and ground_editor_session.active
 	$ExplorationControls.visible = not editing and not ui_panel_open
 	if editing or ui_panel_open: plant_actions.hide()
+	if plant_actions.visible:
+		_update_camera()
+		return
 	if editing or not walking_mode:
 		super._process(delta)
 		return
@@ -190,7 +193,7 @@ func _process(delta: float) -> void:
 	_update_camera()
 
 func _input(event: InputEvent) -> void:
-	if ui_panel_open or (ground_editor_session != null and ground_editor_session.active): return
+	if ui_panel_open or plant_actions.visible or (ground_editor_session != null and ground_editor_session.active): return
 	if get_viewport().gui_get_focus_owner() is LineEdit: return
 	if event is InputEventKey and event.pressed and event.keycode == KEY_TAB:
 		set_walking_mode(not walking_mode)

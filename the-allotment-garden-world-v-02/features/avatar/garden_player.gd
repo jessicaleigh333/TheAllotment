@@ -41,6 +41,7 @@ func _physics_process(delta: float) -> void:
 	if world != null:
 		can_move = can_move and not world.ui_panel_open and world.walking_mode
 		if world.ground_editor_session != null and world.ground_editor_session.active: can_move = false
+		if is_instance_valid(world.get("plant_actions")) and world.plant_actions.visible: can_move = false
 		if get_viewport().gui_get_focus_owner() is LineEdit: can_move = false
 	if can_move:
 		if use_requested_direction: move = requested_direction.limit_length(1.0)
