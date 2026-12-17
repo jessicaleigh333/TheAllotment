@@ -47,3 +47,9 @@
 - [Lantern](evidence/eden/lantern.png) and [matched movement frames](evidence/eden/edges.png)
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/2a58f788b202c681732530c591d62237e2a5d908)
+
+## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
+
+- [Before](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/ai-handoff/evidence/terrain-sculpt-92/before.png) · [After](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/ai-handoff/evidence/terrain-sculpt-92/after.png) · [Night](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/ai-handoff/evidence/terrain-sculpt-92/night.png) — actual isolated fixture captures, original PNGs; art approval pending.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)

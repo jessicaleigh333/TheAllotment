@@ -181,3 +181,13 @@
 - Access on main: Inventory/Backpack -> + Create New Item; select listing -> Edit Item -> Save Changes or Save as New Item. The writer targets tracked data/items/catalog.authored.v1.json with stable IDs, safe-update guards and explicit exported-build limitation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
+
+- Existing WedgeGround is subdivided without changing its polygon outline; shared adapters, physics and saved elevations agree.
+- Added collapsible Terrain & Water controls to the existing editor; raise/lower/smooth/level, cursor, radius/strength/level, undo/redo/cancel/save.
+- Current placed items/plants, static footprints, paths, boundaries and the player remain protected. Undo checks newer contents, and retrieval clears dynamic protection.
+- Additive validated terrain records use existing profile-scoped landscaping JSON and vault ZIP backups, with old flat saves and corrupt-file preservation.
+- [Terrain contracts](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/TERRAIN_SCULPT_92.md), [beta checklist](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/BETA_READINESS.md), and actual primary-only contribution appended to AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)

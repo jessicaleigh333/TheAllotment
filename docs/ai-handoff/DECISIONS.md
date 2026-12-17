@@ -147,3 +147,11 @@
 - Continue #60/#74 next; starter moisture/greenhouse estimates and the local production loop are not a completed scientific simulation or full manufacturing/studio implementation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
+
+- Reuse current main and existing ground/save/creator systems; open concept PR #93 remains a separate visual reference. No terrain implementation PR or branch existed at inspection.
+- Use current local Garden 01 edit scope, bounded -1.5 to +8 m elevations, protected boundaries/contents and fixed ground rather than automatic object relocation.
+- No subagents spawned. The original checkout was preserved; no other development branches were overwritten or merged.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)

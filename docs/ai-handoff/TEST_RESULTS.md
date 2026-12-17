@@ -217,3 +217,14 @@
 - No new runtime work was introduced by this merge record; native graphical/physical acceptance remains outstanding.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
+
+- PASS — all 18 Godot catalog/game suites plus separate-process terrain restart; official creator write/read/export, editor/scale/workshop/water-light/living-site acceptance.
+- PASS — final targeted terrain integration/restart, existing ground-cover, local vault and all-12-destination HUD checks.
+- PASS — 48 Python item-catalog/botanical tests after installing the declared missing CairoSVG dependency in an isolated test environment.
+- PASS — actual Godot 4.6.3 Compatibility/llvmpipe 1920x1080 before/after/night fixture captures, visually reviewed.
+- Initial terrain fixtures exposed grade-constraint and collider-lookup defects; corrected and verified raised and lowered physical surfaces, capsule settling and protected undo.
+- PASS — handoff validation and whitespace checks before recording; final remote CI status must be checked on the PR.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)

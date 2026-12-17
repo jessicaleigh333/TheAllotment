@@ -108,3 +108,10 @@
 - Codex: reused the existing creator/care branch, fixed living-plant dimensions throughout effective paths, passed combined acceptance and merged #78 into main. Recorded the confirmed state and remaining priorities.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
+
+- Owner: requested implementation of the current GitHub handoffs toward beta testing.
+- Codex: checked live instructions/issues/PRs and current main, preserved the older checkout, and implemented a focused terrain increment with actual tests and render evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)
