@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 179,
+  "record_count": 180,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -38330,6 +38330,171 @@
           "classification": "academically_verified",
           "accessed": "2026-12-16",
           "scope_note": "Qualitative regional cultivation guidance, not quantitative simulation targets."
+        }
+      }
+    },
+    {
+      "id": "species-iris-munzii",
+      "scientific_name": "Iris munzii",
+      "name": "Munz's iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/130111-2",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711"
+      ],
+      "evidence_note": "Accepted name and Kew synonym checked against both master registries and review expansion. Flowering stem dimensions are not mature plant dimensions. Natural habitat evidence is not cultivation guidance. See pending research for detailed measurements.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": [],
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Limniris munzii"
+      ],
+      "native_range": "Central California",
+      "natural_habitat": "Partly shaded stream banks and moist slopes in Tulare County, California",
+      "habit": "Rhizomatous geophyte",
+      "leaf_length_m": [
+        0.6,
+        0.7
+      ],
+      "leaf_width_m": [
+        0.015,
+        0.02
+      ],
+      "leaf_arrangement": "Persistent basal leaves; one or two spreading stem leaves",
+      "leaf_color": "Gray-green, waxy, green at base",
+      "flowering_season": "April–May",
+      "flower_color": "Pale powder blue to violet, often darker veins",
+      "flower_shape": "Often ruffled floral segments; funnel-shaped floral tube",
+      "branching_pattern": "Unbranched aerial stem; freely branching rhizomes",
+      "fruit_type": "Oblong capsule with abruptly tapered ends",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/130111-2",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/130111-2",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/130111-2",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/130111-2",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/130111-2",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/name": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/leaf_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Basal leaf measurements converted to metres."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Basal leaf measurements converted to metres."
         }
       }
     }
