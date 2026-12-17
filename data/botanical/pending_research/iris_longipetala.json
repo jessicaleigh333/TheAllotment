@@ -1,0 +1,307 @@
+{
+  "Iris longipetala": {
+    "researched_on": "2026-12-17",
+    "status": "pending_registry_match",
+    "fields": {
+      "scientific_name": {
+        "value": "Iris longipetala",
+        "source_url": "https://powo.science.kew.org/taxon/438811-1",
+        "verification": "source_verified"
+      },
+      "authority": {
+        "value": "Herb.",
+        "source_url": "https://powo.science.kew.org/taxon/438811-1",
+        "verification": "source_verified"
+      },
+      "common_name": {
+        "value": "long-petaled iris",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "alternate_common_name": {
+        "value": "Central Coast iris",
+        "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+        "verification": "source_verified"
+      },
+      "synonyms": {
+        "value": [
+          "Dielsiris longipetala",
+          "Limniris longipetala"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/438811-1",
+        "verification": "source_verified"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/438811-1",
+        "verification": "source_verified"
+      },
+      "habit": {
+        "value": "rhizomatous perennial",
+        "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+        "verification": "source_verified"
+      },
+      "native_range": {
+        "value": "western California",
+        "source_url": "https://powo.science.kew.org/taxon/438811-1",
+        "verification": "source_verified"
+      },
+      "rhizome_branching": {
+        "value": "short creeping offshoots",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "rhizome_diameter": {
+        "value": [
+          2,
+          2.5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "cm"
+      },
+      "root_form": {
+        "value": "numerous fleshy roots",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "flowering_stem_height": {
+        "value": [
+          30,
+          60
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "cm",
+        "context": "converted from dm"
+      },
+      "stem_branching": {
+        "value": [
+          0,
+          2
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "count"
+      },
+      "mature_height": {
+        "value": 2,
+        "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+        "verification": "source_verified",
+        "units": "ft",
+        "context": "approximate garden size"
+      },
+      "mature_spread": {
+        "value": 2,
+        "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+        "verification": "source_verified",
+        "units": "ft",
+        "context": "approximate garden size"
+      },
+      "basal_leaf_length": {
+        "value": [
+          40,
+          70
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "cm",
+        "context": "converted from dm"
+      },
+      "basal_leaf_width": {
+        "value": [
+          0.6,
+          1
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "cm"
+      },
+      "leaf_shape": {
+        "value": "linear, acute tip",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "leaf_arrangement": {
+        "value": "basal foliage often exceeds stem; 2–3 reduced stem leaves",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "leaf_color": {
+        "value": "bluish green",
+        "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+        "verification": "source_verified"
+      },
+      "foliage_persistence": {
+        "value": "partly evergreen, some summer leaf loss",
+        "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+        "verification": "source_verified"
+      },
+      "flowers_per_inflorescence": {
+        "value": [
+          3,
+          6
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "count"
+      },
+      "flower_color": {
+        "value": [
+          "pale blue-violet",
+          "near white"
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "flower_markings": {
+        "value": "purple veins and yellow basal signal",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "flower_form": {
+        "value": "spreading falls with drooping tips and partly upright standards",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "fragrance": {
+        "value": "fragrant",
+        "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+        "verification": "source_verified"
+      },
+      "floral_tube_length": {
+        "value": [
+          0.5,
+          1.3
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "cm"
+      },
+      "sepal_length": {
+        "value": [
+          8,
+          10
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "cm"
+      },
+      "sepal_width": {
+        "value": [
+          3,
+          5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "cm"
+      },
+      "petal_length": {
+        "value": [
+          8,
+          9
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "cm"
+      },
+      "petal_width": {
+        "value": [
+          1.5,
+          2
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "cm"
+      },
+      "flowering_months": {
+        "value": [
+          3,
+          4
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "month",
+        "context": "flora"
+      },
+      "garden_flowering_months": {
+        "value": [
+          3,
+          5
+        ],
+        "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+        "verification": "source_verified",
+        "units": "month",
+        "context": "regional extension guidance"
+      },
+      "fruit_form": {
+        "value": "oblong-ovoid capsule with six ribs, tapered ends",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "capsule_length": {
+        "value": [
+          8,
+          9
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "cm"
+      },
+      "seed_form": {
+        "value": "globular, wrinkled",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "seed_color": {
+        "value": "dark brown",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "natural_habitat": {
+        "value": "coastal wet heavy soil",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "light": {
+        "value": "partial to deep shade",
+        "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+        "verification": "source_verified",
+        "context": "regional garden guidance"
+      },
+      "water": {
+        "value": "low to moderate",
+        "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+        "verification": "source_verified",
+        "context": "regional garden guidance, not calibrated target"
+      },
+      "soil": {
+        "value": "moist clay or clay loam",
+        "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+        "verification": "source_verified"
+      },
+      "documented_hybridization_partners": {
+        "value": [
+          "Iris missouriensis"
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified"
+      },
+      "chromosome_counts": {
+        "value": [
+          86,
+          88
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "verification": "source_verified",
+        "units": "count",
+        "context": "2n, alternative reported counts"
+      }
+    },
+    "modeled_values": {},
+    "notes": [
+      "FNA reports March–April flowering; UC extension reports March–May in gardens. Mature garden size is approximate, not flowering stem height.",
+      "Shade and water are regional guidance; wet coastal soil is a habitat observation."
+    ]
+  }
+}
