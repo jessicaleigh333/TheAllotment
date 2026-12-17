@@ -2,6 +2,9 @@ extends PanelContainer
 signal action(id: String)
 var radius: SpinBox
 var strength: SpinBox
+var water_level: SpinBox
+var depth: SpinBox
+var apply_water: Button
 var level: SpinBox
 var tool := "raise"
 var status: Label
@@ -35,9 +38,12 @@ func _ready() -> void:
 	var tools := HBoxContainer.new()
 	controls.add_child(tools)
 	var group := ButtonGroup.new()
-	for id in ["raise","lower","smooth","level"]:
+	for id in ["raise","lower","smooth","level","dig","fill","drain"]:
+		if id=="dig":
+			tools=HBoxContainer.new()
+			controls.add_child(tools)
 		var button := Button.new()
-		button.text=id.capitalize()
+		button.text="Dig pond" if id=="dig" else id.capitalize()
 		button.tooltip_text=id.capitalize()
 		button.toggle_mode=true
 		button.button_group=group
@@ -49,6 +55,14 @@ func _ready() -> void:
 	radius=_number(controls,"Radius (m)",1,12,.5,4)
 	strength=_number(controls,"Strength (m/s)",.05,2,.05,.6)
 	level=_number(controls,"Level elevation (m)",-1.5,8,.05,.1)
+	water_level=_number(controls,"Water level (m)",-1.4,7.9,.05,0)
+	depth=_number(controls,"Dig depth (m)",.1,1.5,.1,1)
+	water_level.value_changed.connect(func(_value: float) -> void: action.emit("cancel"))
+	apply_water=Button.new()
+	apply_water.text="Apply water preview"
+	apply_water.disabled=true
+	apply_water.pressed.connect(func() -> void: action.emit("apply_water"))
+	controls.add_child(apply_water)
 	var history := HBoxContainer.new()
 	controls.add_child(history)
 	for item in [["Undo","undo"],["Redo","redo"],["Save","save"],["Cancel","cancel"]]:
@@ -57,7 +71,7 @@ func _ready() -> void:
 		button.pressed.connect(func() -> void: action.emit(item[1]))
 		history.add_child(button)
 	var note := Label.new()
-	note.text="Water tools coming soon\nSafe elevation: −1.5 to 8 m • gentle grades"
+	note.text="Fill / Drain: click a basin, preview, Apply\nSafe elevation: −1.5 to 8 m • gentle grades"
 	note.add_theme_font_size_override("font_size",12)
 	controls.add_child(note)
 	status=Label.new()

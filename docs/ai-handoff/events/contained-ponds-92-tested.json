@@ -1,0 +1,63 @@
+{
+  "title": "Contained pond preview, fill and drain tested",
+  "status": "tested",
+  "pr": 98,
+  "summary": "Pond follow-up #98 stacks on terrain #97: bounded shoreline-clipped water, confirmed previews, stable IDs and existing landscaping/vault persistence. Owner requested ponds and compact plant care; care follows on a separate branch. No merge or release.",
+  "conversation": [
+    "Owner: continue ponds and compact plant care toward beta.",
+    "Codex: implemented contained pond confirmation and persistence with actual world/restart tests and rendered evidence."
+  ],
+  "changes": [
+    "Dig pond, Fill, Drain and Apply/Cancel in the existing terrain tool; level edits preserve pond identity.",
+    "Triangle flood-fill rejects spill and invalid basins; filled terrain and submerged placement are protected.",
+    "Shared terrain/water history, old-save compatibility and exact separate-process pond reconstruction use the existing landscaping/vault file.",
+    "Primary-session contribution recorded in AGENT_REGISTRY.md; no subagents delegated."
+  ],
+  "tests": [
+    "PASS — all 19 catalog/game Godot suites plus separate-process terrain and pond restarts on Godot 4.6.3 Linux.",
+    "PASS — actual 1920x1080 Compatibility dry-basin, preview, filled and night captures, visually inspected; initial strong highlights were softened before final captures.",
+    "PASS — local handoff and whitespace validation. Remote CI status belongs to the current PR head."
+  ],
+  "decisions": [
+    "Stack on #97 without automatic merging. Water is bounded level geometry, not full hydrology or a volume ledger.",
+    "Preserve geometry, growth clocks, inventory and existing profile/vault paths; drain before reshaping filled terrain."
+  ],
+  "issues": [
+    "Streams/waterfalls, aquatic placement, swimming, rainfall/volume, target-device performance, touch/controller and native Windows remain outside this increment.",
+    "Owner visual approval is pending; no release certification."
+  ],
+  "screenshots": [
+    "[Pond](https://github.com/jessicaleigh333/TheAllotment/blob/a873817/docs/ai-handoff/evidence/ponds-92/filled-pond.png) · [Preview](https://github.com/jessicaleigh333/TheAllotment/blob/a873817/docs/ai-handoff/evidence/ponds-92/fill-preview.png) · [Night](https://github.com/jessicaleigh333/TheAllotment/blob/a873817/docs/ai-handoff/evidence/ponds-92/pond-night.png) — actual isolated fixture captures."
+  ],
+  "next": [
+    "Implement compact plant care against existing selected IDs, water/harvest actions and honest moisture evidence.",
+    "Review terrain #97 then ponds #98; preserve native beta acceptance gates."
+  ],
+  "backlog": {
+    "terrain-water": "P1 · #98 contained ponds tested/draft on #97: preview/apply, fill/drain/level, shoreline, persistence; streams and hardware/owner acceptance remain"
+  },
+  "id": "contained-ponds-92-tested",
+  "timestamp": "2026-12-17T13:37:55Z",
+  "branch": "feat/92-contained-ponds",
+  "commit": "a873817cd73c5d2f9274e86de0d2c8b6eedb7c57",
+  "files": [
+    ".github/workflows/item-catalog.yml",
+    "docs/BETA_READINESS.md",
+    "docs/PONDS_92.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/evidence/ponds-92/checks.txt",
+    "docs/ai-handoff/evidence/ponds-92/dry-basin.png",
+    "docs/ai-handoff/evidence/ponds-92/fill-preview.png",
+    "docs/ai-handoff/evidence/ponds-92/filled-pond.png",
+    "docs/ai-handoff/evidence/ponds-92/pond-night.png",
+    "the-allotment-garden-world-v-02/features/garden_editor/editor_session.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/ground_cover/terrain_adapter.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/terrain/panel.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/terrain/pond.gdshader",
+    "the-allotment-garden-world-v-02/features/garden_editor/terrain/ponds.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/terrain/sculpt.gd",
+    "the-allotment-garden-world-v-02/tests/capture_ponds.gd",
+    "the-allotment-garden-world-v-02/tests/verify_ponds.gd",
+    "tools/item_catalog/check_godot.py"
+  ]
+}

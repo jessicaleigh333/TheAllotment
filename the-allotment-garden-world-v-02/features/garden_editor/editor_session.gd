@@ -6,6 +6,8 @@ const PanelScene := preload("res://features/garden_editor/screen.tscn")
 const DayNight := preload("res://features/garden_editor/day_night.gd")
 var sculpt
 var sculpt_ui
+var water_preview: Dictionary = {}
+var water_preview_drawn := false
 var sculpt_mode := false
 var sculpt_timer := 0.0
 var sculpt_status_until := 0
@@ -379,6 +381,9 @@ func _sculpt_point_allowed(p: Vector2) -> bool:
 func _set_sculpt_mode(value: bool) -> void:
 	cancel_pending()
 	if sculpt!=null: sculpt.cancel_stroke()
+	water_preview_drawn=false
+	water_preview.clear()
+	if sculpt_ui!=null: sculpt_ui.apply_water.disabled=true
 	sculpt_mode = value
 	panel.visible = not value
 	sculpt_ui.visible = value
@@ -388,6 +393,17 @@ func _sculpt_action(action: String) -> void:
 	sculpt_status_until = Time.get_ticks_msec()+3000
 	painting = false
 	sculpt.cancel_stroke()
+	if action=="apply_water":
+		var ok: bool=sculpt.ponds.apply_preview(water_preview)
+		sculpt_ui.set_status("Pond updated • Undo available" if ok else sculpt.ponds.last_error)
+		water_preview_drawn=false
+		water_preview.clear()
+		sculpt_ui.apply_water.disabled=true
+		ghost.hide()
+		return
+	water_preview_drawn=false
+	water_preview.clear()
+	sculpt_ui.apply_water.disabled=true
 	match action:
 		"surfaces": _set_sculpt_mode(false)
 		"close": close()
@@ -405,7 +421,7 @@ func _sculpt_input(event: InputEvent) -> void:
 	if focus is LineEdit or focus is SpinBox: return
 	if event is InputEventKey and event.pressed:
 		if event.keycode==KEY_ESCAPE:
-			if painting: _sculpt_action("cancel")
+			if painting or not water_preview.is_empty(): _sculpt_action("cancel")
 			else: _set_sculpt_mode(false)
 		elif event.ctrl_pressed and event.keycode==KEY_Z: _sculpt_action("redo" if event.shift_pressed else "undo")
 		elif event.ctrl_pressed and event.keycode==KEY_Y: _sculpt_action("redo")
@@ -414,12 +430,36 @@ func _sculpt_input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 	if event is InputEventMouseButton and event.button_index==MOUSE_BUTTON_LEFT and event.pressed and not _pointer_on_ui(event.position):
 		var point = _pick(event.position)
-		if point!=null:
+		water_preview_drawn=false
+		if point!=null and sculpt_ui.tool in ["fill","drain"]:
+			if sculpt_ui.tool=="fill":
+				water_preview=sculpt.ponds.preview(point,sculpt_ui.water_level.value)
+			else:
+				var id: String=sculpt.ponds.at(point)
+				water_preview={"action":"drain","id":id,"record":sculpt.ponds.record_by_id(id),"region":sculpt.ponds.regions.get(id,{})} if not id.is_empty() else {}
+			sculpt_ui.apply_water.disabled=water_preview.is_empty()
+			sculpt_status_until=Time.get_ticks_msec()+5000
+			sculpt_ui.set_status("Preview ready • Apply to confirm or Cancel" if not water_preview.is_empty() else sculpt.ponds.last_error if sculpt_ui.tool=="fill" else "Select a filled pond to drain")
+		elif point!=null:
 			painting = sculpt.begin_stroke()
 			sculpt_timer = .1
 		get_viewport().set_input_as_handled()
 
 func _process_sculpt(delta: float) -> void:
+	if not water_preview.is_empty() and water_preview.has("region"):
+		if water_preview_drawn:
+			ghost.show()
+			return
+		water_preview_drawn=true
+		ghost.mesh=sculpt.ponds.mesh_for(water_preview.region,float(water_preview.record.level))
+		var preview_material:=StandardMaterial3D.new()
+		preview_material.transparency=BaseMaterial3D.TRANSPARENCY_ALPHA
+		preview_material.albedo_color=Color(.3,.85,.8,.45) if water_preview.action=="fill" else Color(.9,.65,.3,.4)
+		preview_material.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED
+		preview_material.cull_mode=BaseMaterial3D.CULL_DISABLED
+		ghost.material_override=preview_material
+		ghost.show()
+		return
 	if _pointer_on_ui():
 		last_point = null
 		ghost.hide()
@@ -433,7 +473,7 @@ func _process_sculpt(delta: float) -> void:
 		var start: Vector2 = cursor_point if last_point==null else last_point
 		var steps := clampi(ceili(start.distance_to(cursor_point)/maxf(.4,sculpt_ui.radius.value*.4)),1,8)
 		for i in range(steps):
-			sculpt.dab(start.lerp(cursor_point,float(i+1)/steps),sculpt_ui.radius.value,sculpt_ui.strength.value,.1/steps,sculpt_ui.tool,sculpt_ui.level.value)
+			sculpt.dab(start.lerp(cursor_point,float(i+1)/steps),sculpt_ui.radius.value,sculpt_ui.strength.value,.1/steps,sculpt_ui.tool,sculpt_ui.water_level.value-sculpt_ui.depth.value if sculpt_ui.tool=="dig" else sculpt_ui.level.value)
 		last_point = cursor_point
 		sculpt.flush()
 		sculpt_timer=0

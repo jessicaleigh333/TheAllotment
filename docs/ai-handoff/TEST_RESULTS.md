@@ -228,3 +228,11 @@
 - PASS — handoff validation and whitespace checks before recording; final remote CI status must be checked on the PR.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)
+
+## [2026-12-17T13:37:55Z · Contained pond preview, fill and drain tested](events/contained-ponds-92-tested.json)
+
+- PASS — all 19 catalog/game Godot suites plus separate-process terrain and pond restarts on Godot 4.6.3 Linux.
+- PASS — actual 1920x1080 Compatibility dry-basin, preview, filled and night captures, visually inspected; initial strong highlights were softened before final captures.
+- PASS — local handoff and whitespace validation. Remote CI status belongs to the current PR head.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)

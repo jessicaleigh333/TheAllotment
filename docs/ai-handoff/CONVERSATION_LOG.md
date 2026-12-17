@@ -115,3 +115,10 @@
 - Codex: checked live instructions/issues/PRs and current main, preserved the older checkout, and implemented a focused terrain increment with actual tests and render evidence.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)
+
+## [2026-12-17T13:37:55Z · Contained pond preview, fill and drain tested](events/contained-ponds-92-tested.json)
+
+- Owner: continue ponds and compact plant care toward beta.
+- Codex: implemented contained pond confirmation and persistence with actual world/restart tests and rendered evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)

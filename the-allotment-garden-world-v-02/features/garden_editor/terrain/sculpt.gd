@@ -6,6 +6,8 @@ const MAX_HEIGHT := 8.0
 const MIN_HEIGHT := -1.5
 const MAX_GRADE := 0.60
 const HISTORY := 32
+var ponds
+var before_ponds: Array = []
 var garden: Node3D
 var lawn: MeshInstance3D
 var adapter
@@ -60,11 +62,15 @@ func configure(target: Node3D, terrain, covers) -> void:
 			if i not in neighbors[j]: neighbors[j].append(i)
 	signature = str(source_vertices).sha256_text()
 	garden.set_meta("terrain_sculpt",self)
+	ponds=preload("res://features/garden_editor/terrain/ponds.gd").new()
+	ponds.configure(self)
+	garden.add_child(ponds)
 
 func can_edit() -> bool:
 	return store.can_edit() and (protected.is_valid())
 
 func allowed(i: int) -> bool:
+	if ponds!=null and ponds.blocks_vertex(i): return false
 	var r := i/(arcs+1)
 	var a := i%(arcs+1)
 	if r<3 or r>rings-3 or a<2 or a>arcs-2: return false
@@ -83,6 +89,7 @@ func begin_stroke() -> bool:
 		return false
 	if transaction: return true
 	before = heights.duplicate()
+	before_ponds = ponds.records.duplicate(true)
 	last_error = ""
 	transaction = true
 	return true
@@ -90,7 +97,7 @@ func begin_stroke() -> bool:
 func dab(center: Vector2, radius: float, strength: float, seconds: float, mode: String, level: float) -> int:
 	if not transaction or not can_edit(): return 0
 	if not center.is_finite() or not is_finite(radius) or not is_finite(strength) or not is_finite(seconds) or not is_finite(level): return 0
-	if mode not in ["raise","lower","smooth","level"]: return 0
+	if mode not in ["raise","lower","smooth","level","dig"]: return 0
 	radius = clampf(radius,1.0,12.0)
 	var amount := clampf(strength,0.05,2.0)*clampf(seconds,0,0.1)
 	var next := heights.duplicate()
@@ -107,6 +114,7 @@ func dab(center: Vector2, radius: float, strength: float, seconds: float, mode: 
 		match mode:
 			"raise": value += amount*weight
 			"lower": value -= amount*weight
+			"dig": value = move_toward(value,minf(value,clampf(level,MIN_HEIGHT,MAX_HEIGHT)),amount*weight)
 			"level": value = move_toward(value,clampf(level,MIN_HEIGHT,MAX_HEIGHT),amount*weight)
 			"smooth":
 				var average := 0.0
@@ -138,8 +146,8 @@ func dab(center: Vector2, radius: float, strength: float, seconds: float, mode: 
 func commit_stroke() -> bool:
 	if not transaction: return false
 	transaction = false
-	if before==heights: return false
-	undo_stack.append([before,heights.duplicate()])
+	if before==heights and before_ponds==ponds.records: return false
+	undo_stack.append([before,heights.duplicate(),before_ponds,ponds.records.duplicate(true)])
 	if undo_stack.size()>HISTORY: undo_stack.pop_front()
 	redo_stack.clear()
 	flush()
@@ -149,31 +157,37 @@ func commit_stroke() -> bool:
 func cancel_stroke() -> void:
 	if not transaction: return
 	heights = before.duplicate()
+	ponds.restore(before_ponds)
 	transaction = false
 	dirty = true
 	flush()
 
 func undo() -> void:
 	if not can_edit() or transaction or undo_stack.is_empty(): return
-	if not _history_allowed(undo_stack[-1][0]): return
+	if not _history_allowed(undo_stack[-1][0],undo_stack[-1][2]): return
 	var entry = undo_stack.pop_back()
 	redo_stack.append(entry)
 	heights = entry[0].duplicate()
+	ponds.restore(entry[2])
 	dirty = true
 	flush()
 	changed.emit()
 
 func redo() -> void:
 	if not can_edit() or transaction or redo_stack.is_empty(): return
-	if not _history_allowed(redo_stack[-1][1]): return
+	if not _history_allowed(redo_stack[-1][1],redo_stack[-1][3]): return
 	var entry = redo_stack.pop_back()
 	undo_stack.append(entry)
 	heights = entry[1].duplicate()
+	ponds.restore(entry[3])
 	dirty = true
 	flush()
 	changed.emit()
 
-func _history_allowed(candidate: PackedFloat32Array) -> bool:
+func _history_allowed(candidate: PackedFloat32Array, water: Array) -> bool:
+	if not ponds.validate(water,candidate) or not ponds.history_allowed(water,candidate):
+		last_error="This history entry cannot contain its saved water safely."
+		return false
 	for i in range(heights.size()):
 		if not is_equal_approx(heights[i],candidate[i]) and not allowed(i):
 			last_error="Move/retrieve contents or erase paths before undoing terrain beneath them."
@@ -182,7 +196,7 @@ func _history_allowed(candidate: PackedFloat32Array) -> bool:
 	return true
 
 func snapshot() -> Dictionary:
-	return {"version":1,"geometry":signature,"heights":Array(heights)} if enabled else {}
+	return {"version":1,"geometry":signature,"heights":Array(heights),"ponds":ponds.records.duplicate(true)} if enabled else {}
 
 func validate(value: Variant) -> bool:
 	if not value is Dictionary: return false
@@ -197,11 +211,12 @@ func validate(value: Variant) -> bool:
 		if (r<3 or r>rings-3 or a<2 or a>arcs-2) and absf(raw[i]-baseline[i])>.00001: return false
 		for j in neighbors[i]:
 			if absf(float(raw[i])-float(raw[j]))>points[i].distance_to(points[j])*MAX_GRADE+.00001: return false
-	return true
+	return ponds.validate(value.get("ponds",[]),PackedFloat32Array(raw))
 
 func restore(value: Dictionary) -> void:
 	# Called only after the complete landscaping snapshot has been validated.
 	heights = baseline.duplicate() if value.is_empty() else PackedFloat32Array(value.heights)
+	ponds.restore(value.get("ponds",[]))
 	undo_stack.clear()
 	redo_stack.clear()
 	if not value.is_empty() or enabled:
@@ -229,6 +244,7 @@ func flush() -> void:
 	_remove_underfloor()
 	# Every adapter refers to this shared node; geometry and sampled heights agree.
 	adapter.refresh_sculpt_triangles(vertices)
+	ponds.rebuild()
 
 func _remove_underfloor() -> void:
 	var ground := garden.get_parent().get_node_or_null("NeighborhoodGround") as MeshInstance3D
@@ -260,17 +276,30 @@ func _remove_underfloor() -> void:
 		collider.shape.backface_collision=true
 
 func sample_height(p: Vector2) -> float:
+	return height_for(p,heights)
+
+func height_for(p: Vector2, values: PackedFloat32Array) -> float:
+	var t:=triangle_at(p)
+	if t<0: return NAN
+	var i:=faces[t*3]; var j:=faces[t*3+1]; var k:=faces[t*3+2]
+	var b:=points[j]-points[i]; var c:=points[k]-points[i]; var d:=p-points[i]
+	var det:=b.cross(c)
+	var u:=d.cross(c)/det; var v:=b.cross(d)/det
+	return values[i]*(1-u-v)+values[j]*u+values[k]*v
+
+func triangle_at(p: Vector2) -> int:
+	if not p.is_finite(): return -1
 	var first := atan2(source_vertices[0].x,source_vertices[0].z)
 	var last := atan2(source_vertices[(arcs-1)*6+4].x,source_vertices[(arcs-1)*6+4].z)
 	var step := (last-first)/arcs
 	var angle := atan2(p.x,p.y)
-	if angle<first or angle>last: return NAN
+	if angle<first or angle>last: return -1
 	var a := clampi(floori((angle-first)/step),0,arcs-1)
 	var correction := cos(step*.5)/cos(angle-(first+(a+.5)*step))
 	var inner := Vector2(source_vertices[0].x,source_vertices[0].z).length()*correction
 	var outer := Vector2(source_vertices[2].x,source_vertices[2].z).length()*correction
 	var ratio := (p.length()-inner)/(outer-inner)
-	if ratio<-.000001 or ratio>1.000001: return NAN
+	if ratio<-.000001 or ratio>1.000001: return -1
 	var r := clampi(floori(ratio*rings),0,rings-1)
 	var t := (r*arcs+a)*6
 	for start in [t,t+3]:
@@ -279,5 +308,5 @@ func sample_height(p: Vector2) -> float:
 		var det := b.cross(c)
 		var u := d.cross(c)/det; var v := b.cross(d)/det
 		if u>=-.00001 and v>=-.00001 and u+v<=1.00001:
-			return heights[i]*(1-u-v)+heights[j]*u+heights[k]*v
-	return NAN
+			return start/3
+	return -1
