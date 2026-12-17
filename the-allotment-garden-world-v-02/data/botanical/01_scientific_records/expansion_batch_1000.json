@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 198,
+  "record_count": 199,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -42113,6 +42113,180 @@
       "flower_color": "Pink-purple with mottled falls and orange-yellow crests",
       "flower_shape": "Crested flowers with wavy margins",
       "flowering_season": "Late spring into summer in cultivation"
+    },
+    {
+      "id": "species-iris-formosana",
+      "scientific_name": "Iris formosana",
+      "name": "Taiwan iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438610-1",
+        "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "https://www.future.url.tw/plant/view/206",
+        "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028169",
+        "https://fushan.tfri.gov.tw/tw/FushanplantsContent.aspx?id=664&spid=115",
+        "https://tbd.tbn.org.tw/botanic-taxon/1384",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438610-1/general-information"
+      ],
+      "evidence_note": "Research only. Kew accepts Iris formosana separately; Flora of China questions distinction from Iris japonica, not treated here as a synonym. Alternative stem and leaf measurements and conservation assessments remain in pending research. No runtime calibration or approval.",
+      "environment": {
+        "light": "Full sun to partial sun",
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": "High atmospheric humidity favors growth; hot dry lowlands unsuitable"
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438610-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment; see evidence note."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438610-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment; see evidence note."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438610-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment; see evidence note."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438610-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment; see evidence note."
+        },
+        "/habit": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Flora description; floral diameter 6–7 cm converted to metres; not a runtime target."
+        },
+        "/natural_habitat": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Flora description; floral diameter 6–7 cm converted to metres; not a runtime target."
+        },
+        "/leaf_shape": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Flora description; floral diameter 6–7 cm converted to metres; not a runtime target."
+        },
+        "/flower_color": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Flora description; floral diameter 6–7 cm converted to metres; not a runtime target."
+        },
+        "/flower_shape": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Flora description; floral diameter 6–7 cm converted to metres; not a runtime target."
+        },
+        "/flower_diameter_m_approx": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Flora description; floral diameter 6–7 cm converted to metres; not a runtime target."
+        },
+        "/name": {
+          "source_url": "https://www.future.url.tw/plant/view/206",
+          "source_name": "Taipei Collectible Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Taiwan observations and cultivation guidance; humidity is atmospheric, not an irrigation target."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://www.future.url.tw/plant/view/206",
+          "source_name": "Taipei Collectible Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Taiwan observations and cultivation guidance; humidity is atmospheric, not an irrigation target."
+        },
+        "/flowering_season": {
+          "source_url": "https://www.future.url.tw/plant/view/206",
+          "source_name": "Taipei Collectible Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Taiwan observations and cultivation guidance; humidity is atmospheric, not an irrigation target."
+        },
+        "/fruit_type": {
+          "source_url": "https://www.future.url.tw/plant/view/206",
+          "source_name": "Taipei Collectible Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Taiwan observations and cultivation guidance; humidity is atmospheric, not an irrigation target."
+        },
+        "/fruiting_season": {
+          "source_url": "https://www.future.url.tw/plant/view/206",
+          "source_name": "Taipei Collectible Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Taiwan observations and cultivation guidance; humidity is atmospheric, not an irrigation target."
+        },
+        "/environment/light": {
+          "source_url": "https://www.future.url.tw/plant/view/206",
+          "source_name": "Taipei Collectible Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Taiwan observations and cultivation guidance; humidity is atmospheric, not an irrigation target."
+        },
+        "/environment/heat_note": {
+          "source_url": "https://www.future.url.tw/plant/view/206",
+          "source_name": "Taipei Collectible Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Taiwan observations and cultivation guidance; humidity is atmospheric, not an irrigation target."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Evansia formosana"
+      ],
+      "native_range": "Northeastern Taiwan",
+      "habit": "Rhizomatous herbaceous perennial with thick creeping rhizomes",
+      "natural_habitat": "Mountain road verges and forest edges, 500–1000 m elevation in Taiwan",
+      "leaf_shape": "Sword-shaped blades with pointed tips and sheathing bases",
+      "leaf_arrangement": "Tufted, alternate in two ranks",
+      "flower_color": "White with blue and yellow markings",
+      "flower_shape": "Six tepals in two whorls; broad outer segments and narrower inner segments with toothed margins",
+      "flower_diameter_m_approx": [
+        0.06,
+        0.07
+      ],
+      "flowering_season": "March–May (Taiwan)",
+      "fruit_type": "Oblong-ovoid six-ribbed capsule",
+      "fruiting_season": "June–August (Taiwan)"
     }
   ]
 }
