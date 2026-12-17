@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 184,
+  "record_count": 185,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -39249,6 +39249,224 @@
       "branching_pattern": "Flowering stems unbranched or with one to two branches; cordlike rhizome segments typically one-branched.",
       "fruit_type": "capsule with three pronounced angles",
       "flowering_season": "April–July"
+    },
+    {
+      "id": "species-iris-tridentata",
+      "scientific_name": "Iris tridentata",
+      "name": "Savannah iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439203-1",
+        "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720"
+      ],
+      "evidence_note": "Kew and Flora of North America taxonomy and morphology; NC State garden dimensions and moisture guidance. See pending research for stem and seed measurements. No runtime approval.",
+      "environment": {
+        "light": "Partial sun to light shade preferred; full sun tolerated",
+        "soil": "Sandy soil",
+        "ph_range": null,
+        "water": "Moist to wet; prolonged dryness reduces flowering",
+        "hardiness_zones": [
+          "7a",
+          "7b",
+          "8a",
+          "8b",
+          "9a",
+          "9b",
+          "10a",
+          "10b"
+        ]
+      },
+      "growth": {
+        "mature_height_m": [
+          0.3048,
+          0.508
+        ],
+        "mature_width_m": [
+          0.3048,
+          0.9144
+        ],
+        "maturity_days": null
+      },
+      "propagation": [],
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439203-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439203-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439203-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439203-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439203-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/name": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/environment/light": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Extension cultivation guidance, not a simulation coefficient."
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Extension cultivation guidance, not a simulation coefficient."
+        },
+        "/environment/water": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Extension cultivation guidance, not a simulation coefficient."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description; not a calibrated simulation coefficient."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Extension garden dimensions converted from inches to metres; distinct from botanical flowering stem height."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Extension garden dimensions converted from inches to metres; distinct from botanical flowering stem height."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Limniris tridentata",
+        "Xyridion tridentatum",
+        "Iris falconeriana",
+        "Iris tripetala"
+      ],
+      "native_range": "Southeastern United States (AL, FL, GA, LA, NC, SC, TN)",
+      "habit": "Rhizomatous geophyte; colony-forming perennial",
+      "natural_habitat": "Shaded wetlands and swamps, typically coastal plain",
+      "leaf_length_m": [
+        0.3,
+        0.5
+      ],
+      "leaf_width_m": [
+        0.015,
+        0.023
+      ],
+      "leaf_arrangement": "Upright basal rosette plus two to three spreading stem leaves",
+      "flower_color": "Blue-violet with deeper veins and pale yellow-white signal",
+      "flower_shape": "Wide drooping sepals and reduced, partly hidden petals",
+      "branching_pattern": "Flowering stem usually unbranched, rarely with one branch; rhizomes branch extensively at nodes",
+      "fruit_type": "Rounded to oblong, bluntly three-angled capsule",
+      "flowering_season": "May–June; exceptional flowering into October reported"
     }
   ]
 }
