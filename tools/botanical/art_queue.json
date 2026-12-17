@@ -3620,6 +3620,159 @@
           },
           "validation_limits": "Static specification only; no images, engine code, tests, benchmark, registry changes, paid API, Blender or merges. Camera, material and all fixture dimensions are artistic/engineering choices."
         }
+      },
+      {
+        "comment_id": "7810128175",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7810128175",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Specify hollow floral cup/hypanthium, whole tree, intact macro and synthetic cutaway; no canonical job created.",
+        "pending": [
+          "Cultivar-specific tube contour, thickness, external hair length/density, color, sepal placement and actual pistil insertion remain unverified.",
+          "Sepal mesh, tangent generation, texture maps, calibrated macro reference, asset license review, LOD transition and performance tests pending.",
+          "No images, runtime tests or geometry implementation verified."
+        ],
+        "checkpoint_key": "art:7810128175:prunus_x_yedoensis_akebono:hollow-hypanthium-v1",
+        "art_spec_comment_id": "7810623825",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7810623825",
+        "candidate_spec": {
+          "key": "art:7810128175:prunus_x_yedoensis_akebono:hollow-hypanthium-v1",
+          "engine_comment_id": 7810128175,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases; no new plant record.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7805360272,
+            7806908443,
+            7808411499,
+            7808904575
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "Cultivar crown habit and pink-to-white blooms"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar single flower report, alternate reports of double/semi-double"
+            },
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species-level Flora of North America morphology; not cultivar measurements"
+            }
+          ],
+          "documented": {
+            "habit": "Deciduous, young crown rounded/upright, spreading at maturity; NC State 25–35 ft high and 25–40 ft wide.",
+            "flower": "Soft pink opening to pale/white; cultivar flower form reports differ. Species flowers precede leaf emergence.",
+            "species_level": {
+              "hypanthium": "Tubular, 7–8 mm long, externally hairy",
+              "sepals": "Spreading, ovate-lanceolate, 4–5 mm long, glandular-toothed margins; underside hairy, upper surface sparsely hairy",
+              "ovary": "Hairless",
+              "petals": "Broadly elliptic to obovate, white or pink, 13–15 mm long"
+            },
+            "cultivar_hypanthium_dimensions": null,
+            "cultivar_insertion_offsets": null,
+            "cultivar_calyx_color": null,
+            "cultivar_hair_density": null
+          },
+          "modeled": {
+            "engine_status": "Uncompiled issue-comment candidate; no tested or implemented feature verified in this handoff.",
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "flower_frame": "XY lip plane z=0, +Z outward; hollow cup extends toward -Z; compose flower_world once. Petals and stamens attach near lip; exact authored offsets pending anatomical evidence. Pistil origin must be authored independently; do not treat ovary as fused to cup.",
+            "fixture": {
+              "base_radius_m": 0.002,
+              "lip_radius_m": 0.003,
+              "depth_m": 0.007,
+              "radial_wall_m": 0.0004,
+              "floor_thickness_m": 0.0006,
+              "sides": 16,
+              "expected_vertices": 138,
+              "expected_triangles": 128,
+              "inner_lip_radius_m": 0.0026,
+              "inner_floor_radius_m": 0.0016857142857142856,
+              "lip_z_m": 0,
+              "bottom_z_m": -0.007,
+              "cavity_floor_z_m": -0.0064,
+              "note": "Synthetic values from handoff, not cultivar measurements; 7 mm overlaps species length range but does not validate the profile."
+            },
+            "geometry": "Use straight-sided hollow mesh with outer and inner walls, rim and two disks for diagnostic only. Separate hard edges and UV seams intentionally. No per-frame mesh generation. For high-detail master, use reviewed tubular silhouette, restrained external hair geometry and separately authored sepals; do not add hairs to ovary. Do not imply cup cavity or synthetic floor is observed anatomy.",
+            "materials": {
+              "cup_srgb": "#A5B47D",
+              "inner_srgb": "#C1CE9B",
+              "roughness": 0.65,
+              "external_hairs": "Proposed fine tapered strands confined to outer tube; no invented measured density or length; omit on unreviewed clean master or label illustrative.",
+              "note": "Uncalibrated artistic palette; no licensed texture or measured color verified."
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7810128175_hypanthium_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter tree, entire crown and trunk with 10% margin, diffuse spring daylight, neutral background, fixed exposure. Reuse approved whole-tree master if available."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7810128175_hypanthium_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "100 mm equivalent macro, oblique side/underside of intact blossom, cup and pedicel visible with spreading sepals; soft 45-degree raking key and diffuse fill, neutral gray, native detail, focus stack if needed. Clean version blocked on calyx/insertion and hair reference review; no invented calibrated scale bar."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7810128175_hypanthium_cutaway_diag_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Locked orthographic side cutaway and lip-facing view of synthetic fixture; soft diffuse illumination, no depth blur, overlay rim, cavity floor, bottom, normals, seam and proposed organ attachment planes on diagnostic copy only. Compare backface culling enabled and wireframe; label artificial cross section, not specimen."
+            }
+          ],
+          "acceptance": [
+            "Future fixture: verify 138 vertices, 128 triangles, finite unit normals, Godot clockwise faces, nondegenerate triangles, seam coincidence and welded topology closed; expected z intervals and radii as above. Reject nonfinite dimensions, wall >= min radii, floor >= depth, sides outside 8–128. Not executed.",
+            "Native 1:1 check: exterior hairs distinct from hairless ovary; no inverted normals, leaking rim, pinholes, floating stamens/petals or occlusion of central organs; compare source-backed clean master separately from synthetic cutaway.",
+            "Check transformed parent and stable cached profile independently; no botanical or gameplay claim inferred from fixture. No change to pollination, fruit, harvest, saves or scientific data."
+          ],
+          "gaps": [
+            "Cultivar-specific tube contour, thickness, external hair length/density, color, sepal placement and actual pistil insertion remain unverified.",
+            "Sepal mesh, tangent generation, texture maps, calibrated macro reference, asset license review, LOD transition and performance tests pending.",
+            "No images, runtime tests or geometry implementation verified."
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "reference_photos": "Reference only; no copying without verified permission/license.",
+            "zoom": "Retain native 4096 masters for 1:1 zoom; no upscaled invented detail.",
+            "record_on_import": [
+              "creator",
+              "generator/version",
+              "seed",
+              "mesh/texture sources and licenses",
+              "checksum",
+              "native dimensions",
+              "render settings",
+              "engine commit"
+            ],
+            "master_reuse": "Reuse approved whole-plant master if available; no new scientific record."
+          },
+          "community_review": {
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "submission": "Private owner review including sources and asset provenance; explicit approval before integration/publication.",
+            "auto_publication": false,
+            "scientific_records": "read-only"
+          },
+          "validation_limits": "Static art specification only; no engine code, rendering, testing, paid APIs, Blender, merge or registry changes. Numeric fixture, materials and camera settings are proposals."
+        }
       }
     ]
   },
