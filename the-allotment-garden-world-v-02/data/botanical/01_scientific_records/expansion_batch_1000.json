@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 182,
+  "record_count": 183,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -38833,6 +38833,214 @@
           "scope_note": "Basal leaf dimensions converted to metres."
         }
       }
+    },
+    {
+      "id": "species-iris-longipetala",
+      "scientific_name": "Iris longipetala",
+      "name": "Long-petaled iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/438811-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+        "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris"
+      ],
+      "evidence_note": "Kew and FNA treat this as distinct from Iris missouriensis; Lady Bird Johnson Wildflower Center (https://www.wildflower.org/plants/result.php?id_plant=irmi) lists it as a synonym of I. missouriensis. Neither taxon was found in the checked registries; Kew/FNA taxonomy used here. Garden dimensions approximate; flowering stem dimensions differ. See pending research for regional variation. No runtime approval.",
+      "environment": {
+        "light": "partial to deep shade",
+        "soil": "moist clay or clay loam",
+        "ph_range": null,
+        "water": "low to moderate",
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": [
+          0.6096,
+          0.6096
+        ],
+        "mature_width_m": [
+          0.6096,
+          0.6096
+        ],
+        "maturity_days": null
+      },
+      "propagation": [],
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/438811-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/name": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/438811-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/438811-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/438811-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/habit": {
+          "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+          "source_name": "UC Marin Master Gardeners",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Converted to metres."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Converted to metres."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/leaf_color": {
+          "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+          "source_name": "UC Marin Master Gardeners",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description; not a calibrated simulation coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "FNA; UC extension reports March–May in gardens."
+        },
+        "/environment/light": {
+          "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+          "source_name": "UC Marin Master Gardeners",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Regional horticultural guidance."
+        },
+        "/environment/soil": {
+          "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+          "source_name": "UC Marin Master Gardeners",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Regional horticultural guidance."
+        },
+        "/environment/water": {
+          "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+          "source_name": "UC Marin Master Gardeners",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Regional horticultural guidance; not calibrated."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+          "source_name": "UC Marin Master Gardeners",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Approximate garden size, 2 ft converted to metres; equal endpoints represent single estimate."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+          "source_name": "UC Marin Master Gardeners",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Approximate garden size, 2 ft converted to metres; equal endpoints represent single estimate."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Dielsiris longipetala",
+        "Limniris longipetala"
+      ],
+      "native_range": "western California",
+      "habit": "rhizomatous perennial",
+      "natural_habitat": "coastal wet heavy soil",
+      "leaf_length_m": [
+        0.4,
+        0.7
+      ],
+      "leaf_width_m": [
+        0.006,
+        0.01
+      ],
+      "leaf_arrangement": "basal foliage often exceeds stem; 2–3 reduced stem leaves",
+      "leaf_color": "bluish green",
+      "flower_color": "Pale blue-violet or near white",
+      "flower_shape": "spreading falls with drooping tips and partly upright standards",
+      "branching_pattern": "Unbranched or one to two branches; short creeping rhizome branches.",
+      "fruit_type": "oblong-ovoid capsule with six ribs, tapered ends",
+      "flowering_season": "March–April"
     }
   ]
 }
