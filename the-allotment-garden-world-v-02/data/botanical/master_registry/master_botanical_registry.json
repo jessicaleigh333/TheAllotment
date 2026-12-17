@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1047,
-  "unique_id_count": 1029,
+  "source_record_rows": 1048,
+  "unique_id_count": 1030,
   "records": [
     {
       "plant_id": "apple",
@@ -45400,6 +45400,53 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only; RHS cultivated dimensions and Flora of China wild measurements differ; not runtime targets. Historical misapplication of Iris wattii is not synonymy."
+      }
+    },
+    {
+      "plant_id": "species-iris-wattii",
+      "name": "Bamboo iris",
+      "scientific_name": "Iris wattii",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439258-1",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+        "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only; Missouri Botanical Garden cultivated dimensions converted from feet to metres, Flora of China wild morphology kept distinct. Bamboo iris is also used for Iris confusa; not a synonym. No runtime approval."
       }
     }
   ]
