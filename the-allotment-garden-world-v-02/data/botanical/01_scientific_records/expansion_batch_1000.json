@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 192,
+  "record_count": 193,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -40908,6 +40908,197 @@
       "branching_pattern": "One branch on flowering stem; rhizomes branch freely into open clumps",
       "fruit_type": "Ellipsoid capsule with six winglike ridges",
       "flowering_season": "Spring"
+    },
+    {
+      "id": "species-iris-setosa",
+      "scientific_name": "Iris setosa",
+      "name": "Bristle-pointed iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/439084-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=43195&source=to_print"
+      ],
+      "evidence_note": "Research only. Kew recognizes Iris setosa and Iris hookeri as separate species; historical I. setosa var. canadensis belongs to I. hookeri. RHS UK cultivated dimensions are source observations, not simulation targets. Wild wetland habitat and garden drainage guidance are distinct. Leaf length omitted due to questionable indexed flora units.",
+      "environment": {
+        "light": "Full sun to partial shade",
+        "soil": "Loam; acidic or neutral; well-drained in RHS cultivation",
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": [
+          0.5,
+          1
+        ],
+        "mature_width_m": [
+          0.1,
+          0.5
+        ],
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/439084-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/439084-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/439084-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/439084-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/habit": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/leaf_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not a runtime coefficient."
+        },
+        "/name": {
+          "source_url": "https://www.rhs.org.uk/plants/9355/iris-setosa/details",
+          "source_name": "Royal Horticultural Society plant profile",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "UK horticultural description; not an approved runtime coefficient."
+        },
+        "/environment/light": {
+          "source_url": "https://www.rhs.org.uk/plants/9355/iris-setosa/details",
+          "source_name": "Royal Horticultural Society plant profile",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "UK horticultural description; not an approved runtime coefficient."
+        },
+        "/environment/soil": {
+          "source_url": "https://www.rhs.org.uk/plants/9355/iris-setosa/details",
+          "source_name": "Royal Horticultural Society plant profile",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "UK horticultural description; not an approved runtime coefficient."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://www.rhs.org.uk/plants/9355/iris-setosa/details",
+          "source_name": "Royal Horticultural Society plant profile",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "UK horticultural description; not an approved runtime coefficient."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://www.rhs.org.uk/plants/9355/iris-setosa/details",
+          "source_name": "Royal Horticultural Society plant profile",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "UK horticultural description; not an approved runtime coefficient."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Limniris setosa",
+        "Xyridion setosum"
+      ],
+      "native_range": "Northern Eurasia to Japan; Alaska and western Canada",
+      "habit": "Rhizomatous perennial forming dense clumps",
+      "leaf_width_m": [
+        0.01,
+        0.02
+      ],
+      "leaf_color": "Green with purple near base",
+      "leaf_shape": "Sword-shaped, prominent midrib",
+      "leaf_arrangement": "Basal leaves; reduced stem leaves subtend branches",
+      "flower_color": "Dark blue-violet to red-purple",
+      "flower_shape": "Broad rounded falls with tiny bristle-tipped standards",
+      "branching_pattern": "One to two flowering stem branches; many-branched rhizomes",
+      "fruit_type": "Rounded three-angled capsule",
+      "flowering_season": "July–August (North American flora)"
     }
   ]
 }
