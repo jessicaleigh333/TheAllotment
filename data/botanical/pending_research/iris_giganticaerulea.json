@@ -1,0 +1,362 @@
+{
+  "Iris giganticaerulea": {
+    "status": "pending_research",
+    "registry_match": "unmatched_pending_check",
+    "researched_on": "2026-12-17",
+    "fields": {
+      "scientific_name": {
+        "value": "Iris giganticaerulea Small",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130075-2"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "common_names": {
+        "value": [
+          "Giant blue iris",
+          "Blue flag"
+        ],
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=IRGI"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130075-2"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "habit": {
+        "value": "Rhizomatous geophyte; large clumps",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130075-2",
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "native_range": {
+        "value": [
+          "Alabama",
+          "Louisiana",
+          "Mississippi"
+        ],
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130075-2"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "garden_or_general_height": {
+        "value": [
+          3,
+          6
+        ],
+        "unit": "ft",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=IRGI"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "flowering_stem_height": {
+        "value": [
+          100,
+          150
+        ],
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "exceptional_stem_height": {
+        "value": "200 or more",
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "rhizome_diameter": {
+        "value": [
+          2,
+          4
+        ],
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "rhizome_branching": {
+        "value": "Extensive",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "basal_leaf_count": {
+        "value": [
+          4,
+          6
+        ],
+        "unit": "count",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "basal_leaf_length": {
+        "value": [
+          100,
+          130
+        ],
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "basal_leaf_width": {
+        "value": [
+          2,
+          3
+        ],
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "leaf_shape": {
+        "value": "Sword-shaped; tip slightly curved",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "leaf_arrangement": {
+        "value": "Upright basal leaves; stem leaves also present",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "leaf_color": {
+        "value": "Bright green",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "stem_branch_count": {
+        "value": [
+          2,
+          3
+        ],
+        "unit": "count",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "inflorescence_flower_count": {
+        "value": [
+          2,
+          3
+        ],
+        "unit": "count",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "branch_flower_count": {
+        "value": [
+          1,
+          2
+        ],
+        "unit": "count",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "flower_color": {
+        "value": "Blue to blue-purple; white and yellow markings on falls",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "flower_form": {
+        "value": "Drooping outer segments and upright to spreading inner segments",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702",
+          "https://www.wildflower.org/plants/result.php?id_plant=IRGI"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "flowering_months": {
+        "value": [
+          3,
+          4
+        ],
+        "unit": "month",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "fruit_shape": {
+        "value": "Drooping ellipsoid capsule, six rounded lobes, does not split at maturity",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "fruit_length": {
+        "value": [
+          8,
+          10
+        ],
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "fruit_width": {
+        "value": 3,
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "seed_width": {
+        "value": [
+          8,
+          10
+        ],
+        "unit": "mm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "seed_shape": {
+        "value": "D-shaped",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "seed_color": {
+        "value": "Brown",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "seed_texture": {
+        "value": "Corky",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "seed_dispersal": {
+        "value": "After flowering, stem arches to immerse capsule; capsule breaks down and seeds float",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "water_habitat": {
+        "value": "Freshwater marsh, shallow water or saturated roadside ditches",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101702",
+          "https://www.wildflower.org/plants/result.php?id_plant=IRGI"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "conservation_assessment": {
+        "value": "NatureServe displays GX (presumed extinct) for its 2023 Southeastern Flora taxon concept; not reconciled with other sources",
+        "source_urls": [
+          "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.1286886/Iris_giganticaerulea"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "synonyms_kew": {
+        "value": [
+          "Iris hexagona var. giganticaerulea",
+          "Limniris giganticaerulea",
+          "Phaeiris giganticaerulea",
+          "Iris aurilinea",
+          "Iris citricristata",
+          "Iris elephantina",
+          "Iris fluviatilis",
+          "Iris giganticaerulea f. miraculosa",
+          "Iris miraculosa",
+          "Iris venulosa",
+          "Iris wherryana"
+        ],
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130075-2"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "additional_synonyms_itis": {
+        "value": [
+          "Iris alticristata",
+          "Iris paludicola",
+          "Iris parvicaerulea",
+          "Iris rivularis"
+        ],
+        "source_urls": [
+          "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=43208&source=to_print"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      }
+    },
+    "notes": [
+      "FNA stem and basal leaf measurements differ from the Wildflower Center summary; retain as source-specific observations, not combined estimates.",
+      "NatureServe conservation assessment requires taxon-concept review before any gameplay availability claim. No mature spread, soil chemistry or irrigation targets inferred."
+    ]
+  }
+}
