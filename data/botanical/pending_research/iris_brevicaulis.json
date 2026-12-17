@@ -1,0 +1,410 @@
+{
+  "Iris brevicaulis": {
+    "scientific_name": "Iris brevicaulis",
+    "research_date": "2026-12-17",
+    "status": "pending_research",
+    "registry_match_status": "unmatched_at_intake",
+    "fields": {
+      "scientific_name": {
+        "value": "Iris brevicaulis",
+        "source_url": "https://powo.science.kew.org/taxon/438435-1",
+        "verification": "source_verified"
+      },
+      "authority": {
+        "value": "Raf.",
+        "source_url": "https://powo.science.kew.org/taxon/438435-1",
+        "verification": "source_verified"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/438435-1",
+        "verification": "source_verified"
+      },
+      "synonyms": {
+        "value": [
+          "Limniris brevicaulis",
+          "Phaeiris brevicaulis",
+          "Iris acleantha",
+          "Iris alabamensis",
+          "Iris atrocyanea",
+          "Iris brevicaulis f. boonensis",
+          "Iris callilopha",
+          "Iris chrysaeola",
+          "Iris coelestina",
+          "Iris foliosa",
+          "Iris foliosa var. boonensis",
+          "Iris fourchiana",
+          "Iris hexagona var. lamancei",
+          "Iris lamancei",
+          "Iris mississippiensis"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/438435-1",
+        "verification": "source_verified"
+      },
+      "common_names": {
+        "value": [
+          "zigzag iris",
+          "short-stem iris",
+          "lamance iris"
+        ],
+        "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428722",
+        "verification": "source_verified"
+      },
+      "habit": {
+        "value": "Rhizomatous herbaceous perennial, forms broad colonies",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified"
+      },
+      "native_range": {
+        "value": [
+          "Ontario",
+          "Alabama",
+          "Arkansas",
+          "Florida",
+          "Illinois",
+          "Indiana",
+          "Kansas",
+          "Kentucky",
+          "Louisiana",
+          "Mississippi",
+          "Missouri",
+          "Oklahoma",
+          "Tennessee"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/438435-1",
+        "verification": "source_verified"
+      },
+      "mature_height": {
+        "value": [
+          0.75,
+          1
+        ],
+        "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+        "verification": "source_verified",
+        "unit": "ft",
+        "context": "Garden profile"
+      },
+      "mature_spread": {
+        "value": [
+          0.75,
+          1
+        ],
+        "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+        "verification": "source_verified",
+        "unit": "ft",
+        "context": "Garden profile, not maximum colony spread"
+      },
+      "regional_height": {
+        "value": [
+          0.4,
+          0.6
+        ],
+        "source_url": "https://warcapps.usgs.gov/PlantID/Species/Details/675",
+        "verification": "source_verified",
+        "unit": "m",
+        "context": "Louisiana field description; differs from garden profile"
+      },
+      "stem_length": {
+        "value": [
+          25,
+          30
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "cm",
+        "context": "Stems reclining to partly upright; not vertical height"
+      },
+      "stem_vertical_height_max": {
+        "value": 5,
+        "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+        "verification": "source_verified",
+        "unit": "in",
+        "context": "Typical low zigzag stem height in garden profile"
+      },
+      "stem_form": {
+        "value": "Angular zigzag, reclining or semi-upright",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified"
+      },
+      "stem_branch_count": {
+        "value": [
+          2,
+          3
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "count",
+        "context": "One short branch at each bend"
+      },
+      "rhizome_diameter": {
+        "value": [
+          1,
+          2.5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "rhizome_branching": {
+        "value": "Freely branching",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified"
+      },
+      "basal_leaf_length": {
+        "value": [
+          35,
+          70
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "basal_leaf_width": {
+        "value": [
+          1.5,
+          3.5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "leaf_shape": {
+        "value": "Sword-shaped",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified"
+      },
+      "leaf_arrangement": {
+        "value": "Overlapping basal leaves in one plane; stem leaves at nodes",
+        "source_url": "https://plants.ces.ncsu.edu/plants/iris-brevicaulis/common-name/short-stemmed-iris/",
+        "verification": "source_verified",
+        "context": "Basal arrangement; stem nodes separately confirmed by FNA"
+      },
+      "stem_leaf_length": {
+        "value": [
+          20,
+          60
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "leaf_margin": {
+        "value": "Entire",
+        "source_url": "https://warcapps.usgs.gov/PlantID/Species/Details/675",
+        "verification": "source_verified"
+      },
+      "leaf_color": {
+        "value": "Deep green, slightly glaucous",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified"
+      },
+      "flower_color": {
+        "value": [
+          "blue",
+          "blue-violet"
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified"
+      },
+      "flower_color_variants": {
+        "value": [
+          "white",
+          "purple"
+        ],
+        "source_url": "https://plants.ces.ncsu.edu/plants/iris-brevicaulis/common-name/short-stemmed-iris/",
+        "verification": "source_verified"
+      },
+      "flower_form": {
+        "value": "Three outer falls and three inner standards; falls marked yellow and white",
+        "source_url": "https://plants.ces.ncsu.edu/plants/iris-brevicaulis/common-name/short-stemmed-iris/",
+        "verification": "source_verified"
+      },
+      "flowering_months": {
+        "value": [
+          4,
+          5,
+          6
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "month",
+        "context": "FNA range; USGS Louisiana reports March–June and garden profile June"
+      },
+      "garden_flowering_months": {
+        "value": [
+          6
+        ],
+        "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+        "verification": "source_verified",
+        "unit": "month"
+      },
+      "flowering_reliability": {
+        "value": "May skip flowering in some years",
+        "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+        "verification": "source_verified"
+      },
+      "terminal_flower_count": {
+        "value": 2,
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "count"
+      },
+      "lateral_flower_count": {
+        "value": 1,
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "count per short branch"
+      },
+      "floral_tube_length": {
+        "value": [
+          1,
+          2
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "sepal_length": {
+        "value": [
+          7.5,
+          9
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "sepal_width": {
+        "value": [
+          2.5,
+          3
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "petal_length": {
+        "value": [
+          5,
+          6.5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "petal_width": {
+        "value": [
+          1.5,
+          2
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "fruit_type": {
+        "value": "Six-ribbed capsule",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified"
+      },
+      "fruit_length": {
+        "value": [
+          3,
+          5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "fruit_width": {
+        "value": [
+          2,
+          2.5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "seed_length": {
+        "value": [
+          3,
+          5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified",
+        "unit": "mm"
+      },
+      "seed_shape": {
+        "value": "Flattened, irregularly round",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified"
+      },
+      "seed_color": {
+        "value": "Light brown",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified"
+      },
+      "seed_texture": {
+        "value": "Cork-like",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified"
+      },
+      "seed_collection": {
+        "value": "Louisiana: collect when capsules turn brown, commonly July; sow promptly",
+        "source_url": "https://warcapps.usgs.gov/PlantID/Species/Details/675",
+        "verification": "source_verified"
+      },
+      "light": {
+        "value": [
+          "full sun",
+          "partial shade"
+        ],
+        "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+        "verification": "source_verified"
+      },
+      "water": {
+        "value": "Medium to wet soil",
+        "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+        "verification": "source_verified"
+      },
+      "soil": {
+        "value": "Humus-rich, mildly acidic, well-drained",
+        "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+        "verification": "source_verified"
+      },
+      "hardiness_zones": {
+        "value": [
+          4,
+          8
+        ],
+        "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+        "verification": "source_verified",
+        "unit": "USDA zone"
+      },
+      "natural_habitat": {
+        "value": "Moist open woodland, damp grasslands and stream margins",
+        "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+        "verification": "source_verified"
+      },
+      "wetland_indicator": {
+        "value": "OBL",
+        "source_url": "https://warcapps.usgs.gov/PlantID/Species/Details/675",
+        "verification": "source_verified",
+        "context": "Louisiana profile"
+      },
+      "hybridization": {
+        "value": [
+          {
+            "partner": "Iris fulva",
+            "hybrid": "Iris × fulvala"
+          },
+          {
+            "partner": "Iris giganticaerulea",
+            "hybrid": "Iris × flexicaulis"
+          }
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "verification": "source_verified"
+      }
+    },
+    "modeled_values": {}
+  }
+}
