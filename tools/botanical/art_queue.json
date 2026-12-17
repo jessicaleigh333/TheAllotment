@@ -1047,6 +1047,151 @@
             "automatic_publication": false
           }
         }
+      },
+      {
+        "comment_id": "7790031907",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7790031907",
+        "date": "2026-12-16",
+        "plant_record_ids": [],
+        "status": "candidate_spec_saved_registry_match_pending_not_implemented_or_tested",
+        "catalog_action": "Extend Akebono candidate with bounded floating surface drift and water diagnostics; reuse static masters; no new canonical job.",
+        "pending": [
+          "canonical cultivar registry match",
+          "measured cultivar petal contour/thickness and verified wet/dry optical properties",
+          "approved original mesh and PBR textures, material transparency, water depth ordering and reflection integration",
+          "water provider and narrow shore gaps, wave orientation, actual Godot compilation/runtime and performance tests",
+          "owner approval"
+        ],
+        "checkpoint_key": "art:7790031907:prunus_x_yedoensis_akebono:float-v1",
+        "art_spec_comment_id": "7790373057",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7790373057",
+        "candidate_spec": {
+          "key": "art:7790031907:prunus_x_yedoensis_akebono:float-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "engine_comment_id": 7790031907,
+          "engine_commit": null,
+          "dependencies": [
+            7783836588,
+            7785566592,
+            7787139412,
+            7788522764,
+            7789128672
+          ],
+          "status": "proposed_unrendered_pending_registry_and_owner_review",
+          "source_checked": "2026-12-16",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar size, crown, bloom color"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar flower form and petal-fall reference"
+            },
+            {
+              "url": "https://ask.ifas.ufl.edu/publication/ST524",
+              "scope": "early spring bloom before leaves, branching"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "deciduous, upright rounded young crown becoming spreading",
+            "bloom": "soft pink flowers fade to white on opening; early spring before leaves; single flowers described by OSU with other references reporting double or semidouble",
+            "petal_buoyancy": null,
+            "petal_dimensions_mm": null
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "engine_status": "comment-level GDScript candidate, uncompiled and unexecuted; no runtime features verified in this run",
+            "water": {
+              "clearance_m": 0.005,
+              "response_s": 0.5,
+              "wind_fraction": 0.05,
+              "max_speed_m_s": 1,
+              "max_substep_s": 0.1,
+              "orientation": "flat initially; no wave tilt or bank stranding",
+              "entry": "only approved water contact, same stable runtime surface ID at start and finish",
+              "exit": "missing/dry/different surface recycles; expiry takes precedence; no offline catch-up",
+              "note": "defaults copied from engine candidate, artistic only; adjust clearance to approved mesh; no hydrodynamic or botanical measurement"
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7790031907_float_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter full tree, neutral backdrop, diffuse daylight, no particles; reuse approved master if available"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7790031907_float_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic front/reverse isolated petal, soft side and transmitted fill, neutral gray, full opacity; no scale bar until verified; reuse master"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7790031907_float_water_fixture_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "locked orthographic overhead four panels: still water, constant current with labeled direction and times, sloped surface with inset side view, dry boundary or different ID recycle; matte blue-gray diagnostic water, soft diffuse lighting, no reflections obscuring silhouettes"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7790031907_float_garden_review_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "fixed 50 mm equivalent low oblique pond/stream edge view, soft spring daylight, restrained reflections, blooming cherry in background; sparse petals resting and drifting, no fake wakes or persistent litter; proposed runtime capture"
+            }
+          ],
+          "acceptance": [
+            "Still water and no wind: fixed horizontal position, clearance above sampled surface; no sinking or obvious hovering at game camera.",
+            "Constant flow 0.2 m/s, zero initial velocity, 0.1 s step: candidate predicts vx 0.03625385 m/s and dx 0.00187308 m; compare one second at 0.1 and 0.05 s steps within 1e-5 under constant field without clipping; not executed.",
+            "Surface height follows destination sample; dry/missing/other ID recycles without crossing visible bank; narrow dry gap remains unresolved and requires swept footprint or bounded smaller steps.",
+            "Fade/expiry and reduced motion override floating; pool reuse clears surface ID, velocity, alpha and pose; no water forces, wetness, persistent litter, growth, harvest or save changes.",
+            "Native 1:1 zoom of catalog masters; diagnostics labeled separately; no interpolation or synthetic scale presented as measured detail."
+          ],
+          "gaps": [
+            "canonical cultivar registry match",
+            "measured cultivar petal contour/thickness and verified wet/dry optical properties",
+            "approved original mesh and PBR textures, material transparency, water depth ordering and reflection integration",
+            "water provider and narrow shore gaps, wave orientation, actual Godot compilation/runtime and performance tests",
+            "owner approval"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_images": "reference only; no copied photographs or textures",
+            "engine_commit": null,
+            "master_reuse": "only if verified approved; record generator/version, seed, author, source URL, license and checksum for each actual asset before catalog import"
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "automatic_publication": false
+          }
+        }
       }
     ]
   },
