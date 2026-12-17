@@ -2699,6 +2699,260 @@
           },
           "validation_limits": "No new engine code, rendering, runtime tests, scientific mutations, paid APIs, Blender or merges. The selector remains proposed; the actual renderer may lack stable flower IDs or matched wind anchors."
         }
+      },
+      {
+        "comment_id": "7802400357",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7802400357",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Add release-motion continuity and parent-motion diagnostics; reuse verified masters; no new canonical job.",
+        "pending": [
+          "Verified canonical plant ID and aliases",
+          "Measured petal shape, thickness, calibrated color and translucency; licensed front/back texture, UV and attachment geometry",
+          "Actual persistent organ IDs, continuity signals, matched deformation and bounded snapshot support",
+          "Runtime compilation, drift integration, renderer captures, performance and final asset review"
+        ],
+        "checkpoint_key": "art:7802400357:prunus_x_yedoensis_akebono:release-motion-v1",
+        "art_spec_comment_id": "7802692656",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7802692656",
+        "candidate_spec": {
+          "key": "art:7802400357:prunus_x_yedoensis_akebono:release-motion-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "reserved_id": "starter_trees_akebono_cherry",
+          "registry_status": "Owner authorizes assignment if absent (#7791364564); canonical ID and Daybreak/Amerika aliases not verified.",
+          "engine_comment_id": 7802400357,
+          "engine_commit": null,
+          "dependencies": [
+            7800869943,
+            7801346022,
+            7791364564
+          ],
+          "status": "owner_approved_visual_direction_unrendered_pending_registry_and_asset_review",
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "Cultivar crown, size, bark, flowering phenology and color"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar single flower form, leaf shape/dimensions and aliases"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "Deciduous, initially rounded upright crown becoming spreading with age; gray bark with conspicuous lenticels.",
+            "bloom": "Spring flowers before foliage; soft pink fading toward white at opening. Single form documented; double and semi-double also reported.",
+            "leaves": "Alternate simple oval dark green doubly serrate leaves, 6–10 cm long, 4–6.5 cm wide (OSU).",
+            "petal_dimensions_mm": null,
+            "petal_mass": null,
+            "measured_release_velocity": null
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "flower_variant": "Single form as artistic example.",
+            "engine_status": "Unexecuted Godot issue-comment candidate; no tested implementation established.",
+            "release_motion": {
+              "anchor": "Same persistent organ and tree identity, adjacent visual snapshots with matching membership/deformation continuity; world centers with current and previous tree transforms and matched wind deformation.",
+              "method": "At detach only, add normalized world offset times min(distance/dt, max_speed) to initial velocity; bound final combined release velocity through existing drift controller.",
+              "max_gap_s": 0.2,
+              "max_jump_m": 0.5,
+              "max_speed_m_s": 2,
+              "min_dt_exclusive_s": 0.00001,
+              "invalid": "Zero inherited component for missing previous sample, discontinuity, invalid vectors/time, gap or jump exceeding threshold, or zero displacement. Still require valid current visible anchor for emission.",
+              "continuity_breaks": [
+                "first sample",
+                "LOD replacement",
+                "prune",
+                "teleport",
+                "pause/reload",
+                "membership/deformation revision"
+              ],
+              "storage": "At most two bounded snapshots per tree; detached petals remain world-space. No persistence, harvest, flower count or growth changes.",
+              "limits": "Illustrative artistic safeguards, not measurements; jump threshold may suppress real rapid sway; CPU/GPU mismatch can invalidate visible anchors."
+            },
+            "fixtures": [
+              {
+                "previous": [
+                  0,
+                  0,
+                  0
+                ],
+                "current": [
+                  0.1,
+                  0,
+                  0
+                ],
+                "dt_s": 0.1,
+                "expected_m_s": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "previous": [
+                  0,
+                  0,
+                  0
+                ],
+                "current": [
+                  0.3,
+                  0,
+                  0
+                ],
+                "dt_s": 0.1,
+                "expected_m_s": [
+                  2,
+                  0,
+                  0
+                ]
+              },
+              {
+                "previous": [
+                  0,
+                  0,
+                  0
+                ],
+                "current": [
+                  -0.05,
+                  0,
+                  0
+                ],
+                "dt_s": 0.05,
+                "expected_m_s": [
+                  -1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "previous": [
+                  0,
+                  0,
+                  0
+                ],
+                "current": [
+                  0.6,
+                  0,
+                  0
+                ],
+                "dt_s": 0.1,
+                "expected_m_s": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "previous": [
+                  0,
+                  0,
+                  0
+                ],
+                "current": [
+                  0.1,
+                  0,
+                  0
+                ],
+                "dt_s": 0.21,
+                "expected_m_s": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ]
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7802400357_release_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter mature flowering tree, entire crown and trunk with margin; matte neutral background, soft daylight key and fill, fixed exposure, no diagnostics or motion blur. Reuse verified botanical master if available."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7802400357_release_flower_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic front and side of single blossom, attachment and detached petal reverse; diffuse key, weak translucent rim, neutral gray; native pixel detail, no scale bar without calibration."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7802400357_release_continuity_diag_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Locked orthographic close branch with no motion blur, fixed exposure and diffuse light; panels t-prev, detach and next two frames. Overlay actual world anchor markers, inherited and combined velocity vectors separately, IDs/revisions and dt only from actual capture. Include stationary, positive/negative sway, speed cap and invalid continuity; matched clean panels without overlays."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7802400357_release_parent_diag_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "Locked 50 mm equivalent stream-side three-quarter crown view, overcast spring light; compare no wind, matched CPU/GPU wind, translated/rotated tree and LOD/teleport discontinuity; track already detached petals against fixed world markers. Capture only if renderer exposes matching snapshots."
+            }
+          ],
+          "acceptance": [
+            "Proposed fixtures reproduce direction, speed cap, stationary zero and gap/jump rejection; .05 m/.05 s and .1 m/.1 s give same speed. Invalid dt/nonfinite inputs and false continuity yield zero inherited velocity.",
+            "Visible anchor and detach origin agree at current sample; invalid previous data does not create a stale spawn. Verify current anchor gating separately.",
+            "Inherited velocity applied once; final total velocity constrained; no later tree motion changes detached world trajectory. Compare with zero-inheritance control using same wind/seed.",
+            "Discontinuous LOD/pruning/teleport/reload yields zero inherited velocity, not an artificial fling; verify CPU/GPU visible-center agreement before enabling.",
+            "Capture actual measurements and snapshot overhead only after runtime tests; catalog masters have no diagnostics and no fabricated scale."
+          ],
+          "gaps": [
+            "Verified canonical plant ID and aliases",
+            "Measured petal shape, thickness, calibrated color and translucency; licensed front/back texture, UV and attachment geometry",
+            "Actual persistent organ IDs, continuity signals, matched deformation and bounded snapshot support",
+            "Runtime compilation, drift integration, renderer captures, performance and final asset review"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "Reference only; no copying without verified permission/license.",
+            "native_zoom": "Native 4096 PNG master; 1:1 pixel inspection; no artificial upscale detail.",
+            "record_on_import": [
+              "creator",
+              "generator/version",
+              "seed",
+              "mesh and texture source/license",
+              "checksums",
+              "native dimensions",
+              "render settings",
+              "engine commit"
+            ],
+            "master_reuse": "Reuse verified existing master rather than create duplicate catalog assets."
+          },
+          "community_review": {
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "submissions": "Private owner review, preserve sources and provenance; explicit approval before integration/publication.",
+            "auto_publication": false,
+            "scientific_records": "read-only"
+          },
+          "validation_limits": "No rendering, engine implementation or execution, benchmarks, scientific mutation, paid APIs, Blender or merges; all fixtures and settings proposed."
+        }
       }
     ]
   },
