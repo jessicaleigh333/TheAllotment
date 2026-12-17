@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 173,
+  "record_count": 174,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -37132,6 +37132,172 @@
           "classification": "academically_verified",
           "accessed": "2026-12-16",
           "scope_note": "Flowering stem height converted cm to m; not mature height."
+        }
+      }
+    },
+    {
+      "id": "species-iris-lacustris",
+      "scientific_name": "Iris lacustris",
+      "name": "Dwarf lake iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/130094-2",
+        "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "https://apps.dnr.wi.gov/biodiversity/Home/detail/plants/8966",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=43218"
+      ],
+      "evidence_note": "Accepted name and five Kew synonyms checked against both registries. Habitat observations are not horticultural calibration. Conflicting reported flower dimensions and morphology retained in pending research.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "family": "Iridaceae",
+      "native_range": "Ontario, Michigan and Wisconsin",
+      "natural_habitat": "Great Lakes shores and woodland openings; moist calcareous sandy or gravelly soil with good drainage",
+      "habit": "rhizomatous geophyte",
+      "life_cycle": "herbaceous perennial",
+      "leaf_length_m": [
+        0.06,
+        0.18
+      ],
+      "leaf_width_m": [
+        0.005,
+        0.01
+      ],
+      "leaf_shape": "Flat, strap-shaped",
+      "leaf_arrangement": "Single-plane fans",
+      "flowering_season": "Late April to early June; regional variation",
+      "flower_color": "Blue to lilac, occasionally white",
+      "branching_pattern": "Branching creeping rhizomes",
+      "fruit_type": "Rounded dry capsule",
+      "seed_dispersal": "Ant-mediated",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/130094-2",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/name": {
+          "source_url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=43218",
+          "source_name": "Integrated Taxonomic Information System",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/130094-2",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/130094-2",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/natural_habitat": {
+          "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+          "source_name": "US Fish and Wildlife Service",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/130094-2",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/life_cycle": {
+          "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+          "source_name": "COSEWIC 2010 status report",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+          "source_name": "COSEWIC 2010 status report",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Centimeters converted to meters."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+          "source_name": "COSEWIC 2010 status report",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Centimeters converted to meters."
+        },
+        "/leaf_shape": {
+          "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+          "source_name": "COSEWIC 2010 status report",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+          "source_name": "COSEWIC 2010 status report",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/flowering_season": {
+          "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+          "source_name": "US Fish and Wildlife Service",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/flower_color": {
+          "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+          "source_name": "US Fish and Wildlife Service",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/branching_pattern": {
+          "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+          "source_name": "US Fish and Wildlife Service",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/fruit_type": {
+          "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+          "source_name": "US Fish and Wildlife Service",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
+        },
+        "/seed_dispersal": {
+          "source_url": "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+          "source_name": "US Fish and Wildlife Service",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific institutional description; not runtime calibration."
         }
       }
     }

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1024,
-  "unique_id_count": 1006,
+  "source_record_rows": 1025,
+  "unique_id_count": 1007,
   "records": [
     {
       "plant_id": "apple",
@@ -44257,6 +44257,55 @@
         "https://ikilog.biodic.go.jp/rl_rdb/d/118.html",
         "https://biodiversity.pref.fukuoka.lg.jp/rdb/rdbs/detail/202400261",
         "https://gardens.si.edu/collections/explore/ead_component/sova-aag-gca-arc-ref234"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Institutional botanical descriptions; owner review pending."
+      }
+    },
+    {
+      "plant_id": "species-iris-lacustris",
+      "name": "Dwarf lake iris",
+      "scientific_name": "Iris lacustris",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/130094-2",
+        "https://www.fws.gov/species/dwarf-lake-iris-iris-lacustris",
+        "https://apps.dnr.wi.gov/biodiversity/Home/detail/plants/8966",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/dwarf-lake-iris-2010.html",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=43218"
       ],
       "duplicate_source_count": 0,
       "artwork": {
