@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 189,
+  "record_count": 190,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -40323,6 +40323,192 @@
       "branching_pattern": "Flower stem 2–3 branches; extensively branched rhizomes",
       "fruit_type": "Drooping ellipsoid capsule, six rounded lobes, indehiscent",
       "flowering_season": "March–April"
+    },
+    {
+      "id": "species-iris-nelsonii",
+      "scientific_name": "Iris × nelsonii",
+      "name": "Abbeville red iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/130112-2",
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+        "https://warcapps.usgs.gov/PlantID/Species/Details/1883",
+        "https://pubmed.ncbi.nlm.nih.gov/30139150/",
+        "https://www.nature.com/articles/hdy201262",
+        "https://www.ipni.org/n/130112-2"
+      ],
+      "evidence_note": "Research only: Kew accepts this stabilized hybrid taxon; genetic literature treats it as a homoploid hybrid species. Preserve × in display name and match unmarked spelling. Rare Louisiana wetland taxon; no wild collection or shop/gameplay approval. Conflicting wetland indicator ratings retained in pending research. Wild stem height is not mature garden height.",
+      "environment": {
+        "light": "Full shade in natural habitat",
+        "soil": null,
+        "ph_range": null,
+        "water": "Freshwater wetland habitat; no quantified irrigation target",
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": [
+        "clonal rhizome spread"
+      ],
+      "ecology": "Flowers primarily visited by ruby-throated hummingbirds",
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/130112-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/130112-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/130112-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/130112-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/name": {
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+          "source_name": "Louisiana Natural Heritage Program fact sheet, hosted by University of Louisiana",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/habit": {
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+          "source_name": "Louisiana Natural Heritage Program fact sheet, hosted by University of Louisiana",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/natural_habitat": {
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+          "source_name": "Louisiana Natural Heritage Program fact sheet, hosted by University of Louisiana",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+          "source_name": "Louisiana Natural Heritage Program fact sheet, hosted by University of Louisiana",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+          "source_name": "Louisiana Natural Heritage Program fact sheet, hosted by University of Louisiana",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/leaf_shape": {
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+          "source_name": "Louisiana Natural Heritage Program fact sheet, hosted by University of Louisiana",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+          "source_name": "Louisiana Natural Heritage Program fact sheet, hosted by University of Louisiana",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+          "source_name": "Louisiana Natural Heritage Program fact sheet, hosted by University of Louisiana",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+          "source_name": "Louisiana Natural Heritage Program fact sheet, hosted by University of Louisiana",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+          "source_name": "Louisiana Natural Heritage Program fact sheet, hosted by University of Louisiana",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation, not a simulation coefficient."
+        },
+        "/propagation": {
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+          "source_name": "Louisiana Natural Heritage Program fact sheet, hosted by University of Louisiana",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Clonal rhizome spread observed; no nursery protocol implied."
+        },
+        "/environment/light": {
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+          "source_name": "Louisiana Natural Heritage Program fact sheet, hosted by University of Louisiana",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Natural shaded habitat; not a measured cultivation target."
+        },
+        "/environment/water": {
+          "source_url": "https://warcapps.usgs.gov/PlantID/Species/Details/1883",
+          "source_name": "US Geological Survey",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Freshwater wetland occurrence, not an irrigation rate."
+        },
+        "/ecology": {
+          "source_url": "https://www.nature.com/articles/hdy201262",
+          "source_name": "Taylor et al., Heredity (2013)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Primary study discusses published hummingbird visitation evidence."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Iris nelsonii",
+        "Iris × vinicolor var. nelsonii",
+        "Limniris × nelsonii",
+        "Phaeiris × nelsonii"
+      ],
+      "native_range": "Louisiana, southeastern United States",
+      "habit": "Erect rhizomatous perennial herb, spreading clonally",
+      "natural_habitat": "Cypress-tupelo swamps and wooded freshwater margins",
+      "leaf_length_m": [
+        0.8,
+        0.9
+      ],
+      "leaf_width_m": [
+        0.01,
+        0.03
+      ],
+      "leaf_shape": "Narrow elongated blade with acute tip",
+      "flower_color": "Bright red; rarely yellow",
+      "flower_shape": "Large pendant flowers",
+      "fruit_type": "Capsule tapering at both ends",
+      "flowering_season": "April–May in Louisiana"
     }
   ]
 }
