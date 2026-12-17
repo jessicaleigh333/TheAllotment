@@ -4327,6 +4327,212 @@
           },
           "validation_limits": "Static art specification only. No engine code, render, test, paid API, Blender, merge or registry edits. All fixture dimensions, palette, camera and tolerances are proposed."
         }
+      },
+      {
+        "comment_id": "7817400895",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7817400895",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Specify conservative full-flower cluster bounds, whole-tree and macro renders and pair clearance diagnostics; no canonical job created.",
+        "pending": [
+          "No actual assembled geometry bounds, narrow-phase intersection test, wind deformation envelope, hub/bract geometry, cultivar-specific spacing or verified surface textures.",
+          "No measured cultivar flower radius; species petal length is not a sphere radius. Actual mesh or visual overlap unresolved until rendering."
+        ],
+        "checkpoint_key": "art:7817400895:prunus_x_yedoensis_akebono:cluster-clearance-v1",
+        "art_spec_comment_id": "7817779647",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7817779647",
+        "candidate_spec": {
+          "key": "art:7817400895:prunus_x_yedoensis_akebono:cluster-clearance-v1",
+          "engine_comment_id": 7817400895,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; no new plant record",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7815563007,
+            7816167664,
+            7813808145,
+            7805360272
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species-level corymb and floral dimensions"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar crown, color and variation in flower form"
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "Cultivar bud to mature flower color"
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "Cultivar semi-double description, differing from OSU"
+            }
+          ],
+          "documented": {
+            "species_level": {
+              "flowers_per_corymb": [
+                2,
+                6
+              ],
+              "central_axis_mm_typical": [
+                4,
+                8
+              ],
+              "central_axis_mm_exceptional_max": 20,
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "petal_length_mm": [
+                13,
+                15
+              ],
+              "hypanthium_mm": [
+                7,
+                8
+              ],
+              "flowering": "before leaves"
+            },
+            "cultivar": "Deciduous spreading tree around 8 m tall and wide in OSU description; pink buds, mature blossoms nearly white with residual pink. Single and semi-double forms reported differently by sources.",
+            "cultivar_flower_radius_mm": null,
+            "cultivar_spacing_mm": null,
+            "cultivar_overlap_frequency": null
+          },
+          "modeled": {
+            "engine_status": "Uncompiled issue-comment proposal; no tested implementation verified",
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "fixture": {
+              "units": "m, common hub-relative metric frame",
+              "slots": [
+                0,
+                2,
+                5
+              ],
+              "centers": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0.015625,
+                  0,
+                  0
+                ],
+                [
+                  0.0625,
+                  0,
+                  0
+                ]
+              ],
+              "radii": [
+                0.015625,
+                0.015625,
+                0.015625
+              ],
+              "clearance": 0,
+              "expected_pairs": [
+                {
+                  "a": 0,
+                  "b": 2,
+                  "surface_gap_m": -0.015625
+                }
+              ],
+              "touch_test": {
+                "second_x": 0.03125,
+                "expected_gap": 0,
+                "flagged": true
+              },
+              "clearance_test": {
+                "second_x": 0.0390625,
+                "clearance": 0.0078125,
+                "expected_gap": 0.0078125,
+                "flagged": true
+              },
+              "note": "Synthetic diagnostic dimensions, not measured flowers."
+            },
+            "geometry": "For full 4-slot cluster from prior handoff, derive each flower sphere from all transformed component AABB corners (petals, calyx/cup, pistil, stamens); use union AABB center and max corner distance, round outward to survive float storage. Use common metric frame including nonuniform scale and rebased origin. Do not substitute cup endpoint for flower center or derive radius from species petal length. Display actual mesh and translucent sphere as separate diagnostic layers. Negative sphere gap only indicates possible collision; natural silhouette overlap is acceptable, inspect actual surfaces for interpenetration. Never auto-delete, re-space, or change stable IDs, harvest, or simulation. Full-resolution bounds independent of visible LOD; animated clearance requires conservative deformed bounds. Run on generation/revision, not every frame.",
+            "materials": {
+              "bud_srgb": "#E8A5B3",
+              "petal_srgb": "#F8E9EC",
+              "pedicel_srgb": "#81915B",
+              "roughness": 0.7,
+              "diagnostic_sphere_opacity": 0.18,
+              "note": "Illustrative colors and roughness; use approved masters if available, overlays never in catalog beauty."
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7817400895_clearance_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent, three-quarter whole flowering tree, 10% margin, diffuse spring daylight and neutral matte background, locked exposure. Reuse approved master if available."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7817400895_clearance_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "100 mm equivalent macro, oblique 30 degrees above cluster plane plus alternate side angle for occlusion review; frame twig, hub and complete blossoms; 45-degree soft key, diffuse fill, neutral backdrop, focus stack. No overlays or invented observational scale. Hold beauty export until actual mesh intersections and hub/bracts reviewed."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7817400895_clearance_diag_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic top and side panels at identical scale; flat neutral lighting, no depth blur; overlay slot labels, enclosing spheres and flagged pairs with signed sphere gaps in mm explicitly marked synthetic. Include separated/touching/overlap and full versus stride-2 LOD panels. Use separate diagnostic copy."
+            }
+          ],
+          "acceptance": [
+            "Future checks: synthetic fixture flags only (0,2), gap -0.015625; touching flagged; .0390625 second center separated at zero clearance, flagged at .0078125. Invalid array lengths, nonfinite values, duplicate/unsorted/negative IDs or nonpositive radii return invalid; 64 coincident slots produce 2016 pairs. Empty valid arrays distinct from invalid.",
+            "Every full-resolution component AABB corner within outward-rounded sphere in common metric frame; test rotated and scaled parents; compare audit inputs before/after LOD. No claims of animated clearance without deformed bounds.",
+            "Review flagged actual mesh pairs in orthogonal views; distinguish natural visual occlusion from implausible surface penetration. Sphere overlap alone must not fail a beauty asset; unresolved actual interpenetration holds publication. Preserve stable slots and prior attachment axes.",
+            "Inspect native 1:1 macro for gaps, floating bracts, repeated textures and missing fine anatomy; no automatic pass from synthetic fixture."
+          ],
+          "gaps": [
+            "No actual assembled geometry bounds, narrow-phase intersection test, wind deformation envelope, hub/bract geometry, cultivar-specific spacing or verified surface textures.",
+            "No measured cultivar flower radius; species petal length is not a sphere radius. Actual mesh or visual overlap unresolved until rendering."
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "zoom": "Native 4096 masters for 1:1 inspection; no upscaled detail passed off as observed",
+            "reference_photos": "Reference only until usage rights verified",
+            "record_on_import": [
+              "creator",
+              "generator/version",
+              "seed",
+              "mesh and texture sources/licenses",
+              "checksum",
+              "native dimensions",
+              "render settings",
+              "engine commit",
+              "audit revision and metric frame"
+            ],
+            "master_reuse": "Reuse approved existing master; no duplicate scientific records"
+          },
+          "community_review": {
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "submission": "Private owner review with source evidence, provenance and explicit approval before integration/publication",
+            "auto_publication": false,
+            "scientific_records": "read-only"
+          },
+          "validation_limits": "Static art specification only. Synthetic fixture expectations not executed. No render, engine code, tests, paid APIs, Blender, merge or registry edits. Camera, palette, opacity and fixture are proposals."
+        }
       }
     ]
   },
