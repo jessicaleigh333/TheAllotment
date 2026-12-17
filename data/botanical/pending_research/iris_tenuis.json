@@ -1,0 +1,325 @@
+{
+  "Iris tenuis": {
+    "research_date": "2026-12-16",
+    "registry_status": "unmatched_pending_registry_review",
+    "verification": "source_checked",
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris tenuis S.Watson",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439175-1"
+        ],
+        "verification": "source_supported"
+      },
+      "common_name": {
+        "value": "Clackamas iris",
+        "sources": [
+          "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428676",
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439175-1"
+        ],
+        "verification": "source_supported"
+      },
+      "synonyms": {
+        "value": [
+          "Rodionenkoa tenuis (S.Watson) M.B.Crespo, Mart.-Azorín & Mavrodiev"
+        ],
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439175-1"
+        ],
+        "verification": "source_supported"
+      },
+      "native_range": {
+        "value": "Cascade Mountains, Oregon, USA",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439175-1"
+        ],
+        "verification": "source_supported"
+      },
+      "habit": {
+        "value": "Rhizomatous perennial",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439175-1",
+          "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.130891/Iris_tenuis"
+        ],
+        "verification": "source_supported"
+      },
+      "flowering_stem_height": {
+        "value": [
+          30,
+          32
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "stem_branch_count": {
+        "value": [
+          1,
+          2
+        ],
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_depth": {
+        "value": "At or just below soil surface",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_slender_segment_length": {
+        "value": [
+          10,
+          20
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_slender_segment_diameter": {
+        "value": 2,
+        "unit": "mm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_expanded_diameter": {
+        "value": [
+          10,
+          15
+        ],
+        "unit": "mm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "basal_leaf_length": {
+        "value": 32,
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "basal_leaf_width": {
+        "value": 1.5,
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_color": {
+        "value": "Light green",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_apex": {
+        "value": "Pointed",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_arrangement": {
+        "value": "Basal leaves plus 1–2 stem leaves",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "inflorescence_branch_count": {
+        "value": [
+          2,
+          3
+        ],
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "flowers_per_inflorescence_unit": {
+        "value": 1,
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_arrangement": {
+        "value": "Flowers at roughly equal height",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_color": {
+        "value": "White to blue-tinged with dark violet striping",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "sepal_length": {
+        "value": 2.8,
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "sepal_width": {
+        "value": 1,
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "sepal_shape": {
+        "value": "Oblong, spoon-shaped with notched tip",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "petal_shape": {
+        "value": "Inverse lance to spoon-shaped",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "floral_tube_shape": {
+        "value": "Funnel-shaped",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "floral_tube_length": {
+        "value": 3,
+        "unit": "mm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_signal": {
+        "value": "Low yellow ridge",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "flowering_months": {
+        "value": [
+          5
+        ],
+        "unit": "month_number",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "fruit_type": {
+        "value": "Flattened rounded triangular capsule",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "fruit_length": {
+        "value": [
+          0.9,
+          1.5
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "fruit_width": {
+        "value": 1.2,
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_color": {
+        "value": "Light brown; pale raphe",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_shape": {
+        "value": "D-shaped",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_surface": {
+        "value": "Pitted",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718"
+        ],
+        "verification": "source_supported"
+      },
+      "habitat_light": {
+        "value": "Shaded woodland or open wooded slopes",
+        "sources": [
+          "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.130891/Iris_tenuis"
+        ],
+        "verification": "source_supported"
+      },
+      "habitat_moisture": {
+        "value": "Moist, cool sites",
+        "sources": [
+          "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.130891/Iris_tenuis"
+        ],
+        "verification": "source_supported"
+      },
+      "habitat_soil": {
+        "value": "Leaf-litter rich substrate",
+        "sources": [
+          "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.130891/Iris_tenuis"
+        ],
+        "verification": "source_supported"
+      },
+      "habitat_elevation": {
+        "value": [
+          100,
+          1000
+        ],
+        "unit": "m",
+        "sources": [
+          "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.130891/Iris_tenuis"
+        ],
+        "verification": "source_supported"
+      }
+    },
+    "notes": [
+      "Stem height is a botanical measurement, not a universal mature garden size. Habitat conditions are observations, not experimentally verified cultivation targets. No modeled values."
+    ]
+  }
+}
