@@ -1,0 +1,347 @@
+{
+  "Iris hookeri": {
+    "scientific_name": "Iris hookeri",
+    "research_date": "2026-12-17",
+    "status": "pending_research",
+    "registry_match_status": "unmatched_at_intake",
+    "fields": {
+      "scientific_name": {
+        "value": "Iris hookeri",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130085-2",
+        "verification": "source_verified"
+      },
+      "authority": {
+        "value": "Penny ex G.Don",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130085-2",
+        "verification": "source_verified"
+      },
+      "common_names": {
+        "value": [
+          "Canada beachhead iris"
+        ],
+        "source_url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=43216",
+        "verification": "source_verified"
+      },
+      "additional_common_names": {
+        "value": [
+          "Hooker's iris",
+          "Hooker's blue flag"
+        ],
+        "source_url": "https://data.canadensys.net/vascan/name/iris%20hookeri?lang=en",
+        "verification": "source_verified"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130085-2",
+        "verification": "source_verified"
+      },
+      "habit": {
+        "value": "Rhizomatous geophyte",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130085-2",
+        "verification": "source_verified"
+      },
+      "native_range": {
+        "value": [
+          "Labrador",
+          "Maine",
+          "New Brunswick",
+          "Newfoundland",
+          "Nova Scotia",
+          "Prince Edward Island",
+          "Quebec"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130085-2",
+        "verification": "source_verified"
+      },
+      "synonyms": {
+        "value": [
+          "Iris tripetala",
+          "Limniris hookeri",
+          "Xiphion tripetalum",
+          "Iris canadensis",
+          "Iris hookeri f. pallidiflora",
+          "Iris hookeri f. zonalis",
+          "Iris setosa var. canadensis",
+          "Iris setosa f. pallidiflora",
+          "Iris setosa subsp. pygmaea",
+          "Iris setosa f. zonalis"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130085-2",
+        "verification": "source_verified",
+        "context": "Iris tripetala Hook. and Xiphion tripetalum Alef. are illegitimate names; do not conflate with other homonyms."
+      },
+      "additional_synonyms": {
+        "value": [
+          "Iris setosa subsp. canadensis"
+        ],
+        "source_url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=43216",
+        "verification": "source_verified"
+      },
+      "mature_height_range": {
+        "value": [
+          0.1,
+          0.5
+        ],
+        "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+        "verification": "source_verified",
+        "unit": "m",
+        "context": "Cultivation"
+      },
+      "mature_spread_range": {
+        "value": [
+          0.1,
+          0.5
+        ],
+        "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+        "verification": "source_verified",
+        "unit": "m",
+        "context": "Cultivation"
+      },
+      "time_to_maturity": {
+        "value": [
+          2,
+          5
+        ],
+        "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+        "verification": "source_verified",
+        "unit": "years",
+        "context": "Cultivation"
+      },
+      "flowering_stem_height": {
+        "value": [
+          5,
+          60
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "cm",
+        "context": "Converted from decimeters in flora"
+      },
+      "stem_branching": {
+        "value": "Unbranched",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified"
+      },
+      "rhizome_branching": {
+        "value": "Numerous branches producing tight clumps of crowded leaf fans",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified"
+      },
+      "rhizome_length": {
+        "value": [
+          3,
+          5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "rhizome_width": {
+        "value": [
+          1.3,
+          1.5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "leaf_shape": {
+        "value": "Sword-shaped",
+        "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+        "verification": "source_verified"
+      },
+      "basal_leaf_orientation": {
+        "value": "Upright to steeply ascending",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified"
+      },
+      "basal_leaf_length": {
+        "value": [
+          10,
+          52
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "basal_leaf_width": {
+        "value": [
+          0.5,
+          1.4
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "stem_leaf_count": {
+        "value": [
+          2,
+          4
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "count"
+      },
+      "upper_stem_leaf_shape": {
+        "value": "Lanceolate, clasping",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified"
+      },
+      "flowers_per_inflorescence_unit": {
+        "value": [
+          1,
+          2
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "count"
+      },
+      "flower_color": {
+        "value": [
+          "pale blue",
+          "deep blue",
+          "blue-violet"
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified"
+      },
+      "flower_form": {
+        "value": "Wide rounded falls with a white basal marking; reduced tubular bristle-tipped standards",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified"
+      },
+      "sepal_width": {
+        "value": [
+          2.5,
+          4
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "petal_length": {
+        "value": [
+          1,
+          2
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "floral_tube_length": {
+        "value": [
+          0.5,
+          0.75
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "flowering_months": {
+        "value": [
+          6,
+          7
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "month_number",
+        "context": "Native range"
+      },
+      "fruit_form": {
+        "value": "Thin-walled three-sided capsule with rounded corners and blunt tip",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified"
+      },
+      "fruit_length": {
+        "value": [
+          2,
+          4
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "cm"
+      },
+      "seed_color": {
+        "value": "Dark brown with white raphe",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified"
+      },
+      "seed_shape": {
+        "value": "Flattened pear-shaped, glossy",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified"
+      },
+      "seed_length": {
+        "value": [
+          4,
+          6
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified",
+        "unit": "mm"
+      },
+      "light": {
+        "value": [
+          "full sun",
+          "partial shade"
+        ],
+        "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+        "verification": "source_verified",
+        "context": "Cultivation"
+      },
+      "soil_texture": {
+        "value": [
+          "loam",
+          "sand"
+        ],
+        "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+        "verification": "source_verified",
+        "context": "Cultivation"
+      },
+      "soil_moisture": {
+        "value": "Moist to well-drained; avoid persistent saturation",
+        "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+        "verification": "source_verified",
+        "context": "Cultivation; source specifies moist but well-drained or well-drained"
+      },
+      "soil_ph": {
+        "value": [
+          "acidic",
+          "neutral"
+        ],
+        "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+        "verification": "source_verified"
+      },
+      "habitat": {
+        "value": "Coastal grasslands, upper beach margins and dunes exposed to ocean spray",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "verification": "source_verified"
+      },
+      "wetland_indicator": {
+        "value": "FACW",
+        "source_url": "https://gobotany.nativeplanttrust.org/species/Iris/hookeri/",
+        "verification": "source_verified",
+        "context": "New England; usually wetland, sometimes non-wetland"
+      },
+      "propagation": {
+        "value": [
+          "seed",
+          "division"
+        ],
+        "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+        "verification": "source_verified"
+      },
+      "documented_hybrid_offspring": {
+        "value": "Iris ×sancti-cyri",
+        "source_url": "https://data.canadensys.net/vascan/name/iris%20hookeri?lang=en",
+        "verification": "source_verified"
+      }
+    },
+    "modeled_values": {},
+    "notes": [
+      "Garden dimensions are not the wild flowering-stem range.",
+      "Coastal spray exposure is a habitat observation, not a measured salt tolerance threshold.",
+      "Taxonomic authorities differ on species versus Iris setosa infraspecific rank."
+    ]
+  }
+}
