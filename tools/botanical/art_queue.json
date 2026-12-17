@@ -1192,6 +1192,151 @@
             "automatic_publication": false
           }
         }
+      },
+      {
+        "comment_id": "7791173514",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7791173514",
+        "date": "2026-12-16",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Extend Akebono with bounded intermediate water-path diagnostic; reuse verified masters, no new canonical job.",
+        "pending": [
+          "canonical registry and alias uniqueness",
+          "cultivar petal dimensions, contour/thickness, wet/dry optical properties",
+          "original approved mesh, textures, alpha, water depth sorting, exact bank footprint and actual provider",
+          "runtime compilation, integration and saturated pool profiling; actual rendered asset review"
+        ],
+        "art_comment_id": "7791550399",
+        "art_spec": {
+          "key": "art:7791173514:prunus_x_yedoensis_akebono:water-path-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "reserved_id": "starter_trees_akebono_cherry",
+          "registry_status": "Owner authorized assignment if absent; search did not establish uniqueness; use existing ID if found. Check aliases Daybreak and Amerika.",
+          "engine_comment_id": 7791173514,
+          "engine_commit": null,
+          "dependencies": [
+            7790031907,
+            7790373057,
+            7788522764,
+            7791364564
+          ],
+          "status": "owner_approved_visual_direction_unrendered_pending_registry_and_asset_validation",
+          "source_checked": "2026-12-16",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar soft pink single flowers; reports of double/semi-double; alternate oval doubly serrate leaves and cultivar aliases"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/common-name/daybreak-yoshino-cherry/",
+              "scope": "cultivar size, crown habit, early spring flowers before leaves, pink to white bloom, gray lenticellate bark"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "deciduous; young rounded upright crown becoming spreading",
+            "bloom": "soft pink fading to white when fully open; before leaves; single form selected from documented variation",
+            "leaf_cm": [
+              6,
+              10
+            ],
+            "petal_size_mm": null,
+            "water_path_behavior": null
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "engine_status": "uncompiled/unexecuted comment candidate; no runtime feature verified",
+            "path_guard": {
+              "spacing_m": 0.02,
+              "max_intervals": 16,
+              "max_calls_per_candidate": 17,
+              "hard_max_calls": 65,
+              "prior_max_speed_m_s": 1,
+              "prior_max_substep_s": 0.1,
+              "accept": "sampled_wet only; same surface ID and finite height/flow at every point",
+              "reject": "recycle/invalid/budget_exceeded: hide/release current lease or bounded subdivision before publication",
+              "limitation": "sampled center chord is not continuous wet coverage or full petal footprint; exact swept coverage preferred",
+              "settings_provenance": "engine candidate artistic/performance choices, not measured biology"
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7791173514_water_path_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter full crown, neutral gray, diffuse spring daylight, no particles; reuse verified master"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7791173514_water_path_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic front/reverse isolated full-opacity petal, soft transmitted light and diffuse fill, neutral gray; no scale bar until measured"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7791173514_water_path_fixture_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "locked overhead orthographic diagnostic grid, uniform matte blue-gray water and tan dry strip, diffuse light; panels for uniform wet, dry strip .035–.065 m, mismatched surface ID, budget exceeded, narrow unsampled strip; dots at sample locations; rejected endpoints outlined only; clearly label candidate expectations not test captures"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7791173514_water_path_garden_review_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "50 mm equivalent low oblique stream bank, soft spring daylight, restrained reflections, sparse petals; proposed capture showing no accepted crossing of detected dry bank; no false claim of strict coverage"
+            }
+          ],
+          "acceptance": [
+            "0.1 m uniform wet path: endpoints included, adjacent gap <=0.02 m within tolerance, 6–7 calls depending rounding; zero-length wet path currently queries twice",
+            "Dry strip .035–.065 m with wet endpoints rejects in either direction; wrong ID or invalid sample rejects",
+            "1 m path at .02 m spacing and 16 intervals budget rejects before any calls; shared budget required",
+            "Show a narrow unsampled dry strip as known possible miss, not a pass; require exact swept coverage for strict bank clipping",
+            "Reject before transform publication; expiry/reduced-motion priority; lease checked before hide; no persistent litter, harvest, save or offline catch-up changes",
+            "Catalog whole/macro native 1:1 pixel zoom; diagnostic assets separate, no synthetic detail or measured scale claim"
+          ],
+          "gaps": [
+            "canonical registry and alias uniqueness",
+            "cultivar petal dimensions, contour/thickness, wet/dry optical properties",
+            "original approved mesh, textures, alpha, water depth sorting, exact bank footprint and actual provider",
+            "runtime compilation, integration and saturated pool profiling; actual rendered asset review"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "reference only; no copied images or textures",
+            "engine_commit": null,
+            "master_reuse": "verified masters only; record author, generator/version, seed, source URL, license, checksum before import"
+          },
+          "community_review": {
+            "owner_visual_approval_comment": 7791364564,
+            "plant_id_required": true,
+            "private_submission_queue": true,
+            "owner_approval_required_for_each_submission_and_render": true,
+            "automatic_publication": false
+          }
+        }
       }
     ]
   },
