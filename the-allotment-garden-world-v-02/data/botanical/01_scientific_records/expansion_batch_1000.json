@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 196,
+  "record_count": 197,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -41751,6 +41751,215 @@
         0.004
       ],
       "seed_width_m": 0.0025
+    },
+    {
+      "id": "species-iris-wattii",
+      "scientific_name": "Iris wattii",
+      "name": "Bamboo iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439258-1",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+        "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228"
+      ],
+      "evidence_note": "Research only; Missouri Botanical Garden cultivated dimensions converted from feet to metres, Flora of China wild morphology kept distinct. Bamboo iris is also used for Iris confusa; not a synonym. No runtime approval.",
+      "environment": {
+        "light": "Full sun to partial shade",
+        "soil": "Rich, well drained",
+        "ph_range": null,
+        "water": "Evenly moist; avoid excessive winter wetness",
+        "hardiness_zones": [
+          "8",
+          "10"
+        ]
+      },
+      "growth": {
+        "mature_height_m": [
+          0.6096,
+          0.9144
+        ],
+        "mature_width_m": [
+          0.3048,
+          0.6096
+        ],
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439258-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "accepted; source-reported, not a runtime coefficient."
+        },
+        "/name": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "shared common name with I. confusa; not an identity key; source-reported, not a runtime coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439258-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "taxonomy; source-reported, not a runtime coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439258-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "homotypic; source-reported, not a runtime coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439258-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "native; source-reported, not a runtime coefficient."
+        },
+        "/habit": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "garden; source-reported, not a runtime coefficient."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Garden range converted from feet to metres; not a growth curve."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Garden range converted from feet to metres; not a growth curve."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "wild; source-reported, not a runtime coefficient."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "wild; source-reported, not a runtime coefficient."
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "wild; source-reported, not a runtime coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "wild; source-reported, not a runtime coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "wild; source-reported, not a runtime coefficient. Garden markings corroborated by Missouri Botanical Garden: https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "wild; source-reported, not a runtime coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "garden; source-reported, not a runtime coefficient. Native-range month documented at https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228"
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "short distal branches; source-reported, not a runtime coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028228",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "wild; source-reported, not a runtime coefficient."
+        },
+        "/environment/light": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "garden; source-reported, not a runtime coefficient."
+        },
+        "/environment/water": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "garden; source-reported, not a runtime coefficient."
+        },
+        "/environment/soil": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "garden; source-reported, not a runtime coefficient."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281344",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "garden; source-reported, not a runtime coefficient."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Evansia wattii"
+      ],
+      "native_range": "Assam to south-central China, including Myanmar and Tibet",
+      "habit": "Rhizomatous herbaceous perennial forming spreading colonies",
+      "leaf_length_m": [
+        0.5,
+        0.7
+      ],
+      "leaf_width_m": [
+        0.05,
+        0.07
+      ],
+      "leaf_shape": "Broad swordlike blade, tapering to a point",
+      "leaf_arrangement": "Terminal fans of at least ten leaves",
+      "flower_color": "Blue-violet; lavender-blue with orange-yellow markings in garden descriptions",
+      "flower_shape": "Crested; broad obovate outer segments with wavy edges, narrower spreading inner segments",
+      "flowering_season": "April–May in cultivation; April in Chinese flora",
+      "branching_pattern": "5–7 short branches near flowering stem tip",
+      "fruit_type": "Cylindrical capsule with a short point, not beaked"
     }
   ]
 }
