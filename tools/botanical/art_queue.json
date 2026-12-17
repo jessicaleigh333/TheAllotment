@@ -2518,6 +2518,187 @@
             "preserve_submitted_sources_and_provenance": true
           }
         }
+      },
+      {
+        "comment_id": "7800869943",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7800869943",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Add visible blossom spawn-site macro and anchor/selection diagnostics; reuse verified masters; no new canonical job.",
+        "pending": [
+          "Canonical plant ID and alias check",
+          "Measured cultivar-specific petal contour, size, attachment distribution, thickness and translucency; licensed original mesh/UVs/front-back textures",
+          "Actual flower organ IDs, render snapshot, CPU/GPU wind synchronization and LOD eligibility",
+          "Godot execution, render captures, benchmarking and final asset review"
+        ],
+        "checkpoint_key": "art:7800869943:prunus_x_yedoensis_akebono:spawn-sites-v1",
+        "art_spec_comment_id": "7801346022",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7801346022",
+        "candidate_spec": {
+          "key": "art:7800869943:prunus_x_yedoensis_akebono:spawn-sites-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "reserved_id": "starter_trees_akebono_cherry",
+          "registry_status": "Owner authorizes assignment if absent (#7791364564); Daybreak/Amerika aliases and uniqueness not verified.",
+          "engine_comment_id": 7800869943,
+          "engine_commit": null,
+          "dependencies": [
+            7779037090,
+            7779358065,
+            7799728458,
+            7791364564
+          ],
+          "status": "owner_approved_visual_direction_unrendered_pending_registry_and_asset_validation",
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Single soft pink flowers; oval serrated leaves and aliases."
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "Crown, bark, flower timing and color, cultivar dimensions."
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "Deciduous; young rounded upright crown broadens with age.",
+            "bloom": "Spring blossoms precede foliage; pale pink buds and flowers fading to white; single form selected from documented single, double or semi-double forms.",
+            "leaves": "Alternate simple oval, serrate to doubly serrate, glossy dark green.",
+            "leaf_length_cm": [
+              6,
+              10
+            ],
+            "leaf_width_cm": [
+              4,
+              6.5
+            ],
+            "bark": "Gray with prominent lenticels.",
+            "petal_dimensions_mm": null,
+            "flower_cluster_spacing": null
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "engine_status": "Comment-level candidate, no implementation or tests verified.",
+            "spawn_sites": {
+              "anchor": "Actual current visible flowering organ center in tree-local space, stable organ path not transient slot; capture world position once at detach.",
+              "max_anchors": 4096,
+              "max_scan_per_call": 32,
+              "order": "Sorted unique IDs shuffled with tree-specific visual seed, bounded round-robin; only granted emissions, debit successful acquisitions; no backlog.",
+              "refresh": "Rebuild on eligible membership, LOD or pruning revision; current render snapshot and matching transform, including wind deformation. If GPU-only wind cannot be matched, disable emissions on that representation. If over cap choose representative subset or disable; no traversal truncation.",
+              "gates": "Established planted in-bloom windy tree, motion enabled; no harvest/flower count/save changes.",
+              "limitations": "Uniform by anchor not cluster-weighted, membership resets may repeat sites, scan cap can underspend grants, reproducibility only within same engine version."
+            },
+            "fixtures": {
+              "order_test": "a,b,c,d vs d,c,b,a with same seed; four distinct IDs and same order; 2+2 equals 4.",
+              "sparse_test": "64 IDs, first 32 shuffled positions missing, next 32 valid; first call no emission, next four; missing or invalid coordinates never emit.",
+              "transform_test": {
+                "tree_local": [
+                  1,
+                  2,
+                  3
+                ],
+                "translation": [
+                  10,
+                  0,
+                  -5
+                ],
+                "expected_world": [
+                  11,
+                  2,
+                  -2
+                ]
+              },
+              "settings_provenance": "Synthetic fixtures and engineering caps, not botanical measurements."
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7800869943_spawn_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter full tree in spring, neutral backdrop, soft daylight key/fill; no particles or diagnostics. Reuse verified master instead of rerender where suitable."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7800869943_spawn_flower_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic paired front and side views of flowering twig, bud, open single blossom and petal attachment; soft diffuse key and translucent rim, neutral background; no scale bar until calibrated."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7800869943_spawn_anchor_diag_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Locked close three-quarter flowering branch, identical exposure; diagnostic panels at pre-detach, detach, post-detach with organ ID, visible center and world spawn marker; include wind and LOD/pruning change, compare clean capture."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7800869943_spawn_fairness_diag_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "Locked wide 50 mm equivalent, overcast spring lighting, matched seed and capture times; mark anchor selection order across crown and sparse scan cap; show no emission for missing anchors and no detached petal teleport when tree moves."
+            }
+          ],
+          "acceptance": [
+            "Spawn only from visible currently flowering geometry; no mid-air starts due to stale anchors, no emission from pruned or hidden branches; compare visible center against world spawn at same tick.",
+            "Same seed and membership produce identical sequence regardless of input order; no duplicate ID within call; zero grant leaves cursor unchanged; invalid or oversized IDs clear selection as specified.",
+            "Verify transform fixture and rotated/nonuniform parent; previously detached particles remain world-space; no spawn with nonfinite transform.",
+            "Verify bounded sparse scanning and no debt; bloom exit/reduced motion stop new emission; no backlog on reload; profile snapshot build and selector separately before any performance claim.",
+            "Catalog master retains native 1:1 pixel detail; overlays only in diagnostics; no uncalibrated scale or fabricated biological measurements."
+          ],
+          "gaps": [
+            "Canonical plant ID and alias check",
+            "Measured cultivar-specific petal contour, size, attachment distribution, thickness and translucency; licensed original mesh/UVs/front-back textures",
+            "Actual flower organ IDs, render snapshot, CPU/GPU wind synchronization and LOD eligibility",
+            "Godot execution, render captures, benchmarking and final asset review"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "Reference only; no copying without verified license.",
+            "native_zoom": "4096 native PNG master at 1:1; no fabricated upscale detail.",
+            "record_on_import": [
+              "creator",
+              "generator/version",
+              "seed",
+              "mesh and texture source/license",
+              "checksum",
+              "native resolution",
+              "engine commit"
+            ],
+            "master_reuse": "Only verified existing masters."
+          },
+          "community_review": {
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "submissions": "Private owner review; preserve source and asset provenance; owner approval before integration/publication",
+            "auto_publication": false,
+            "scientific_records": "read-only"
+          },
+          "validation_limits": "No new engine code, rendering, runtime tests, scientific mutations, paid APIs, Blender or merges. The selector remains proposed; the actual renderer may lack stable flower IDs or matched wind anchors."
+        }
       }
     ]
   },
