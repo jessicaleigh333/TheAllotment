@@ -1943,6 +1943,195 @@
             "approval_scope": "Owner approved visual direction #7791364564; individual submissions and actual assets remain subject to private review."
           }
         }
+      },
+      {
+        "comment_id": "7796853606",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7796853606",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Add continuous-motion detached-petal bounds and culling diagnostics; reuse verified masters; no new canonical job.",
+        "pending": [
+          "canonical registry uniqueness and aliases",
+          "actual mesh pivot, petal contour, thickness, dimensions, UVs, transmissive texture and wet/dry optical data",
+          "verified maximum shader displacement and controller pivot envelope",
+          "Godot compilation, corner regression, culling pan captures and benchmarking",
+          "actual renders and final asset approval"
+        ],
+        "checkpoint_key": "art:7796853606:prunus_x_yedoensis_akebono:continuous-bounds-v1",
+        "art_spec_comment_id": "7797287597",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7797287597",
+        "candidate_spec": {
+          "key": "art:7796853606:prunus_x_yedoensis_akebono:continuous-bounds-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "reserved_id": "starter_trees_akebono_cherry",
+          "registry_status": "Owner authorizes assignment only if absent (#7791364564); check Daybreak/Amerika aliases; canonical identity not verified.",
+          "engine_comment_id": 7796853606,
+          "engine_commit": null,
+          "dependencies": [
+            7795755807,
+            7796136803,
+            7791364564
+          ],
+          "status": "owner_approved_visual_direction_unrendered_pending_registry_and_asset_validation",
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar leaf dimensions, soft pink single flowers, aliases"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "crown, bloom before foliage, flower color transition, bark"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "Deciduous, young upright rounded crown, mature horizontal spread",
+            "bloom": "Soft pink opening to white before leaves; single form selected from reported single/double/semi-double forms",
+            "leaves": "Alternate, simple, oval, doubly serrate, dark green",
+            "leaf_length_cm": [
+              6,
+              10
+            ],
+            "leaf_width_cm": [
+              4,
+              6.5
+            ],
+            "bark": "Gray with prominent lenticels",
+            "petal_dimensions_mm": null,
+            "petal_mass": null
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "engine_status": "Comment-level proposed helper; no verified implementation, compilation, or tests",
+            "bounds": {
+              "method": "Maximum distance of any local mesh-box corner from actual pivot times conservative maximum world stretch, plus extra world displacement not already counted; grow full permitted world pivot envelope; transform eight expanded corners into batch local space, add local pad.",
+              "local_pad_m": 0.001,
+              "rigid_world_scale": 1,
+              "shear_scale": "Use a conservative upper bound e.g. Frobenius norm; not max column length",
+              "recompute_on": [
+                "mesh or pivot change",
+                "allowed motion envelope change",
+                "parent transform change",
+                "maximum permitted scale change",
+                "extra displacement change"
+              ],
+              "invalid": "Keep old bounds only when demonstrably still conservative; otherwise hide/reject affected batch. Reject near-singular parents; enforce permitted pivot envelope before publication.",
+              "settings_provenance": "Engineering choices, not botanical or measured performance data"
+            },
+            "fixtures": {
+              "offset_mesh_point": [
+                2,
+                0,
+                0
+              ],
+              "pivot_world": [
+                10,
+                0,
+                0
+              ],
+              "identity_expected_position": [
+                7.999,
+                -2.001,
+                -2.001
+              ],
+              "identity_expected_size": [
+                4.002,
+                4.002,
+                4.002
+              ],
+              "nonuniform_parent_scale": [
+                2,
+                4,
+                0.5
+              ],
+              "nonuniform_expected_half_extents": [
+                1.001,
+                0.501,
+                4.001
+              ],
+              "note": "Synthetic coordinates in meters only for mathematical regression, never actual petal size."
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7796853606_bounds_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent, three-quarter full crown, neutral gray background, soft daylight key and fill, particle-free; reuse verified master if available."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7796853606_bounds_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic front/reverse views, diffuse fill and transmitted rim light; neutral background, native pixel zoom, no uncalibrated scale bar; separately record mesh pivot and UV orientation."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7796853606_bounds_fixture_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Locked orthographic isometric, neutral lighting; diagnostic overlay of pivot envelope, grown world box, local batch box and rotated sample geometry for identity, nonuniform, reflected and sheared parent cases; diagnostic labels never in catalog master."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7796853606_bounds_camera_pan_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "50 mm equivalent fixed exposure spring garden stream; capture planned camera-pan contact sheet across envelope edge with falling, resting and floating petals; include control captures with bounds overlays off and compare identical seeds/ages."
+            }
+          ],
+          "acceptance": [
+            "Use actual mesh pivot, not box center; verify offset and nonuniform fixtures numerically with tolerance; 180-degree rotation remains contained.",
+            "Seeded random orientations and permitted positions, rotated/reflected/sheared parents: each actual mesh corner transformed into batch-local space lies within bound; include shader displacement only when accounted for.",
+            "Reject negative sizes, nonfinite values, singular or near-singular parent and invalid scale/pad; flat mesh allowed. No unsafe publication or stale bounds after changed constraints.",
+            "Pan past envelope edges; no premature disappearance of visible petals, no ghost or reset of fade, compare measured overhead for loose vs partitioned bounds; never claim performance before tests.",
+            "Catalog artwork retains native 1:1 pixel detail; diagnostics separate; preserve existing records and do not regenerate verified masters unnecessarily."
+          ],
+          "gaps": [
+            "canonical registry uniqueness and aliases",
+            "actual mesh pivot, petal contour, thickness, dimensions, UVs, transmissive texture and wet/dry optical data",
+            "verified maximum shader displacement and controller pivot envelope",
+            "Godot compilation, corner regression, culling pan captures and benchmarking",
+            "actual renders and final asset approval"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "engine_commit": null,
+            "source_photos": "Reference only; no copied textures without verified license.",
+            "master_reuse": "Only verified masters; record creator, generator/version, seed, mesh/texture source/license, checksum and native resolution at import."
+          },
+          "community_review": {
+            "owner_visual_approval": 7791364564,
+            "asset_review": "pending",
+            "submissions": "Private to owner; owner approval before any integration/publication; no auto-publication",
+            "scientific_records": "Read-only for this checkpoint"
+          },
+          "validation_limits": "No engine code, Blender, paid APIs, renders, runtime tests or scientific data mutation. The mathematical envelope depends on true motion/scale bounds; fixed padding is not universally robust; excessively broad bounds may impair culling."
+        }
       }
     ]
   },
