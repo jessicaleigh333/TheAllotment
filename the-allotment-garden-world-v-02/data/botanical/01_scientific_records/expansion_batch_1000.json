@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 194,
+  "record_count": 195,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -41335,6 +41335,194 @@
       "branching_pattern": "Stems unbranched or with 1–2 branches; freely branching rhizomes",
       "fruit_type": "Six-ridged capsule",
       "flowering_season": "May–June (Missouri Botanical Garden cultivation profile)"
+    },
+    {
+      "id": "species-iris-tenax",
+      "scientific_name": "Iris tenax",
+      "name": "Oregon iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/439169-1",
+        "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101717",
+        "https://extension.oregonstate.edu/sites/extd8/files/documents/1/native-herbaceous.pdf#page=11",
+        "https://andrewsforest.oregonstate.edu/sites/default/files/lter/pubs/pdf/pub4949.pdf#page=62",
+        "https://budburst.org/plants/192",
+        "https://www.bentonswcd.org/oregon-iris-iris-tenax",
+        "https://powo.science.kew.org/taxon/438433-1"
+      ],
+      "evidence_note": "Research only; Kew treats Iris bracteata separately (its synonym I. tenax subsp. bracteata is excluded). Observed maximum clump diameter is not a mature garden width target. Flora of North America indexed description used for branching; no runtime coefficients or approval.",
+      "environment": {
+        "light": "Full sun to partial shade",
+        "soil": "Tolerates dry soil; requires dry summer soil",
+        "ph_range": null,
+        "water": "Drought tolerant; dry summer soil required",
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": [
+          0.254,
+          0.3556
+        ],
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/439169-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/439169-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/439169-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/439169-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/name": {
+          "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/habit": {
+          "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/leaf_shape": {
+          "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://budburst.org/plants/192",
+          "source_name": "Chicago Botanic Garden Budburst",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101717",
+          "source_name": "Flora of North America (indexed description)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed botanical description; direct retrieval failed."
+        },
+        "/environment/light": {
+          "source_url": "https://extension.oregonstate.edu/sites/extd8/files/documents/1/native-herbaceous.pdf#page=11",
+          "source_name": "Oregon State University Extension, p. 11",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/environment/water": {
+          "source_url": "https://extension.oregonstate.edu/sites/extd8/files/documents/1/native-herbaceous.pdf#page=11",
+          "source_name": "Oregon State University Extension, p. 11",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://extension.oregonstate.edu/sites/extd8/files/documents/1/native-herbaceous.pdf#page=11",
+          "source_name": "Oregon State University Extension, p. 11",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Extension garden range, converted inches to metres."
+        },
+        "/environment/soil": {
+          "source_url": "https://www.bentonswcd.org/oregon-iris-iris-tenax",
+          "source_name": "Benton Soil and Water Conservation District",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Joniris tenax",
+        "Limniris tenax",
+        "Iris gormanii",
+        "Iris tenax var. gormanii",
+        "Iris tenax subsp. klamathensis",
+        "Limniris klamathensis"
+      ],
+      "native_range": "California, Oregon and Washington",
+      "habit": "Clump-forming rhizomatous herbaceous perennial",
+      "leaf_width_m": [
+        0.002,
+        0.006
+      ],
+      "leaf_shape": "Narrow linear, grasslike",
+      "leaf_arrangement": "Mostly basal, flat fans with reduced upper stem leaves",
+      "flower_color": "Lavender, blue or purple; occasionally white, yellow or pink",
+      "flower_shape": "Three spreading outer segments, three erect inner segments; short fused basal tube",
+      "branching_pattern": "Many-branched, non-creeping rhizomes; unbranched flowering stems",
+      "fruit_type": "Ribbed, beaked oblong capsule, triangular in cross section",
+      "flowering_season": "April–June (Washington flora)"
     }
   ]
 }
