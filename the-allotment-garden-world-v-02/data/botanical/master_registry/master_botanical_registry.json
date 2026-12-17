@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1045,
-  "unique_id_count": 1027,
+  "source_record_rows": 1046,
+  "unique_id_count": 1028,
   "records": [
     {
       "plant_id": "apple",
@@ -45298,6 +45298,58 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only; garden dimensions converted from feet to metres, wild measurements kept in pending research. Regional moisture observations are not irrigation coefficients. Missouri Botanical Garden indexed profile was accessible although direct opening failed. No runtime approval."
+      }
+    },
+    {
+      "plant_id": "species-iris-tenax",
+      "name": "Oregon iris",
+      "scientific_name": "Iris tenax",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/439169-1",
+        "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101717",
+        "https://extension.oregonstate.edu/sites/extd8/files/documents/1/native-herbaceous.pdf#page=11",
+        "https://andrewsforest.oregonstate.edu/sites/default/files/lter/pubs/pdf/pub4949.pdf#page=62",
+        "https://budburst.org/plants/192",
+        "https://www.bentonswcd.org/oregon-iris-iris-tenax",
+        "https://powo.science.kew.org/taxon/438433-1"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only; Kew treats Iris bracteata separately (its synonym I. tenax subsp. bracteata is excluded). Observed maximum clump diameter is not a mature garden width target. Flora of North America indexed description used for branching; no runtime coefficients or approval."
       }
     }
   ]
