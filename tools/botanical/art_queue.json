@@ -4969,6 +4969,194 @@
           },
           "limits": "No render, gameplay tests, engine edits, scientific record updates, purchases or merges performed."
         }
+      },
+      {
+        "comment_id": "7822465909",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7822465909",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Independent full-resolution organ manifest parity, whole-tree and macro masters and separate diagnostic; no canonical job created.",
+        "pending": [
+          "Actual meshes, UVs, petal venation/translucency, cuticle, hair density, cultivar organ counts and exact dimensions unverified.",
+          "Matching manifests cannot detect a jointly incomplete authored plan, same-resource mutation, incorrect shared frame or equal wrong poses; must independently review authored organ coverage and hash assets. Does not establish vertex containment, physical collision clearance, or wind/shader deformation."
+        ],
+        "checkpoint_key": "art:7822465909:prunus_x_yedoensis_akebono:component-manifest-parity-v1",
+        "art_spec_comment_id": "7823060300",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7823060300",
+        "candidate_spec": {
+          "key": "art:7822465909:prunus_x_yedoensis_akebono:component-manifest-parity-v1",
+          "engine_comment_id": 7822465909,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases, no new plant record",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7820916103,
+            7821439188,
+            7819194320,
+            7819697614
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar spreading crown, soft pink flowers, variable single/double descriptions"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar age-dependent crown, gray lenticellate bark, flowers before leaves, pink fading white"
+            },
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "species floral anatomy and component dimensions"
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "cultivar semi-double description"
+            }
+          ],
+          "documented": {
+            "cultivar": "Spreading mature deciduous tree, OSU sample description approximately 8 m tall and wide; soft pink flowers fading toward white; sources differ on single versus semi-double or double flowers.",
+            "species": {
+              "flowers_per_corymb": [
+                2,
+                6
+              ],
+              "petal_length_mm": [
+                13,
+                15
+              ],
+              "petal_shape": "broadly elliptic to obovate",
+              "hypanthium_length_mm": [
+                7,
+                8
+              ],
+              "sepal_length_mm": [
+                4,
+                5
+              ],
+              "pedicel_length_mm": [
+                15,
+                25
+              ],
+              "surface": "hairy outer cup and stalks, hairless ovary",
+              "phenology": "flowers before leaves"
+            },
+            "cultivar_exact_organ_counts": null,
+            "cultivar_component_meshes": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "cluster_count": 4,
+            "variant": "single five-petal illustration only; separate semi-double asset requires review",
+            "manifest_scope": "Author expected organ IDs independently of either enclosure or audit input, before culling. Each visible or hidden full-resolution organ has stable cluster/flower/organ path; explicitly include stalk and hairs when modeled, with scope recorded. Example IDs flower/0/petal/0, flower/0/cup, flower/0/stamen/0, flower/0/pistil, flower/0/sepal/0, flower/0/pedicel; examples not exhaustive. For fused geometry declare component-to-organ mapping; never infer expected list from either consumer. Bind same immutable full-resolution mesh resources and exact copied transforms in one rebased metric frame to both consumers. Reordering by ID allowed; low-LOD substitutions not allowed. Store separate persistent asset hashes/revision because resource identity is session-only.",
+            "engine_guards": {
+              "max_components": 512,
+              "pose_comparison": "exact copied Transform3D; no independent recomputation"
+            },
+            "diagnostic": "Three panel debug: expected organ path list, enclosure input, vertex-audit input; cyan matching entries, red missing or substituted entries, amber unverified. Use readable ID label inset. Actual pass/fail only when executed; otherwise label expected fixture. Do not alter clean mesh.",
+            "fixtures": [
+              {
+                "case": "reverse order with matching meshes and poses",
+                "expected": "ok true"
+              },
+              {
+                "case": "both omit cup",
+                "expected": "scope_count"
+              },
+              {
+                "case": "replace cup ID with sepal/0 at equal count",
+                "expected": "missing_id"
+              },
+              {
+                "case": "same shape distinct mesh resource",
+                "expected": "mesh_mismatch"
+              },
+              {
+                "case": "shift one copied pose by synthetic 0.001 m",
+                "expected": "pose_mismatch"
+              },
+              {
+                "case": "duplicate/blank/padded IDs, null resource, nonfinite pose or length mismatch",
+                "expected": "invalid_manifest or invalid_expected as applicable"
+              },
+              {
+                "case": "visible LOD changes with unchanged full-res manifest",
+                "expected": "ok true"
+              },
+              {
+                "case": "replace mesh with low-LOD resource",
+                "expected": "mesh_mismatch"
+              }
+            ]
+          },
+          "shots": [
+            {
+              "file": "akebono_7822465909_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter view, crown and trunk with 10% margin",
+              "lighting": "5500 K diffuse daylight, gentle fill, neutral matte background",
+              "zoom": "native master, no overlays"
+            },
+            {
+              "file": "akebono_7822465909_flower_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "100 mm macro equivalent, 60 mm horizontal field, 25 degree oblique, focus stack or orthographic equivalent; scale bar only if metric scene verified",
+              "lighting": "5500 K soft key, 2:1 key-to-fill, modest transmission",
+              "zoom": "full-resolution geometry, no upscaled low LOD"
+            },
+            {
+              "file": "akebono_7822465909_manifest_parity_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "locked macro plus side inset, matched framing across expected/bound/audit panels",
+              "lighting": "neutral diffuse fixed exposure",
+              "zoom": "diagnostic only; label fixture expectations, not executed results"
+            }
+          ],
+          "gaps": [
+            "Actual meshes, UVs, petal venation/translucency, cuticle, hair density, cultivar organ counts and exact dimensions unverified.",
+            "Matching manifests cannot detect a jointly incomplete authored plan, same-resource mutation, incorrect shared frame or equal wrong poses; must independently review authored organ coverage and hash assets. Does not establish vertex containment, physical collision clearance, or wind/shader deformation."
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue-comment code candidate and proposed fixtures; no compile, execution or integration verified.",
+            "required": [
+              "Review independently authored expected list against botanical source and selected single/semi-double variant; record include/exclude decisions for stalk and hairs.",
+              "Run all parity fixtures then actual enclosure and vertex audits; invalid/missing data blocks approval, never counts as clearance.",
+              "Record component ID, resource identity (session only), asset hash, mesh revision, copied pose, surface/vertex count, coordinate frame and LOD; preserve stable IDs across visibility changes.",
+              "Inspect actual full-resolution macro for missing organs, intersections and clipping; preserve natural visual overlap. No automatic deletion or repositioning.",
+              "Separate static from deformed validation; no animated claims without actual wind/shader bounds."
+            ]
+          },
+          "provenance": {
+            "asset_origin": "planned original procedural assets; no rendered files",
+            "geometry_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "source_photos": "reference only; no copied textures or photos without verified permission",
+            "zoom_policy": "native 4096 masters and separate debug asset; preserve author, license, source URLs, settings, revision and hashes"
+          },
+          "review": {
+            "owner": "asset approval pending",
+            "community": "private submissions; owner approval before scientific or asset changes; no auto-publication",
+            "publish": false
+          },
+          "limits": "No render, test, engine code, scientific record update, purchase or merge performed."
+        }
       }
     ]
   },
