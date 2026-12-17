@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1038,
-  "unique_id_count": 1020,
+  "source_record_rows": 1039,
+  "unique_id_count": 1021,
   "records": [
     {
       "plant_id": "apple",
@@ -44935,6 +44935,54 @@
         "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
         "https://plants.ces.ncsu.edu/plants/iris-brevicaulis/common-name/short-stemmed-iris/",
         "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428722"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Institutional botanical descriptions; owner review pending."
+      }
+    },
+    {
+      "plant_id": "species-iris-fulva",
+      "name": "Copper iris",
+      "scientific_name": "Iris fulva",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438620-1",
+        "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+        "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/container-gardening-with-native-plants/mibextid/zxz2cz",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701"
       ],
       "duplicate_source_count": 0,
       "artwork": {
