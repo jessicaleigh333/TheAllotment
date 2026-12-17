@@ -4533,6 +4533,181 @@
           },
           "validation_limits": "Static art specification only. Synthetic fixture expectations not executed. No render, engine code, tests, paid APIs, Blender, merge or registry edits. Camera, palette, opacity and fixture are proposals."
         }
+      },
+      {
+        "comment_id": "7819194320",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7819194320",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Specify full-resolution assembled flower enclosure with native whole-tree, macro and separate diagnostic renders; no canonical job created.",
+        "pending": [
+          "Actual full-resolution component meshes, UVs, petal venation, translucency, cuticle, hair density, cultivar measurements, material displacement and deformation bounds unverified.",
+          "AABB corners may overestimate visible geometry; sphere overlap is not physical intersection. Static bounds do not establish animated clearance; pad is not formal floating-point guarantee. No independent mesh vertex or wind-envelope validation yet."
+        ],
+        "checkpoint_key": "art:7819194320:prunus_x_yedoensis_akebono:assembled-enclosure-v1",
+        "art_spec_comment_id": "7819697614",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7819697614",
+        "candidate_spec": {
+          "key": "art:7819194320:prunus_x_yedoensis_akebono:assembled-enclosure-v1",
+          "engine_comment_id": 7819194320,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases without creating a new scientific record",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7817400895,
+            7817779647,
+            7816167664
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar crown, flower color, conflicting single/semi-double descriptions"
+            },
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "species floral anatomy and lengths"
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "cultivar semi-double flower description"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis",
+              "scope": "species flower diameter, not cultivar measurement"
+            }
+          ],
+          "documented": {
+            "cultivar": "Spreading deciduous crown, soft pink blossoms; single and semi-double descriptions differ.",
+            "species": {
+              "flower_diameter_mm_approx": 35,
+              "petal_length_mm": [
+                13,
+                15
+              ],
+              "hypanthium_length_mm": [
+                7,
+                8
+              ],
+              "sepal_length_mm": [
+                4,
+                5
+              ],
+              "pedicel_length_mm": [
+                15,
+                25
+              ],
+              "flowers_per_corymb": [
+                2,
+                6
+              ],
+              "flowering": "before foliage",
+              "surface": "hairy outer hypanthium and pedicels; hairless ovary"
+            },
+            "cultivar_flower_diameter_mm": null,
+            "cultivar_component_aabb": null,
+            "cultivar_wind_envelope": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "illustrative single five-petal default; optional separately reviewed semi-double version",
+            "cluster_count": 4,
+            "units": "meters; rebased common frame",
+            "enclosure": "Use full-resolution component AABBs of petals, sepals, hypanthium, reproductive organs and any hairs or displacement affecting silhouette. Include stalk only if audit scope explicitly includes it; label scope. Transform all 8 corners per component into same metric frame, compute aggregate min/max midpoint and maximum corner distance plus pad. Use real mesh bounds, not guessed botanical dimensions. Preserve persistent cluster and slot IDs across LOD.",
+            "engine_guards": {
+              "max_components": 512,
+              "max_corner_distance_m": 10,
+              "max_radius_m": 1,
+              "engineering_pad_m": 0.00001
+            },
+            "fixture": {
+              "synthetic_half_extents_m": [
+                0.01,
+                0.02,
+                0.03
+              ],
+              "identity_center_m": [
+                0,
+                0,
+                0
+              ],
+              "expected_radius_m_approx": 0.0374265739,
+              "rotated_scaled_center_m": [
+                0.125,
+                0,
+                0
+              ],
+              "note": "synthetic fixture is not a measured flower; expected radius includes pad"
+            },
+            "diagnostics": "Transparent cyan sphere 12% opacity, amber corner markers, neutral mesh; separate non-catalog overlay; report invalid/missing bounds as review failure, not clearance."
+          },
+          "shots": [
+            {
+              "file": "akebono_7819194320_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent, three-quarter view, frame crown and trunk with 10% margin",
+              "lighting": "neutral 5500 K diffuse daylight, gentle fill, matte neutral background",
+              "zoom": "native master, no baked diagnostic"
+            },
+            {
+              "file": "akebono_7819194320_flower_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "100 mm macro equivalent, 60 mm horizontal field, 25-degree oblique view, focus stack or orthographic equivalent, 10 mm scale bar only if metric scene verified",
+              "lighting": "5500 K soft key, 2:1 key/fill, modest transmission",
+              "zoom": "full mesh; no upscaled low-LOD image"
+            },
+            {
+              "file": "akebono_7819194320_enclosure_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "same macro framing, plus inset side view if needed",
+              "lighting": "neutral diffuse, overlays isolated",
+              "zoom": "show actual transformed corners, aggregate sphere and persistent IDs; diagnostic only"
+            }
+          ],
+          "gaps": [
+            "Actual full-resolution component meshes, UVs, petal venation, translucency, cuticle, hair density, cultivar measurements, material displacement and deformation bounds unverified.",
+            "AABB corners may overestimate visible geometry; sphere overlap is not physical intersection. Static bounds do not establish animated clearance; pad is not formal floating-point guarantee. No independent mesh vertex or wind-envelope validation yet."
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue-comment candidate and proposed fixtures; static reasoning only; no compilation or integration verified.",
+            "required": [
+              "Check all transformed corners and independently sampled actual mesh vertices inside sphere; verify identity/rotated-scaled and multiple-component fixtures, invalid input rejection and stable bounds through LOD changes.",
+              "Check material displacement, hairs and wind envelope included if claiming dynamic clearance; otherwise label static only.",
+              "Inspect macro for intersections, missing components, clipping and occlusion; preserve natural visual overlap. Do not auto-remove or reposition flowers.",
+              "Confirm whole-tree and macro belong to same authored variant and revision; preserve source URLs, original geometry/texture author, license, file hashes and render settings. No photo reuse without verified permission."
+            ]
+          },
+          "provenance": {
+            "asset_origin": "planned original procedural assets; no rendered files yet",
+            "geometry_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "source_photos": "reference only; no copied image textures",
+            "zoom_policy": "native 4096 masters; retain separate debug layer; no invented resolution claims"
+          },
+          "review": {
+            "owner_direction": "existing visual direction retained; actual asset review pending",
+            "community": "private submissions only; owner approval before scientific or asset changes; no auto-publication",
+            "publish": false
+          },
+          "limits": "No engine code, scientific records, render, test, purchase or merge performed."
+        }
       }
     ]
   },
