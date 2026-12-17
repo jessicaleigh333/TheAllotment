@@ -1,0 +1,377 @@
+{
+  "scientific_name": "Iris setosa",
+  "scientific_name_key": "iris_setosa",
+  "research_date": "2026-12-17",
+  "status": "pending_integration",
+  "registry_match_status": "unmatched",
+  "modeled_values": {},
+  "candidate_fields": {
+    "scientific_name": {
+      "value": "Iris setosa Pall. ex Link",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/439084-1"
+      ],
+      "verification": "source_verified"
+    },
+    "common_names": {
+      "value": [
+        "Bristle-pointed iris",
+        "Beachhead iris"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=43195&source=to_print"
+      ],
+      "verification": "source_verified"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/439084-1"
+      ],
+      "verification": "source_verified"
+    },
+    "synonyms": {
+      "value": [
+        "Limniris setosa",
+        "Xyridion setosum"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/439084-1"
+      ],
+      "verification": "source_verified"
+    },
+    "alternative_taxonomic_names": {
+      "value": [
+        "Iris arctica",
+        "Iris setosa subsp. interior",
+        "Iris setosa var. interior",
+        "Iris setosa var. platyrhyncha",
+        "Iris setosa var. setosa"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=43195&source=to_print"
+      ],
+      "verification": "source_verified",
+      "context": "ITIS and Flora treatments; Kew recognizes var. setosa as an accepted infraspecific taxon."
+    },
+    "habit": {
+      "value": "Rhizomatous perennial forming dense clumps",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/439084-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "mature_garden_height": {
+      "value": {
+        "min": 0.5,
+        "max": 1
+      },
+      "units": "m",
+      "source_urls": [
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details"
+      ],
+      "verification": "source_verified"
+    },
+    "mature_garden_spread": {
+      "value": {
+        "min": 0.1,
+        "max": 0.5
+      },
+      "units": "m",
+      "source_urls": [
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details"
+      ],
+      "verification": "source_verified"
+    },
+    "maturity_years": {
+      "value": {
+        "min": 2,
+        "max": 5
+      },
+      "units": "years",
+      "source_urls": [
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details"
+      ],
+      "verification": "source_verified"
+    },
+    "flowering_stem_height": {
+      "value": {
+        "min": 15,
+        "max": 90
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified",
+      "context": "Converted from dm."
+    },
+    "stem_branch_count": {
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "units": "count",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "rhizome_length": {
+      "value": {
+        "min": 3,
+        "max": 6
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "rhizome_diameter": {
+      "value": {
+        "min": 1.5,
+        "max": 2
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "rhizome_branching": {
+      "value": "Many-branched",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_shape": {
+      "value": "Sword-shaped with prominent midrib",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212",
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_arrangement": {
+      "value": "Basal foliage; reduced stem leaves subtend lateral branches",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_width": {
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_color": {
+      "value": "Green with purple coloration near base",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "flower_color": {
+      "value": [
+        "Dark blue-violet",
+        "Red-purple"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "flower_form": {
+      "value": "Broad rounded falls, strongly reduced standards ending in bristles",
+      "units": null,
+      "source_urls": [
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "flower_diameter": {
+      "value": {
+        "min": 6,
+        "max": 9
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details"
+      ],
+      "verification": "source_verified"
+    },
+    "petal_bristle_length": {
+      "value": {
+        "min": 3,
+        "max": 8
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "inflorescence_unit_flower_count": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "units": "count",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "flowering_season": {
+      "value": "July–August",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified",
+      "context": "North American flora; regional observation."
+    },
+    "fruit_type": {
+      "value": "Rounded three-angled capsule",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "fruit_length": {
+      "value": 2.5,
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "fruit_width": {
+      "value": {
+        "min": 1.3,
+        "max": 1.5
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_shape": {
+      "value": "D-shaped",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_color": {
+      "value": "Light brown",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_size": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_texture": {
+      "value": "Smooth",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "light": {
+      "value": "Full sun to partial shade",
+      "units": null,
+      "source_urls": [
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details"
+      ],
+      "verification": "source_verified"
+    },
+    "water": {
+      "value": "Well-drained in RHS garden guidance; natural habitats include boggy meadows and shores",
+      "units": null,
+      "source_urls": [
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified",
+      "context": "Cultivation and habitat distinguished; no numerical irrigation target."
+    },
+    "soil_texture": {
+      "value": "Loam",
+      "units": null,
+      "source_urls": [
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details"
+      ],
+      "verification": "source_verified"
+    },
+    "soil_ph": {
+      "value": "Acidic or neutral",
+      "units": null,
+      "source_urls": [
+        "https://www.rhs.org.uk/plants/9355/iris-setosa/details"
+      ],
+      "verification": "source_verified"
+    },
+    "habitat": {
+      "value": [
+        "Boggy meadows",
+        "Shores",
+        "Dunes"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200028212"
+      ],
+      "verification": "source_verified"
+    },
+    "native_range": {
+      "value": "Northern Eurasia to Japan; Alaska and western Canada",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/439084-1"
+      ],
+      "verification": "source_verified"
+    }
+  },
+  "notes": [
+    "Basal leaf length omitted because indexed flora dimensions appear inconsistent; no inferred correction."
+  ]
+}
