@@ -8,6 +8,7 @@ const CELL_SIZE := 0.5
 const CHUNK_CELLS := 16
 const MAX_CELLS := 60000
 const MAX_HISTORY := 64
+var sculpt
 var catalog = Catalog.new()
 var cells: Dictionary = {}
 var context_id := ""
@@ -292,7 +293,7 @@ func snapshot() -> Dictionary:
 			styles.append(style)
 		var coord := _coord(key)
 		records.append([coord.x, coord.y, style_indices[signature]])
-	return {"schema_version": 1, "context_id": context_id, "owner_id": owner_id, "world_seed": world_seed, "cell_size": CELL_SIZE, "styles": styles, "cells": records}
+	return {"schema_version": 1, "context_id": context_id, "owner_id": owner_id, "world_seed": world_seed, "cell_size": CELL_SIZE, "styles": styles, "cells": records, "terrain": sculpt.snapshot() if is_instance_valid(sculpt) else {}}
 
 func restore_snapshot(data: Variant) -> bool:
 	if not _authorize() or transaction: return false
@@ -301,6 +302,9 @@ func restore_snapshot(data: Variant) -> bool:
 		return false
 	if data.get("context_id") != context_id or data.get("owner_id") != owner_id or int(data.get("world_seed", -1)) != world_seed or float(data.get("cell_size", 0)) != CELL_SIZE:
 		last_error = "This save belongs to a different garden, owner or terrain seed."
+		return false
+	if is_instance_valid(sculpt) and not sculpt.validate(data.get("terrain",{})):
+		last_error = "Saved terrain is invalid or belongs to different geometry. The file was preserved."
 		return false
 	var records = data.get("cells", [])
 	var raw_styles = data.get("styles", [])
@@ -333,6 +337,7 @@ func restore_snapshot(data: Variant) -> bool:
 			last_error = "Duplicate saved cell."
 			return false
 		restored[key] = styles[index]
+	if is_instance_valid(sculpt): sculpt.restore(data.get("terrain",{}))
 	begin_stroke()
 	for key in cells.keys():
 		_remember(key)
@@ -348,7 +353,7 @@ func default_save_path() -> String:
 	return preload("res://features/profiles/local_profiles.gd").save_root()+"ground_cover/" + context_id.validate_filename() + ".json"
 
 func save_to(path: String = "") -> bool:
-	if not _authorize() or transaction: return false
+	if not _authorize() or transaction or (is_instance_valid(sculpt) and sculpt.transaction): return false
 	if path.is_empty(): path = default_save_path()
 	var directory := ProjectSettings.globalize_path(path.get_base_dir())
 	if DirAccess.make_dir_recursive_absolute(directory) != OK:
