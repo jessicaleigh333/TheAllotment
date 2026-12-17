@@ -4120,6 +4120,213 @@
           },
           "validation_limits": "Static art specification only; no actual assets, runtime tests, engine changes, paid API, Blender, merge or registry changes. All geometry inputs, colors, cameras and tolerances are proposals."
         }
+      },
+      {
+        "comment_id": "7815563007",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7815563007",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Specify radial multi-flower stalk layout, whole tree, macro, stable LOD and intersection diagnostics; no canonical job created.",
+        "pending": [
+          "Cultivar-specific cluster counts, stalk radii, angles, spacing, bract dimensions and hair density unverified.",
+          "No hub/bract geometry, reviewed source textures, overlap/collision checks, wind coupling, validated corymb topology, actual renders or runtime tests.",
+          "Full master and gameplay LOD asset integration not verified."
+        ],
+        "checkpoint_key": "art:7815563007:prunus_x_yedoensis_akebono:cluster-layout-v1",
+        "art_spec_comment_id": "7816167664",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7816167664",
+        "candidate_spec": {
+          "key": "art:7815563007:prunus_x_yedoensis_akebono:cluster-layout-v1",
+          "engine_comment_id": 7815563007,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; no registry mutation",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7813808145,
+            7814468239,
+            7810128175,
+            7812026690
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species-level corymb, axis, pedicel and floral morphology"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar crown, soft-pink flowers and flower-form variation"
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "Cultivar bud and mature blossom color"
+            }
+          ],
+          "documented": {
+            "species_level": {
+              "flowers_per_corymb": [
+                2,
+                6
+              ],
+              "central_axis_mm_typical": [
+                4,
+                8
+              ],
+              "central_axis_mm_exceptional_max": 20,
+              "pedicel_length_mm": [
+                15,
+                25
+              ],
+              "pedicel_surface": "hairy; leafy bracts below",
+              "hypanthium_length_mm": [
+                7,
+                8
+              ],
+              "petal_length_mm": [
+                13,
+                15
+              ],
+              "flowering": "before leaf emergence"
+            },
+            "cultivar": "Spreading deciduous tree; soft pink blossoms, mature petals nearly white with pink traces. OSU describes single flowers but notes conflicting double/semi-double descriptions.",
+            "cultivar_cluster_count_distribution": null,
+            "cultivar_axis_length_mm": null,
+            "cultivar_pedicel_angles": null,
+            "cultivar_spacing": null
+          },
+          "modeled": {
+            "engine_status": "Issue-comment candidate with static reasoning only; no compiled, tested or integrated implementation verified",
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "fixture": {
+              "units": "m, hub-local +Y",
+              "count": 4,
+              "base_radius": 0.001,
+              "spread": 0.012,
+              "rise": 0.018,
+              "phase_rad": 0,
+              "slot0": {
+                "p0": [
+                  0.001,
+                  0,
+                  0
+                ],
+                "p1": [
+                  0.001,
+                  0.0054,
+                  0
+                ],
+                "p2": [
+                  0.0112,
+                  0.0135,
+                  0
+                ],
+                "p3": [
+                  0.013,
+                  0.018,
+                  0
+                ],
+                "roll_hint": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "cup_depth": 0.007,
+              "pedicel_segments": 8,
+              "visible_slots": {
+                "1": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "2": [
+                  0,
+                  2
+                ],
+                "4": [
+                  0
+                ]
+              },
+              "note": "Synthetic radial regression fixture, not a measured cultivar or botanically accurate corymb. Rise is not central-axis length; compare measured curve arc length, not chord, to species range."
+            },
+            "geometry": "Keep persistent cluster ID plus stable slot, count and phase. Compose hub transform once for each pedicel and flower. Flower +Z points along terminal tangent; cup bottom at local -depth meets p3. Do not re-space surviving slots at reduced LOD or alter harvesting/simulation. Four illustrative blossoms; equal radial spacing is diagnostic only. For catalog master use full layout and review natural variation in stalk lengths/orientations and common axis/bract attachment before publication. Hub mesh and bracts are missing; do not represent floating stalk bases as finished art. Adjacent fixture endpoint spacing is about 18.4 mm before cup offset, so blossom overlap is plausible; inspect full flower surfaces rather than assuming clearance, and hold any intersecting beauty render. Do not silently change diagnostic inputs.",
+            "materials": {
+              "pedicel_srgb": "#81915B",
+              "bud_srgb": "#E8A5B3",
+              "mature_petal_srgb": "#F8E9EC",
+              "roughness": 0.7,
+              "note": "Illustrative palette; no measured color or texture. Use prior approved material master if available."
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7815563007_cluster_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent, three-quarter view of entire flowering tree, 10% margin, diffuse spring daylight, neutral backdrop, locked exposure; reuse approved master only if available."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7815563007_cluster_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "100 mm equivalent macro, side-oblique view from 30 degrees above cluster plane, frame complete twig-to-flower attachment and all four blossoms, soft raking key 45 degrees, diffuse fill, neutral gray backdrop; focus stack, no invented observational scale bar. Hold until hub/bracts and intersections reviewed."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7815563007_cluster_lod_diag_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic top and side contact sheet for strides 1/2/4, locked framing and flat neutral light, no depth blur. Overlay stable slot labels, centerline and socket axes on diagnostic copy only. Include rotated parent and a clearance view; label all dimensions synthetic."
+            }
+          ],
+          "acceptance": [
+            "Future checks only: slots 0–3; slot0 matches fixture; opposite slots reflect radially; positive control-edge progression and perpendicular roll hints; no duplicate persistent cluster/slot IDs.",
+            "For each slot, flower_pose * (0,0,-cup_depth) matches p3 within proposed 1e-6 m tolerance; no double transforms on rotated/translated parent. Retained slots' geometry and pose unchanged at strides 1/2/4; reduced visibility must not change harvest or simulation.",
+            "Check actual petal/cup intersections and continuous twig/hub/stalk sockets before beauty export; verify arc lengths independently, no unsupported cultivar measurements. Reject invalid inputs per engine handoff; no per-frame rebuilding.",
+            "Inspect native 1:1 macro for no floating attachments, artificial repeated texture, missing bracts or misleading scale; diagnostic may expose gaps rather than pass them."
+          ],
+          "gaps": [
+            "Cultivar-specific cluster counts, stalk radii, angles, spacing, bract dimensions and hair density unverified.",
+            "No hub/bract geometry, reviewed source textures, overlap/collision checks, wind coupling, validated corymb topology, actual renders or runtime tests.",
+            "Full master and gameplay LOD asset integration not verified."
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "zoom": "Native 4096 master, 1:1 inspection; never represent upscaled detail as observed",
+            "reference_photos": "Reference only unless rights verified",
+            "record_on_import": [
+              "creator",
+              "generator/version",
+              "seed",
+              "mesh/texture sources and licenses",
+              "checksum",
+              "native dimensions",
+              "render settings",
+              "engine commit"
+            ],
+            "master_reuse": "Reuse approved existing master; no scientific record duplication"
+          },
+          "community_review": {
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "submission": "Private owner review with supporting evidence and provenance; explicit approval before integration/publication",
+            "auto_publication": false,
+            "scientific_records": "read-only"
+          },
+          "validation_limits": "Static art specification only. No engine code, render, test, paid API, Blender, merge or registry edits. All fixture dimensions, palette, camera and tolerances are proposed."
+        }
       }
     ]
   },
