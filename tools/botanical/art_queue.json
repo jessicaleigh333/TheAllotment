@@ -3773,6 +3773,168 @@
           },
           "validation_limits": "Static art specification only; no engine code, rendering, testing, paid APIs, Blender, merge or registry changes. Numeric fixture, materials and camera settings are proposals."
         }
+      },
+      {
+        "comment_id": "7812026690",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7812026690",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Specify calyx sepal assembly, whole tree, macro and synthetic diagnostic; no canonical job created.",
+        "pending": [
+          "Cultivar-specific sepal count, dimensions, actual gland shape/color, tooth number, hair length/density, sepal curvature and pigmentation unverified.",
+          "No thickness, gland meshes, hair textures, tangent generation, verified UV/material assets, approved source imagery, actual render or runtime performance tests.",
+          "Cup lip/pistil origin alignment and LOD integration require review."
+        ],
+        "checkpoint_key": "art:7812026690:prunus_x_yedoensis_akebono:calyx-sepal-v1",
+        "art_spec_comment_id": "7812588330",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7812588330",
+        "candidate_spec": {
+          "key": "art:7812026690:prunus_x_yedoensis_akebono:calyx-sepal-v1",
+          "engine_comment_id": 7812026690,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; aliases Daybreak/Amerika; no registry edits.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7810128175,
+            7810623825,
+            7805360272,
+            7808411499
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "FNA species-level calyx shape, size, glands and surface hairs"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar spreading habit, soft pink single flowers; other reports of double/semi-double"
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "Cultivar mature blossom nearly white with residual pink"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/common-name/akebono-yashina-cherry/",
+              "scope": "Cultivar habit, dimensions, bark, flowering before foliage"
+            }
+          ],
+          "documented": {
+            "cultivar": "Deciduous tree, spreading with maturity, gray lenticellate bark; NC State 25–35 ft tall and 25–40 ft wide; spring bloom precedes leaves. Flower forms reported variably; pink fades toward white.",
+            "species_level": "Sepals spread outward, taper from ovate to lanceolate outline, length 4–5 mm, marginal teeth bear glands; outer surface hairy, inner surface less densely hairy. Floral tube 7–8 mm, hairy externally. Not cultivar-specific measurements.",
+            "species_sepal_length_mm": [
+              4,
+              5
+            ],
+            "cultivar_sepal_count": null,
+            "cultivar_sepal_dimensions": null,
+            "cultivar_tooth_density": null,
+            "cultivar_gland_dimensions": null,
+            "cultivar_hair_density": null,
+            "cultivar_sepal_color": null
+          },
+          "modeled": {
+            "engine_status": "Issue-comment candidate only; no compiled or tested implementation verified.",
+            "tree_sample_m": [
+              9,
+              9
+            ],
+            "flower_form": "Illustrative single flower, not universal cultivar form.",
+            "fixture": {
+              "length_m": 0.0045,
+              "base_half_m": 0.00035,
+              "bulge_half_m": 0.0007,
+              "tooth_depth_m": 0.00012,
+              "teeth_parameter": 4,
+              "bend_m": -0.0004,
+              "expected_vertices": 49,
+              "expected_triangles": 62,
+              "tip_m": [
+                0,
+                0.0045,
+                -0.0004
+              ],
+              "smooth_control_vertices": 25,
+              "smooth_control_triangles": 30,
+              "ring_count": 5,
+              "lip_radius_m": 0.003,
+              "flare_deg": 90,
+              "phase_deg": 0,
+              "z_offset_m": 0,
+              "note": "Synthetic engine inputs only. Length falls in species-level interval but is not measured cultivar data; four teeth per side and five sepals are illustrative."
+            },
+            "geometry": "Sepal local +Y base-to-tip, +Z front. Cup lip flower-local z=0; ring base at lip radius, +Y radial for 90° spread, 0° hangs down, 180° points upward. Compose flower_world once. Compare cup rim from preceding handoff; do not silently shift the earlier pistil origin. Smooth or staggered silhouette is diagnostic; add reviewed ovate-lanceolate shape, marginal gland detail and separate hair distributions to high-detail master, not fabricated measurements. Two-sided surface or authored thickness; no runtime per-frame rebuild.",
+            "materials": {
+              "illustrative_sepal_srgb": "#84945D",
+              "illustrative_underside_srgb": "#A1AC7B",
+              "roughness": 0.65,
+              "note": "Placeholder hues and roughness only; do not present gland color or hair dimensions as observed. No source photo copied."
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7812026690_calyx_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter entire flowering tree, 10% framing margin, diffuse spring daylight, matte neutral background, locked exposure; reuse reviewed master."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7812026690_calyx_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "100 mm equivalent macro, view underside at 35° from floral side plane, cup lip and all visible sepal bases in focus; second face in same contact sheet if needed. Soft 45° raking key, diffuse fill and neutral gray background; focus stack, no invented scale bar. Clean master held until cultivar gland/hair review."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7812026690_calyx_diag_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic front/back of isolated sepal plus side view of ring at 0/90/180°; locked lighting/exposure, no blur; show wireframe, tooth/no-tooth control, UV seam, tip and lip anchors on diagnostic copy only. Label synthetic dimensions."
+            }
+          ],
+          "acceptance": [
+            "Future checks only: 49 vertices/62 triangles for toothed fixture; 25/30 for smooth; one tip, positive non-tip widths, finite unit normals, clockwise front faces, valid UVs, nondegenerate faces, alternating tooth offsets vs zero-depth control; reject invalid bounds and nonfinite inputs.",
+            "Five fixture bases at radius .003 m and z=0, positive unit determinant, local +Y spread at 90° and correct behavior at 0/180° and rotated parent; no double transform. Compare actual cup-lip dimensions and verify no floating or intersecting bases.",
+            "Native 1:1 inspect both sepal faces; gland-bearing teeth distinguishable from hairs after reference review; avoid repetitive sawtooth appearance, transparent holes, inverted faces and plastic sheen. No auto inference of cultivar count or hair density from mesh."
+          ],
+          "gaps": [
+            "Cultivar-specific sepal count, dimensions, actual gland shape/color, tooth number, hair length/density, sepal curvature and pigmentation unverified.",
+            "No thickness, gland meshes, hair textures, tangent generation, verified UV/material assets, approved source imagery, actual render or runtime performance tests.",
+            "Cup lip/pistil origin alignment and LOD integration require review."
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "zoom": "Native 4096 masters for 1:1; no upscaling as observed detail.",
+            "reference_photos": "Reference only unless rights verified.",
+            "record_on_import": [
+              "creator",
+              "generator/version",
+              "seed",
+              "mesh and texture sources/licenses",
+              "checksum",
+              "native dimensions",
+              "render settings",
+              "engine commit"
+            ],
+            "master_reuse": "Reuse approved tree art, no scientific record duplication."
+          },
+          "community_review": {
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "submission": "Private owner review with evidence and provenance; explicit approval before integration or publication.",
+            "auto_publication": false,
+            "scientific_records": "read-only"
+          },
+          "validation_limits": "Static specification only; no engine code changes, rendering, testing, paid API, Blender, merge or registry edits. Fixture dimensions, palette, angle and camera settings proposed."
+        }
       }
     ]
   },
