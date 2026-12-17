@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 183,
+  "record_count": 184,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -39041,6 +39041,214 @@
       "branching_pattern": "Unbranched or one to two branches; short creeping rhizome branches.",
       "fruit_type": "oblong-ovoid capsule with six ribs, tapered ends",
       "flowering_season": "March–April"
+    },
+    {
+      "id": "species-iris-prismatica",
+      "scientific_name": "Iris prismatica",
+      "name": "Slender blue iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/438989-1",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=20384",
+        "https://worldfloraonline.org/taxon/wfo-0000783747",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101713",
+        "https://www.rhs.org.uk/plants/22340/iris-prismatica/details",
+        "https://www.mass.gov/info-details/slender-blue-flag",
+        "https://www.maine.gov/dacf/mnap/features/iripri.htm"
+      ],
+      "evidence_note": "Species-level morphology and taxonomy; RHS garden guidance distinguished from wild habitat observations. See pending research for source measurements, salinity habitat, and seed details. No runtime approval.",
+      "environment": {
+        "light": "full sun",
+        "soil": "loam or clay, acidic or neutral",
+        "ph_range": null,
+        "water": "moist soil; tolerates poor drainage",
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": [
+          0.5,
+          1
+        ],
+        "mature_width_m": [
+          0.1,
+          0.5
+        ],
+        "maturity_days": null
+      },
+      "propagation": [],
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/438989-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description, not a calibrated simulation coefficient."
+        },
+        "/name": {
+          "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=20384",
+          "source_name": "USDA GRIN",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description, not a calibrated simulation coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/438989-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description, not a calibrated simulation coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/438989-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description, not a calibrated simulation coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/438989-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description, not a calibrated simulation coefficient."
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/438989-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description, not a calibrated simulation coefficient."
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101713",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "FNA wet peaty habitat; Maine state fact sheet provides coastal habitat details, see pending file."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101713",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Converted to metres."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101713",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Converted to metres."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101713",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description, not a calibrated simulation coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101713",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description, not a calibrated simulation coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://www.rhs.org.uk/plants/22340/iris-prismatica/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Horticultural guidance, not a calibrated simulation coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101713",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "FNA describes both flowering stems and rhizomes."
+        },
+        "/fruit_type": {
+          "source_url": "https://www.mass.gov/info-details/slender-blue-flag",
+          "source_name": "Massachusetts Division of Fisheries and Wildlife",
+          "classification": "government_scientific_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species description, not a calibrated simulation coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101713",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Range-wide flowering; regional phenology varies."
+        },
+        "/environment/light": {
+          "source_url": "https://www.rhs.org.uk/plants/22340/iris-prismatica/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Horticultural guidance, not a calibrated simulation coefficient."
+        },
+        "/environment/soil": {
+          "source_url": "https://www.rhs.org.uk/plants/22340/iris-prismatica/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "RHS soil textures and pH categories; no numeric pH inferred."
+        },
+        "/environment/water": {
+          "source_url": "https://www.rhs.org.uk/plants/22340/iris-prismatica/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Horticultural guidance, not a calibrated simulation coefficient."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://www.rhs.org.uk/plants/22340/iris-prismatica/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Horticultural guidance, not a calibrated simulation coefficient."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://www.rhs.org.uk/plants/22340/iris-prismatica/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Horticultural guidance, not a calibrated simulation coefficient."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Limniris prismatica",
+        "Iris boltoniana",
+        "Iris gracilis",
+        "Iris prismatica var. austrina",
+        "Iris sibirica var. trigonocarpa",
+        "Iris trigonocarpa"
+      ],
+      "native_range": "eastern United States including North Carolina",
+      "habit": "rhizomatous geophyte",
+      "natural_habitat": "Wet peaty swamps and coastal marshes or wet meadows.",
+      "leaf_length_m": [
+        0.3,
+        0.6
+      ],
+      "leaf_width_m": [
+        0.002,
+        0.005
+      ],
+      "leaf_arrangement": "basal leaves plus upright stem leaves",
+      "flower_color": "Pale blue to blue-violet",
+      "flower_shape": "violet-blue standards with slender falls and pale throats",
+      "branching_pattern": "Flowering stems unbranched or with one to two branches; cordlike rhizome segments typically one-branched.",
+      "fruit_type": "capsule with three pronounced angles",
+      "flowering_season": "April–July"
     }
   ]
 }

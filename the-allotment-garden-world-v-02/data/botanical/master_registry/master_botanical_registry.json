@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1034,
-  "unique_id_count": 1016,
+  "source_record_rows": 1035,
+  "unique_id_count": 1017,
   "records": [
     {
       "plant_id": "apple",
@@ -44738,6 +44738,57 @@
         "https://powo.science.kew.org/taxon/438811-1",
         "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101708",
         "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Institutional botanical descriptions; owner review pending."
+      }
+    },
+    {
+      "plant_id": "species-iris-prismatica",
+      "name": "Slender blue iris",
+      "scientific_name": "Iris prismatica",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/438989-1",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=20384",
+        "https://worldfloraonline.org/taxon/wfo-0000783747",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101713",
+        "https://www.rhs.org.uk/plants/22340/iris-prismatica/details",
+        "https://www.mass.gov/info-details/slender-blue-flag",
+        "https://www.maine.gov/dacf/mnap/features/iripri.htm"
       ],
       "duplicate_source_count": 0,
       "artwork": {
