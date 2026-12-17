@@ -1339,6 +1339,163 @@
             "automatic_publication": false
           }
         }
+      },
+      {
+        "comment_id": "7792286505",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7792286505",
+        "date": "2026-12-16",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Extend Akebono with shared water-query budget diagnostics, reuse verified masters; no new canonical job.",
+        "pending": [
+          "canonical registry and alias uniqueness",
+          "measured petal dimensions, contour/thickness, wet/dry optics; verified master mesh/texture and pivot",
+          "actual provider cost, shared call accounting, scheduler fairness, renderer and water coverage",
+          "runtime compilation, tests, performance capture and final asset review"
+        ],
+        "checkpoint_key": "art:7792286505:prunus_x_yedoensis_akebono:water-budget-v1",
+        "art_spec_comment_id": "7792781378",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7792781378",
+        "candidate_spec": {
+          "key": "art:7792286505:prunus_x_yedoensis_akebono:water-budget-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "reserved_id": "starter_trees_akebono_cherry",
+          "registry_status": "Owner authorized assignment if absent in #7791364564; uniqueness not established. Match aliases Daybreak and Amerika before registration.",
+          "engine_comment_id": 7792286505,
+          "engine_commit": null,
+          "dependencies": [
+            7791173514,
+            7791550399,
+            7790031907,
+            7788522764,
+            7791364564
+          ],
+          "status": "owner_approved_visual_direction_unrendered_pending_registry_and_asset_validation",
+          "source_checked": "2026-12-16",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar single soft-pink flower form, leaf dimensions and aliases"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "crown dimensions, early spring flowers before leaves, color change and bark"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "deciduous crown rounded when young, more horizontally spreading with age",
+            "bloom": "soft pink becoming white at full opening, before foliage; single form selected from documented single/double/semi-double variation",
+            "leaf_length_cm": [
+              6,
+              10
+            ],
+            "leaf_width_cm": [
+              4,
+              6.5
+            ],
+            "petal_dimensions_mm": null,
+            "water_dynamics": null
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "engine_status": "comment-level inspected candidate only; no compilation, runtime test, or implementation verified",
+            "query_budget": {
+              "default_calls_per_rendered_frame": 256,
+              "configuration_ceiling": 65536,
+              "endpoint_reservation": 2,
+              "intermediate_max_reservation": 17,
+              "combined_example_reservation": 19,
+              "refund_unused": false,
+              "clock": "one monotonic rendered frame ID shared across physics ticks",
+              "on_refusal": "hold last accepted pose only if still known wet; otherwise hide/release current lease; never publish unchecked pose; continue fade/expiry, no movement debt",
+              "fairness": "rotate active lease order as proposed; scheduler not implemented",
+              "settings_provenance": "engineering choices, not benchmarked or botanical"
+            },
+            "fixture": {
+              "petals": 256,
+              "full_19_call_reservations": 13,
+              "remaining_after_13": 9,
+              "note": "13 is illustrative integer floor(256/19), not a bound on actual active petals or throughput; partial phases may consume remainder."
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7792286505_water_budget_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter entire crown, neutral gray, diffuse spring daylight, no particles; reuse verified master rather than regenerate"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7792286505_water_budget_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic front and reverse, soft transmitted light and diffuse fill, neutral gray, full opacity; no scale bar until calibrated"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7792286505_water_budget_fixture_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "locked overhead orthographic stream fixture, matte blue-gray water, tan banks, neutral diffuse light; show accepted/held/recycled leases in annotated separate panels; frame IDs and reserved versus actual provider counts as diagnostic labels only; no diagnostic colors in game assets"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7792286505_water_budget_garden_review_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "50 mm equivalent fixed low oblique camera at stream bend with multiple blooming trees, soft spring light, restrained reflections, same exposure across sparse and saturated cases; planned captures at equal visual ages; compare visible stalls and fairness without hiding them"
+            }
+          ],
+          "acceptance": [
+            "Budget fixture begin frame 10 limit 5: reserve 2 leaves 3; reserve 4 fails unchanged; reserve 3 succeeds; duplicate or older frame IDs never reset; frame 11 restores 5; invalid calls fail unchanged.",
+            "Instrument mock and real provider separately: actual calls <= configured budget across 256 petals, multiple physics ticks and retries in one rendered frame; account all other queries; no refunds in candidate.",
+            "On refused reservation no unchecked movement published; only hold when wet coverage still valid, otherwise release current lease; no opacity reset, movement catchup, persistent litter or save mutations.",
+            "Compare fixed camera sparse/saturated captures with lease order rotation at low/high settings; report stalls, starvation and frame times, not assumed fairness or speed. Reduced motion and expiry take priority.",
+            "Water chord sampling remains approximate; do not claim full footprint coverage. Catalog masters native 1:1 pixel zoom; diagnostics separate; never upscale to imply new detail."
+          ],
+          "gaps": [
+            "canonical registry and alias uniqueness",
+            "measured petal dimensions, contour/thickness, wet/dry optics; verified master mesh/texture and pivot",
+            "actual provider cost, shared call accounting, scheduler fairness, renderer and water coverage",
+            "runtime compilation, tests, performance capture and final asset review"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "engine_commit": null,
+            "source_photos": "reference only; no copied textures; verify license before reuse",
+            "master_reuse": "verified masters only; record creator, generator/version, seed, source/license, checksum and native resolution at import"
+          },
+          "community_review": {
+            "owner_visual_approval_comment": 7791364564,
+            "plant_id_required": true,
+            "private_submission_queue": true,
+            "owner_approval_required_for_each_submission_and_render": true,
+            "automatic_publication": false
+          }
+        }
       }
     ]
   },
