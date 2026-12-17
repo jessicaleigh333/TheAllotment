@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 195,
+  "record_count": 196,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -41523,6 +41523,234 @@
       "branching_pattern": "Many-branched, non-creeping rhizomes; unbranched flowering stems",
       "fruit_type": "Ribbed, beaked oblong capsule, triangular in cross section",
       "flowering_season": "April–June (Washington flora)"
+    },
+    {
+      "id": "species-iris-confusa",
+      "scientific_name": "Iris confusa",
+      "name": "Bamboo iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438505-1",
+        "https://iflora.cn/search_result.aspx?p=F97036454D68E3B40D58651C5887F494",
+        "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428663",
+        "https://www.kmu.edu.cn/info/1213/9812.htm",
+        "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161"
+      ],
+      "evidence_note": "Research only; RHS cultivated dimensions and Flora of China wild measurements differ; not runtime targets. Historical misapplication of Iris wattii is not synonymy.",
+      "environment": {
+        "light": "Full sun or partial shade",
+        "soil": "Loam or sand",
+        "ph_range": "Acidic to neutral categories (RHS)",
+        "water": "Moist soil with good drainage",
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": [
+          1,
+          1.5
+        ],
+        "mature_width_m": [
+          1,
+          1.5
+        ],
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438505-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/name": {
+          "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438505-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438505-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438505-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/habit": {
+          "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "UK horticultural maximum height category."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "UK horticultural maximum spread category."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+          "source_name": "Flora of China (indexed species description)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild flora range in metres; also confirmed by Kunming University."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+          "source_name": "Flora of China (indexed species description)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed botanical description; direct retrieval failed."
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+          "source_name": "Flora of China (indexed species description)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed botanical description; direct retrieval failed."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+          "source_name": "Flora of China (indexed species description)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed botanical description; direct retrieval failed."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+          "source_name": "Flora of China (indexed species description)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed botanical description; direct retrieval failed."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+          "source_name": "Flora of China (indexed species description)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed botanical description; direct retrieval failed."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+          "source_name": "Flora of China (indexed species description)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed botanical description; direct retrieval failed."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+          "source_name": "Flora of China (indexed species description)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed botanical description; direct retrieval failed."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+          "source_name": "Flora of China (indexed species description)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Indexed botanical description; direct retrieval failed."
+        },
+        "/seed_length_m": {
+          "source_url": "https://www.kmu.edu.cn/info/1213/9812.htm",
+          "source_name": "Kunming University",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/seed_width_m": {
+          "source_url": "https://www.kmu.edu.cn/info/1213/9812.htm",
+          "source_name": "Kunming University",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/environment/light": {
+          "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/environment/water": {
+          "source_url": "https://www.kmu.edu.cn/info/1213/9812.htm",
+          "source_name": "Kunming University",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/environment/soil": {
+          "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        },
+        "/environment/ph_range": {
+          "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported trait, not a runtime coefficient."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Evansia confusa"
+      ],
+      "native_range": "Southern China",
+      "habit": "Spreading evergreen rhizomatous perennial with clumps of upright cane-like shoots",
+      "leaf_length_m": [
+        0.28,
+        0.8
+      ],
+      "leaf_width_m": [
+        0.03,
+        0.06
+      ],
+      "leaf_shape": "Broadly sword-shaped",
+      "leaf_arrangement": "Terminal fans of at least ten leaves",
+      "flower_color": "white or pale blue",
+      "flower_shape": "Spreading outer tepals with undulating edges and yellow markings near crest; broad lance-shaped inner tepals",
+      "flowering_season": "April in native range",
+      "branching_pattern": "Flowering stems with 5–8 branches near the apex",
+      "fruit_type": "Ellipsoid capsule with six ribs and netlike veins",
+      "seed_length_m": [
+        0.003,
+        0.004
+      ],
+      "seed_width_m": 0.0025
     }
   ]
 }
