@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 174,
+  "record_count": 175,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -37298,6 +37298,267 @@
           "classification": "academically_verified",
           "accessed": "2026-12-16",
           "scope_note": "Species-specific institutional description; not runtime calibration."
+        }
+      }
+    },
+    {
+      "id": "species-iris-cristata",
+      "scientific_name": "Iris cristata",
+      "name": "Dwarf crested iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/438515-1",
+        "https://plants.ces.ncsu.edu/plants/iris-cristata/",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+        "https://mdc.mo.gov/discover-nature/field-guide/crested-iris",
+        "https://www.worldfloraonline.org/taxon/wfo-0000783236",
+        "https://www.wildflower.org/plants/result.php?id_plant=ircr"
+      ],
+      "evidence_note": "Accepted species and seven Kew synonyms checked against both registries. Typical horticultural dimensions are not maximum colony extent or stem length. See pending research for variation.",
+      "environment": {
+        "light": "Part shade preferred; full sun with consistently moist soil",
+        "soil": "Organic-rich, freely draining soil",
+        "ph_range": "Acid to neutral categories; calcareous natural sites also reported",
+        "water": "Moderate moisture; keep moist in full sun",
+        "hardiness_zones": "3–9"
+      },
+      "growth": {
+        "mature_height_m": [
+          0.1524,
+          0.2286
+        ],
+        "mature_width_m": [
+          0.1524,
+          0.3048
+        ],
+        "maturity_days": null
+      },
+      "propagation": [
+        "division",
+        "seed"
+      ],
+      "ecology": "Flowers attract bees and hummingbirds",
+      "safety": null,
+      "publication_status": "research_only",
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Evansia cristata",
+        "Lophiris cristata",
+        "Neubeckia cristata",
+        "Iris cristata var. alba",
+        "Iris glumacea",
+        "Iris glumacea var. angustifolia",
+        "Iris odorata"
+      ],
+      "native_range": "North-central and eastern USA",
+      "natural_habitat": "Often calcareous in rich woods, ravines and bluffs",
+      "habit": "Low spreading herbaceous perennial; rhizomatous ground cover",
+      "life_cycle": "Herbaceous perennial",
+      "leaf_width_m": [
+        0.01,
+        0.025
+      ],
+      "leaf_shape": "Broad sword-like blades, gently curved",
+      "leaf_arrangement": "Basal leaves and a few stem leaves",
+      "leaf_color": "Green to yellow-green",
+      "flowering_season": "April–July across flora range; April–May regional",
+      "flower_color": "Blue to lilac-purple, less commonly white",
+      "flower_shape": "Three spreading outer segments bearing toothed crests, three inner segments; white signal bordered purple",
+      "branching_pattern": "Simple flowering stems; rhizomes produce 2–8 branches",
+      "fruit_type": "Oval, sharply three-angled capsule",
+      "fruiting_season": "June–July in North Carolina",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/438515-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/name": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-cristata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/438515-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/438515-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/438515-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/habit": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/life_cycle": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/leaf_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://mdc.mo.gov/discover-nature/field-guide/crested-iris",
+          "source_name": "Missouri Department of Conservation",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/fruiting_season": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-cristata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/environment/light": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/environment/soil": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/environment/ph_range": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-cristata/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/environment/water": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/propagation": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=ircr",
+          "source_name": "Lady Bird Johnson Wildflower Center",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/ecology": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=ircr",
+          "source_name": "Lady Bird Johnson Wildflower Center",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific source; not a calibrated game coefficient."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Structured horticultural range 6–9 inches converted to meters; other narrative height ranges differ."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Typical garden spread 6–12 inches converted to meters, not colony limit."
         }
       }
     }
