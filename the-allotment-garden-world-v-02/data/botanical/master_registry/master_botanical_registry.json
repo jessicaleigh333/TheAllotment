@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1026,
-  "unique_id_count": 1008,
+  "source_record_rows": 1027,
+  "unique_id_count": 1009,
   "records": [
     {
       "plant_id": "apple",
@@ -44357,6 +44357,56 @@
         "https://mdc.mo.gov/discover-nature/field-guide/crested-iris",
         "https://www.worldfloraonline.org/taxon/wfo-0000783236",
         "https://www.wildflower.org/plants/result.php?id_plant=ircr"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Institutional botanical descriptions; owner review pending."
+      }
+    },
+    {
+      "plant_id": "species-iris-verna",
+      "name": "Dwarf violet iris",
+      "scientific_name": "Iris verna",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/439232-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721",
+        "https://plants.ces.ncsu.edu/plants/iris-verna/",
+        "https://tnyards.utk.edu/iris-verna/",
+        "https://fieldreport.caes.uga.edu/publications/B987-3/native-plants-for-georgia-part-iii-wildflowers/",
+        "https://ohiodnr.gov/discover-and-learn/plants-trees/flowering-plants/baltic-rush"
       ],
       "duplicate_source_count": 0,
       "artwork": {
