@@ -1,0 +1,294 @@
+{
+  "scientific_name": "Iris purdyi",
+  "research_date": "2026-12-16",
+  "integration_status": "pending_registry_match",
+  "fields": {
+    "scientific_name": {
+      "value": "Iris purdyi Eastw.",
+      "source_url": "https://powo.science.kew.org/taxon/130124-2",
+      "verification": "verified_source"
+    },
+    "common_name": {
+      "value": "Purdy's iris",
+      "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428718",
+      "verification": "verified_source"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "source_url": "https://powo.science.kew.org/taxon/130124-2",
+      "verification": "verified_source"
+    },
+    "synonyms": {
+      "value": [
+        "Iris macrosiphon var. purdyi",
+        "Limniris purdyi",
+        "Iris lansdaleana"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/130124-2",
+      "verification": "verified_source"
+    },
+    "habit": {
+      "value": "rhizomatous geophyte",
+      "source_url": "https://powo.science.kew.org/taxon/130124-2",
+      "verification": "verified_source"
+    },
+    "native_range": {
+      "value": "Northern California",
+      "source_url": "https://powo.science.kew.org/taxon/130124-2",
+      "verification": "verified_source"
+    },
+    "flowering_stem_height": {
+      "value": {
+        "min": 15,
+        "max": 25
+      },
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "flowering_stem_height_alternate": {
+      "value": 12,
+      "unit": "in",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+      "verification": "verified_source",
+      "note": "NRCS guide, p. 1; not total mature height"
+    },
+    "stem_branching": {
+      "value": "unbranched",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "rhizome_branching": {
+      "value": "profusely branched",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source",
+      "note": "NRCS differs on density; avoid fixed clump density"
+    },
+    "rhizome_diameter": {
+      "value": {
+        "min": 3,
+        "max": 6
+      },
+      "unit": "mm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "rhizome_diameter_alternate": {
+      "value": {
+        "min": 4,
+        "max": 6
+      },
+      "unit": "mm",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+      "verification": "verified_source"
+    },
+    "root_type": {
+      "value": "fibrous",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 28,
+        "max": 48
+      },
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "basal_leaf_width": {
+      "value": {
+        "min": 5,
+        "max": 8
+      },
+      "unit": "mm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "leaf_shape": {
+      "value": "linear, pointed",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "leaf_arrangement": {
+      "value": "few spreading basal leaves; overlapping sheathing stem leaves",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "leaf_color": {
+      "value": "dark green above, bluish waxy underside, pink at base",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "flowers_per_inflorescence": {
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "count",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "flower_color": {
+      "value": "pale cream-yellow, lavender tint and brown-purple veins",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "flower_form": {
+      "value": "spreading sepals and petals; narrow elongated floral tube",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "floral_tube_length": {
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 5.5,
+        "max": 8.4
+      },
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "petal_length": {
+      "value": {
+        "min": 5,
+        "max": 7
+      },
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "flowering_months": {
+      "value": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "unit": "month_of_year",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "flowering_months_alternate": {
+      "value": [
+        5,
+        6
+      ],
+      "unit": "month_of_year",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+      "verification": "verified_source"
+    },
+    "fruit_form": {
+      "value": "three-angled ovoid-oblong capsule with short beak",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "seed_color": {
+      "value": "light brown",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "seed_shape": {
+      "value": "thick D-shaped, finely textured",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    },
+    "habitat": {
+      "value": "open redwood-region forest",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_habitat"
+    },
+    "habitat_elevation_upper": {
+      "value": 1200,
+      "unit": "m",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+      "verification": "verified_habitat",
+      "note": "below this elevation"
+    },
+    "light": {
+      "value": "shade; tolerates extended sun in mild climates; afternoon shade inland",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+      "verification": "verified_guidance"
+    },
+    "water": {
+      "value": "avoid frequent summer irrigation; water during establishment and as needed inland",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+      "verification": "verified_guidance"
+    },
+    "soil_drainage": {
+      "value": "excellent drainage",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+      "verification": "verified_guidance"
+    },
+    "seed_medium": {
+      "value": "acidic, free-draining seed medium",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+      "verification": "verified_guidance"
+    },
+    "planting_spacing": {
+      "value": {
+        "min": 6,
+        "max": 12
+      },
+      "unit": "in",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+      "verification": "verified_guidance",
+      "note": "not mature spread"
+    },
+    "germination_time": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "months",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+      "verification": "verified_guidance",
+      "note": "outdoor autumn sowing; some seeds delayed until second year"
+    },
+    "first_flowering": {
+      "value": 2,
+      "unit": "years",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+      "verification": "verified_guidance",
+      "note": "possible with continuous growth"
+    },
+    "seasonal_growth": {
+      "value": "growth resumes with cool autumn rains, peaks spring to early summer",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/cs_irpu.pdf",
+      "verification": "verified_guidance"
+    },
+    "documented_hybrid_partners": {
+      "value": [
+        "Iris bracteata",
+        "Iris chrysophylla",
+        "Iris douglasiana",
+        "Iris innominata",
+        "Iris macrosiphon",
+        "Iris tenax",
+        "Iris tenuissima"
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101715",
+      "verification": "verified_source"
+    }
+  },
+  "notes": [
+    "No modeled values. Flowering stem height is not total mature height. Mature height and spread not established. Flora describes dense branched rhizomes; NRCS describes sparse growth and also discusses clonal division; do not infer fixed clump density."
+  ]
+}
