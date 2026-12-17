@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 187,
+  "record_count": 188,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -39904,6 +39904,213 @@
       "branching_pattern": "Zigzag flowering stem with 2–3 short lateral branches; freely branching rhizomes",
       "fruit_type": "Six-ribbed capsule",
       "flowering_season": "April–June in native range"
+    },
+    {
+      "id": "species-iris-fulva",
+      "scientific_name": "Iris fulva",
+      "name": "Copper iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438620-1",
+        "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+        "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/container-gardening-with-native-plants/mibextid/zxz2cz",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701"
+      ],
+      "evidence_note": "Garden/field guide dimensions converted from feet to metres; detailed structures and breeding relationships retained in pending research. No runtime approval.",
+      "environment": {
+        "light": "full sun or partial shade",
+        "soil": "Fertile and slightly acidic",
+        "ph_range": null,
+        "water": "Medium to wet; consistently moist",
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": [
+          0.6096,
+          0.9144000000000001
+        ],
+        "mature_width_m": [
+          0.3048,
+          0.6096
+        ],
+        "maturity_days": null
+      },
+      "propagation": [],
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438620-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/name": {
+          "source_url": "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+          "source_name": "Missouri Department of Conservation",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/environment/light": {
+          "source_url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/container-gardening-with-native-plants/mibextid/zxz2cz",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/environment/soil": {
+          "source_url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/container-gardening-with-native-plants/mibextid/zxz2cz",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/environment/water": {
+          "source_url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/container-gardening-with-native-plants/mibextid/zxz2cz",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+          "source_name": "Missouri Department of Conservation",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Field guide range converted from feet to metres"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+          "source_name": "Missouri Department of Conservation",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Field guide range converted from feet to metres"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438620-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438620-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438620-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/habit": {
+          "source_url": "https://www.missouribotanicalgarden.org/gardens-gardening/your-garden/help-for-the-home-gardener/advice-tips-resources/visual-guides/container-gardening-with-native-plants/mibextid/zxz2cz",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Rhizome confirmed by FNA"
+        },
+        "/natural_habitat": {
+          "source_url": "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+          "source_name": "Missouri Department of Conservation",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Converted from dm"
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://mdc.mo.gov/discover-nature/field-guide/copper-iris",
+          "source_name": "Missouri Department of Conservation",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "FNA stem and rhizome descriptions"
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101701",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Limniris fulva",
+        "Neubeckia fulva",
+        "Phaeiris fulva",
+        "Iris cupraea",
+        "Iris ecristata",
+        "Iris fulva f. fulvaurea",
+        "Iris fulvaurea",
+        "Iris rubescens"
+      ],
+      "native_range": "Alabama, Arkansas, Illinois, Kentucky, Louisiana, Mississippi, Missouri, Tennessee",
+      "habit": "Rhizomatous herbaceous perennial",
+      "natural_habitat": "Wet lowlands, swamps, pond margins and shallow water",
+      "leaf_length_m": [
+        0.6,
+        1
+      ],
+      "leaf_width_m": [
+        0.015,
+        0.025
+      ],
+      "leaf_arrangement": "Basal leaves and stem leaves below branches",
+      "flower_color": "copper to reddish brown; yellow form documented",
+      "flower_shape": "Beardless, three broad outer segments descending or spreading and three narrower inner segments",
+      "branching_pattern": "Usually unbranched flowering stem, occasionally 1–2 branches; compact, many-branched rhizomes",
+      "fruit_type": "Elongated capsule, six ribs, green at seed maturity",
+      "flowering_season": "April–June"
     }
   ]
 }
