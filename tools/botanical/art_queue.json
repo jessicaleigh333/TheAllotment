@@ -1783,6 +1783,166 @@
             "approval_scope": "visual direction approved in 7791364564; actual assets and individual submissions still require review"
           }
         }
+      },
+      {
+        "comment_id": "7795755807",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7795755807",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Add sparse detached-petal slot lifecycle and local bounds diagnostic revision; reuse approved masters; no new canonical job.",
+        "pending": [
+          "Canonical registry match or authorized one-time ID registration",
+          "Original licensed petal contour mesh, thickness and two-sided normals, alpha/mipmap texture and wet/dry optical properties",
+          "Actual shader binding, logical pool capacity equality, bounds from integrated pose envelope, non-singular local transforms, renderer precision and shadow passes",
+          "Godot compilation, runtime captures and profiling"
+        ],
+        "checkpoint_key": "art:7795755807:prunus_x_yedoensis_akebono:sparse-publish-v1",
+        "art_spec_comment_id": "7796136803",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7796136803",
+        "candidate_spec": {
+          "key": "art:7795755807:prunus_x_yedoensis_akebono:sparse-publish-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "reserved_id": "starter_trees_akebono_cherry",
+          "registry_status": "Owner authorizes one ID if no existing cultivar/alias match; canonical uniqueness not verified; check Daybreak and Amerika.",
+          "engine_comment_id": 7795755807,
+          "engine_commit": null,
+          "dependencies": [
+            7788522764,
+            7794707701,
+            7794959338,
+            7791364564
+          ],
+          "status": "owner_approved_visual_direction_unrendered_pending_registry_and_asset_review",
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "crown, size, bark, bloom timing/color"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "single flower form and alternative reports, cultivar aliases"
+            },
+            {
+              "url": "https://docs.godotengine.org/en/stable/classes/class_multimesh.html",
+              "scope": "instance allocation, sparse visibility range, custom bounds and custom data API"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "Deciduous; upright rounded juvenile crown, increasingly spreading as mature; gray bark with lenticels",
+            "bloom": "Early spring before foliage, soft pink becoming white when fully open; OSU describes single flowers but both sources acknowledge double or semi-double reports",
+            "petal_dimensions_mm": null,
+            "petal_optical_properties": null
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "flower_variant": "single form as selected visual example, not universal",
+            "engine_status": "Issue comment candidate only; no implemented or tested runtime features verified this run.",
+            "adapter": {
+              "fixture_capacity": 3,
+              "provisional_capacity": 256,
+              "hard_candidate_cap": 4096,
+              "fixture_opacities": [
+                0.25,
+                0.5,
+                1
+              ],
+              "custom_data": "R opacity, GBA zero; unused slots hidden via detached-petal shader; keep entire sparse index range visible to renderer",
+              "lifecycle": "initialize hidden before node visible; validate live token before writes; retire hides and resets local pose before release; clear before unload; no interpolation initially",
+              "bounds": "derive conservative local AABB from actual mesh and all allowed poses; not a fixed guessed volume",
+              "pose": "local transform from invertible batch node transform; no persisted effects",
+              "performance": "allocated hidden slots still consume vertex work; benchmark before selecting capacity"
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7795755807_sparse_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter crown/trunk, fit full tree, neutral gray backdrop, diffuse daylight, no detached particles; reuse verified approved master rather than regenerate"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7795755807_sparse_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic front/reverse petal, opaque reference state, soft raking key and transmitted fill, neutral gray; no scale bar without measured contour; reuse verified master"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7795755807_sparse_slots_fixture_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "locked orthographic, equal exposure, matte dark neutral plane; four sequential diagnostic panels: hidden initialization, A/B/C at .25/.5/1, B retired with C still present, D reuses B at new pose/opacity 1 and stale B write rejected; label logical slots outside botanical artwork; verify shadow and zero-alpha edges"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7795755807_sparse_bounds_review_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "fixed 50 mm equivalent low oblique garden camera plus overhead inset, spring diffuse daylight; paired captures under translated/rotated batch parent and camera pan at local AABB edge; show expected airborne, settled and floating poses; actual capture only after integration"
+            }
+          ],
+          "acceptance": [
+            "No flash at initialization or clear; slot 2 remains visible after slot 1 retires; never shrink sparse visible_instance_count to active_count.",
+            "Stale B publish/retire cannot modify D; invalid live alpha/pose hides then retires; stale token touches no slot; no cross-controller token reuse.",
+            "Verify local transform under rotated/translated parent; test conservative bounds during camera pan and full allowed pose envelope; no premature culling or visible origin ghost.",
+            "Compare Forward+ and Compatibility alpha/shadows, readback tolerances, vertex cost versus active occupancy at 3/256 slots and measured frame times; no performance claim without capture.",
+            "Keep diagnostic annotations separate from catalog masters; no unverified scale bars or invented detail at zoom."
+          ],
+          "gaps": [
+            "Canonical registry match or authorized one-time ID registration",
+            "Original licensed petal contour mesh, thickness and two-sided normals, alpha/mipmap texture and wet/dry optical properties",
+            "Actual shader binding, logical pool capacity equality, bounds from integrated pose envelope, non-singular local transforms, renderer precision and shadow passes",
+            "Godot compilation, runtime captures and profiling"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_images": "reference only, no copying",
+            "native_zoom": "4096 square native master at 1:1, preserve source and metadata; no fabricated upscaled detail",
+            "record_on_creation": [
+              "author",
+              "generator/version",
+              "seed if applicable",
+              "source URL",
+              "license",
+              "checksum",
+              "camera and lighting",
+              "engine commit"
+            ],
+            "engine_commit": null
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "automatic_publication": false,
+            "approval_scope": "Owner approved visual direction #7791364564; individual submissions and actual assets remain subject to private review."
+          }
+        }
       }
     ]
   },
