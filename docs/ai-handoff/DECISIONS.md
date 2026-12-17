@@ -162,3 +162,11 @@
 - Preserve geometry, growth clocks, inventory and existing profile/vault paths; drain before reshaping filled terrain.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)
+
+## [2026-12-17T13:50:16Z · Compact plant care tested above the terrain and pond stack](events/compact-plant-care-68-tested.json)
+
+- Do not manufacture a red/green moisture diagnosis from the old approximate estimate; explicit verified-classification UI fixtures are not production botanical evidence.
+- Keep dependencies separate: terrain #97, ponds #98 and care #99. Preserve published milestone history, saves and current authoring work; no automatic merges.
+- No subagents delegated; no assumptions about unpublished activity elsewhere.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)

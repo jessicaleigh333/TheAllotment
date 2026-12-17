@@ -236,3 +236,13 @@
 - PASS — local handoff and whitespace validation. Remote CI status belongs to the current PR head.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)
+
+## [2026-12-17T13:50:16Z · Compact plant care tested above the terrain and pond stack](events/compact-plant-care-68-tested.json)
+
+- PASS — all 20 Godot catalog/game suites and separate-process terrain, pond and care phases.
+- PASS — final targeted care/native-GUI/Tab fixture and restart; existing Eden, living-site, HUD and vault checks. Eden selector now uses the new Water icon while retaining watering/favorite/transplant assertions.
+- PASS — official creator write/read/export, item editor, living scale, workshop, light/water and living-site acceptance.
+- PASS — 48 Python item-catalog/botanical tests. Local handoff/whitespace validation passed; remote status must be checked on the current PR head.
+- PASS — actual Compatibility day/Inspect/night and compact-view screenshots, visually reviewed. Viewport-local GUI event coordinates were corrected in the headless fixture; actual button event dispatch is asserted.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)
