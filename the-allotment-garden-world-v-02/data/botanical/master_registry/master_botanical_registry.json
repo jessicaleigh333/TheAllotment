@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1042,
-  "unique_id_count": 1024,
+  "source_record_rows": 1043,
+  "unique_id_count": 1025,
   "records": [
     {
       "plant_id": "apple",
@@ -45153,6 +45153,54 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only. Rare wetland species; source-specific mature dimensions unresolved. No wild collection or gameplay/shop approval."
+      }
+    },
+    {
+      "plant_id": "species-iris-savannarum",
+      "name": "Prairie iris",
+      "scientific_name": "Iris savannarum",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/130139-2",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=432668",
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+        "https://wilmotgardens.med.ufl.edu/wordpress/files/2025/02/2025-Spring-Plant-Pre-Order-Form-2.pdf#page=9"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. Kew recognizes Iris savannarum separately from I. hexagona. Regional mature dimensions differ; left unset pending review. Regional horticultural observations are not runtime coefficients."
       }
     }
   ]
