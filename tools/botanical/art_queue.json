@@ -3116,6 +3116,179 @@
           },
           "validation_limits": "No engine code added, render, test, benchmark, registry mutation, paid API, Blender or merge. All modeled dimensions, geometry and cameras provisional."
         }
+      },
+      {
+        "comment_id": "7805360272",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7805360272",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Add attachment-correct radial flower assembly and lift/release diagnostics; reuse verified botanical masters; no new canonical job.",
+        "pending": [
+          "Calibrated cultivar petal count distribution, shape, overlap, thickness, venation, color and translucency; actual opening angles and variation unavailable.",
+          "Calyx, receptacle, stamens, pistil and semi-double layered geometry not supplied by handoff; use separately reviewed original geometry for catalog master; avoid presenting missing floral organs as biological absence.",
+          "Runtime mesh tangent, winding/backface shading, LOD and wind continuity remain unverified; no actual screenshots, integration tests or benchmarks."
+        ],
+        "checkpoint_key": "art:7805360272:prunus_x_yedoensis_akebono:radial-assembly-v1",
+        "art_spec_comment_id": "7805819276",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7805819276",
+        "candidate_spec": {
+          "key": "art:7805360272:prunus_x_yedoensis_akebono:radial-assembly-v1",
+          "engine_comment_id": 7805360272,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "reserved_id": "starter_trees_akebono_cherry",
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases before assignment; no new plant record.",
+          "dependencies": [
+            7803767092,
+            7804379280,
+            7802400357,
+            7791364564
+          ],
+          "status": "owner_approved_visual_direction_unrendered_pending_registry_and_asset_review",
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/common-name/akebono-yashina-cherry/",
+              "scope": "Cultivar habit, spring phenology, color and flower form variability"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Single flower form, leaf dimensions and cultivar aliases"
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "Independent report of semi-double flowers; preserve uncertainty"
+            }
+          ],
+          "documented": {
+            "habit": "Deciduous tree, increasingly spreading with age, gray bark with prominent lenticels",
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "bloom": "Early spring before foliage; soft pink, fading toward white according to NC State. Single flowers reported by OSU; semi-double and double forms also reported; Hoyt describes semi-double pink flowers.",
+            "leaves": "Alternate simple oval dark green doubly serrate leaves; OSU 6–10 cm long and 4–6.5 cm wide.",
+            "petal_count_cultivar": null,
+            "opening_angle": null,
+            "attachment_radius_m": null,
+            "petal_size_m": null
+          },
+          "modeled": {
+            "engine_status": "Issue-comment candidate only; no verified implemented or tested features in this handoff.",
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "flower_variant": "Single-form illustrative profile, not universal cultivar morphology",
+            "petal_mesh": {
+              "length_m": 0.015,
+              "width_m": 0.01,
+              "cup_m": 0.001,
+              "notch_fraction": 0,
+              "attachment_local_m": [
+                0,
+                -0.00795,
+                0
+              ],
+              "basis": "Mesh +Y base-to-tip, +Z front; reuse prior cupped-petal profile. All dimensions provisional."
+            },
+            "assembly": {
+              "count": 5,
+              "radius_m": 0.002,
+              "phase_rad": 0,
+              "lift_trials_deg": [
+                -30,
+                0,
+                30,
+                60
+              ],
+              "frame": "Flower-local XY, +Z outward; petal +Y radial at lift zero. Preserve right-handed bases; origin = radial anchor minus basis times mesh-local attachment.",
+              "slot_identity": "Stable flower ID + petal slot; count changes invalidate continuity. Compose flower_world * pose exactly once; release samples must consistently track mesh-center world position, not alternate base/center.",
+              "cache": "Rebuild only on visual profile, LOD or opening changes; match rendered wind deformation.",
+              "limits": "Five, 2 mm radius, angles and petal size are engineering examples, not cultivar measurements. No modeled opening schedule, botanical count, harvest or persistence changes."
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7805360272_radial_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter full flowering tree, all crown and trunk with margin; neutral matte backdrop, diffuse spring daylight key/fill, fixed exposure. Reuse verified master if available."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7805360272_radial_flower_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic frontal and oblique/side single flower, include intact calyx and petal bases, native detail. Neutral gray, soft raking key and subtle backlight, fixed exposure. High-detail botanical master separate from low-poly runtime. No measured scale bar without calibration."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7805360272_radial_lift_diag_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Locked orthographic front and side contact sheet for -30/0/30/60 degree lift, same mesh, phase and radius; soft diffuse illumination, no motion blur. Actual future slot IDs, base points, center points, axes and wireframe in diagnostic overlay only; matched clean copy."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7805360272_radial_release_diag_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "Locked 85 mm equivalent close branch, soft daylight, fixed exposure, no motion blur; compare identity and transformed parent, two pre-release samples and first detached frame; actual captured anchors only. Test unchanged and changed slot count separately."
+            }
+          ],
+          "acceptance": [
+            "Expected unexecuted fixture count=5, radius=.002, phase=0, lift=0: slot 0 base (.002,0,0), +Y points +X, +Z points +Z, origin (.00995,0,0); all base radii .002; adjacent radial dot cos(72 degrees), right-handed unit orthogonal local axes.",
+            "Lift=30 degrees: y_axis.z=.5, z_axis.z≈.866025; base unchanged. Check negative lift, phase wrap, stable slot IDs and count changes. Validate actual transformed base and center separately under rotated/translated/scaled parent; do not require scaled world basis to remain unit.",
+            "Reject count 0/65, negative radius, nonfinite inputs, abs(lift)>90 degrees; test intentionally allowed count=1 and radius=0. Verify rendered contact, no double-offset or visible jump when detached; no transfer of motion across continuity breaks.",
+            "Inspect macro at native 1:1 for collisions, gaps, mirrored shading, visible faceting or unnatural perfect symmetry. Do not publish simplified fixture as scientifically exact blossom; compare actual approved cultivar references and review before final asset."
+          ],
+          "gaps": [
+            "Calibrated cultivar petal count distribution, shape, overlap, thickness, venation, color and translucency; actual opening angles and variation unavailable.",
+            "Calyx, receptacle, stamens, pistil and semi-double layered geometry not supplied by handoff; use separately reviewed original geometry for catalog master; avoid presenting missing floral organs as biological absence.",
+            "Runtime mesh tangent, winding/backface shading, LOD and wind continuity remain unverified; no actual screenshots, integration tests or benchmarks."
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "Reference only; no copying without verified license/permission.",
+            "native_zoom": "Native 4096 PNG master, preserve original and 1:1 inspection; no fabricated detail or upscaling claims.",
+            "record_on_import": [
+              "creator",
+              "generator/version",
+              "seed",
+              "mesh/texture sources and licenses",
+              "checksums",
+              "native dimensions",
+              "render settings",
+              "engine commit"
+            ],
+            "master_reuse": "Reuse verified existing master; no duplicate plant records."
+          },
+          "community_review": {
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "submissions": "Private owner review with original sources and provenance; explicit approval before integration or publication.",
+            "auto_publication": false,
+            "scientific_records": "read-only"
+          },
+          "validation_limits": "No new engine code, rendering, tests, benchmark, registry mutation, paid API, Blender or merge. Numerical fixtures, camera and geometry choices are provisional."
+        }
       }
     ]
   },
