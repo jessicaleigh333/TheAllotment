@@ -177,3 +177,9 @@
 - Keep publication paused after automatic approval review rejected the push; ask the owner for explicit GitHub publication approval.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:39:46Z · Owner-approved peaceful water palette published in draft PR 100](events/peaceful-water-palette-approved-published.json)
+
+- Owner approval applies to the displayed water palette and GitHub publication; keep the terrain/pond/care/palette stack in draft review without automatic merging.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)

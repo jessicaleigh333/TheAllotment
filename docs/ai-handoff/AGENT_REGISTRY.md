@@ -97,3 +97,7 @@ Codex primary implemented the owner-requested #68 compact menu on `feat/68-compa
 ## 2026-12-17 peaceful pond palette
 
 Codex primary applied the owner's requested lighter, less blue-green water on `feat/92-peaceful-water`: material palette, gentle ripples and highlights only, with fresh day/night rendering reviewed. No subagents delegated.
+
+### Peaceful water publication approved
+
+The owner accepted the rendered palette and explicitly approved GitHub publication. Codex primary published `feat/92-peaceful-water` and opened draft PR #100 above #99. The earlier automatic publication blocker is resolved. No subagents, merges or releases.

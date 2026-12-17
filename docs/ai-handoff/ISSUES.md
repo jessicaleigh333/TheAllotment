@@ -178,3 +178,10 @@
 - Owner visual approval remains pending; no art sign-off, merge or beta release claimed.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:39:46Z · Owner-approved peaceful water palette published in draft PR 100](events/peaceful-water-palette-approved-published.json)
+
+- Automatic publication approval blocker resolved by explicit owner approval.
+- Broader beta/native Windows and integration acceptance remain tracked separately.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)

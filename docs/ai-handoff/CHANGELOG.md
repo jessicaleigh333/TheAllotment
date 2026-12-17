@@ -217,3 +217,10 @@
 - No subagents delegated; local contribution recorded in AGENT_REGISTRY.md.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:39:46Z · Owner-approved peaceful water palette published in draft PR 100](events/peaceful-water-palette-approved-published.json)
+
+- Published the lighter desaturated blue-grey pond material, gentler ripples/highlights and original day/night captures.
+- Updated pond documentation and the primary-only agent registry with owner approval and the resolved publication blocker.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)

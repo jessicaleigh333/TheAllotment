@@ -254,3 +254,10 @@
 - PASS — whitespace and local handoff validation. No new tests added for this reversible material-only change.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:39:46Z · Owner-approved peaceful water palette published in draft PR 100](events/peaceful-water-palette-approved-published.json)
+
+- Reused the recorded Godot 4.6.3 editor import and actual Compatibility day/night capture evidence at e7aa140; no runtime code changed during publication.
+- PASS — local handoff validation and whitespace checks. GitHub CI status is tracked on PR #100.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)

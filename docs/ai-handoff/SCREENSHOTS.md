@@ -71,3 +71,9 @@
 - Local original captures: docs/ai-handoff/evidence/peaceful-water-92/day.png and night.png. No public artifact links exist until publication.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:39:46Z · Owner-approved peaceful water palette published in draft PR 100](events/peaceful-water-palette-approved-published.json)
+
+- [Approved day preview](https://github.com/jessicaleigh333/TheAllotment/blob/e7aa140/docs/ai-handoff/evidence/peaceful-water-92/day.png) · [Night](https://github.com/jessicaleigh333/TheAllotment/blob/e7aa140/docs/ai-handoff/evidence/peaceful-water-92/night.png) — actual original game captures.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
