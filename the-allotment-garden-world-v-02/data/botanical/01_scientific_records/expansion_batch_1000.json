@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 185,
+  "record_count": 186,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -39467,6 +39467,218 @@
       "branching_pattern": "Flowering stem usually unbranched, rarely with one branch; rhizomes branch extensively at nodes",
       "fruit_type": "Rounded to oblong, bluntly three-angled capsule",
       "flowering_season": "May–June; exceptional flowering into October reported"
+    },
+    {
+      "id": "species-iris-hookeri",
+      "scientific_name": "Iris hookeri",
+      "name": "Canada beachhead iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130085-2",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+        "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=43216",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439209-1",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439208-1"
+      ],
+      "evidence_note": "Kew/FNA and ITIS taxonomy and morphology, RHS garden guidance; Iris tripetala Hook. (1829) is a different homonym from Iris tripetala Walter (1788), which refers to I. tridentata. Keep author-qualified synonym. No runtime approval.",
+      "environment": {
+        "light": "Full sun or partial shade",
+        "soil": "Well-drained loam or sand, acidic to neutral",
+        "ph_range": null,
+        "water": "Moist but well-drained or well-drained",
+        "hardiness_zones": []
+      },
+      "growth": {
+        "mature_height_m": [
+          0.1,
+          0.5
+        ],
+        "mature_width_m": [
+          0.1,
+          0.5
+        ],
+        "maturity_days": null
+      },
+      "propagation": [],
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130085-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130085-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130085-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130085-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Includes ITIS-listed Iris setosa subsp. canadensis and author-qualified homonym; see reference URLs."
+        },
+        "/name": {
+          "source_url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=43216",
+          "source_name": "ITIS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/habit": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101705",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level description, not a calibrated simulation coefficient."
+        },
+        "/environment/light": {
+          "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Garden guidance; dimensions distinct from wild flowering stem lengths."
+        },
+        "/environment/soil": {
+          "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Garden guidance; dimensions distinct from wild flowering stem lengths."
+        },
+        "/environment/water": {
+          "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Garden guidance; dimensions distinct from wild flowering stem lengths."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Garden guidance; dimensions distinct from wild flowering stem lengths."
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://www.rhs.org.uk/plants/131199/iris-hookeri/details",
+          "source_name": "Royal Horticultural Society",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Garden guidance; dimensions distinct from wild flowering stem lengths."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Limniris hookeri",
+        "Xiphion tripetalum",
+        "Iris canadensis",
+        "Iris hookeri f. pallidiflora",
+        "Iris hookeri f. zonalis",
+        "Iris setosa var. canadensis",
+        "Iris setosa f. pallidiflora",
+        "Iris setosa subsp. pygmaea",
+        "Iris setosa f. zonalis",
+        "Iris setosa subsp. canadensis",
+        "Iris tripetala Hook."
+      ],
+      "native_range": "Eastern Canada and northeastern United States (Maine)",
+      "habit": "Rhizomatous geophyte; compact clump-forming perennial",
+      "natural_habitat": "Coastal grassy headlands, upper beach margins and dunes exposed to ocean spray",
+      "leaf_length_m": [
+        0.1,
+        0.52
+      ],
+      "leaf_width_m": [
+        0.005,
+        0.014
+      ],
+      "leaf_arrangement": "Upright basal leaf fans; 2–4 stem leaves, upper leaf clasping",
+      "flower_color": "Pale to deep blue or blue-violet",
+      "flower_shape": "Broad rounded falls with a white basal mark and much reduced bristle-tipped standards",
+      "branching_pattern": "Unbranched flowering stems; numerous rhizome branches form tight clumps",
+      "fruit_type": "Thin-walled, three-sided capsule with blunt apex",
+      "flowering_season": "June–July in native range"
     }
   ]
 }
