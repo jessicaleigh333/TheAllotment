@@ -3448,6 +3448,178 @@
           },
           "validation_limits": "Static specification only. No new engine code, images, tests, benchmark, registry changes, paid API, Blender or merges. Numerical fixture and illustrative profile, palette and cameras are artistic choices."
         }
+      },
+      {
+        "comment_id": "7808411499",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7808411499",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Specify optional axial pistil assembly, whole tree and macro/diagnostic views; no canonical job created.",
+        "pending": [
+          "Cultivar-specific pistil number, ovary insertion, style curvature, stigma surface, dimensions and calibrated colors not verified.",
+          "Hypanthium/calyx integration, anatomical cutaway evidence, authored textures, tangent/mesh detail and license review pending; no macro master exists in this run.",
+          "Godot compilation, runtime rendering, integration and performance not verified."
+        ],
+        "checkpoint_key": "art:7808411499:prunus_x_yedoensis_akebono:axial-pistil-v1",
+        "art_spec_comment_id": "7808904575",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7808904575",
+        "candidate_spec": {
+          "key": "art:7808411499:prunus_x_yedoensis_akebono:axial-pistil-v1",
+          "engine_comment_id": 7808411499,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases; no registry mutation.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7805360272,
+            7806908443,
+            7807268192,
+            7803767092
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "Cultivar habit, pink-to-white early spring flowers, variable flower form"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar aliases, soft pink single form, conflicting reports of doubled forms"
+            },
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species-level Flora of North America treatment; smooth hairless ovary, tubular hypanthium 7–8 mm, petals 13–15 mm; not cultivar measurements"
+            }
+          ],
+          "documented": {
+            "habit": "Deciduous, rounded/upright young crown becoming spreading with age; gray bark with conspicuous lenticels. NC State 25–35 ft high, 25–40 ft wide.",
+            "flower": "Pink fading toward white; flowers before foliage; single, semi-double or double reports. FNA species-level treatment describes hairless ovaries within floral anatomy; does not establish cultivar dimensions or color.",
+            "species_level_hypanthium_mm": [
+              7,
+              8
+            ],
+            "species_level_petal_length_mm": [
+              13,
+              15
+            ],
+            "cultivar_pistil_count": null,
+            "cultivar_ovary_dimensions_m": null,
+            "cultivar_style_length_m": null,
+            "cultivar_stigma_dimensions_m": null,
+            "cultivar_pistil_color": null
+          },
+          "modeled": {
+            "engine_status": "Issue-comment candidate; no implementation or executed tests verified.",
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "flower_profile": "Existing illustrative single form; do not generalize to all cultivar flowers.",
+            "diagnostic_fixture": {
+              "ovary_size_m": [
+                0.002,
+                0.004,
+                0.003
+              ],
+              "style_length_m": 0.005,
+              "style_diameter_m": 0.0004,
+              "stigma_size_m": [
+                0.001,
+                0.002,
+                0.0015
+              ],
+              "expected_axial_intervals_m": [
+                [
+                  0,
+                  0.004
+                ],
+                [
+                  0.004,
+                  0.009
+                ],
+                [
+                  0.009,
+                  0.011
+                ]
+              ],
+              "note": "Synthetic fixture from handoff, not a botanical scale reference."
+            },
+            "geometry": "Flower-local XY, +Z outward; source sphere centered radius .5 and cylinder centered height 1 radius .5, both source Y mapped to +Z. Full ellipsoid diameters. Compose flower_world once. Keep visual origin at modeled ovary bottom. Do not assume ovary is fully exposed above petal plane: resolve hypanthium/receptacle and insertion from reviewed reference before clean macro. For detailed master, continuous tapered style and subtle joined surfaces only after review; keep runtime fixture exact for diagnostics. Omit optional assembly if no authored profile.",
+            "materials": {
+              "illustrative_palette_srgb": {
+                "ovary": "#C7D6A2",
+                "style": "#E0E6BC",
+                "stigma": "#C4CE88"
+              },
+              "roughness": 0.55,
+              "note": "Placeholder color and roughness, uncalibrated. Smooth hairless ovary is documented at species level; do not invent visible hairs, pores or pollen."
+            },
+            "limits": "No pollination, growth, fruit, harvest or save changes. No default scientific pistil count, style curve or size. No multiple-style support claimed."
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7808411499_pistil_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter tree, full crown and trunk with 10% margin; diffuse spring daylight, neutral matte background, fixed exposure; reuse approved tree master if available."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7808411499_pistil_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "100 mm equivalent macro, 30 degrees from flower normal, show corolla and central organs including surrounding stamens; soft raking key at 45 degrees and diffuse fill; neutral gray backdrop, native detail, focus stack if needed. Clean catalog image requires verified placement and texture, no synthetic scale bar."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7808411499_pistil_join_diag_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic front and side plus cutaway diagram of synthetic fixture, locked diffuse illumination, overlay z endpoints 0/4/9/11 mm and origin/axes on diagnostic copy only; no implication of measured specimen."
+            }
+          ],
+          "acceptance": [
+            "Future fixture test: axial endpoints 0, .004, .009, .011 m; positive determinants, correct source diameters, no visible gaps at joins; compare transformed parent and repeated builds; reject nonfinite, zero, negative and out-of-contract dimensions. Not executed.",
+            "Inspect at native 1:1: central style and stigma distinct from anthers; no floating or disconnected pieces, clipping or excessive gloss; diagnostic point contact versus separately reviewed continuous catalog geometry clearly labeled.",
+            "No biological claim inferred from fixture. Review ovary location relative to hypanthium, stamen and petal attachment before clean macro acceptance; benchmark LOD independently."
+          ],
+          "gaps": [
+            "Cultivar-specific pistil number, ovary insertion, style curvature, stigma surface, dimensions and calibrated colors not verified.",
+            "Hypanthium/calyx integration, anatomical cutaway evidence, authored textures, tangent/mesh detail and license review pending; no macro master exists in this run.",
+            "Godot compilation, runtime rendering, integration and performance not verified."
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "reference_photos": "Reference only; no copying without license/permission.",
+            "zoom": "Retain native 4096 PNG masters and 1:1 inspection; no upscaled invented detail.",
+            "record_on_import": [
+              "creator",
+              "generator/version",
+              "seed",
+              "mesh/texture sources and licenses",
+              "checksum",
+              "native dimensions",
+              "render settings",
+              "engine commit"
+            ],
+            "master_reuse": "Reuse approved master, not new plant record."
+          },
+          "community_review": {
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "submission": "Private owner review with sources and asset provenance; explicit owner approval before integration/publication.",
+            "auto_publication": false,
+            "scientific_records": "read-only"
+          },
+          "validation_limits": "Static specification only; no images, engine code, tests, benchmark, registry changes, paid API, Blender or merges. Camera, material and all fixture dimensions are artistic/engineering choices."
+        }
       }
     ]
   },
