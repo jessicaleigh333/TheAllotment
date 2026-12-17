@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 191,
+  "record_count": 192,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -40727,6 +40727,187 @@
       "branching_pattern": "Solid flowering stems with 1–2 branches; rhizome branches originate from older buds behind growing tip",
       "fruit_type": "Six-sided capsule",
       "flowering_season": "April–May"
+    },
+    {
+      "id": "species-iris-savannarum",
+      "scientific_name": "Iris savannarum",
+      "name": "Prairie iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/130139-2",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=432668",
+        "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+        "https://wilmotgardens.med.ufl.edu/wordpress/files/2025/02/2025-Spring-Plant-Pre-Order-Form-2.pdf#page=9"
+      ],
+      "evidence_note": "Research only. Kew recognizes Iris savannarum separately from I. hexagona. Regional mature dimensions differ; left unset pending review. Regional horticultural observations are not runtime coefficients.",
+      "environment": {
+        "light": "Full sun to partial shade",
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/130139-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/130139-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/130139-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/130139-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/name": {
+          "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=432668",
+          "source_name": "USDA ARS GRIN Taxonomy",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/habit": {
+          "source_url": "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+          "source_name": "Flora of North America via World Flora Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+          "source_name": "Flora of North America via World Flora Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+          "source_name": "Flora of North America via World Flora Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/leaf_color": {
+          "source_url": "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+          "source_name": "Flora of North America via World Flora Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/leaf_shape": {
+          "source_url": "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+          "source_name": "Flora of North America via World Flora Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+          "source_name": "Flora of North America via World Flora Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+          "source_name": "Flora of North America via World Flora Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+          "source_name": "Flora of North America via World Flora Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+          "source_name": "Flora of North America via World Flora Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://www.worldfloraonline.org/taxon/wfo-0000783830",
+          "source_name": "Flora of North America via World Flora Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Source-reported botanical observation; not an approved simulation coefficient."
+        },
+        "/environment/light": {
+          "source_url": "https://wilmotgardens.med.ufl.edu/wordpress/files/2025/02/2025-Spring-Plant-Pre-Order-Form-2.pdf#page=9",
+          "source_name": "University of Florida Wilmot Botanical Gardens plant sale guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Regional botanical garden guide; indexed and extracted text reviewed, page image retrieval unavailable."
+        },
+        "/flowering_season": {
+          "source_url": "https://wilmotgardens.med.ufl.edu/wordpress/files/2025/02/2025-Spring-Plant-Pre-Order-Form-2.pdf#page=9",
+          "source_name": "University of Florida Wilmot Botanical Gardens plant sale guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Regional botanical garden guide; indexed and extracted text reviewed, page image retrieval unavailable."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Iris hexagona var. savannarum",
+        "Phaeiris savannarum",
+        "Iris albispiritus",
+        "Iris kimballiae",
+        "Iris rivularis",
+        "Iris savannarum f. albispiritus",
+        "Iris savannarum var. kimballiae",
+        "Phaeiris albispiritus"
+      ],
+      "native_range": "Alabama, Florida, Georgia",
+      "habit": "Rhizomatous perennial forming open clumps",
+      "leaf_length_m": [
+        0.6,
+        1
+      ],
+      "leaf_width_m": [
+        0.008,
+        0.02
+      ],
+      "leaf_color": "Bright green, sometimes glaucous",
+      "leaf_shape": "Linear and tapering (stem leaves)",
+      "leaf_arrangement": "Basal foliage with additional stem leaves",
+      "flower_color": "Blue to blue-violet; white form also recorded",
+      "flower_shape": "Broad marked sepals with yellow ridge; narrow upright or outward-tilted petals",
+      "branching_pattern": "One branch on flowering stem; rhizomes branch freely into open clumps",
+      "fruit_type": "Ellipsoid capsule with six winglike ridges",
+      "flowering_season": "Spring"
     }
   ]
 }
