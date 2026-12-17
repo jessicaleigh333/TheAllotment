@@ -2953,6 +2953,169 @@
           },
           "validation_limits": "No rendering, engine implementation or execution, benchmarks, scientific mutation, paid APIs, Blender or merges; all fixtures and settings proposed."
         }
+      },
+      {
+        "comment_id": "7803767092",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7803767092",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Add original cupped petal mesh topology and attachment diagnostic specification; reuse verified botanical masters; no new canonical job.",
+        "pending": [
+          "Measured cultivar contour, notch prevalence, size, thickness and cupping unavailable; calibrated front/back color, vein microtexture and translucency need original reference",
+          "Open fan geometry lacks thickness, tangent attributes and fine curvature; verify winding, backface shading, normal interpolation and UV orientation in renderer",
+          "Canonical registry/aliases, actual asset creation, compilation, runtime integration, visual review and benchmarks remain pending"
+        ],
+        "checkpoint_key": "art:7803767092:prunus_x_yedoensis_akebono:cupped-petal-mesh-v1",
+        "art_spec_comment_id": "7804379280",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7804379280",
+        "candidate_spec": {
+          "key": "art:7803767092:prunus_x_yedoensis_akebono:cupped-petal-mesh-v1",
+          "engine_comment_id": 7803767092,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "reserved_id": "starter_trees_akebono_cherry",
+          "registry_status": "Unverified; check scientific name and aliases Daybreak/Amerika before assignment; no new plant record.",
+          "dependencies": [
+            7800869943,
+            7802400357,
+            7799337140,
+            7791364564
+          ],
+          "status": "owner_approved_visual_direction_unrendered_pending_registry_and_asset_review",
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "Tree habit, size, bark, bloom season and color"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Single flower form, leaf dimensions, aliases; reference photographs only"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "Deciduous, rounded in youth, spreading with age; gray bark with conspicuous lenticels",
+            "bloom": "Early spring before leaves; pale pink becoming white at full opening; single flowers documented, other forms reported",
+            "leaves": "Simple alternate oval serrated dark green leaves, OSU 6–10 cm long and 4–6.5 cm wide",
+            "petal_dimensions_mm": null,
+            "petal_notch": null,
+            "petal_cupping": null,
+            "petal_thickness": null
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "flower_variant": "Single form selected for visual example",
+            "engine_status": "New issue-comment candidate, no verified implementation, compilation, tests or rendering",
+            "petal_profile": {
+              "length_m": 0.015,
+              "width_m": 0.01,
+              "cup_m": 0.001,
+              "notch_fraction": 0.08,
+              "comparison_notches": [
+                0,
+                0.08,
+                0.2
+              ],
+              "comparison_cups_m": [
+                0,
+                0.001
+              ],
+              "classification": "Illustrative geometry only, not measured cultivar data; choose unnotched default until contour review, keep notch as generic option.",
+              "mesh": "XY blade, +Z front, 11 vertices, 10 triangles, 30 indices expected, normalized UV, open surface, no thickness or tangents",
+              "pivot": "Nominal tumble center, not measured center of mass; attachment_local is first perimeter vertex at base, (0,-0.53*length,0). At 15 mm length base is (0,-0.00795,0) m.",
+              "attachment": "For actual base anchor and basis B including scale, origin=anchor_world-B*attachment_local; do not offset again if supplied anchor is already mesh center.",
+              "material": "Two-sided material proposed, per-instance fade; no normal map before tangent validation; soft pink to near-white original albedo, subtle translucency subject to review, no opaque cardboard edge.",
+              "cache": "One mesh per approved profile/LOD, reuse for instances; bounds from actual mesh AABB; no per-frame mesh generation."
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7803767092_cupped_mesh_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter entire flowering tree, crown and trunk with margin, fixed exposure, neutral matte background, diffuse spring key and fill; no diagnostics; reuse verified master if available."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7803767092_cupped_mesh_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic front, reverse and side views of modeled detached petal plus intact blossom detail; fixed soft raking key and weak backlight, neutral gray, native 1:1 inspection. Separate high-detail botanical master from 11-vertex runtime mesh; no scale bar without measured specimen."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7803767092_cupped_mesh_topology_diag_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Locked orthographic contact sheet: notch 0/.08/.2 and cup 0/.001, front and grazing side angles, fixed diffuse key and exposure. Show actual captured wireframe, UV grid, normals and AABB only in diagnostic copy; clean matched views; no invented measurements."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7803767092_cupped_mesh_attachment_diag_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "Locked 85 mm equivalent branch close-up, soft spring daylight, motion blur off; compare base anchor with identity and rotated/scaled basis before and at detachment, world reference markers, front/reverse fade, actual future frame labels only."
+            }
+          ],
+          "acceptance": [
+            "Proposed fixture .015/.010/.001/.08: 11 vertices, 30 indices, 10 triangles, one surface; X/Y extents .010/.015 m; Z 0.. .001 m; finite positive-Z normals, clockwise faces, nondegenerate triangles, UV in [0,1]; tolerance 1e-6 m proposed.",
+            "Check notch extremes and planar cup=0 (+Z normals), deterministic arrays, invalid/nonfinite inputs rejected; compare rendered front/back and silhouette against reviewed original reference.",
+            "At identity and rotated/scaled B, origin+B*attachment_local equals base anchor; no visible jump at release or double offset. Recompute bounds from actual AABB, account for shader displacement separately.",
+            "Review 1:1 macro detail, no visible faceting in botanical master; runtime mesh and catalog master labeled separately. Benchmark cards versus instanced mesh only after execution; report actual values, not estimates as measurements."
+          ],
+          "gaps": [
+            "Measured cultivar contour, notch prevalence, size, thickness and cupping unavailable; calibrated front/back color, vein microtexture and translucency need original reference",
+            "Open fan geometry lacks thickness, tangent attributes and fine curvature; verify winding, backface shading, normal interpolation and UV orientation in renderer",
+            "Canonical registry/aliases, actual asset creation, compilation, runtime integration, visual review and benchmarks remain pending"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "Reference only, no copying without verified permission/license",
+            "native_zoom": "Native 4096 PNG botanical master, preserve originals, 1:1 pixel inspection, no artificial upscaled detail",
+            "record_on_import": [
+              "creator",
+              "generator/version",
+              "seed",
+              "mesh/texture source and license",
+              "checksums",
+              "native dimensions",
+              "render settings",
+              "engine commit"
+            ],
+            "master_reuse": "Reuse verified existing master; do not create duplicate plant records or redundant masters"
+          },
+          "community_review": {
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "submissions": "Private owner review; retain original source links and provenance; explicit owner approval before integration/publication",
+            "auto_publication": false,
+            "scientific_records": "read-only"
+          },
+          "validation_limits": "No engine code added, render, test, benchmark, registry mutation, paid API, Blender or merge. All modeled dimensions, geometry and cameras provisional."
+        }
       }
     ]
   },
