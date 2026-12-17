@@ -4708,6 +4708,267 @@
           },
           "limits": "No engine code, scientific records, render, test, purchase or merge performed."
         }
+      },
+      {
+        "comment_id": "7820916103",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7820916103",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Specify independent full-resolution mesh vertex containment, native whole-tree and macro masters and separate diagnostic; no canonical job created.",
+        "pending": [
+          "Full-resolution meshes, hair density, UVs, vein relief, petal transmission, material maps, actual cultivar geometry and precise organ counts not verified.",
+          "Base vertices do not include GPU displacement, skinning, blend shapes, wind deformation, missing organs or hairs not represented in geometry. Floating-point audit is not a formal proof. Sphere containment is not pairwise mesh collision verification.",
+          "The vertex budget limits iteration, not cost of fetching CPU arrays; reject unsupported surfaces upstream. Do not label invalid data as contained."
+        ],
+        "checkpoint_key": "art:7820916103:prunus_x_yedoensis_akebono:vertex-containment-v1",
+        "art_spec_comment_id": "7821439188",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7821439188",
+        "candidate_spec": {
+          "key": "art:7820916103:prunus_x_yedoensis_akebono:vertex-containment-v1",
+          "engine_comment_id": 7820916103,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases; no scientific record changes",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7819194320,
+            7819697614,
+            7817400895,
+            7816167664
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar spreading crown and soft-pink blossoms; conflicting single and semi-double forms"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar color fades toward white, mature spreading habit"
+            },
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "species-level floral component dimensions and surface morphology"
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "cultivar semi-double description"
+            }
+          ],
+          "documented": {
+            "cultivar": "Deciduous spreading mature tree, approximately 8 m height and width in OSU description; pink flowers fading toward white per NC State. Single versus semi-double descriptions differ.",
+            "species": {
+              "flowers_per_corymb": [
+                2,
+                6
+              ],
+              "petal_length_mm": [
+                13,
+                15
+              ],
+              "petal_shape": "broadly elliptic to obovate",
+              "hypanthium_length_mm": [
+                7,
+                8
+              ],
+              "sepal_length_mm": [
+                4,
+                5
+              ],
+              "pedicel_length_mm": [
+                15,
+                25
+              ],
+              "surfaces": "hairy pedicels and outer floral cup; hairless ovary",
+              "phenology": "flowers before leaves"
+            },
+            "cultivar_vertex_positions": null,
+            "cultivar_flower_radius_mm": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "cluster_flowers": 4,
+            "variant": "illustrative single five-petal default; semi-double variant separately reviewed",
+            "geometry": "Retain existing full-resolution component meshes and identical component poses in rebased common metric frame from enclosure handoff. Include petals, stamens, pistil, sepals, cup; explicitly declare whether stalk and modeled hairs included. Audit every stored vertex, including unused indexed vertices, independently of AABB corners. Record exact padded radius and center from enclosure builder; do not add tolerance or silently modify mesh. Preserve stable slot identity across visible LOD. Separate debug from clean asset.",
+            "engine_guards": {
+              "max_components": 512,
+              "max_surfaces_per_component": 256,
+              "max_stored_vertices": 250000,
+              "max_rebased_distance_m": 10,
+              "max_radius_m": 1
+            },
+            "fixture": {
+              "units": "synthetic meters, not measured morphology",
+              "triangle_vertices": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0.03125,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0.03125,
+                  0
+                ]
+              ],
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "cases": [
+                {
+                  "radius": 0.03125,
+                  "expected": {
+                    "ok": true,
+                    "contained": true,
+                    "vertex_count": 3,
+                    "max_distance_m": 0.03125,
+                    "first_outside": [
+                      -1,
+                      -1,
+                      -1
+                    ]
+                  }
+                },
+                {
+                  "radius": 0.015625,
+                  "expected": {
+                    "ok": true,
+                    "contained": false,
+                    "first_outside": [
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "scale": [
+                    2,
+                    0.5,
+                    1
+                  ],
+                  "origin": [
+                    0.125,
+                    0,
+                    0
+                  ],
+                  "center": [
+                    0.125,
+                    0,
+                    0
+                  ],
+                  "radius": 0.0625,
+                  "expected": {
+                    "ok": true,
+                    "contained": true,
+                    "max_distance_m": 0.0625
+                  }
+                },
+                {
+                  "scale": [
+                    2,
+                    0.5,
+                    1
+                  ],
+                  "origin": [
+                    0.125,
+                    0,
+                    0
+                  ],
+                  "center": [
+                    0.125,
+                    0,
+                    0
+                  ],
+                  "radius": 0.03125,
+                  "expected": {
+                    "ok": true,
+                    "contained": false,
+                    "first_outside": [
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                }
+              ]
+            },
+            "diagnostic": "Cyan sphere at 12% opacity; amber inside sample markers, red first outside vertex; display component/surface/vertex index and actual count/max distance only from future executed audit. Use bounded visualization sample for legibility but audit all vertices. Invalid input distinct from valid noncontainment."
+          },
+          "shots": [
+            {
+              "file": "akebono_7820916103_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter view, 10% crown/trunk margin",
+              "lighting": "5500 K diffuse daylight, gentle fill, matte neutral background",
+              "zoom": "native master, no overlays"
+            },
+            {
+              "file": "akebono_7820916103_flower_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "100 mm macro equivalent, 60 mm horizontal field, 25-degree oblique view, orthographic or focus stacked; scale bar only if metric scene verified",
+              "lighting": "5500 K diffuse key and 2:1 fill ratio, restrained petal transmission",
+              "zoom": "full-resolution source geometry, not upscaled gameplay LOD"
+            },
+            {
+              "file": "akebono_7820916103_vertex_audit_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "locked macro framing plus side view, matched pass/fail fixture panels",
+              "lighting": "neutral diffuse, fixed exposure",
+              "zoom": "independent actual vertices and enclosure overlay, diagnostic only; expected labels until test executed"
+            }
+          ],
+          "gaps": [
+            "Full-resolution meshes, hair density, UVs, vein relief, petal transmission, material maps, actual cultivar geometry and precise organ counts not verified.",
+            "Base vertices do not include GPU displacement, skinning, blend shapes, wind deformation, missing organs or hairs not represented in geometry. Floating-point audit is not a formal proof. Sphere containment is not pairwise mesh collision verification.",
+            "The vertex budget limits iteration, not cost of fetching CPU arrays; reject unsupported surfaces upstream. Do not label invalid data as contained."
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue-comment code candidate and proposed fixtures only; no compile or runtime evidence.",
+            "required": [
+              "Use identical mesh/pose manifest for enclosure and vertex audit; record component identifiers, surface counts, vertex counts, transforms, center/radius, asset hashes and revision.",
+              "Run expected triangle pass/fail and scaled fixtures, multi-component/multi-surface indexed fixtures, deliberately stale AABB case, null/empty/nonfinite/over-budget rejection and full-resolution LOD-invariance check; inspect actual first outside vertex.",
+              "If claiming animated containment, separately validate deformed geometry including shader effects; otherwise mark static only.",
+              "Review clean macro for missing parts, intersecting surfaces and material realism; do not auto-delete or reposition flowers. Preserve natural visual overlap."
+            ]
+          },
+          "provenance": {
+            "asset_origin": "planned original procedural assets; no renders exist from this checkpoint",
+            "geometry_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "source_photos": "reference only; no copied photos or textures without verified permission",
+            "zoom_policy": "native 4096 masters; maintain separate debug assets; retain asset author/license, source URLs, settings and hashes; no invented zoom claims"
+          },
+          "review": {
+            "owner": "asset approval pending",
+            "community": "private contribution review; owner approval for asset or scientific edits, no auto-publication",
+            "publish": false
+          },
+          "limits": "No render, gameplay tests, engine edits, scientific record updates, purchases or merges performed."
+        }
       }
     ]
   },
