@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 186,
+  "record_count": 187,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -39679,6 +39679,231 @@
       "branching_pattern": "Unbranched flowering stems; numerous rhizome branches form tight clumps",
       "fruit_type": "Thin-walled, three-sided capsule with blunt apex",
       "flowering_season": "June–July in native range"
+    },
+    {
+      "id": "species-iris-brevicaulis",
+      "scientific_name": "Iris brevicaulis",
+      "name": "Zigzag iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/438435-1",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "https://plants.ces.ncsu.edu/plants/iris-brevicaulis/common-name/short-stemmed-iris/",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428722"
+      ],
+      "evidence_note": "Garden dimensions differ from field descriptions; source units converted exactly. Detailed fruit and seed measurements retained in pending research. No runtime approval.",
+      "environment": {
+        "light": "full sun or partial shade",
+        "soil": "Humus-rich, mildly acidic, well-drained",
+        "ph_range": null,
+        "water": "Medium to wet soil",
+        "hardiness_zones": [
+          4,
+          8
+        ]
+      },
+      "growth": {
+        "mature_height_m": [
+          0.22860000000000003,
+          0.3048
+        ],
+        "mature_width_m": [
+          0.22860000000000003,
+          0.3048
+        ],
+        "maturity_days": null
+      },
+      "propagation": [],
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/438435-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/environment/light": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/environment/soil": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/environment/water": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/environment/hardiness_zones": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Garden profile"
+        },
+        "/growth/mature_width_m": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Garden profile, not maximum colony spread"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/438435-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/438435-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/438435-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/habit": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/natural_habitat": {
+          "source_url": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+          "source_name": "Missouri Botanical Garden",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-brevicaulis/common-name/short-stemmed-iris/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Basal arrangement; stem nodes separately confirmed by FNA"
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://plants.ces.ncsu.edu/plants/iris-brevicaulis/common-name/short-stemmed-iris/",
+          "source_name": "NC State Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/name": {
+          "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428722",
+          "source_name": "USDA ARS GRIN",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Species-level observation; not a calibrated simulation coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "One short branch at each bend"
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "FNA range; USGS Louisiana reports March–June and garden profile June"
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Limniris brevicaulis",
+        "Phaeiris brevicaulis",
+        "Iris acleantha",
+        "Iris alabamensis",
+        "Iris atrocyanea",
+        "Iris brevicaulis f. boonensis",
+        "Iris callilopha",
+        "Iris chrysaeola",
+        "Iris coelestina",
+        "Iris foliosa",
+        "Iris foliosa var. boonensis",
+        "Iris fourchiana",
+        "Iris hexagona var. lamancei",
+        "Iris lamancei",
+        "Iris mississippiensis"
+      ],
+      "native_range": "Ontario, Alabama, Arkansas, Florida, Illinois, Indiana, Kansas, Kentucky, Louisiana, Mississippi, Missouri, Oklahoma, Tennessee",
+      "habit": "Rhizomatous herbaceous perennial, forms broad colonies",
+      "natural_habitat": "Moist open woodland, damp grasslands and stream margins",
+      "leaf_length_m": [
+        0.35,
+        0.7
+      ],
+      "leaf_width_m": [
+        0.015,
+        0.035
+      ],
+      "leaf_arrangement": "Overlapping basal leaves in one plane; stem leaves at nodes",
+      "flower_color": "blue to blue-violet",
+      "flower_shape": "Three outer falls and three inner standards; falls marked yellow and white",
+      "branching_pattern": "Zigzag flowering stem with 2–3 short lateral branches; freely branching rhizomes",
+      "fruit_type": "Six-ribbed capsule",
+      "flowering_season": "April–June in native range"
     }
   ]
 }
