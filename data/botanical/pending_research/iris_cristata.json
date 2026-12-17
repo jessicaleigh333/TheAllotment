@@ -1,0 +1,495 @@
+{
+  "Iris cristata": {
+    "research_date": "2026-12-16",
+    "registry_status": "unmatched_pending_registry_review",
+    "verification": "source_checked",
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris cristata Aiton",
+        "sources": [
+          "https://powo.science.kew.org/taxon/438515-1"
+        ],
+        "verification": "source_supported"
+      },
+      "common_name": {
+        "value": "Dwarf crested iris",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-cristata/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151"
+        ],
+        "verification": "source_supported"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "sources": [
+          "https://powo.science.kew.org/taxon/438515-1"
+        ],
+        "verification": "source_supported"
+      },
+      "synonyms": {
+        "value": [
+          "Evansia cristata",
+          "Lophiris cristata",
+          "Neubeckia cristata",
+          "Iris cristata var. alba",
+          "Iris glumacea",
+          "Iris glumacea var. angustifolia",
+          "Iris odorata"
+        ],
+        "sources": [
+          "https://powo.science.kew.org/taxon/438515-1"
+        ],
+        "verification": "source_supported"
+      },
+      "native_range": {
+        "value": "North-central and eastern USA",
+        "sources": [
+          "https://powo.science.kew.org/taxon/438515-1"
+        ],
+        "verification": "source_supported"
+      },
+      "habit": {
+        "value": "Low spreading herbaceous perennial; rhizomatous ground cover",
+        "sources": [
+          "https://powo.science.kew.org/taxon/438515-1",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151"
+        ],
+        "verification": "source_supported"
+      },
+      "garden_height": {
+        "value": [
+          6,
+          9
+        ],
+        "unit": "in",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-cristata/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151"
+        ],
+        "verification": "source_supported"
+      },
+      "garden_spread": {
+        "value": [
+          6,
+          12
+        ],
+        "unit": "in",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-cristata/",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151"
+        ],
+        "verification": "source_supported"
+      },
+      "stem_length": {
+        "value": [
+          2.5,
+          4.5
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "stem_branching": {
+        "value": "unbranched",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_branch_count": {
+        "value": [
+          2,
+          8
+        ],
+        "unit": "count",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_runner_length": {
+        "value": [
+          20,
+          30
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_runner_diameter": {
+        "value": [
+          1,
+          2
+        ],
+        "unit": "mm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_enlarged_diameter": {
+        "value": [
+          8,
+          12
+        ],
+        "unit": "mm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_arrangement": {
+        "value": "Basal leaves and a few stem leaves",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "https://mdc.mo.gov/discover-nature/field-guide/crested-iris"
+        ],
+        "verification": "source_supported"
+      },
+      "basal_leaf_count": {
+        "value": [
+          6,
+          8
+        ],
+        "unit": "count",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "stem_leaf_count": {
+        "value": [
+          2,
+          3
+        ],
+        "unit": "count",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_shape": {
+        "value": "Broad sword-like blades, gently curved",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_color": {
+        "value": "Green to yellow-green",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_length_at_flowering_max": {
+        "value": 15,
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_length_after_flowering_max": {
+        "value": 40,
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_width": {
+        "value": [
+          1,
+          2.5
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "foliage_persistence": {
+        "value": "Deciduous",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-cristata/"
+        ],
+        "verification": "source_supported"
+      },
+      "flowers_per_inflorescence": {
+        "value": [
+          1,
+          2
+        ],
+        "unit": "count",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "https://mdc.mo.gov/discover-nature/field-guide/crested-iris"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_color": {
+        "value": [
+          "blue",
+          "lilac-purple",
+          "white (less common)"
+        ],
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "https://mdc.mo.gov/discover-nature/field-guide/crested-iris"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_form": {
+        "value": "Three spreading outer segments bearing toothed crests, three inner segments; white signal bordered purple",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698",
+          "https://mdc.mo.gov/discover-nature/field-guide/crested-iris"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_crest_color": {
+        "value": "Yellow",
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/crested-iris",
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_diameter": {
+        "value": [
+          6,
+          8
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://www.worldfloraonline.org/taxon/wfo-0000783236"
+        ],
+        "verification": "source_supported"
+      },
+      "floral_tube_length": {
+        "value": [
+          4,
+          8
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "sepal_length": {
+        "value": [
+          3,
+          6
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "petal_length": {
+        "value": [
+          3,
+          4
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "flowering_months_flora": {
+        "value": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "unit": "month",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "flowering_months_regional": {
+        "value": [
+          4,
+          5
+        ],
+        "unit": "month",
+        "sources": [
+          "https://mdc.mo.gov/discover-nature/field-guide/crested-iris",
+          "https://plants.ces.ncsu.edu/plants/iris-cristata/"
+        ],
+        "verification": "source_supported"
+      },
+      "fruit_type": {
+        "value": "Oval, sharply three-angled capsule",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "capsule_length": {
+        "value": [
+          1,
+          1.5
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "fruiting_months_nc": {
+        "value": [
+          6,
+          7
+        ],
+        "unit": "month",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-cristata/"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_size": {
+        "value": [
+          3.2,
+          3.5
+        ],
+        "unit": "mm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_color": {
+        "value": "Yellow-brown",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_surface": {
+        "value": "Smooth, with slender pale appendage",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "light": {
+        "value": "Part shade preferred; full sun with consistently moist soil",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151",
+          "https://plants.ces.ncsu.edu/plants/iris-cristata/"
+        ],
+        "verification": "source_supported"
+      },
+      "water": {
+        "value": "Moderate moisture; keep moist in full sun",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151"
+        ],
+        "verification": "source_supported"
+      },
+      "soil": {
+        "value": "Organic-rich, freely draining soil",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151",
+          "https://plants.ces.ncsu.edu/plants/iris-cristata/"
+        ],
+        "verification": "source_supported"
+      },
+      "soil_texture": {
+        "value": [
+          "loam",
+          "sand"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-cristata/"
+        ],
+        "verification": "source_supported"
+      },
+      "soil_pH_categories": {
+        "value": [
+          "acid",
+          "neutral"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-cristata/"
+        ],
+        "verification": "source_supported"
+      },
+      "natural_soil": {
+        "value": "Often calcareous in rich woods, ravines and bluffs",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101698"
+        ],
+        "verification": "source_supported"
+      },
+      "hardiness_zones": {
+        "value": [
+          3,
+          9
+        ],
+        "unit": "USDA zone",
+        "sources": [
+          "https://plantfinder.mobot.org/PlantFinderDetails.aspx?isprofile=0&st=2&taxonid=281151"
+        ],
+        "verification": "source_supported"
+      },
+      "propagation": {
+        "value": [
+          "division",
+          "seed"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-cristata/",
+          "https://www.wildflower.org/plants/result.php?id_plant=ircr"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_to_first_flower": {
+        "value": [
+          2,
+          3
+        ],
+        "unit": "years",
+        "sources": [
+          "https://www.wildflower.org/plants/result.php?id_plant=ircr"
+        ],
+        "verification": "source_supported"
+      },
+      "wildlife": {
+        "value": [
+          "bees",
+          "hummingbirds"
+        ],
+        "sources": [
+          "https://www.wildflower.org/plants/result.php?id_plant=ircr"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_storage": {
+        "value": "Viability declines substantially in storage",
+        "sources": [
+          "https://www.wildflower.org/plants/result.php?id_plant=ircr"
+        ],
+        "verification": "source_supported"
+      }
+    },
+    "modeled_fields": [],
+    "notes": [
+      "Garden height is not botanical stem length. Garden spread is a typical planting dimension, not a maximum colony extent.",
+      "Height descriptions vary within horticultural sources; the structured garden ranges are retained separately from botanical stem length.",
+      "Flora records calcareous sites while extension reports acid and neutral cultivation; no single pH target inferred.",
+      "Synonyms include infraspecific names; do not automatically collapse distinct cultivar records."
+    ]
+  }
+}
