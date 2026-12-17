@@ -149,3 +149,11 @@
 - Linux Godot 4.6.3 is the verified runtime; native Windows/Godot 4.7 visual approval and physical-device verification were unavailable here. Umbrella issues remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
+
+- Open #92: contained pond fill/drain, streams/waterfalls, region-local performance optimization, touch/controller editing and owner art review.
+- Native Windows final-candidate install/update/interruption/rollback, target-device performance and combined-beta playthrough remain unverified.
+- Soil/winter #60/#74, radial care #68 and community #96 remain separate tasks; existing #80/#83/#84 and avatar branches need deliberate review/integration.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)

@@ -4,6 +4,11 @@ const Store := preload("res://features/garden_editor/ground_cover/surface_store.
 const Adapter := preload("res://features/garden_editor/ground_cover/terrain_adapter.gd")
 const PanelScene := preload("res://features/garden_editor/screen.tscn")
 const DayNight := preload("res://features/garden_editor/day_night.gd")
+var sculpt
+var sculpt_ui
+var sculpt_mode := false
+var sculpt_timer := 0.0
+var sculpt_status_until := 0
 var world: Node3D
 var garden: Node3D
 var store
@@ -37,7 +42,25 @@ func configure(target_world: Node3D, target_garden: Node3D, context: String, act
 		store.name = "GroundCovers"
 		garden.add_child(store)
 	store.configure(context, owner, actor, seed, terrain.bounds, terrain.contains, terrain.sample_height, terrain.obstacles)
+	sculpt = preload("res://features/garden_editor/terrain/sculpt.gd").new()
+	sculpt.name = "TerrainSculpt"
+	garden.add_child(sculpt)
+	sculpt.configure(garden,terrain,store)
+	terrain.sculpt = sculpt
+	store.sculpt = sculpt
+	sculpt.protected = _sculpt_point_allowed
 	_setup_interface()
+	sculpt_ui = preload("res://features/garden_editor/terrain/panel.gd").new()
+	ui_layer.add_child(sculpt_ui)
+	sculpt_ui.action.connect(_sculpt_action)
+	sculpt_ui.hide()
+	sculpt.changed.connect(func() -> void:
+		if save_loaded_ok and not store.save_to(): sculpt_ui.set_status(store.last_error))
+	var switch := Button.new()
+	switch.text = "Terrain & Water"
+	switch.pressed.connect(func() -> void: _set_sculpt_mode(true))
+	panel.scroll.get_child(0).add_child(switch)
+	switch.get_parent().move_child(switch,0)
 	clock = world.get_node_or_null("DayNightCycle")
 	if clock == null:
 		clock = DayNight.new()
@@ -106,6 +129,7 @@ func open() -> void:
 	_show_status()
 
 func close() -> void:
+	if sculpt_mode: _set_sculpt_mode(false)
 	cancel_pending()
 	active = false
 	ui_layer.hide()
@@ -128,6 +152,7 @@ func _show_status(extra: String = "") -> void:
 
 func _pointer_on_ui(point: Vector2 = Vector2(-1, -1)) -> bool:
 	if point == Vector2(-1, -1): point = get_viewport().get_mouse_position()
+	if sculpt_mode: return sculpt_ui.pointer_on_ui(point)
 	return point.y < 60 or point.y > get_viewport().get_visible_rect().size.y - 50 or panel.sidebar.get_global_rect().has_point(point)
 
 func _pick(screen_point: Vector2) -> Variant:
@@ -135,6 +160,9 @@ func _pick(screen_point: Vector2) -> Variant:
 
 func _process(_delta: float) -> void:
 	if not active: return
+	if sculpt_mode:
+		_process_sculpt(_delta)
+		return
 	if _pointer_on_ui():
 		ghost.hide()
 		return
@@ -150,10 +178,15 @@ func _input(event: InputEvent) -> void:
 	if active and painting and event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and not event.pressed:
 		painting = false
 		last_point = null
-		store.commit_stroke()
+		if sculpt_mode:
+			sculpt.commit_stroke()
+		else: store.commit_stroke()
 
 func _unhandled_input(event: InputEvent) -> void:
 	if not active: return
+	if sculpt_mode:
+		_sculpt_input(event)
+		return
 	var focus := get_viewport().gui_get_focus_owner()
 	if focus is LineEdit and event is InputEventKey: return
 	if event is InputEventKey and event.pressed:
@@ -321,4 +354,106 @@ func _finish_preview(surface: SurfaceTool, added: bool) -> void:
 	var material: ShaderMaterial = store.catalog.material_for(panel.style).duplicate()
 	material.set_shader_parameter("preview_opacity", 0.58)
 	ghost.material_override = material
+	ghost.show()
+
+func _sculpt_point_allowed(p: Vector2) -> bool:
+	if not save_loaded_ok: return false
+	# Painting and placed contents stay fixed: the first slice deliberately
+	# requires retrieval/erasure before regrading. No silent plant relocation.
+	for x in range(-2,3):
+		for z in range(-2,3):
+			if not store.sample_style(p+Vector2(x,z)*.5).is_empty(): return false
+	var market = world.get("market_garden")
+	if market!=null:
+		for record in market.store.data.placed:
+			if record.get("area","garden")!="garden": continue
+			var item: Dictionary = preload("res://features/market/catalog.gd").by_id(record.id)
+			if p.distance_to(Vector2(record.x,record.z))<float(item.radius)+2.0: return false
+		if is_instance_valid(market.hive) and p.distance_to(Vector2(market.hive.position.x,market.hive.position.z))<4: return false
+	# Do not raise terrain through the player while the camera is editing.
+	if is_instance_valid(world.get("player")):
+		var pos: Vector3 = garden.to_local(world.player.global_position)
+		if p.distance_to(Vector2(pos.x,pos.z))<2: return false
+	return true
+
+func _set_sculpt_mode(value: bool) -> void:
+	cancel_pending()
+	if sculpt!=null: sculpt.cancel_stroke()
+	sculpt_mode = value
+	panel.visible = not value
+	sculpt_ui.visible = value
+	if value: sculpt_ui.set_status("Drag to sculpt • metres • edges, paths and occupied areas protected")
+
+func _sculpt_action(action: String) -> void:
+	sculpt_status_until = Time.get_ticks_msec()+3000
+	painting = false
+	sculpt.cancel_stroke()
+	match action:
+		"surfaces": _set_sculpt_mode(false)
+		"close": close()
+		"undo":
+			sculpt.undo()
+			sculpt_ui.set_status(sculpt.last_error if not sculpt.last_error.is_empty() else "Terrain undo")
+		"redo":
+			sculpt.redo()
+			sculpt_ui.set_status(sculpt.last_error if not sculpt.last_error.is_empty() else "Terrain redo")
+		"save": sculpt_ui.set_status("Landscaping saved" if save_loaded_ok and store.save_to() else store.last_error)
+		"cancel": sculpt_ui.set_status("Current stroke cancelled")
+
+func _sculpt_input(event: InputEvent) -> void:
+	var focus := get_viewport().gui_get_focus_owner()
+	if focus is LineEdit or focus is SpinBox: return
+	if event is InputEventKey and event.pressed:
+		if event.keycode==KEY_ESCAPE:
+			if painting: _sculpt_action("cancel")
+			else: _set_sculpt_mode(false)
+		elif event.ctrl_pressed and event.keycode==KEY_Z: _sculpt_action("redo" if event.shift_pressed else "undo")
+		elif event.ctrl_pressed and event.keycode==KEY_Y: _sculpt_action("redo")
+		elif event.ctrl_pressed and event.keycode==KEY_S: _sculpt_action("save")
+		else: return
+		get_viewport().set_input_as_handled()
+	if event is InputEventMouseButton and event.button_index==MOUSE_BUTTON_LEFT and event.pressed and not _pointer_on_ui(event.position):
+		var point = _pick(event.position)
+		if point!=null:
+			painting = sculpt.begin_stroke()
+			sculpt_timer = .1
+		get_viewport().set_input_as_handled()
+
+func _process_sculpt(delta: float) -> void:
+	if _pointer_on_ui():
+		last_point = null
+		ghost.hide()
+		return
+	cursor_point = _pick(get_viewport().get_mouse_position())
+	if cursor_point==null:
+		ghost.hide()
+		return
+	sculpt_timer += delta
+	if painting and sculpt_timer>=.1:
+		var start: Vector2 = cursor_point if last_point==null else last_point
+		var steps := clampi(ceili(start.distance_to(cursor_point)/maxf(.4,sculpt_ui.radius.value*.4)),1,8)
+		for i in range(steps):
+			sculpt.dab(start.lerp(cursor_point,float(i+1)/steps),sculpt_ui.radius.value,sculpt_ui.strength.value,.1/steps,sculpt_ui.tool,sculpt_ui.level.value)
+		last_point = cursor_point
+		sculpt.flush()
+		sculpt_timer=0
+		if not sculpt.last_error.is_empty():
+			sculpt_ui.set_status(sculpt.last_error)
+			sculpt_status_until = Time.get_ticks_msec()+3000
+	elif Time.get_ticks_msec()>=sculpt_status_until:
+		sculpt_ui.set_status("Elevation %.2f m • drag to %s • Ctrl+Z undo" % [terrain.sample_height(cursor_point),sculpt_ui.tool])
+	# A thin, terrain-following outline stays visible without world lighting changes.
+	var mesh := ImmediateMesh.new()
+	mesh.surface_begin(Mesh.PRIMITIVE_LINES)
+	for i in range(64):
+		for index in [i,i+1]:
+			var p: Vector2 = cursor_point+Vector2.from_angle(index*TAU/64)*sculpt_ui.radius.value
+			var y: float = terrain.sample_height(p)
+			mesh.surface_add_vertex(Vector3(p.x,y+.09 if is_finite(y) else .19,p.y))
+	mesh.surface_end()
+	ghost.mesh=mesh
+	var material := StandardMaterial3D.new()
+	material.shading_mode=BaseMaterial3D.SHADING_MODE_UNSHADED
+	material.albedo_color=Color("e6c880")
+	ghost.material_override=material
 	ghost.show()

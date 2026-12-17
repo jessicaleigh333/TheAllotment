@@ -1,0 +1,72 @@
+{
+  "title": "First playable terrain sculpting increment tested for beta review",
+  "status": "tested",
+  "pr": 97,
+  "summary": "PR #97 implements the first #92 terrain slice on current main: editable heights, live picking/collision, protected contents, whole-stroke history and existing landscaping/vault persistence. Water features and broader beta acceptance remain open. Draft only; no merge or release.",
+  "conversation": [
+    "Owner: requested implementation of the current GitHub handoffs toward beta testing.",
+    "Codex: checked live instructions/issues/PRs and current main, preserved the older checkout, and implemented a focused terrain increment with actual tests and render evidence."
+  ],
+  "changes": [
+    "Existing WedgeGround is subdivided without changing its polygon outline; shared adapters, physics and saved elevations agree.",
+    "Added collapsible Terrain & Water controls to the existing editor; raise/lower/smooth/level, cursor, radius/strength/level, undo/redo/cancel/save.",
+    "Current placed items/plants, static footprints, paths, boundaries and the player remain protected. Undo checks newer contents, and retrieval clears dynamic protection.",
+    "Additive validated terrain records use existing profile-scoped landscaping JSON and vault ZIP backups, with old flat saves and corrupt-file preservation.",
+    "[Terrain contracts](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/TERRAIN_SCULPT_92.md), [beta checklist](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/BETA_READINESS.md), and actual primary-only contribution appended to AGENT_REGISTRY.md."
+  ],
+  "tests": [
+    "PASS \u2014 all 18 Godot catalog/game suites plus separate-process terrain restart; official creator write/read/export, editor/scale/workshop/water-light/living-site acceptance.",
+    "PASS \u2014 final targeted terrain integration/restart, existing ground-cover, local vault and all-12-destination HUD checks.",
+    "PASS \u2014 48 Python item-catalog/botanical tests after installing the declared missing CairoSVG dependency in an isolated test environment.",
+    "PASS \u2014 actual Godot 4.6.3 Compatibility/llvmpipe 1920x1080 before/after/night fixture captures, visually reviewed.",
+    "Initial terrain fixtures exposed grade-constraint and collider-lookup defects; corrected and verified raised and lowered physical surfaces, capsule settling and protected undo.",
+    "PASS \u2014 handoff validation and whitespace checks before recording; final remote CI status must be checked on the PR."
+  ],
+  "decisions": [
+    "Reuse current main and existing ground/save/creator systems; open concept PR #93 remains a separate visual reference. No terrain implementation PR or branch existed at inspection.",
+    "Use current local Garden 01 edit scope, bounded -1.5 to +8 m elevations, protected boundaries/contents and fixed ground rather than automatic object relocation.",
+    "No subagents spawned. The original checkout was preserved; no other development branches were overwritten or merged."
+  ],
+  "issues": [
+    "Open #92: contained pond fill/drain, streams/waterfalls, region-local performance optimization, touch/controller editing and owner art review.",
+    "Native Windows final-candidate install/update/interruption/rollback, target-device performance and combined-beta playthrough remain unverified.",
+    "Soil/winter #60/#74, radial care #68 and community #96 remain separate tasks; existing #80/#83/#84 and avatar branches need deliberate review/integration."
+  ],
+  "screenshots": [
+    "[Before](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/ai-handoff/evidence/terrain-sculpt-92/before.png) \u00b7 [After](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/ai-handoff/evidence/terrain-sculpt-92/after.png) \u00b7 [Night](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/ai-handoff/evidence/terrain-sculpt-92/night.png) \u2014 actual isolated fixture captures, original PNGs; art approval pending."
+  ],
+  "next": [
+    "Review PR #97 and visual evidence; continue bounded basin fill/drain in a focused follow-up.",
+    "Implement compact plant care against current actual action/state handlers; review existing water/soil PR #80 before winter-growing work.",
+    "Follow docs/BETA_READINESS.md for one combined private/offline beta candidate and native acceptance."
+  ],
+  "backlog": {
+    "terrain-water": "P1 \u00b7 #97 first sculpting increment tested/draft; geometry/physics/history/save safeguards implemented, contained water and hardware/owner acceptance remain",
+    "beta-preparation": "P1 \u00b7 focused private/offline beta checklist published with #97; no release certified or distributed"
+  },
+  "id": "terrain-sculpt-92-beta-tested",
+  "timestamp": "2026-12-17T13:22:54Z",
+  "branch": "feat/92-terrain-sculpt",
+  "commit": "ee776e10d82f02768938bfb3dad55c6def42c3a5",
+  "files": [
+    ".github/workflows/item-catalog.yml",
+    "docs/BETA_READINESS.md",
+    "docs/TERRAIN_SCULPT_92.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/evidence/terrain-sculpt-92/after.png",
+    "docs/ai-handoff/evidence/terrain-sculpt-92/before.png",
+    "docs/ai-handoff/evidence/terrain-sculpt-92/checks.txt",
+    "docs/ai-handoff/evidence/terrain-sculpt-92/night.png",
+    "the-allotment-garden-world-v-02/features/garden_editor/editor_session.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/ground_cover/surface_store.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/ground_cover/terrain_adapter.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/terrain/panel.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/terrain/panel.gd.uid",
+    "the-allotment-garden-world-v-02/features/garden_editor/terrain/sculpt.gd",
+    "the-allotment-garden-world-v-02/features/garden_editor/terrain/sculpt.gd.uid",
+    "the-allotment-garden-world-v-02/features/vault/local_vault.gd",
+    "the-allotment-garden-world-v-02/tests/capture_terrain_sculpt.gd",
+    "the-allotment-garden-world-v-02/tests/verify_terrain_sculpt.gd",
+    "tools/item_catalog/check_godot.py"
+  ]
+}
