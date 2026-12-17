@@ -1,0 +1,4 @@
+Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
+
+MEASURE 64 one-day shared-cell replays / 1536 integration steps: 35 ms (headless numerical kernel, not rendered performance)
+PASS water balance: SI numerical fixture, conserved shared layers, dry/saturated/frozen/rain/drainage/capillary bounds, roots, mulch, evidence, unknowns and bounded deterministic UTC replay

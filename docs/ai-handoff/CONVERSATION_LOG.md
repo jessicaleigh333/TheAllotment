@@ -108,3 +108,10 @@
 - Codex: reused the existing creator/care branch, fixed living-plant dimensions throughout effective paths, passed combined acceptance and merged #78 into main. Recorded the confirmed state and remaining priorities.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-13T12:57:05Z · Issue #60 soil-water foundation implemented and numerically tested](events/issue-60-water-soil-foundation-tested.json)
+
+- Owner: begin the next soil/water and affordable winter-propagation priority after the creator/care integration.
+- Codex: fetched current main/issues/PRs, read #60/#74 and the proposed scientific contract on #59 without merging research, reused existing care/save/weather systems and implemented a focused P0 foundation. #60 requires P0 review before thermal/light and later biology work.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c80ee77a4c608fd384882e02401508cca11e5bb6)

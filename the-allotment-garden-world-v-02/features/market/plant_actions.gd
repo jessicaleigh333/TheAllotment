@@ -71,6 +71,8 @@ func display() -> void:
 	message.text += "\nLast watered: " + (Time.get_date_string_from_unix_time(int(selected.last_watered_at)) + " UTC" if selected.has("last_watered_at") else "no record")
 	var climate := Growth.conditions(selected,now,world.get_node("GardenWeather").current_weather())
 	message.text += "\n%s · Soil %d%% · %s" % ["Greenhouse" if selected.get("indoor",false) else "Outdoor",climate.moisture,climate.status]
+	if Store.Soil.enabled():
+		message.text += "\n"+Store.Soil.diagnostic(Store.new().data,str(selected.get("uid","")),now)
 	column.add_child(message)
 	button("Water",apply_care.bind(false))
 	if Store.Harvest.CROPS.has(species):

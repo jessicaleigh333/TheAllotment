@@ -1,0 +1,75 @@
+{
+  "fixture_only": true,
+  "description": "Illustrative FAO-56-inspired numerical contract from issue 60's proposed reference. These are not measured parameters for any game species or soil product.",
+  "parameters": {
+    "version": 1,
+    "profile_id": "fixture:issue-60-column-v1",
+    "water_regime": "dryland",
+    "area_m2": 2.0,
+    "infiltration_mm_day": 1000.0,
+    "bare_soil_ke": 0.0,
+    "mulch_evaporation_factor": 1.0,
+    "layers": [
+      {"depth_m": 0.4, "theta_wp": 0.15, "theta_fc": 0.30, "theta_sat": 0.45, "drainage_mm_day": 1000.0}
+    ],
+    "evidence": {
+      "classification": "test_fixture",
+      "rationale": "Explicit illustrative numerical fixture; drainage/infiltration values exercise accounting, not horticultural calibration.",
+      "calibration": "not_calibrated",
+      "review": "development_only",
+      "accessed_on": null,
+      "method": "Synthetic finite-bucket acceptance fixture",
+      "context": "Fixed 2 m2 dryland column, no species/cultivar assignment",
+      "uncertainty": "Not calibrated; values test units and conservation only",
+      "version": "issue-60-example-v1",
+      "source_urls": ["https://www.fao.org/4/X0490E/x0490e0a.htm", "https://www.fao.org/4/x0490e/x0490e0e.htm"]
+    }
+  },
+  "water_l": [150.0],
+  "forcing": {
+    "version": 1,
+    "start_utc": 0,
+    "end_utc": 172800,
+    "et0_mm_day": 5.0,
+    "rain_mm_day": 0.0,
+    "capillary_mm_day": 0.0,
+    "frozen": false,
+    "evidence": {
+      "classification": "test_fixture",
+      "rationale": "Synthetic constant weather for numerical and replay tests, not observed or generated neighborhood weather.",
+      "calibration": "not_calibrated",
+      "review": "development_only",
+      "accessed_on": null,
+      "method": "Synthetic constant rates",
+      "context": "Deterministic replay fixture, not local weather measurements",
+      "uncertainty": "Not observed; no weather accuracy asserted",
+      "version": "constant-weather-fixture-v1",
+      "source_urls": []
+    },
+    "demands": [
+      {
+        "plant_uid": "111111111111111111111111",
+        "profile_id": "fixture:single-coefficient-v1",
+        "stage": "fixture-mid-season",
+        "root_depth_m": 0.4,
+        "depletion_fraction": 0.5,
+        "area_fraction": 1.0,
+        "mode": "single",
+        "kc": 0.8,
+        "mulch_evaporation_factor": 1.0,
+        "evidence": {
+          "classification": "test_fixture",
+          "rationale": "Illustrative Kc and depletion fraction; no species identity or runtime biological approval implied.",
+          "calibration": "not_calibrated",
+          "review": "development_only",
+          "accessed_on": null,
+          "method": "Illustrative coefficient assignment",
+          "context": "Numerical example only, no botanical identity",
+          "uncertainty": "Not calibrated; not a recommended species coefficient",
+          "version": "issue-60-example-v1",
+          "source_urls": ["https://www.fao.org/4/x0490e/x0490e0e.htm"]
+        }
+      }
+    ]
+  }
+}

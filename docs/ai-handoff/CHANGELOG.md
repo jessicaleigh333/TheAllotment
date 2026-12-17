@@ -181,3 +181,14 @@
 - Access on main: Inventory/Backpack -> + Create New Item; select listing -> Edit Item -> Save Changes or Save as New Item. The writer targets tracked data/items/catalog.authored.v1.json with stable IDs, safe-update guards and explicit exported-build limitation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-13T12:57:05Z · Issue #60 soil-water foundation implemented and numerically tested](events/issue-60-water-soil-foundation-tested.json)
+
+- Source c80ee77 adds features/soil water_inputs, water_balance, water_replay and water_runtime, plus numerical fixtures and real runtime/two-process tests.
+- Shared absolute layer volumes track rain, capillary supply, gross irrigation, delivery losses, runoff, bottom drainage and ET. Root expansion exposes existing deep water; overlapping roots share one reservoir and reached depth; dual mulch modifies evaporation only.
+- Replay uses UTC-hour/input/event boundaries, separate partial projections, duplicate/rollback guards, missing-history pauses and a maximum 256 integration/event steps per call; checkpoints retain unprocessed real time.
+- Optional soil_water cells use the existing atomic MarketStore snapshot. New development APIs refuse existing-cell reinitialization, invalid replacement and stale loaded saves after completed inventory/care writes.
+- Default-off project/CLI preview exposes care diagnostics. The existing weather provider has no quantitative rain/ET0, so unknown values remain null and legacy care is explicitly labelled as an estimate.
+- docs/WATER_SOIL_P0.md, AGENTS and the registry record contracts, implementation limits, preview/API access, numerical assumptions and follow-on dependencies. Actual reviewed logs are retained under evidence/water-soil-p0.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c80ee77a4c608fd384882e02401508cca11e5bb6)

@@ -147,3 +147,14 @@
 - Continue #60/#74 next; starter moisture/greenhouse estimates and the local production loop are not a completed scientific simulation or full manufacturing/studio implementation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-13T12:57:05Z · Issue #60 soil-water foundation implemented and numerically tested](events/issue-60-water-soil-foundation-tested.json)
+
+- Keep this increment off by default and as a development shadow ledger; exported builds cannot enable its development write APIs. Existing care/growth is unchanged.
+- Never convert rainfall probability/icons or qualitative preferences into quantitative rain/ET0/Kc. Missing means unknown, with a documented fallback reason.
+- Fixture coefficients are illustrative and development-only; no species/soil profile is runtime-approved or promoted from research. Preserve science identities, real elapsed age, realistic plant size, stable IDs, terrain and catalog authoring.
+- Use fixed canonical integration checkpoints for replay consistency. Preserve partial projections separately; bound catch-up without discarding real time.
+- Document finite-bucket approximations explicitly: well-mixed layers, conservative allocation, ET limited above WP, impulse hand watering and frozen-input handling. These are not a calibrated hydraulic or ice/thermal model.
+- Respect #60's explicit requirement: P1 thermal time/light and P2 stress/yield follow only after P0 review. Full #74 pot/climate/germination integration remains a separate phase.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c80ee77a4c608fd384882e02401508cca11e5bb6)

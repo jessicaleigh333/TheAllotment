@@ -149,3 +149,12 @@
 - Linux Godot 4.6.3 is the verified runtime; native Windows/Godot 4.7 visual approval and physical-device verification were unavailable here. Umbrella issues remain open.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
+
+## [2026-12-13T12:57:05Z · Issue #60 soil-water foundation implemented and numerically tested](events/issue-60-water-soil-foundation-tested.json)
+
+- No approved site/species/soil coefficient sets or quantitative weather recording currently exist; no automatic live plant/root-zone binding is added.
+- Remaining #60 acceptance includes profile/calibration review, live weather recording and care/binding transactions, broader in-game and performance acceptance. Current normal Water remains legacy care rather than an invented litre conversion.
+- #74 prepared/custom mixes, pH/volume conservation, free pot workflows and multi-seed identities, thermal/climate/equipment/germination, move/repot/reopen/harvest and screenshots remain open.
+- PR #80 is a focused reviewable first increment. No automatic merge, research merge or release was performed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/c80ee77a4c608fd384882e02401508cca11e5bb6)
