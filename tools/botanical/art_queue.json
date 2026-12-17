@@ -3935,6 +3935,191 @@
           },
           "validation_limits": "Static specification only; no engine code changes, rendering, testing, paid API, Blender, merge or registry edits. Fixture dimensions, palette, angle and camera settings proposed."
         }
+      },
+      {
+        "comment_id": "7813808145",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7813808145",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Specify curved pedicel and cup-bottom socket, whole tree, macro and synthetic diagnostic; no canonical job created.",
+        "pending": [
+          "Cultivar-specific pedicel curve, diameter, hair length/density/color, bract geometry, attachment anatomy unverified.",
+          "No verified tube/cup junction mesh or texture, no dynamic wind or multi-flower integration, no runtime or rendering tests. Uniform parameter samples are not equal arc length."
+        ],
+        "checkpoint_key": "art:7813808145:prunus_x_yedoensis_akebono:pedicel-socket-v1",
+        "art_spec_comment_id": "7814468239",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7814468239",
+        "candidate_spec": {
+          "key": "art:7813808145:prunus_x_yedoensis_akebono:pedicel-socket-v1",
+          "engine_comment_id": 7813808145,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; no registry mutation",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7810128175,
+            7812026690,
+            7812588330,
+            7805360272
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species-level flower stalks, bracts, corymb and hypanthium"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar habit, blossom color and flower-form variation"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/common-name/akebono-yashina-cherry/",
+              "scope": "Cultivar flowering before leaves, gray lenticellate bark and spreading mature crown"
+            }
+          ],
+          "documented": {
+            "species_level": {
+              "pedicel_length_mm": [
+                15,
+                25
+              ],
+              "pedicel_surface": "hair-bearing",
+              "pedicel_base": "leaflike bracts",
+              "flowers_per_corymb": [
+                2,
+                6
+              ],
+              "hypanthium_length_mm": [
+                7,
+                8
+              ],
+              "hypanthium_shape": "tubular"
+            },
+            "cultivar": "Spreading deciduous tree at maturity; pale pink blossoms fading toward white, before foliage; single and other flower forms reported.",
+            "cultivar_pedicel_length_mm": null,
+            "cultivar_pedicel_radius_mm": null,
+            "cultivar_hair_density": null,
+            "cultivar_curve": null
+          },
+          "modeled": {
+            "engine_status": "Issue-comment candidate, static reasoning only; no compilation, runtime or integration verified.",
+            "tree_sample_m": [
+              9,
+              9
+            ],
+            "flower_form": "Illustrative single blossom; not universal",
+            "fixture": {
+              "units": "meters; branch-local; synthetic control points",
+              "p0": [
+                0,
+                0,
+                0
+              ],
+              "p1": [
+                0,
+                0.005,
+                0
+              ],
+              "p2": [
+                0.005,
+                0.015,
+                0
+              ],
+              "p3": [
+                0.01,
+                0.02,
+                0
+              ],
+              "cup_depth": 0.007,
+              "roll_hint": [
+                0,
+                0,
+                1
+              ],
+              "segments": 8,
+              "expected_points": 9,
+              "terminal_tangent": [
+                0.70710678,
+                0.70710678,
+                0
+              ],
+              "expected_lip_center": [
+                0.01494975,
+                0.02494975,
+                0
+              ],
+              "expected_basis_determinant": 1,
+              "note": "Not measured cultivar anatomy. Curved path length must be measured along the path, not chord, when comparing to species interval."
+            },
+            "geometry": "Use branch-local cubic centerline and terminal tangent. Cup bottom at flower-local z=-depth meets p3; lip z=0. Apply same parent once to both stem and flower; sepals, petals and stamens share lip frame, pistil placement remains separately authored. Proposed tube radius taper 0.45 mm to 0.30 mm, 12 radial sides for preview and 32 for macro; use only after confirming cup-base fit. Three differently oriented stalks in optional cluster preview, not validated cultivar count. Bracts and hair detail pending verified reference.",
+            "materials": {
+              "pedicel_srgb": "#81915B",
+              "roughness": 0.7,
+              "note": "Illustrative palette only; no measured color, hair length or density. No copied source images."
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7813808145_pedicel_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent, three-quarter whole flowering tree with 10% margin; diffuse spring daylight, matte neutral background, locked exposure. Reuse approved master only if available."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7813808145_pedicel_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "100 mm equivalent macro, side-oblique view showing twig, full curved pedicel, flower underside and cup junction; soft raking key at 45 degrees, diffuse fill, gray background; focus stack, keep junction sharp; no observational scale bar."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7813808145_pedicel_socket_diag_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic side and rotated-parent comparison; neutral flat light, no DOF; overlay centerline, endpoint, tangent, cup base/lip and frame axes on diagnostic copy only; show 8 vs 16 segments and label synthetic dimensions."
+            }
+          ],
+          "acceptance": [
+            "Future checks: nine points with exact endpoints, positive progression, determinant +1, cup-base-to-tip distance <= 0.000001 m (proposed numerical tolerance); lip center matches fixture; unchanged socket pose at 8 and 16 segments.",
+            "Compare rotated/translated parent without double transformation; reject invalid input as described by engine handoff. Verify terminal cap does not enter cavity, no detached flower, no visible crack or inverted surface, radius fits cup bottom; actual joint overlap tolerance remains unverified.",
+            "Inspect native 1:1 macro for continuous stalk silhouette, hair detail only after reference review, no repeated plastic texture or fake sharpening. No invented anatomy or scientific record updates."
+          ],
+          "gaps": [
+            "Cultivar-specific pedicel curve, diameter, hair length/density/color, bract geometry, attachment anatomy unverified.",
+            "No verified tube/cup junction mesh or texture, no dynamic wind or multi-flower integration, no runtime or rendering tests. Uniform parameter samples are not equal arc length."
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "zoom": "Native 4096 master, 1:1 inspection; no upscaling represented as observed detail",
+            "reference_photos": "Reference only unless rights verified",
+            "record_on_import": [
+              "creator",
+              "generator/version",
+              "seed",
+              "mesh/texture sources and licenses",
+              "checksum",
+              "native dimensions",
+              "render settings",
+              "engine commit"
+            ],
+            "master_reuse": "Reuse approved existing tree master, no scientific record duplication"
+          },
+          "community_review": {
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "submission": "Private owner review with evidence and provenance; explicit owner approval before integration or publication",
+            "auto_publication": false,
+            "scientific_records": "read-only"
+          },
+          "validation_limits": "Static art specification only; no actual assets, runtime tests, engine changes, paid API, Blender, merge or registry changes. All geometry inputs, colors, cameras and tolerances are proposals."
+        }
       }
     ]
   },
