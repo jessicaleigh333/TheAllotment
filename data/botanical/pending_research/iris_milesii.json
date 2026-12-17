@@ -1,0 +1,322 @@
+{
+  "scientific_name": "Iris milesii",
+  "status": "pending_registry_match",
+  "researched_on": "2026-12-17",
+  "fields": {
+    "scientific_name": {
+      "value": "Iris milesii Baker ex Foster",
+      "source_url": "https://powo.science.kew.org/taxon/438873-1",
+      "verification": "source_reported"
+    },
+    "synonyms": {
+      "value": [
+        "Tectiris milesii (Baker ex Foster) M.B.Crespo, Mart.-Azorín & Mavrodiev"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/438873-1",
+      "verification": "source_reported"
+    },
+    "common_name": {
+      "value": "Red flower iris",
+      "source_url": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=6477",
+      "verification": "source_reported"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "source_url": "https://powo.science.kew.org/taxon/438873-1",
+      "verification": "source_reported"
+    },
+    "habit": {
+      "value": "rhizomatous geophyte",
+      "source_url": "https://powo.science.kew.org/taxon/438873-1",
+      "verification": "source_reported"
+    },
+    "garden_habit": {
+      "value": "deciduous clump-forming perennial with spreading rhizomes",
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported"
+    },
+    "mature_height": {
+      "value": [
+        0.5,
+        1
+      ],
+      "unit": "m",
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported",
+      "context": "cultivation"
+    },
+    "mature_spread": {
+      "value": [
+        0.1,
+        0.5
+      ],
+      "unit": "m",
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported",
+      "context": "cultivation"
+    },
+    "time_to_maturity": {
+      "value": [
+        2,
+        5
+      ],
+      "unit": "years",
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported",
+      "context": "cultivation"
+    },
+    "native_range": {
+      "value": [
+        "western Himalaya",
+        "Tibet",
+        "south-central China"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/438873-1",
+      "verification": "source_reported"
+    },
+    "rhizome_diameter": {
+      "value": [
+        1,
+        1.5
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "leaf_shape": {
+      "value": "broad sword-shaped",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "leaf_arrangement": {
+      "value": "alternate along stem",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "leaf_color": {
+      "value": "gray-green",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "leaf_length": {
+      "value": [
+        40,
+        60
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "leaf_width": {
+      "value": [
+        2.5,
+        5
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "flowering_stem_height": {
+      "value": [
+        60,
+        90
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "flowering_stem_branch_count": {
+      "value": [
+        2,
+        4
+      ],
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "branch_length": {
+      "value": [
+        15,
+        20
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "flowers_per_spathe": {
+      "value": [
+        3,
+        4
+      ],
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "flower_color": {
+      "value": "light reddish purple",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "flower_diameter": {
+      "value": [
+        7,
+        8
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "flower_form": {
+      "value": "crested iris with rounded outer segments, dark proximal markings and yellow-orange crest; narrower inner segments",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "flowering_months": {
+      "value": [
+        4,
+        5
+      ],
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "fruit_form": {
+      "value": "rounded ovoid capsule with network of veins",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "fruiting_months": {
+      "value": [
+        6,
+        7,
+        8
+      ],
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "seed_form": {
+      "value": "pear-shaped, dark brown-black with white aril",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "chromosome_number": {
+      "value": 26,
+      "unit": "2n",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028191",
+      "verification": "source_reported",
+      "context": "Flora of China description; authors question whether Chinese populations represent this species"
+    },
+    "habitat": {
+      "value": "damp sites, woodland edges and open groves on slopes",
+      "source_url": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=6477",
+      "verification": "source_reported"
+    },
+    "light": {
+      "value": [
+        "full sun",
+        "partial shade"
+      ],
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported",
+      "context": "cultivation"
+    },
+    "water": {
+      "value": "moist, freely draining soil",
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported",
+      "context": "cultivation"
+    },
+    "soil_texture": {
+      "value": [
+        "loam",
+        "clay"
+      ],
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported",
+      "context": "cultivation"
+    },
+    "soil_ph_class": {
+      "value": [
+        "acid",
+        "neutral"
+      ],
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported",
+      "context": "cultivation"
+    },
+    "soil_fertility": {
+      "value": "fertile",
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported",
+      "context": "cultivation"
+    },
+    "garden_flowering_season": {
+      "value": "late spring into summer",
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported"
+    },
+    "garden_flower_diameter": {
+      "value": 7,
+      "unit": "cm",
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported"
+    },
+    "garden_leaf_length_max": {
+      "value": 60,
+      "unit": "cm",
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported"
+    },
+    "garden_flower_color": {
+      "value": "pink-purple, patterned falls and orange-yellow crests",
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported"
+    },
+    "garden_leaf_arrangement": {
+      "value": "fans",
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported"
+    },
+    "propagation": {
+      "value": [
+        "seed",
+        "division"
+      ],
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported"
+    },
+    "hardiness_rhs": {
+      "value": "H3",
+      "source_url": "https://www.rhs.org.uk/plants/101241/iris-milesii/details",
+      "verification": "source_reported",
+      "context": "UK rating, not USDA"
+    },
+    "india_flower_fruit_period": {
+      "value": "May–July (combined)",
+      "source_url": "https://indiaflora-ces.iisc.ac.in/herbsheet.php?cat=13&id=6477",
+      "verification": "source_reported"
+    }
+  },
+  "notes": [
+    "Kew accepts the species and synonym listed. Flora of China authors explicitly question the identity of Chinese material; morphology from that treatment must not become unqualified species-wide targets. RHS garden foliage fans and Flora of China alternate stem leaves are preserved separately.",
+    "No modeled values. No permanent ID assigned pending registry match."
+  ]
+}
