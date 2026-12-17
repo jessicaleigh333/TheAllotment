@@ -1206,8 +1206,10 @@
           "original approved mesh, textures, alpha, water depth sorting, exact bank footprint and actual provider",
           "runtime compilation, integration and saturated pool profiling; actual rendered asset review"
         ],
-        "art_comment_id": "7791550399",
-        "art_spec": {
+        "checkpoint_key": "art:7791173514:prunus_x_yedoensis_akebono:water-path-v1",
+        "art_spec_comment_id": "7791550399",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7791550399",
+        "candidate_spec": {
           "key": "art:7791173514:prunus_x_yedoensis_akebono:water-path-v1",
           "scientific_name": "Prunus × yedoensis",
           "cultivar": "Akebono",
