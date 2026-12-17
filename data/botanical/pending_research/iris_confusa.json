@@ -105,22 +105,22 @@
       "rhizome_habit": {
         "value": "Horizontally creeping",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "stem_form": {
         "value": "Flattened upright stems with persistent leaf sheath scars",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "leaf_shape": {
         "value": "Broadly sword-shaped",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "leaf_arrangement": {
         "value": "Terminal fans of at least ten leaves",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "leaf_length": {
         "value": {
@@ -129,7 +129,7 @@
         },
         "unit": "cm",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "leaf_width": {
         "value": {
@@ -138,12 +138,12 @@
         },
         "unit": "cm",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "leaf_color": {
         "value": "Yellow-green, glossy on one face and somewhat glaucous on the other",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "stem_branch_count": {
         "value": {
@@ -152,7 +152,7 @@
         },
         "unit": "branches",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source",
+        "verification": "verified_indexed_botanical_description",
         "context": "Flowering stem near tip"
       },
       "flowers_per_spathe": {
@@ -162,7 +162,7 @@
         },
         "unit": "flowers",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "flower_colors": {
         "value": [
@@ -170,12 +170,12 @@
           "pale blue"
         ],
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "flower_form": {
         "value": "Spreading outer tepals with undulating edges and yellow markings near crest; broad lance-shaped inner tepals",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "flower_diameter": {
         "value": {
@@ -184,7 +184,7 @@
         },
         "unit": "cm",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source",
+        "verification": "verified_indexed_botanical_description",
         "context": "Wild flora description"
       },
       "garden_flower_diameter_max": {
@@ -200,7 +200,7 @@
         ],
         "unit": "calendar month",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source",
+        "verification": "verified_indexed_botanical_description",
         "context": "Native range"
       },
       "garden_flowering_season": {
@@ -211,7 +211,7 @@
       "fruit_type": {
         "value": "Ellipsoid capsule with six ribs and netlike veins",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "fruit_length": {
         "value": {
@@ -220,7 +220,7 @@
         },
         "unit": "cm",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "fruit_width": {
         "value": {
@@ -229,7 +229,7 @@
         },
         "unit": "cm",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "fruiting_months": {
         "value": [
@@ -239,13 +239,13 @@
         ],
         "unit": "calendar month",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source",
+        "verification": "verified_indexed_botanical_description",
         "context": "Native range"
       },
       "seed_color": {
         "value": "Dark brown",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "seed_length": {
         "value": {
@@ -302,7 +302,7 @@
           "ditches"
         ],
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "habitat_elevation": {
         "value": {
@@ -311,7 +311,7 @@
         },
         "unit": "m",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       },
       "propagation": {
         "value": [
@@ -331,12 +331,13 @@
         "value": 30,
         "unit": "chromosomes",
         "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
-        "verification": "verified_source"
+        "verification": "verified_indexed_botanical_description"
       }
     },
     "modeled_values": {},
     "notes": [
-      "Keep wild and cultivated dimensions and flowering season separate. Historical misapplication of Iris wattii is not evidence of synonymy. Quantitative irrigation and USDA zone omitted."
+      "Keep wild and cultivated dimensions and flowering season separate. Historical misapplication of Iris wattii is not evidence of synonymy. Quantitative irrigation and USDA zone omitted.",
+      "Flora of China indexed species text was accessible; direct page retrieval failed. Kunming University page independently confirms most morphology and phenology."
     ]
   }
 }
