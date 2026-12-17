@@ -93,3 +93,7 @@ Codex primary continued owner-authorized #92 ponds on `feat/92-contained-ponds`,
 ## 2026-12-17 compact plant care continuation
 
 Codex primary implemented the owner-requested #68 compact menu on `feat/68-compact-plant-care`, stacked on ponds #98 / terrain #97. Existing stable plant action handlers, Inspect/return/transplant and saves are reused. Actual native-GUI click/focus/restart fixtures and day/night/small-window captures accompany the work. No subagents were spawned; unpublished external session work remains unavailable.
+
+## 2026-12-17 peaceful pond palette
+
+Codex primary applied the owner's requested lighter, less blue-green water on `feat/92-peaceful-water`: material palette, gentle ripples and highlights only, with fresh day/night rendering reviewed. No subagents delegated.
