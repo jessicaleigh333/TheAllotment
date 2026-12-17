@@ -1,0 +1,472 @@
+{
+  "scientific_name": "Iris hexagona",
+  "scientific_name_key": "iris_hexagona",
+  "research_date": "2026-12-17",
+  "status": "pending_integration",
+  "registry_match_status": "unmatched",
+  "modeled_values": {},
+  "candidate_fields": {
+    "scientific_name": {
+      "value": "Iris hexagona Walter",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/438698-1"
+      ],
+      "verification": "source_verified"
+    },
+    "synonyms": {
+      "value": [
+        "Limniris hexagona (Walter) Rodion.",
+        "Phaeiris hexagona (Walter) M.B.Crespo, Mart.-Azorín & Mavrodiev"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/438698-1"
+      ],
+      "verification": "source_verified"
+    },
+    "common_names": {
+      "value": [
+        "Dixie iris",
+        "Louisiana iris",
+        "Carolina iris"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/438698-1"
+      ],
+      "verification": "source_verified"
+    },
+    "habit": {
+      "value": "Upright herbaceous rhizomatous perennial forming colonies",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/438698-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified"
+    },
+    "native_range": {
+      "value": "Eastern South Carolina to northern Florida",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/438698-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "mature_garden_height": {
+      "value": {
+        "min": 3,
+        "max": 4
+      },
+      "units": "ft",
+      "source_urls": [
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified",
+      "context": "NC State narrative; structured dimensions separately report 1–3 ft; not a resolved simulation target."
+    },
+    "mature_garden_spread": {
+      "value": {
+        "min": 1,
+        "max": 1.5
+      },
+      "units": "ft",
+      "source_urls": [
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified",
+      "context": "NC State narrative; structured dimensions separately report 0.75–1.5 ft."
+    },
+    "flowering_stem_height": {
+      "value": {
+        "min": 30,
+        "max": 90
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified",
+      "context": "Wild taxonomic description, converted from dm."
+    },
+    "stem_branch_count": {
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "units": "branches",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "stem_structure": {
+      "value": "Solid",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "rhizome_diameter": {
+      "value": {
+        "min": 2,
+        "max": 2.5
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "rhizome_branching": {
+      "value": "Branches develop from older buds well behind the growing tip, producing dispersed colonies",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_length": {
+      "value": {
+        "min": 80,
+        "max": 90
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified",
+      "context": "Basal blades, converted from dm."
+    },
+    "leaf_width": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_shape": {
+      "value": "Narrow lance-shaped, entire margin",
+      "units": null,
+      "source_urls": [
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_orientation": {
+      "value": "Rigidly upright basal foliage",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_arrangement": {
+      "value": "Basal leaves plus 1–2 stem leaves",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_color": {
+      "value": "Yellow-green",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_seasonality": {
+      "value": "Foliage dies back after spring bloom and returns in autumn",
+      "units": null,
+      "source_urls": [
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified",
+      "context": "Extension cultivation account."
+    },
+    "flower_color": {
+      "value": "Blue to violet; white uncommon",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "flower_form": {
+      "value": "Three spreading falls with yellow signal, three narrower upright standards; beardless",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified"
+    },
+    "flowering_months": {
+      "value": [
+        4,
+        5
+      ],
+      "units": "month number",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "flowers_per_inflorescence_unit": {
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "units": "flowers",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "flowers_per_branch_unit": {
+      "value": 1,
+      "units": "flowers",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "fall_length": {
+      "value": {
+        "min": 8,
+        "max": 8.5
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "fall_width": {
+      "value": 4,
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "standard_length": {
+      "value": {
+        "min": 7,
+        "max": 9
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "standard_width": {
+      "value": 2,
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "floral_tube_length": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "fruit_type": {
+      "value": "Six-sided capsule",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704",
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 2.5,
+        "max": 3.5
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "fruit_width": {
+      "value": {
+        "min": 2,
+        "max": 2.5
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_size": {
+      "value": {
+        "min": 4,
+        "max": 6
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_shape": {
+      "value": "D-shaped to irregularly rounded",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_color": {
+      "value": "Light brown",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_texture": {
+      "value": "Corky",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "seed_arrangement": {
+      "value": "Two rows in each locule",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "light": {
+      "value": "Full sun preferred; some shade tolerated",
+      "units": null,
+      "source_urls": [
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified"
+    },
+    "direct_sun_minimum": {
+      "value": 6,
+      "units": "hours/day",
+      "source_urls": [
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified",
+      "context": "Extension full-sun category, not a measured physiological threshold."
+    },
+    "water": {
+      "value": "Moist to wet soil; shallow standing water tolerated",
+      "units": null,
+      "source_urls": [
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified",
+      "context": "Cultivation guidance, not a quantitative irrigation target."
+    },
+    "soil": {
+      "value": "Organic-rich acidic soil",
+      "units": null,
+      "source_urls": [
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified"
+    },
+    "soil_ph_category": {
+      "value": "Acidic, below 6",
+      "units": null,
+      "source_urls": [
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified",
+      "context": "Extension category, not a measured optimum."
+    },
+    "hardiness_zones": {
+      "value": [
+        "7a",
+        "7b",
+        "8a",
+        "8b",
+        "9a",
+        "9b"
+      ],
+      "units": "USDA zone",
+      "source_urls": [
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified"
+    },
+    "habitat": {
+      "value": "Wetland margins and low roadside sites",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "propagation": {
+      "value": "Rhizome division",
+      "units": null,
+      "source_urls": [
+        "https://plants.ces.ncsu.edu/plants/iris-hexagona/"
+      ],
+      "verification": "source_verified"
+    },
+    "chromosome_count": {
+      "value": 44,
+      "units": "2n",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    },
+    "conservation_note": {
+      "value": "Flora of North America describes this taxon as very rare",
+      "units": null,
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101704"
+      ],
+      "verification": "source_verified"
+    }
+  },
+  "notes": [
+    "Kew and FNA delimit native range more narrowly than the NC State distribution list; use the narrower taxonomic account for identity.",
+    "Conflicting NC State garden dimensions retained as context rather than averaged.",
+    "No numerical irrigation or simulation coefficients inferred. Research only; no shop or gameplay approval."
+  ]
+}
