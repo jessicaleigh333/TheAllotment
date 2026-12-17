@@ -352,11 +352,94 @@
         ],
         "verification": "source_verified",
         "modeled": false
+      },
+      "light": {
+        "value": "Partial shade (Wildflower Center cultivation guidance)",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=IRGI"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "soil": {
+        "value": "Wet and rich",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=IRGI"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "flood_tolerance": {
+        "value": "Tolerates flooding",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=IRGI"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "leaf_arrangement_usgs": {
+        "value": "Alternate, equitant",
+        "source_urls": [
+          "https://warcapps.usgs.gov/PlantID/Species/Details/678"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "leaf_margin": {
+        "value": "Entire",
+        "source_urls": [
+          "https://warcapps.usgs.gov/PlantID/Species/Details/678"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "wetland_indicator": {
+        "value": "OBL",
+        "source_urls": [
+          "https://warcapps.usgs.gov/PlantID/Species/Details/678"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "brackish_water_tolerance": {
+        "value": "Some tolerance; no numerical salinity threshold",
+        "source_urls": [
+          "https://warcapps.usgs.gov/PlantID/Species/Details/678"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "propagation": {
+        "value": "Clump division or seed",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=IRGI"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "wildflower_center_leaf_length": {
+        "value": "Up to 30",
+        "unit": "in",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=IRGI"
+        ],
+        "verification": "source_verified",
+        "modeled": false
+      },
+      "wildflower_center_leaf_width": {
+        "value": 1.5,
+        "unit": "in",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=IRGI"
+        ],
+        "verification": "source_verified",
+        "modeled": false
       }
     },
     "notes": [
       "FNA stem and basal leaf measurements differ from the Wildflower Center summary; retain as source-specific observations, not combined estimates.",
-      "NatureServe conservation assessment requires taxon-concept review before any gameplay availability claim. No mature spread, soil chemistry or irrigation targets inferred."
+      "NatureServe conservation assessment requires taxon-concept review before any gameplay availability claim. No mature spread, soil chemistry or irrigation targets inferred.",
+      "USGS reports Louisiana occurrences and the Wildflower Center reports commercial availability; these source records do not establish current wild population status. Preserve conservation uncertainty and do not approve shop availability."
     ]
   }
 }
