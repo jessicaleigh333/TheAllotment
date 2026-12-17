@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1046,
-  "unique_id_count": 1028,
+  "source_record_rows": 1047,
+  "unique_id_count": 1029,
   "records": [
     {
       "plant_id": "apple",
@@ -45350,6 +45350,56 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only; Kew treats Iris bracteata separately (its synonym I. tenax subsp. bracteata is excluded). Observed maximum clump diameter is not a mature garden width target. Flora of North America indexed description used for branching; no runtime coefficients or approval."
+      }
+    },
+    {
+      "plant_id": "species-iris-confusa",
+      "name": "Bamboo iris",
+      "scientific_name": "Iris confusa",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438505-1",
+        "https://iflora.cn/search_result.aspx?p=F97036454D68E3B40D58651C5887F494",
+        "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428663",
+        "https://www.kmu.edu.cn/info/1213/9812.htm",
+        "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only; RHS cultivated dimensions and Flora of China wild measurements differ; not runtime targets. Historical misapplication of Iris wattii is not synonymy."
       }
     }
   ]
