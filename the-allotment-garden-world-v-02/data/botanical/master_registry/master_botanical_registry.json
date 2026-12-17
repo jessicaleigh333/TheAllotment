@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1037,
-  "unique_id_count": 1019,
+  "source_record_rows": 1038,
+  "unique_id_count": 1020,
   "records": [
     {
       "plant_id": "apple",
@@ -44886,6 +44886,55 @@
         "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=43216",
         "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439209-1",
         "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439208-1"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Institutional botanical descriptions; owner review pending."
+      }
+    },
+    {
+      "plant_id": "species-iris-brevicaulis",
+      "name": "Zigzag iris",
+      "scientific_name": "Iris brevicaulis",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/438435-1",
+        "https://plantfinder.mobot.org/PlantFinderDetails.aspx?12=&ht=1&isprofile=0&taxonid=281261",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101696",
+        "https://plants.ces.ncsu.edu/plants/iris-brevicaulis/common-name/short-stemmed-iris/",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428722"
       ],
       "duplicate_source_count": 0,
       "artwork": {
