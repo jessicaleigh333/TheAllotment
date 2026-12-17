@@ -2315,6 +2315,209 @@
             "preserve_submitted_sources_and_provenance": true
           }
         }
+      },
+      {
+        "comment_id": "7799337140",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7799337140",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Add pre-publication geometry containment and lease recovery diagnostics; reuse verified masters; no new canonical job.",
+        "pending": [
+          "Canonical registry and aliases not verified",
+          "Measured cultivar-specific petal contour, dimensions, thickness, optical properties; original licensed front/back textures, mip alpha, mesh pivot and UV validation",
+          "Godot compilation, actual rendered silhouette, shader displacement bound, numerical precision, lease integration and performance tests"
+        ],
+        "checkpoint_key": "art:7799337140:prunus_x_yedoensis_akebono:containment-v1",
+        "art_spec_comment_id": "7799728458",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7799728458",
+        "candidate_spec": {
+          "key": "art:7799337140:prunus_x_yedoensis_akebono:containment-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "reserved_id": "starter_trees_akebono_cherry",
+          "registry_status": "Owner authorizes assignment only if registry and aliases Daybreak/Amerika have no match; not verified.",
+          "engine_comment_id": 7799337140,
+          "engine_commit": null,
+          "dependencies": [
+            7795755807,
+            7796853606,
+            7798031221,
+            7791364564
+          ],
+          "status": "owner_approved_visual_direction_unrendered_pending_registry_and_asset_review",
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar size, habit, bark and flowering phenology"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "single-flower morphology, leaf dimensions and aliases"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "Deciduous, rounded upright when young, spreading with age; gray bark with prominent lenticels",
+            "bloom": "Early spring before foliage; soft pink fading to white; single flower form documented, double and semi-double also reported",
+            "leaves": "Alternate simple oval doubly serrate dark green leaves, 6–10 cm long and 4–6.5 cm wide per OSU",
+            "petal_dimensions_mm": null,
+            "petal_thickness_mm": null
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "flower_variant": "single form selected as visual example",
+            "engine_status": "Issue-comment candidate only; no verified compiled or tested implementation",
+            "containment": {
+              "space": "actual mesh AABB including offset pivot, proposed pose and current published custom AABB in the same batch-local space using current affine snapshot",
+              "method": "Compare all faces of forward-transformed mesh bounds against batch box inset by nonnegative local margin; inclusive faces; no outward epsilon",
+              "failure": "Reject nonfinite or negative-size boxes, nonfinite pose/margin, margin consuming half any dimension. For failed live lease, hide then retire via validated adapter, or keep batch hidden while recomputing bounds and republishing all surviving poses. Stale token never modifies newer occupant.",
+              "limitations": "Containment cannot detect incorrect pose that still fits; separately reserve for known shader displacement and verify actual rendered silhouette; profile before enabling every frame."
+            },
+            "fixtures": {
+              "batch_box": {
+                "position": [
+                  -2,
+                  -2,
+                  -2
+                ],
+                "size": [
+                  4,
+                  4,
+                  4
+                ]
+              },
+              "offset_mesh_box": {
+                "position": [
+                  1,
+                  -0.25,
+                  -0.25
+                ],
+                "size": [
+                  0.5,
+                  0.5,
+                  0.5
+                ]
+              },
+              "translations_x": [
+                {
+                  "x": 0,
+                  "margin": 0,
+                  "expected": "fits"
+                },
+                {
+                  "x": 0.5,
+                  "margin": 0,
+                  "expected": "exact touch fits"
+                },
+                {
+                  "x": 0.51,
+                  "margin": 0,
+                  "expected": "reject"
+                },
+                {
+                  "x": 0.5,
+                  "margin": 0.01,
+                  "expected": "reject"
+                }
+              ],
+              "reflected_basis_diagonal": [
+                -1,
+                1,
+                1
+              ],
+              "reflected_origins_x": [
+                {
+                  "x": -0.6,
+                  "expected": "reject: min X -2.1"
+                },
+                {
+                  "x": -0.5,
+                  "expected": "fits"
+                }
+              ],
+              "units": "synthetic batch-local units; not cultivar petal sizes"
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7799337140_containment_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter whole mature flowering crown and trunk; diffuse spring daylight, neutral matte gray background, fixed exposure, no diagnostics; reuse approved master if verified"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7799337140_containment_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic front and reverse at full opacity, soft raking key and fill, neutral background; preserve natural contour and original detail, no unverified scale bar; record actual mesh pivot and UV separately"
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7799337140_containment_fixture_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Locked orthographic three-quarter view with fixed diffuse neutral lighting; contact sheet of offset mesh fixture identity, exact touch, escaped .51, .5 with .01 margin, and two reflection cases. Show mesh corners, pivot, outer and inset box in diagnostic overlay only; rejected geometry may appear only as clearly labeled wireframe proposed pose, never as a live petal. Labels derive from future actual capture, not fabricated test results."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7799337140_containment_recovery_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "Locked 50 mm equivalent low garden/stream view, fixed soft daylight and exposure; sequential future captures of valid A, escaped A hidden/retired, reuse B, stale A callback, and parent-change recovery; include frame and lease labels only in diagnostic copy; compare clean captures."
+            }
+          ],
+          "acceptance": [
+            "Check inclusive exact-touch and margin cases against fixture expectations; independently transform all eight corners for nonuniform and shear cases; test flat mesh inside positive-volume box, negative size and nonfinite inputs.",
+            "Check reflected offset pivot escapes even while pivot remains inside; inspect winding, normals and silhouette separately.",
+            "On rejected live pose no old ghost remains; stale A cannot hide B; changed parent uses current snapshot and bounds; invalid batch hidden until recovery.",
+            "Separate known vertex displacement allowance from numerical inset; inspect actual render at extreme coordinates and camera boundaries, measure CPU cost with 256 live petals; no performance claims until profiled.",
+            "No diagnostic overlay or synthetic fixture scale in scientific catalog masters; retain native 1:1 zoom."
+          ],
+          "gaps": [
+            "Canonical registry and aliases not verified",
+            "Measured cultivar-specific petal contour, dimensions, thickness, optical properties; original licensed front/back textures, mip alpha, mesh pivot and UV validation",
+            "Godot compilation, actual rendered silhouette, shader displacement bound, numerical precision, lease integration and performance tests"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "Reference only; no copied assets. Record source, author/license, mesh and texture hashes, render settings and engine commit when produced.",
+            "native_zoom": "4096 square original PNG at 1:1; retain native master and metadata; no artificial upscale detail",
+            "render_version": null,
+            "engine_commit": null
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "auto_publication": false,
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "preserve_submitted_sources_and_provenance": true
+          }
+        }
       }
     ]
   },
