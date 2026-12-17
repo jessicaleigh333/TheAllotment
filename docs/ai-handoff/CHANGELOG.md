@@ -200,3 +200,13 @@
 - Primary-session contribution recorded in AGENT_REGISTRY.md; no subagents delegated.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)
+
+## [2026-12-17T13:50:16Z · Compact plant care tested above the terrain and pond stack](events/compact-plant-care-68-tested.json)
+
+- Original 3–4 icon radial menu, single-word hover/focus labels, accessible names/descriptions, soft status rings/marks and selected-plant tracking.
+- Inspect retains detailed care/botanical information and confirmed Return to Backpack; Move reuses existing transplant behavior.
+- Harvest visibility follows actual readiness and stock capacity; present estimated water is neutral with uncertainty in Inspect. No new scientific thresholds or growth clock.
+- Native GUI clicks are consumed; Tab and directional focus stay in care controls, without walking-camera toggle, keyboard pan or gardener movement.
+- Primary-only contribution appended to AGENT_REGISTRY.md; beta checklist and care contract published.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)

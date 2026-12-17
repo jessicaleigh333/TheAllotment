@@ -164,3 +164,10 @@
 - Owner visual approval is pending; no release certification.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)
+
+## [2026-12-17T13:50:16Z · Compact plant care tested above the terrain and pond stack](events/compact-plant-care-68-tested.json)
+
+- Native Windows, physical touch/gamepad/screen-reader, crowded-canopy picking/occlusion polish, representative hardware performance and owner visual review remain open.
+- Streams/waterfalls, vetted soil bands and full winter propagation remain separate work; no public beta or live service activation.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)

@@ -59,3 +59,9 @@
 - [Pond](https://github.com/jessicaleigh333/TheAllotment/blob/a873817/docs/ai-handoff/evidence/ponds-92/filled-pond.png) · [Preview](https://github.com/jessicaleigh333/TheAllotment/blob/a873817/docs/ai-handoff/evidence/ponds-92/fill-preview.png) · [Night](https://github.com/jessicaleigh333/TheAllotment/blob/a873817/docs/ai-handoff/evidence/ponds-92/pond-night.png) — actual isolated fixture captures.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)
+
+## [2026-12-17T13:50:16Z · Compact plant care tested above the terrain and pond stack](events/compact-plant-care-68-tested.json)
+
+- [Care menu](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-harvest.png) · [Inspect](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-inspect.png) · [Night](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-night.png) · [960x540](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-compact.png) — actual isolated fixture captures.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)

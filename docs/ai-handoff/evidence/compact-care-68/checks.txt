@@ -1,0 +1,62 @@
+regressions.log
+verify_compact_care PASS
+verify_compact_care_restart PASS
+verify_ponds PASS
+verify_ponds_restart PASS
+verify_ground_cover PASS
+verify_terrain_sculpt PASS
+verify_terrain_sculpt_restart PASS
+verify_item_catalog PASS
+verify_plant_growth PASS
+verify_woody_growth PASS
+verify_procedural_growth_stage PASS
+verify_procedural_validation PASS
+verify_market PASS
+verify_local_vault PASS
+verify_local_profiles PASS
+verify_weather PASS
+verify_courtyard_decor PASS
+verify_real_scale PASS
+verify_french_collection PASS
+verify_enchanted_collection PASS
+verify_rustic_collection PASS
+verify_woodland_collection PASS
+verify_garden_boundaries PASS
+
+care-final.log
+PASS compact care: actual ground/bed/pot/greenhouse selection; icons, focus/accessibility, GUI harvest, save actions, details/return cancel, outside/Escape, no walking, neutral estimates, status fixtures and reduced motion
+
+care-final-restart.log
+PASS compact care separate-process restart: selected plant water/harvest and unrelated favorites preserved
+
+verify_eden-final.log
+Eden checks passed
+
+verify_living_sites-final.log
+PASS living sites
+
+ui-verify_hud-final.log
+PASS: all 12 destinations, functional editor/shop/backpack/weather/Settings save, Escape dismissal and camera blocking
+
+verify_local_vault-final.log
+PASS local vault: named profile checkpoints, manual save, validated rotating ZIP backups, last-position/garden/landscaping restore, Settings controls, corrupt-file preservation and profile isolation
+
+creator.log
+import PASS
+official-write PASS
+official-read PASS
+export PASS
+export-save-limitation PASS
+verify_item_editor PASS
+verify_creator_scale PASS
+verify_workshop PASS
+verify_water_light PASS
+verify_living_sites PASS
+PASS tracked catalog diff, unchanged base catalog and preserved unrelated authored records
+
+python.log
+Ran 48 tests in 16.916s
+OK
+
+capture.log
+PASS actual compact care harvest / neutral water / Inspect / night / compact viewport captures
