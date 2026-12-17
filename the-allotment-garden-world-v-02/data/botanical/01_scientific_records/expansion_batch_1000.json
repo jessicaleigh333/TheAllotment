@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 176,
+  "record_count": 177,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -37788,6 +37788,175 @@
           "classification": "academically_verified",
           "accessed": "2026-12-16",
           "scope_note": "Species-specific evidence; not a calibrated game coefficient."
+        }
+      }
+    },
+    {
+      "id": "species-iris-tenuis",
+      "scientific_name": "Iris tenuis",
+      "name": "Clackamas iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439175-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428676",
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.130891/Iris_tenuis"
+      ],
+      "evidence_note": "Accepted name and Kew homotypic synonym checked against main and review registries. Flowering stem height 30–32 cm is not universal mature size; habitat is not a cultivation prescription. Full observations in pending research.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": [],
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Rodionenkoa tenuis"
+      ],
+      "native_range": "Cascade Mountains, Oregon, United States",
+      "natural_habitat": "Wooded slopes with Douglas fir, shrubs and leaf-rich soil; moist, cool shaded sites reported",
+      "habit": "Rhizomatous perennial",
+      "life_cycle": "Herbaceous perennial",
+      "leaf_length_m": 0.32,
+      "leaf_width_m": 0.015,
+      "leaf_arrangement": "Basal blades and one or two sheathing stem leaves",
+      "leaf_color": "Pale green",
+      "flowering_season": "May (Flora of North America)",
+      "flower_color": "White to blue-tinged with violet stripes and a low yellow signal ridge",
+      "flower_shape": "Funnel-shaped floral tube; spoon-shaped, notched falls; inner petals narrow toward base",
+      "branching_pattern": "Stems with one or two branches; inflorescence with two or three branches, one flower per unit",
+      "fruit_type": "Flattened, rounded triangular capsule",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439175-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/name": {
+          "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428676",
+          "source_name": "USDA ARS GRIN",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439175-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439175-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439175-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/natural_habitat": {
+          "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.130891/Iris_tenuis",
+          "source_name": "NatureServe Explorer (citing Lenz 1959 and floras)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Observed native habitat, not a verified cultivation optimum."
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439175-1",
+          "source_name": "Kew Plants of the World Online",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/life_cycle": {
+          "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.130891/Iris_tenuis",
+          "source_name": "NatureServe Explorer (citing Lenz 1959 and floras)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Basal blade 32 cm, converted to meters."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Basal blade 1.5 cm, converted to meters."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/leaf_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101718",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-16",
+          "scope_note": "Species-specific descriptive evidence; not a calibrated game coefficient."
         }
       }
     }
