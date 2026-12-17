@@ -210,3 +210,10 @@
 - Primary-only contribution appended to AGENT_REGISTRY.md; beta checklist and care contract published.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)
+
+## [2026-12-17T15:35:49Z · Peaceful pond palette rendered; publication awaiting approval](events/peaceful-water-palette-local-tested.json)
+
+- Pond shader palette and surface motion/highlights only; day/night PNG evidence and pond documentation updated.
+- No subagents delegated; local contribution recorded in AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)

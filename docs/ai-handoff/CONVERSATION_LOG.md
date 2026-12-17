@@ -129,3 +129,10 @@
 - Codex: published pond follow-up #98 and implemented/tested care on a separate branch, preserving existing actions and records.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)
+
+## [2026-12-17T15:35:49Z · Peaceful pond palette rendered; publication awaiting approval](events/peaceful-water-palette-local-tested.json)
+
+- Owner: make the pond water more peaceful and less dark blue/green.
+- Codex: lightened/desaturated shallow and deep colors, slowed/reduced ripples and softened highlights; generated and inspected new in-game previews.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)

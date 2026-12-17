@@ -171,3 +171,10 @@
 - Streams/waterfalls, vetted soil bands and full winter propagation remain separate work; no public beta or live service activation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)
+
+## [2026-12-17T15:35:49Z · Peaceful pond palette rendered; publication awaiting approval](events/peaceful-water-palette-local-tested.json)
+
+- Remote branch publication and draft PR are blocked pending approval to push feat/92-peaceful-water to jessicaleigh333/TheAllotment.
+- Owner visual approval remains pending; no art sign-off, merge or beta release claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
