@@ -2132,6 +2132,189 @@
           },
           "validation_limits": "No engine code, Blender, paid APIs, renders, runtime tests or scientific data mutation. The mathematical envelope depends on true motion/scale bounds; fixed padding is not universally robust; excessively broad bounds may impair culling."
         }
+      },
+      {
+        "comment_id": "7798031221",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7798031221",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "owner_approved_visual_direction_registry_pending_unrendered_untested",
+        "catalog_action": "Add guarded affine pose conversion and recovery diagnostics; reuse verified masters; no new canonical job.",
+        "pending": [
+          "Canonical registry and alias check; reserved ID not assigned",
+          "Measured cultivar petal contour, thickness, dimensions and calibrated two-sided texture; original licensed geometry/texture assets",
+          "Godot compilation, controller ordering, affine numerical tolerance, extreme coordinate precision, reflected winding/normal lighting, culling, actual render and performance verification"
+        ],
+        "checkpoint_key": "art:7798031221:prunus_x_yedoensis_akebono:affine-pose-v1",
+        "art_spec_comment_id": "7798509219",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7798509219",
+        "candidate_spec": {
+          "key": "art:7798031221:prunus_x_yedoensis_akebono:affine-pose-v1",
+          "scientific_name": "Prunus × yedoensis",
+          "cultivar": "Akebono",
+          "canonical_id": null,
+          "reserved_id": "starter_trees_akebono_cherry",
+          "registry_status": "Owner authorizes assignment only if absent (#7791364564); registry and Daybreak/Amerika aliases not verified.",
+          "engine_comment_id": 7798031221,
+          "engine_commit": null,
+          "dependencies": [
+            7795755807,
+            7796853606,
+            7797287597,
+            7791364564
+          ],
+          "status": "owner_approved_visual_direction_unrendered_pending_registry_and_asset_validation",
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "Crown, size, bark and flowering before leaves"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Single soft pink flowers, leaf dimensions and synonyms"
+            }
+          ],
+          "documented": {
+            "height_m": [
+              7.62,
+              10.668
+            ],
+            "spread_m": [
+              7.62,
+              12.192
+            ],
+            "habit": "Deciduous; upright rounded young crown becomes more spreading and horizontal",
+            "bark": "Gray with prominent lenticels",
+            "bloom": "Pink buds, pale pink flowers fading to white when open, before leaves; single flowers documented, double/semi-double also reported",
+            "leaves": "Alternate simple oval, doubly serrate, dark green",
+            "leaf_length_cm": [
+              6,
+              10
+            ],
+            "leaf_width_cm": [
+              4,
+              6.5
+            ],
+            "petal_dimensions_mm": null,
+            "petal_mass": null
+          },
+          "modeled": {
+            "sample_tree_m": [
+              9,
+              9
+            ],
+            "palette_srgb": [
+              "#F3C7D5",
+              "#FFF9F8"
+            ],
+            "engine_status": "Issue-comment candidate only; no verified implementation, compilation or runtime tests",
+            "pose_conversion": {
+              "method": "Use full affine inverse of actual batch global transform to convert authoritative world pose, including basis. Same private snapshot for bounds and publication; refresh when parent changes.",
+              "condition_limit": 10000,
+              "condition_metric": "Frobenius norm of parent basis times Frobenius norm of inverse basis; provisional numerical gate, not measured accuracy or biology",
+              "reject": "Nonfinite transform/pose/condition, zero determinant, nonfinite inverse, condition above limit. Hide batch on invalid parent, do not retain previous visible poses or reuse stale snapshot. Recompute bounds and republish surviving world poses before showing valid changed batch.",
+              "no_orthonormalization": true,
+              "logical_state": "Bounded transient state only; no change to growth, weather, saving or harvest"
+            },
+            "fixtures": {
+              "translated_parent_origin": [
+                10,
+                0,
+                0
+              ],
+              "parent_scale": [
+                2,
+                4,
+                0.5
+              ],
+              "world_origin": [
+                12,
+                8,
+                1
+              ],
+              "expected_local_origin": [
+                1,
+                2,
+                2
+              ],
+              "accept_uniform_scale": 0.01,
+              "reject_singular_scale": [
+                1,
+                0,
+                1
+              ],
+              "reject_ill_conditioned_scale": [
+                1,
+                1,
+                1e-7
+              ],
+              "note": "Synthetic regression values, not petal dimensions or horticultural parameters."
+            }
+          },
+          "shots": [
+            {
+              "file": "prunus_x_yedoensis_akebono_7798031221_affine_whole_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent, three-quarter view of entire mature flowering crown and trunk; neutral matte backdrop, soft daylight key and fill, no diagnostic overlays; reuse verified botanical master if available."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7798031221_affine_petal_macro_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic front/reverse detached petal at full opacity, diffuse fill and gentle raking key; neutral gray, native pixel inspection, no scale bar without measured cultivar size; record UV and pivot."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7798031221_affine_roundtrip_v1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Locked orthographic oblique camera, diffuse neutral illumination, identical world petal pose under identity, translated nonuniform, reflected and sheared batch parents; overlay world reference silhouette and transformed mesh corners, axes and residual values only from actual future capture. Inspect front/back lighting and winding independently from position."
+            },
+            {
+              "file": "prunus_x_yedoensis_akebono_7798031221_affine_recovery_v1.png",
+              "pixels": [
+                1920,
+                1080
+              ],
+              "camera": "Locked 50 mm equivalent garden stream view, fixed exposure and diffuse spring daylight; contact sheet valid parent, rejected singular/ill-conditioned parent (no visible batch), restored valid parent with newly computed bounds and republished poses; diagnostic-only frame/lease labels and control captures with overlays disabled."
+            }
+          ],
+          "acceptance": [
+            "Identity and translated/nonuniform fixture round-trip: expected local origin (1,2,2); parent × local reconstructs full world pose including scale, not only origin; reflected/sheared cases preserve world geometry within recorded tolerance.",
+            "Uniform 0.01 scale accepted; singular and ill-conditioned fixtures rejected; invalid pose is not published. Check extreme translations and scales separately because condition gate alone does not bound absolute precision.",
+            "On parent change use one fresh snapshot for bounds and all live publications; hide until recomputed and republished; never reuse stale snapshot; check no ghosts, stretch, unexpected flips or culling at recovery.",
+            "Compare identical world poses and silhouette against control; investigate reflected winding/normal lighting and actual renderer support independently of affine arithmetic. Capture actual measurements only after testing.",
+            "Native 1:1 pixel inspection; botanical masters contain no diagnostic overlay or synthetic engineering dimensions. Preserve scientific records unchanged."
+          ],
+          "gaps": [
+            "Canonical registry and alias check; reserved ID not assigned",
+            "Measured cultivar petal contour, thickness, dimensions and calibrated two-sided texture; original licensed geometry/texture assets",
+            "Godot compilation, controller ordering, affine numerical tolerance, extreme coordinate precision, reflected winding/normal lighting, culling, actual render and performance verification"
+          ],
+          "provenance": {
+            "asset_status": "not created",
+            "source_photos": "Reference only; no copied assets. Record original asset author/license, source URL, mesh/texture hashes, render settings and engine commit when produced.",
+            "native_zoom": "4096 square original PNG at 1:1; retain source masters; no artificial upscaled detail.",
+            "render_version": null,
+            "engine_commit": null
+          },
+          "community_review": {
+            "plant_id_required": true,
+            "offline_private_queue": true,
+            "owner_approval_required": true,
+            "auto_publication": false,
+            "owner_design_approval_comment": 7791364564,
+            "actual_asset_review": "pending",
+            "preserve_submitted_sources_and_provenance": true
+          }
+        }
       }
     ]
   },
