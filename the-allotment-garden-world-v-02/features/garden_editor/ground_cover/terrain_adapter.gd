@@ -92,7 +92,9 @@ func sample_height(point: Vector2) -> float:
 			return tri[0].y * u + tri[1].y * v + tri[2].y * (1.0 - u - v)
 	return NAN
 
-func contains(point: Vector2) -> bool:
+func contains(point: Vector2, allow_water: bool = false) -> bool:
+	if is_instance_valid(target): sculpt = target.get_meta("terrain_sculpt") if target.has_meta("terrain_sculpt") else null
+	if not allow_water and is_instance_valid(sculpt) and sculpt.ponds!=null and not sculpt.ponds.at(point).is_empty(): return false
 	if not bounds.has_point(point) or not is_finite(sample_height(point)): return false
 	for edge in shared_boundaries:
 		if point.distance_to(Geometry2D.get_closest_point_to_segment(point, edge[0], edge[1])) < 0.75: return false

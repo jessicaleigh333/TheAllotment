@@ -85,3 +85,7 @@ The primary session subsequently verified PR #78 merged at `3a55bb2` after both 
 | Agent | Assignment | Status | Deliverables and verification |
 | --- | --- | --- | --- |
 | Codex primary session | Owner-authorized beta preparation; first playable #92 terrain sculpting slice | Tested locally; review pending | `feat/92-terrain-sculpt`; terrain geometry/physics/save/UI, integration and separate-process tests, original day/night render captures, `docs/TERRAIN_SCULPT_92.md` and beta checklist. No subagents were spawned. Unpublished work in other sessions is unavailable; existing PRs were checked rather than inferred as missing implementations. |
+
+## 2026-12-17 contained ponds continuation
+
+Codex primary continued owner-authorized #92 ponds on `feat/92-contained-ponds`, stacked on #97. Actual preview/apply/drain, terrain/placement protection, stable pond save records, restart tests and rendered evidence are included. No subagents delegated. Other sessions' unpublished work remains unavailable; existing PR history is preserved.

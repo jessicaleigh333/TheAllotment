@@ -6,6 +6,7 @@ on:
       - 'the-allotment-garden-world-v-02/features/garden_editor/**'
       - 'the-allotment-garden-world-v-02/features/vault/**'
       - 'the-allotment-garden-world-v-02/tests/verify_terrain_sculpt.gd'
+      - 'the-allotment-garden-world-v-02/tests/verify_ponds.gd'
       - 'the-allotment-garden-world-v-02/tests/verify_ground_cover.gd'
       - 'the-allotment-garden-world-v-02/features/item_catalog/**'
       - 'the-allotment-garden-world-v-02/features/market/**'

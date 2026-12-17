@@ -4,7 +4,7 @@ The current target is a reviewable **private/offline gardening beta**. A public 
 
 | Increment | Current work and next gate |
 | --- | --- |
-| Terrain & Water #92 | First sculpting increment on `feat/92-terrain-sculpt`: raise/lower/smooth/level, undo, picking/physics, protected content and saved elevations. Test/visual evidence: [terrain handoff](TERRAIN_SCULPT_92.md). Review first; contained pond fill/drain comes next, followed by channels/waterfalls. |
+| Terrain & Water #92 | First sculpting increment on `feat/92-terrain-sculpt`: raise/lower/smooth/level, undo, picking/physics, protected content and saved elevations. Test/visual evidence: [terrain handoff](TERRAIN_SCULPT_92.md). Follow-up `feat/92-contained-ponds` adds confirmed fill/drain, clipped shorelines and stable pond saves; [pond handoff](PONDS_92.md). Review the stack; channels/waterfalls remain later. |
 | Plant care #68 | Implement the owner-approved compact radial actions against existing actual water/harvest handlers; test ground/bed/pot/greenhouse selection, day/night legibility, keyboard access and saves. |
 | Soil/winter growing #60/#74 | Review existing [PR #80](https://github.com/jessicaleigh333/TheAllotment/pull/80), then bind real pots/substrate/root conditions and affordable heating/germination/move/repot/save flow. Do not rebuild the merged creator/care foundation. |
 | Current playable integration | Review weather [#83](https://github.com/jessicaleigh333/TheAllotment/pull/83) before its seed-to-sale follow-up [#84](https://github.com/jessicaleigh333/TheAllotment/pull/84). Keep active avatar and screenshot branches intact; test one deliberately combined candidate before distributing it. |
