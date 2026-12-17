@@ -157,3 +157,10 @@
 - Soil/winter #60/#74, radial care #68 and community #96 remain separate tasks; existing #80/#83/#84 and avatar branches need deliberate review/integration.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)
+
+## [2026-12-17T13:37:55Z · Contained pond preview, fill and drain tested](events/contained-ponds-92-tested.json)
+
+- Streams/waterfalls, aquatic placement, swimming, rainfall/volume, target-device performance, touch/controller and native Windows remain outside this increment.
+- Owner visual approval is pending; no release certification.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)

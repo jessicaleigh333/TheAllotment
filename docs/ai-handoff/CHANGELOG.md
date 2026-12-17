@@ -191,3 +191,12 @@
 - [Terrain contracts](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/TERRAIN_SCULPT_92.md), [beta checklist](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/BETA_READINESS.md), and actual primary-only contribution appended to AGENT_REGISTRY.md.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)
+
+## [2026-12-17T13:37:55Z · Contained pond preview, fill and drain tested](events/contained-ponds-92-tested.json)
+
+- Dig pond, Fill, Drain and Apply/Cancel in the existing terrain tool; level edits preserve pond identity.
+- Triangle flood-fill rejects spill and invalid basins; filled terrain and submerged placement are protected.
+- Shared terrain/water history, old-save compatibility and exact separate-process pond reconstruction use the existing landscaping/vault file.
+- Primary-session contribution recorded in AGENT_REGISTRY.md; no subagents delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)

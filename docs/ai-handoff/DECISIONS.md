@@ -155,3 +155,10 @@
 - No subagents spawned. The original checkout was preserved; no other development branches were overwritten or merged.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)
+
+## [2026-12-17T13:37:55Z · Contained pond preview, fill and drain tested](events/contained-ponds-92-tested.json)
+
+- Stack on #97 without automatic merging. Water is bounded level geometry, not full hydrology or a volume ledger.
+- Preserve geometry, growth clocks, inventory and existing profile/vault paths; drain before reshaping filled terrain.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)
