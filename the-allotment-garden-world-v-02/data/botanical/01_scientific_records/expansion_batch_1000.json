@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 206,
+  "record_count": 207,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -43583,6 +43583,181 @@
       ],
       "seed_note": "Flattened, pale yellow, translucent",
       "size_note": "Wild stems 30–100 cm; not a mature cultivated size."
+    },
+    {
+      "id": "species-calochortus-concolor",
+      "scientific_name": "Calochortus concolor",
+      "name": "Goldenbowl mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/42576-2",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+        "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42843"
+      ],
+      "evidence_note": "Wild morphology and habitat only; garden dimensions and cultivation targets not verified. No modeled values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/42576-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Taxonomy or common name."
+        },
+        "/name": {
+          "source_url": "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42843",
+          "source_name": "Integrated Taxonomic Information System",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Taxonomy or common name."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/42576-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Taxonomy or common name."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/42576-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Taxonomy or common name."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/42576-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Taxonomy or common name."
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/42576-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Taxonomy or common name."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology or habitat; SI conversions are not runtime calibration."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology or habitat; SI conversions are not runtime calibration."
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology or habitat; SI conversions are not runtime calibration."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology or habitat; SI conversions are not runtime calibration."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology or habitat; SI conversions are not runtime calibration."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology or habitat; SI conversions are not runtime calibration."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology or habitat; SI conversions are not runtime calibration."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology or habitat; SI conversions are not runtime calibration."
+        },
+        "/fruit_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology or habitat; SI conversions are not runtime calibration."
+        },
+        "/seed_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology or habitat; SI conversions are not runtime calibration."
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology or habitat; SI conversions are not runtime calibration."
+        }
+      },
+      "family": "Liliaceae",
+      "scientific_synonyms": [
+        "Calochortus luteus var. concolor"
+      ],
+      "native_range": "Southern California to northern Baja California, Mexico",
+      "habit": "Bulbous perennial geophyte",
+      "branching_pattern": "Stout stems with few branches; generally straight",
+      "leaf_arrangement": "Basal foliage withers",
+      "leaf_shape": "Linear",
+      "leaf_length_m": [
+        0.1,
+        0.2
+      ],
+      "flower_color": "Yellow; sepals often marked dark red near base",
+      "flower_shape": "Upright open bell",
+      "flowering_season": "Late spring to midsummer (native range)",
+      "fruit_type": "Upright, narrow, angled capsule with pointed tip",
+      "fruit_length_m": [
+        0.05,
+        0.08
+      ],
+      "seed_note": "Flat seeds",
+      "size_note": "Wild stem length 30–60 cm; not cultivated mature dimensions."
     }
   ]
 }
