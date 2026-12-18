@@ -1,0 +1,89 @@
+{
+  "checkpoint_key": "seed-art:cosmos:v1",
+  "plant_id": "cosmos",
+  "canonical_registry_path": "the-allotment-garden-world-v-02/data/botanical/master_registry/master_botanical_registry.json",
+  "canonical_registry_blob_sha": "ebc89a48cee5dd4325309e40c99ead29f2979b12",
+  "common_name": "Garden cosmos",
+  "scientific_name": "Cosmos bipinnatus",
+  "cultivar": null,
+  "catalog_items_verified": [
+    "cosmos",
+    "cosmos@seed",
+    "cosmos@seedling",
+    "cosmos@young"
+  ],
+  "catalog_link_status": "legacy_profile_match_unverified",
+  "propagule": {
+    "type": "achene (dry one-seeded fruit used as the planting unit)",
+    "dimensions_mm": {
+      "length": [6, 11],
+      "width": [1, 2],
+      "thickness": [1, 2]
+    },
+    "verified_morphology": "Oblanceolate and slightly curved; black with brown mottling; rough with longitudinal ribs and minute grooves; terminal ends light brown. Pappus may be absent or have two to three short awns.",
+    "scale_treatment": "Magnified group macro without a scale bar. Documented dimensions are metadata only; the illustration is not a calibrated measurement plate."
+  },
+  "assets": [
+    {
+      "role": "seed_macro",
+      "filename": "seed.jpg",
+      "media_type": "image/jpeg",
+      "pixels": [1254, 1254],
+      "sha256": "501523b5ea99d078cda5d76152d6a83febc7f392848088133ed7b12f0350045f",
+      "method": "Original generated draft botanical illustration using the built-in ChatGPT image generator; no source image supplied or copied.",
+      "rights": "Generated original draft for project use; no third-party photograph embedded. Retain generated-draft label and review against current OpenAI output terms before distribution.",
+      "status": "draft_needs_botanical_and_owner_review",
+      "validation_notes": "The narrow slightly curved achene form, dark mottling, longitudinal ribbing and pale ends match the documented morphology. Some illustrated awns may be too numerous, long or prominent for a generic cultivated record and require botanical review; the image is not a calibrated scale reference."
+    },
+    {
+      "role": "mature_identification",
+      "filename": "mature.jpg",
+      "media_type": "image/jpeg",
+      "pixels": [1254, 1254],
+      "sha256": "afc0aab4b9c109687f4b40820fe2aadb4da88af30c35ff8a68c99e6b6fd43b7c",
+      "method": "Original generated draft botanical illustration using the built-in ChatGPT image generator; no source image supplied or copied.",
+      "rights": "Generated original draft for project use; no third-party photograph embedded. Retain generated-draft label and review against current OpenAI output terms before distribution.",
+      "status": "draft_needs_botanical_and_owner_review",
+      "validation_notes": "Shows the documented erect airy annual habit, branching slender stems, deeply divided lacy foliage with narrow terminal segments, and simple pink/white ray florets around yellow disc florets. It is not a cultivar portrait; flower count, branching and leaf dissection require botanical review."
+    }
+  ],
+  "morphology_sources": [
+    {
+      "url": "https://idtools.org/tools/2134/index.cfm?entityID=61880&packageID=2289",
+      "publisher": "SeedImages / USDA ITP",
+      "scope": "Cosmos bipinnatus planting unit, shape, dimensions, color, ribbing, grooves, terminal color and awned pappus.",
+      "checked_utc": "2026-12-18"
+    },
+    {
+      "url": "https://plants.ces.ncsu.edu/plants/cosmos-bipinnatus/common-name/garden-cosmos/",
+      "publisher": "NC State Extension",
+      "scope": "Accepted taxon, annual habit, height, deeply cut foliage and pastel ray-floret colors.",
+      "checked_utc": "2026-12-18"
+    },
+    {
+      "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=220003373",
+      "publisher": "Flora of North America via eFloras",
+      "scope": "Plant stature, narrow leaf lobes, flower morphology, cypsela dimensions and optional two-to-three awns.",
+      "checked_utc": "2026-12-18"
+    },
+    {
+      "url": "https://powo.science.kew.org/taxon/198320-1",
+      "publisher": "Royal Botanic Gardens, Kew — Plants of the World Online",
+      "scope": "Accepted scientific name and native range.",
+      "checked_utc": "2026-12-18"
+    }
+  ],
+  "coordination": {
+    "issue_89_prior_checkpoints_checked": [
+      "seed-art:basil:v1",
+      "seed-art:sunflower:v1"
+    ],
+    "duplicate_avoided": true,
+    "issue_61": "Latest returned #61 work remains unrendered Akebono cherry candidates; no reusable validated Cosmos bipinnatus mature asset was found.",
+    "scientific_data_edited": false,
+    "economics_edited": false,
+    "merged_to_main": false
+  },
+  "review_status": "generated_draft_saved_isolated_branch",
+  "created_utc": "2026-12-18"
+}
