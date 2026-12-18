@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 204,
+  "record_count": 205,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -43202,6 +43202,212 @@
       "fruit_type": "dry narrow elliptic capsule",
       "seed_note": "flattened reddish brown seeds with fine surface dots",
       "chromosome_count": 36
+    },
+    {
+      "id": "species-calochortus-catalinae",
+      "scientific_name": "Calochortus catalinae",
+      "name": "Catalina mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532385-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+        "https://store.theodorepayne.org/collections/parkways/products/calochortus-catalinae"
+      ],
+      "evidence_note": "Research only; wild stem height is not a cultivated mature height. Flora of North America indexed text reviewed; direct page unavailable. Cultivation observations from Theodore Payne Foundation, not calibrated model parameters; differing drainage guidance retained in pending research.",
+      "environment": {
+        "light": "Coastal sun; inland sun or partial sun",
+        "soil": null,
+        "ph_range": null,
+        "water": "Low water; keep dry in summer dormancy",
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532385-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and lifeform."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532385-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and lifeform."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532385-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and lifeform."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532385-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and lifeform."
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532385-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and lifeform."
+        },
+        "/name": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Indexed botanical description; wild observations, not runtime calibration."
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Indexed botanical description; wild observations, not runtime calibration."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Indexed botanical description; wild observations, not runtime calibration."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Indexed botanical description; wild observations, not runtime calibration."
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Indexed botanical description; wild observations, not runtime calibration."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Indexed botanical description; wild observations, not runtime calibration."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Indexed botanical description; wild observations, not runtime calibration."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Indexed botanical description; wild observations, not runtime calibration."
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Indexed botanical description; wild observations, not runtime calibration."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Indexed botanical description; wild observations, not runtime calibration."
+        },
+        "/fruit_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Indexed botanical description; wild observations, not runtime calibration."
+        },
+        "/seed_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Indexed botanical description; wild observations, not runtime calibration."
+        },
+        "/environment/light": {
+          "source_url": "https://store.theodorepayne.org/collections/parkways/products/calochortus-catalinae",
+          "source_name": "Theodore Payne Foundation native plant nursery",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-18",
+          "scope_note": "Primary horticultural listing; wild stem range in size note is from Flora of North America."
+        },
+        "/environment/water": {
+          "source_url": "https://store.theodorepayne.org/collections/parkways/products/calochortus-catalinae",
+          "source_name": "Theodore Payne Foundation native plant nursery",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-18",
+          "scope_note": "Primary horticultural listing; wild stem range in size note is from Flora of North America."
+        },
+        "/dormancy": {
+          "source_url": "https://store.theodorepayne.org/collections/parkways/products/calochortus-catalinae",
+          "source_name": "Theodore Payne Foundation native plant nursery",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-18",
+          "scope_note": "Primary horticultural listing; wild stem range in size note is from Flora of North America."
+        },
+        "/size_note": {
+          "source_url": "https://store.theodorepayne.org/collections/parkways/products/calochortus-catalinae",
+          "source_name": "Theodore Payne Foundation native plant nursery",
+          "classification": "botanical_reference",
+          "accessed": "2026-12-18",
+          "scope_note": "Primary horticultural listing; wild stem range in size note is from Flora of North America."
+        }
+      },
+      "family": "Liliaceae",
+      "scientific_synonyms": [
+        "Mariposa catalinae",
+        "Calochortus lyonii"
+      ],
+      "native_range": "Southwestern California",
+      "habit": "Bulbous perennial geophyte",
+      "natural_habitat": "Open grassy slopes and shrubland openings on heavy soil",
+      "branching_pattern": "Usually branched toward stem tip",
+      "leaf_arrangement": "Basal foliage withers by flowering",
+      "leaf_shape": "Linear",
+      "leaf_length_m": [
+        0.1,
+        0.3
+      ],
+      "flower_color": "White with lilac tint and purple basal marking",
+      "flower_shape": "Upright broad open bell",
+      "flowering_season": "Spring to early summer in the wild",
+      "fruit_type": "Erect, narrow oblong capsule with rounded cross section",
+      "fruit_length_m": [
+        0.02,
+        0.05
+      ],
+      "seed_note": "Flat, pale yellow, translucent",
+      "size_note": "Wild stems 20–60 cm; Theodore Payne Foundation lists garden size 2 ft high by 1 ft wide (not a mature range).",
+      "dormancy": "Summer dormant"
     }
   ]
 }
