@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-15-cucurbits-002",
+    "last_batch": "2026-12-17: art:7827587816:prunus_x_yedoensis_akebono:root-pose-identity-v1",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -39,7 +39,8 @@
       "starter_peppers_shishito",
       "starter_cucurbits_marketmore_76_cucumber",
       "starter_cucurbits_lemon_cucumber",
-      "starter_cucurbits_black_beauty_zucchini"
+      "starter_cucurbits_black_beauty_zucchini",
+      "art:7827587816:prunus_x_yedoensis_akebono:root-pose-identity-v1"
     ],
     "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources.",
     "engine_handoffs": [
@@ -5710,6 +5711,178 @@
             "publish": false
           },
           "limits": "No rendering, testing, engine code, science record edits, paid APIs, purchases or merges performed."
+        }
+      },
+      {
+        "comment_id": "7827587816",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7827587816",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Independent root/pose identity and centerline attachment audit; whole-tree, root macro and diagnostic masters; no canonical job created.",
+        "pending": [
+          "Cultivar micrographs, quantitative hair length, diameter, density, curvature and pigmentation absent.",
+          "Actual shared cone geometry, UVs, root surface normals, finite base contact, hair intersections, wind deformation, textures and antialiasing unverified.",
+          "Reference disagreement on single/semi-double flowers unresolved; do not promote preview as definitive."
+        ],
+        "checkpoint_key": "art:7827587816:prunus_x_yedoensis_akebono:root-pose-identity-v1",
+        "art_spec_comment_id": "7827916556",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7827916556",
+        "candidate_spec": {
+          "key": "art:7827587816:prunus_x_yedoensis_akebono:root-pose-identity-v1",
+          "engine_comment_id": 7827587816,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases without creating a duplicate record.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7823894825,
+            7825259527,
+            7826451716,
+            7826796371,
+            7822465909
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "species morphology; not measured cultivar anatomy"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar spreading crown and soft pink flowers; single description with alternate reports"
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "cultivar semi-double report"
+            }
+          ],
+          "documented": {
+            "species": {
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "hypanthium_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ],
+              "petal_mm": [
+                13,
+                15
+              ],
+              "cluster_flowers": [
+                2,
+                6
+              ],
+              "hair_distribution": "Hairy pedicels, exterior floral cup and outer sepal surfaces; sparse hairs on inner sepal surfaces; ovary hairless.",
+              "phenology": "Blooms before leaf emergence."
+            },
+            "cultivar": "Spreading deciduous tree with soft pink bloom; flower form differs among references.",
+            "cultivar_hair_length_mm": null,
+            "cultivar_hair_diameter_mm": null,
+            "cultivar_hair_density": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "Five-petal single preview, not definitive cultivar form; semi-double needs separate reference review.",
+            "hair": {
+              "length_m": 0.0002,
+              "radius_m": 0.000006,
+              "radial_sides": 6,
+              "material": "provisional translucent matte ivory",
+              "counts": {
+                "cup": 128,
+                "pedicel": 96,
+                "outer_sepal_each": 32,
+                "inner_sepal_each": 0,
+                "ovary": 0
+              },
+              "inner_sepal_note": "Zero is an incomplete preview, not documented absence.",
+              "mesh_convention": "Centered unit cone, +Y taper; unit radius X/Z, base y=-0.5, tip y=+0.5; validate actual mesh before using pose audit.",
+              "lod": "Frozen independent root manifest; full audit before prefix 25/50/100%; no resampling."
+            },
+            "pose_audit": {
+              "frame": "Rebased organ-local meters, same parent transform and immutable shared mesh revision.",
+              "expected": "Author and freeze independent ordered unique root IDs, roots and outward normals from approved eligible surfaces before pose generation; pose publisher carries IDs independently. Compare counts, order, dimensions, normalized basis orthogonality/handedness, Y direction, base and tip to independent targets.",
+              "endpoint_tolerance_m": 1e-7,
+              "basis_tolerance": 0.001,
+              "max_slots": 4096,
+              "diagnostic": "Cyan expected root, green expected outward axis, amber actual base/tip, red mismatch; labels organ/slot/ID and metric errors on debug only. No automatic fix or deletion."
+            }
+          },
+          "shots": [
+            {
+              "file": "akebono_7827587816_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter view; 10% framing margin around trunk and crown",
+              "lighting": "5500 K diffuse daylight with soft fill, neutral backdrop",
+              "zoom": "Native master; do not exaggerate microscopic features."
+            },
+            {
+              "file": "akebono_7827587816_root_attachment_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 12 mm horizontal field, oblique underside cup and sepal, separate native crop or 1 mm field for root close-up",
+              "lighting": "5500 K soft key and grazing rim, fixed exposure, no bloom",
+              "zoom": "Full mesh, scale bar only from calibrated metric projection."
+            },
+            {
+              "file": "akebono_7827587816_pose_identity_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 2 mm field, identical camera for synthetic pass, swapped ID, swapped pose and displaced base panels; add a side inset for tip and basis",
+              "lighting": "Fixed diffuse neutral exposure",
+              "zoom": "Debug only, label fixture outcomes expected until tested."
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue candidate code reviewed, not executed or integrated.",
+            "required": [
+              "Synthetic two-root fixture a,b at (0,0,0) and (0.001,0,0), normals UP, length 0.0002 m radius 0.000006 m. Expected checked=2 with correct centered cone poses. Swap IDs => identity failure; swap transforms alone => attachment failure. Use independent known rotations for DOWN and oblique normals.",
+              "Reject duplicate/blank IDs, wrong count, 4097 slots, nonfinite or nonunit normals, doubled radius, reflected/skewed bases, wrong axis and 0.00001 m displacement; roll about Y may pass for circular section. Test empty and 4096 slots; at 1 micrometer length endpoint tolerance becomes 1e-8 m. Expected outcomes only.",
+              "Require independent streaming vertex containment #7826451716 and aggregate organ manifest parity #7822465909 as well as pose audit; record full required/checked counts; no low-LOD substitution or truncated audit. At 4096 slots and 2M checks, maximum 488 stored vertices per shared mesh.",
+              "Audit compares ideal centerline endpoints, not actual finite-radius mesh contact. Independently inspect base ring contact with curved organ, actual mesh axis/scale, topology/winding, root eligibility and outward normal against source surface; no floating or buried bases. Do not infer correctness from matching IDs alone.",
+              "Persist independent root manifest hash, mesh/pose hashes, root generator and engine versions, parent transform, audit inputs and actual failure slot. If manifest and poses are altered together, identity audit can pass; require independent provenance and reviewer. No claim of validated wind, runtime or zoom."
+            ]
+          },
+          "gaps": [
+            "Cultivar micrographs, quantitative hair length, diameter, density, curvature and pigmentation absent.",
+            "Actual shared cone geometry, UVs, root surface normals, finite base contact, hair intersections, wind deformation, textures and antialiasing unverified.",
+            "Reference disagreement on single/semi-double flowers unresolved; do not promote preview as definitive."
+          ],
+          "provenance": {
+            "asset_origin": "planned original procedural artwork",
+            "source_photos": "reference only; verify reuse permission",
+            "mesh_hash": null,
+            "root_hash": null,
+            "pose_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "zoom_policy": "Native 4096 masters, separate diagnostics; preserve author/license, source links, scale, revisions and hashes; no low-resolution enlargement or demonstrated zoom claim."
+          },
+          "review": {
+            "owner": "pending",
+            "community": "Private submissions only; owner approves proposed scientific and asset edits before publication; no auto-publication.",
+            "publish": false
+          },
+          "limits": "No rendering, testing, engine code, scientific record mutation, paid APIs, purchases or merges performed."
         }
       }
     ]
