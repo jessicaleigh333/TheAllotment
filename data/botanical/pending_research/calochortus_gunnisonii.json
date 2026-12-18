@@ -1,0 +1,267 @@
+{
+  "scientific_name": "Calochortus gunnisonii",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "fields": {
+    "scientific_name": {
+      "value": "Calochortus gunnisonii S.Watson",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532413-1",
+      "verification": "source_verified"
+    },
+    "common_name": {
+      "value": "Gunnison's mariposa lily",
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified"
+    },
+    "other_common_names": {
+      "value": [
+        "Rocky Mountain mariposa",
+        "Sego lily",
+        "Mariposa lily"
+      ],
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532413-1",
+      "verification": "source_verified"
+    },
+    "habit": {
+      "value": "Bulbous perennial, erect",
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified"
+    },
+    "native_range": {
+      "value": [
+        "Arizona",
+        "Colorado",
+        "Montana",
+        "New Mexico",
+        "South Dakota",
+        "Utah",
+        "Wyoming"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532413-1",
+      "verification": "source_verified"
+    },
+    "accepted_varieties": {
+      "value": [
+        "Calochortus gunnisonii var. gunnisonii",
+        "Calochortus gunnisonii var. perpulcher"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532413-1",
+      "verification": "source_verified"
+    },
+    "nominate_variety_synonyms": {
+      "value": [
+        "Calochortus gunnisonii var. immaculatus",
+        "Calochortus gunnisonii var. krelagei",
+        "Calochortus gunnisonii var. maculatus",
+        "Calochortus gunnisonii var. purus",
+        "Calochortus krelagei"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77172359-1",
+      "verification": "source_verified",
+      "context": "Synonyms of nominate variety, not necessarily entire species; use as duplicate search leads."
+    },
+    "wild_stem_height": {
+      "value": {
+        "min": 24,
+        "max": 55
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101470",
+      "verification": "source_verified",
+      "units": "cm",
+      "context": "Converted from 2.4–5.5 dm; stem height not cultivated dimensions."
+    },
+    "regional_height": {
+      "value": {
+        "min": 8,
+        "max": 10
+      },
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-gunnisonii",
+      "verification": "source_verified",
+      "units": "in",
+      "context": "Arizona regional description"
+    },
+    "branching": {
+      "value": "Usually straight and unbranched",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101470",
+      "verification": "source_verified",
+      "context": "NC State describes occasional branching toward apex: https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/"
+    },
+    "leaf_shape": {
+      "value": "Linear, grass-like",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101470",
+      "verification": "source_verified"
+    },
+    "leaf_arrangement": {
+      "value": "Basal leaves; alternate stem leaves",
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 18,
+        "max": 35
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101470",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "leaf_margin": {
+      "value": "Entire",
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified"
+    },
+    "leaf_surface": {
+      "value": "Hairless",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-gunnisonii",
+      "verification": "source_verified"
+    },
+    "leaf_color": {
+      "value": "Green",
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified"
+    },
+    "basal_leaf_phenology": {
+      "value": "Typically withers before or during flowering",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-gunnisonii",
+      "verification": "source_verified"
+    },
+    "flower_color": {
+      "value": "White through purple; pale yellow in var. perpulcher",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101470",
+      "verification": "source_verified"
+    },
+    "flower_form": {
+      "value": "Upright, open bell; three broad petals and three narrow sepals",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-gunnisonii",
+      "verification": "source_verified"
+    },
+    "flower_orientation": {
+      "value": "Erect",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101470",
+      "verification": "source_verified"
+    },
+    "flowers_per_inflorescence": {
+      "value": {
+        "min": 1,
+        "max": 3
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101470",
+      "verification": "source_verified",
+      "units": "flowers",
+      "context": "NC State reports 1–4: https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/"
+    },
+    "flower_diameter": {
+      "value": {
+        "min": 1.5,
+        "max": 2
+      },
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified",
+      "units": "in"
+    },
+    "flower_markings": {
+      "value": "Purple band above a purple basal mark; yellowish gland and hairs",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-gunnisonii",
+      "verification": "source_verified"
+    },
+    "nectar_gland": {
+      "value": "Dense beard of hairs that branch at their tips",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101470",
+      "verification": "source_verified"
+    },
+    "flowering_season": {
+      "value": {
+        "start_month": 5,
+        "end_month": 7
+      },
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified",
+      "units": "month",
+      "context": "Arizona Extension reports June–August: https://yavapaiplants.extension.arizona.edu/calochortus-gunnisonii"
+    },
+    "fruit_type": {
+      "value": "Upright narrow three-angled capsule",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101470",
+      "verification": "source_verified"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 3,
+        "max": 6
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101470",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "seed_shape": {
+      "value": "Flattened, swollen",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101470",
+      "verification": "source_verified"
+    },
+    "light": {
+      "value": "Full sun, at least six hours direct light daily",
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified"
+    },
+    "water": {
+      "value": "Moist to dry soil; avoid prolonged excessive moisture",
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified",
+      "context": "Qualitative only; no irrigation volume verified."
+    },
+    "soil_texture": {
+      "value": [
+        "Loam",
+        "Rocky soil"
+      ],
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified"
+    },
+    "soil_drainage": {
+      "value": "Very well-drained",
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified"
+    },
+    "hardiness_zones": {
+      "value": {
+        "min": "4a",
+        "max": "7b"
+      },
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified"
+    },
+    "habitat": {
+      "value": "Dry meadows, sagebrush and woodland",
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified"
+    },
+    "pollinators": {
+      "value": "Bees and other pollinators",
+      "source_url": "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+      "verification": "source_verified"
+    },
+    "seed_to_flower": {
+      "value": {
+        "min": 5,
+        "max": 7
+      },
+      "source_url": "https://www.botanicgardens.org/blog/chance-mariposa-lily",
+      "verification": "source_verified",
+      "units": "years",
+      "context": "Botanic garden horticultural estimate, not guaranteed."
+    },
+    "germination_conditions": {
+      "value": "Cold and darkness; garden tissue culture trial used eight weeks cold, with some seeds given a further month",
+      "source_url": "https://www.botanicgardens.org/blog/chance-mariposa-lily",
+      "verification": "source_verified",
+      "context": "Specific laboratory protocol, not a universal garden germination prescription."
+    }
+  }
+}
