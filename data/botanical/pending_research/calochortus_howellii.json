@@ -1,0 +1,237 @@
+{
+  "scientific_name": "Calochortus howellii",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "fields": {
+    "scientific_name": {
+      "value": "Calochortus howellii S.Watson",
+      "source_url": "https://powo.science.kew.org/taxon/42602-2",
+      "verification": "source_verified"
+    },
+    "common_name": {
+      "value": "Howell's mariposa lily",
+      "source_url": "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42850",
+      "verification": "source_verified"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/42602-2",
+      "verification": "source_verified"
+    },
+    "taxonomic_status": {
+      "value": "Accepted",
+      "source_url": "https://powo.science.kew.org/taxon/42602-2",
+      "verification": "source_verified"
+    },
+    "synonyms_reported": {
+      "value": [],
+      "source_url": "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42850",
+      "verification": "source_verified",
+      "context": "ITIS lists none; Kew page also lists none. Not proof no historical names exist."
+    },
+    "habit": {
+      "value": "Upright bulb-forming perennial",
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified"
+    },
+    "native_range": {
+      "value": "Southwestern Oregon",
+      "source_url": "https://powo.science.kew.org/taxon/42602-2",
+      "verification": "source_verified"
+    },
+    "wild_stem_height": {
+      "value": {
+        "min": 20,
+        "max": 40
+      },
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified",
+      "units": "cm",
+      "context": "Converted from dm; not cultivated height"
+    },
+    "branching": {
+      "value": "Straight, slender shoots; branching uncommon, when present from stem leaf axil",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified"
+    },
+    "leaf_arrangement": {
+      "value": "One basal leaf, retained through flowering",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified",
+      "context": "Single leaf count corroborated by https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf"
+    },
+    "leaf_shape": {
+      "value": "Blade narrows toward tip",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 20,
+        "max": 35
+      },
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "basal_leaf_mean_length": {
+      "value": 30,
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "leaf_color": {
+      "value": "Deep green",
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified"
+    },
+    "leaf_venation": {
+      "value": "Parallel",
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified"
+    },
+    "leaf_texture": {
+      "value": "Somewhat leathery",
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified"
+    },
+    "leaf_hair_upper_surface": {
+      "value": "Hairy upper blade surface",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified",
+      "context": "ODA instead describes rows of hairs underneath; do not resolve discrepancy without further evidence: https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf"
+    },
+    "leaf_hair_lower_surface": {
+      "value": "Hair rows aligned with veins",
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified",
+      "context": "ODA description; FNA describes upper blade pubescence"
+    },
+    "flower_color": {
+      "value": "White to cream; green basal spot with dark purple hairs",
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified"
+    },
+    "flower_form": {
+      "value": "Wide upward-facing cup or open bell",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified"
+    },
+    "petal_count": {
+      "value": 3,
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified",
+      "units": "petals"
+    },
+    "petal_length": {
+      "value": {
+        "min": 2.7,
+        "max": 3
+      },
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "petal_shape": {
+      "value": "Broadly obovate with rounded tips",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified"
+    },
+    "flower_orientation": {
+      "value": "Erect",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified"
+    },
+    "flowers_per_inflorescence": {
+      "value": {
+        "min": 1,
+        "max": 3
+      },
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified",
+      "units": "flowers"
+    },
+    "flowering_season": {
+      "value": "Late spring to midsummer",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified"
+    },
+    "regional_flowering_season": {
+      "value": "Mid-June, potentially continuing into August in favorable years",
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified"
+    },
+    "flowering_variability": {
+      "value": "Mature individuals need not bloom every year; flowering frequency varies with seasonal conditions",
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified"
+    },
+    "nectar_gland": {
+      "value": "Slightly sunken transverse oblong gland, short hairs branching at tips",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified"
+    },
+    "fruit_type": {
+      "value": "Upright ellipsoid capsule with three wings and pointed ends",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified"
+    },
+    "fruit_length": {
+      "value": 2,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified",
+      "units": "cm",
+      "context": "Approximate"
+    },
+    "seed_color": {
+      "value": "Pale",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified"
+    },
+    "seed_shape": {
+      "value": "Irregular",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified"
+    },
+    "natural_soil": {
+      "value": "Rocky serpentine-derived substrate",
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified",
+      "context": "Habitat observation, not a cultivation recipe"
+    },
+    "natural_moisture_seasonality": {
+      "value": "Moist at spring emergence, then dries rapidly",
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified",
+      "context": "Wild habitat, not irrigation specification"
+    },
+    "habitat": {
+      "value": "Rocky slopes with sparse surrounding vegetation",
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified"
+    },
+    "native_elevation": {
+      "value": {
+        "min": 300,
+        "max": 500
+      },
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified",
+      "units": "m",
+      "context": "FNA range"
+    },
+    "conservation_status": {
+      "value": "Oregon state threatened (ODA profile)",
+      "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+      "verification": "source_verified"
+    },
+    "chromosome_count": {
+      "value": 20,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+      "verification": "source_verified",
+      "units": "2n"
+    }
+  }
+}
