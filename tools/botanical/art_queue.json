@@ -8471,6 +8471,241 @@
           },
           "limits": "No new engine code, local software, actual render, tests, paid API, purchases, scientific record changes or merge."
         }
+      },
+      {
+        "comment_id": "7842531475",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7842531475",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Prepare native whole-tree and macro masters, fixed-camera subdivision level comparisons and outline/UV diagnostic. Refine before bend; invalidate obsolete triangle attachments; no clock or canonical job changes.",
+        "pending": [
+          "No measured cultivar-specific cup, notch, width, venation, thickness, pigmentation or deformation timing.",
+          "No actual textures, tangents, translucency, refined mesh, curved normals, root remapping or performance verified.",
+          "Level 5 yields 51200 triangles for five petals alone before other organs; use offline macro candidate only until LOD and memory measurements support it. No per-frame mesh refinement."
+        ],
+        "checkpoint_key": "art:7842531475:prunus_x_yedoensis_akebono:shared-edge-petal-subdivision-v1",
+        "art_spec_comment_id": "7843027040",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7843027040",
+        "candidate_spec": {
+          "key": "art:7842531475:prunus_x_yedoensis_akebono:shared-edge-petal-subdivision-v1",
+          "engine_comment_id": 7842531475,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7842531475",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "shared-edge-petal-subdivision-v1",
+          "canonical_id": null,
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7803767092,
+            7841068046,
+            7841564383
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar deciduous spreading tree about 8 m high and wide, soft pink flowers; single and alternate semi-double/double reports."
+            },
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species-level petals 13–15 mm, broadly elliptic to obovate, white or pink; flowers before foliage, clusters 2–6."
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "Cultivar pink buds, mature flowers white with residual pink."
+            }
+          ],
+          "documented": {
+            "cultivar": "Spreading deciduous habit; pink buds and pale mature blossoms; single and semi-double/double descriptions differ.",
+            "species": {
+              "petal_length_mm": [
+                13,
+                15
+              ],
+              "petal_shape": "Broadly elliptic to obovate",
+              "flowers_per_cluster": [
+                2,
+                6
+              ],
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "hypanthium_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ]
+            },
+            "cultivar_specific_petal_width": null,
+            "cup_depth": null,
+            "notch_depth": null,
+            "opening_timing": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "Illustrative single five-petal form only",
+            "petal_length_m": 0.014,
+            "petal_width_m": 0.011,
+            "cup_m": 0.001,
+            "notch_fraction": 0.08,
+            "attachment_local_m": [
+              0,
+              -0.00742,
+              0
+            ],
+            "subdivision_levels": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "expected_triangles": [
+              10,
+              40,
+              160,
+              640,
+              2560,
+              10240
+            ],
+            "expected_vertices": [
+              11,
+              31,
+              101,
+              361,
+              1361,
+              5281
+            ],
+            "expected_boundary_edges": [
+              10,
+              20,
+              40,
+              80,
+              160,
+              320
+            ],
+            "surface": "z=4*cup*(x/width)^2; x physical in meters; use analytic front normals; shared midpoint per undirected edge; retain original 11 positions and UVs; original polygon boundary unchanged.",
+            "preview_level": 3,
+            "comparison_levels": [
+              0,
+              3,
+              5
+            ],
+            "comparison_opening_fractions": [
+              0,
+              0.5,
+              1
+            ],
+            "closed_bend_deg": 60,
+            "hinge_offset_deg": 0,
+            "diagnostic_fixture_bend_deg": 90,
+            "composition": "Subdivide immutable rest blade, then bend, then optional hinge. Disable hinge in comparisons to isolate refinement; preserve pigment, scale, pose, lighting. Cache approved phase meshes offline.",
+            "tolerance_m": 1e-7
+          },
+          "shots": [
+            {
+              "file": "akebono_7842531475_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent 3/4 flowering crown; 10% margin",
+              "lighting": "5500 K diffuse key/fill fixed exposure",
+              "zoom": "native master; no macro exaggeration"
+            },
+            {
+              "file": "akebono_7842531475_macro_flower_l3_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic 45 mm field, oblique blossom u=.5, 5 mm scale bar",
+              "lighting": "5500 K diffuse key and grazing fill; no bloom",
+              "zoom": "native macro, no upscale"
+            },
+            {
+              "file": "akebono_7842531475_petal_level0_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic 20 mm field, fixed side-oblique isolated blade, u=0; same framing for all levels",
+              "lighting": "5500 K neutral grazing key, fixed pigment/exposure; wireframe separate overlay",
+              "zoom": "native comparison; record actual triangle and vertex counts"
+            },
+            {
+              "file": "akebono_7842531475_petal_level3_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic 20 mm field, fixed side-oblique isolated blade, u=0; same framing for all levels",
+              "lighting": "5500 K neutral grazing key, fixed pigment/exposure; wireframe separate overlay",
+              "zoom": "native comparison; record actual triangle and vertex counts"
+            },
+            {
+              "file": "akebono_7842531475_petal_level5_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic 20 mm field, fixed side-oblique isolated blade, u=0; same framing for all levels",
+              "lighting": "5500 K neutral grazing key, fixed pigment/exposure; wireframe separate overlay",
+              "zoom": "native comparison; record actual triangle and vertex counts"
+            },
+            {
+              "file": "akebono_7842531475_outline_uv_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic 20 mm front field, rest outline overlay, UV checker and attachment marker",
+              "lighting": "flat neutral diagnostic; cyan old outline, amber refined outline",
+              "zoom": "diagnostic only; no measured biological microstructure"
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Engine comment contains candidate GDScript and analytic expected topology; no executed tests or integration verified.",
+            "required": [
+              "Verify expected counts at all six levels, boundary incidence 1 and interior incidence 2, valid clockwise projected winding and nonzero triangle areas, no duplicate shared midpoint or repeated indices, original 11 positions/UVs and attachment unchanged.",
+              "Check all vertices against analytic cup within 1e-7 m, unit front normals and UV bounds; level 0 normals intentionally differ from original coarse mesh.",
+              "Compare levels 0,3,5 under same bend and cameras; for flat cup compare centerline tip against analytic circular arc and chord deviation; inspect grazing specular seams, faceting, normal maps and recomputed tangents/bounds.",
+              "Subdivision samples a quadratic surface but leaves straight polygonal outline segments unchanged. Do not claim smoother biological silhouette; assess outline separately against licensed botanical references.",
+              "Invalidate old triangle-index attachments/root manifests; remap by stable organ identity plus verified rest-surface coordinates, then check deformation and clearance. No automatic reuse of stale barycentric records.",
+              "Check invalid levels, dimensions, NaN, notch bounds and determinism; dense phase sweep and independent organ collision review required; do not claim continuous clearance from sample frames."
+            ]
+          },
+          "gaps": [
+            "No measured cultivar-specific cup, notch, width, venation, thickness, pigmentation or deformation timing.",
+            "No actual textures, tangents, translucency, refined mesh, curved normals, root remapping or performance verified.",
+            "Level 5 yields 51200 triangles for five petals alone before other organs; use offline macro candidate only until LOD and memory measurements support it. No per-frame mesh refinement."
+          ],
+          "provenance": {
+            "asset_origin": "Planned original procedural artwork",
+            "source_photos": "Reference only; verify author and license before reuse",
+            "engine_commit": null,
+            "mesh_hash": null,
+            "texture_hash": null,
+            "phase_manifest_hash": null,
+            "render_hash": null,
+            "zoom_policy": "Keep native 4096 masters and original source links, calibrated physical scale, subdivision level, geometry/texture hashes, camera and lighting; no demonstrated zoom claim."
+          },
+          "review": {
+            "owner": "pending",
+            "community": "Private contribution intake; owner approval required before scientific or art publication; no auto-publication.",
+            "publish": false
+          },
+          "limits": "No engine edits, Blender/local software, render, test execution, paid API, purchase, scientific record edits or merge."
+        }
       }
     ]
   },
