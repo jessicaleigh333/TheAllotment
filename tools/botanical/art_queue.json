@@ -6063,6 +6063,186 @@
           },
           "limits": "No rendering, tests, engine code, scientific record changes, paid APIs, purchases or merges."
         }
+      },
+      {
+        "comment_id": "7829705602",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7829705602",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Independent microfilament base clearance; whole-tree, base-spacing macro and diagnostic masters; no canonical job created.",
+        "pending": [
+          "Cultivar micrographs, hair density, base dimensions, curvature and pigmentation absent.",
+          "Actual mesh, eligible triangles, base ring contact, cross-organ transforms, UVs, textures, AA, wind deformation and performance unverified.",
+          "Flower form disagreement unresolved."
+        ],
+        "checkpoint_key": "art:7829705602:prunus_x_yedoensis_akebono:microfilament-base-clearance-v1",
+        "art_spec_comment_id": "7829996776",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7829996776",
+        "candidate_spec": {
+          "key": "art:7829705602:prunus_x_yedoensis_akebono:microfilament-base-clearance-v1",
+          "engine_comment_id": 7829705602,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases without creating a record.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7823894825,
+            7825259527,
+            7826451716,
+            7827587816,
+            7828765077,
+            7822465909
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "species morphology, not measured cultivar microanatomy"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar habit and soft pink single flowers, acknowledges alternate reports"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar bloom before leaves, color fade, variable flower form"
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "cultivar semi-double report"
+            }
+          ],
+          "documented": {
+            "species": {
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "hypanthium_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ],
+              "petal_mm": [
+                13,
+                15
+              ],
+              "cluster_flowers": [
+                2,
+                6
+              ],
+              "hair_distribution": "Pubescence on stalks and floral cup exterior; sepals hairy beneath and sparsely hairy above; ovary glabrous.",
+              "phenology": "Flowers before leaves."
+            },
+            "cultivar": "Spreading deciduous crown and soft pink bloom, fading with age; flower form differs among references.",
+            "cultivar_hair_length_mm": null,
+            "cultivar_hair_diameter_mm": null,
+            "cultivar_hair_density": null,
+            "cultivar_root_spacing_mm": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "Five-petal single preview only, not definitive cultivar.",
+            "hair": {
+              "length_m": 0.0002,
+              "radius_m": 0.000006,
+              "radial_sides": 6,
+              "material": "Provisional matte translucent ivory",
+              "counts": {
+                "cup": 128,
+                "pedicel": 96,
+                "outer_sepal_each": 32,
+                "inner_sepal_each": 0,
+                "ovary": 0
+              },
+              "inner_sepal_note": "Zero is incomplete preview, not biological absence.",
+              "lod": "Frozen independent roots; full audit before nested 25/50/100% prefix; no resampling."
+            },
+            "base_clearance": {
+              "frame": "Tightly rebased common metric frame, full-resolution root centers, immutable IDs and actual enclosing base radii, including any instance scaling.",
+              "clearance_m": 0.000002,
+              "numeric_margin_m": 1e-7,
+              "policy": "Provisional engineering review settings, not biological spacing; zero margin for handoff reference fixtures. Test both policies separately.",
+              "max_roots": 4096,
+              "max_pairs": 8386560,
+              "max_examples": 32,
+              "diagnostic": "Cyan base envelopes, amber warning pairs, red only confirmed intersection after independent inspection; show root IDs, measured chord, threshold, organ, counts and margin; no automatic movement or deletion."
+            }
+          },
+          "shots": [
+            {
+              "file": "akebono_7829705602_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter, 10% framing margin",
+              "lighting": "5500 K diffuse daylight and soft fill, neutral backdrop",
+              "zoom": "Native master, no enlarged hairs."
+            },
+            {
+              "file": "akebono_7829705602_base_spacing_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 1 mm field at cup or stalk, oblique and side inset; separate 12 mm context crop from native geometry",
+              "lighting": "5500 K diffuse key, grazing rim, fixed exposure, no bloom",
+              "zoom": "Full mesh, calibrated scale bar; no upscaling."
+            },
+            {
+              "file": "akebono_7829705602_clearance_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 0.08 mm horizontal field, plan and side panels of clear, touching and warning pairs; identical scale",
+              "lighting": "Neutral diffuse fixed exposure",
+              "zoom": "Debug only; expected fixture outcomes labeled unexecuted; envelopes separate from beauty geometry."
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue candidate inspected, no execution or integration verified.",
+            "required": [
+              "Zero-margin fixture: two 6 micrometer radii, 2 micrometer clearance, centers 20 micrometers apart: expected clear; 10 micrometers or coincident: warning. Unequal 3 and 9 micrometer radii, zero clearance: 11 warns, 13 clears. Binary-exact touching fixture from handoff warns; positive margin near threshold separately tested.",
+              "4096 roots => 8,386,560 pair checks; at 100 micrometer spacing expected zero warnings with 6 micrometer radii and zero clearance; coincident roots expected all pairs warn, only 32 example entries. Empty/single arrays do not establish completeness. Invalid input and >4096 fail closed; record actual checked count and both ok/clear, no inference from examples alone.",
+              "Enclosing spheres and straight-line distances flag possible base conflict, not proof of disk/mesh intersection or biological spacing; inspect real base geometry in side and top views, resolve warnings manually, do not delete natural overlaps. Verify radius encloses actual base geometry after scale/transform; do not substitute nominal radius.",
+              "Audit per organ plus cross-organ neighbors in common frame where bases can meet (e.g. cup/sepal junction); do not split without covering inter-batch pairs. If budget cannot cover required pairs, mark incomplete and block publication; no per-frame use.",
+              "Require independent eligible triangle center-contact #7828765077, root identity #7827587816, streaming containment #7826451716 and aggregate parity #7822465909. Finite base-to-organ contact and shaft intersections require independent review; no low-LOD substitution. Precision margin is policy, not proof; rebase and use higher precision for boundary adjudication."
+            ]
+          },
+          "gaps": [
+            "Cultivar micrographs, hair density, base dimensions, curvature and pigmentation absent.",
+            "Actual mesh, eligible triangles, base ring contact, cross-organ transforms, UVs, textures, AA, wind deformation and performance unverified.",
+            "Flower form disagreement unresolved."
+          ],
+          "provenance": {
+            "asset_origin": "Planned original procedural artwork",
+            "source_photos": "Reference only; verify reuse permission",
+            "eligible_mesh_hash": null,
+            "root_manifest_hash": null,
+            "base_radius_manifest_hash": null,
+            "pose_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "zoom_policy": "Native 4096 masters, separate diagnostics; preserve source links, author/license, metric scale, camera and immutable source/mesh/root/radius/render revisions and hashes. No demonstrated zoom claim."
+          },
+          "review": {
+            "owner": "pending",
+            "community": "Private contributions only; owner approves scientific and asset edits before publication; no auto-publication.",
+            "publish": false
+          },
+          "limits": "No rendering, tests, engine code, scientific record changes, paid APIs, purchases or merges."
+        }
       }
     ]
   },
