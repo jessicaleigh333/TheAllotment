@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1057,
-  "unique_id_count": 1039,
+  "source_record_rows": 1058,
+  "unique_id_count": 1040,
   "records": [
     {
       "plant_id": "apple",
@@ -45880,6 +45880,53 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only. Wild stems not mature cultivated height. Cultivation guidance for var. clavatus kept separate. No modeled values."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-concolor",
+      "name": "Goldenbowl mariposa lily",
+      "scientific_name": "Calochortus concolor",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/42576-2",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+        "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42843"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. Wild morphology and habitat; garden dimensions and cultivation targets unknown. No modeled values."
       }
     }
   ]
