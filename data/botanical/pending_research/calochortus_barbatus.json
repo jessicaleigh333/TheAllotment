@@ -1,0 +1,217 @@
+{
+  "scientific_name": "Calochortus barbatus",
+  "accessed": "2026-12-17",
+  "integration_status": "archived_unmatched",
+  "id_match_verified": false,
+  "modeled_values": {},
+  "fields": {
+    "scientific_name": {
+      "value": "Calochortus barbatus (Kunth) Painter",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42557-2",
+      "verification": "source_supported"
+    },
+    "common_name": {
+      "value": "Ayatito",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42557-2",
+      "verification": "source_supported"
+    },
+    "taxonomic_synonyms": {
+      "value": [
+        "Cyclobothra barbata",
+        "Fritillaria barbata",
+        "Calochortus barbatus subsp. chihuahuanus",
+        "Calochortus barbatus var. chihuahuanus",
+        "Calochortus flavus",
+        "Calochortus pallidus",
+        "Cyclobothra flava",
+        "Cyclobothra pallida",
+        "Cyclobothra propinqua",
+        "Fritillaria biflora",
+        "Fritillaria cuprea"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42557-2",
+      "verification": "source_supported",
+      "context": "Fritillaria biflora Sessé & Moc. is an illegitimate later homonym; do not conflate with unrelated homonyms."
+    },
+    "growth_habit": {
+      "value": "upright bulbous perennial",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "native_range": {
+      "value": "Mexico",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42557-2",
+      "verification": "source_supported",
+      "context": "Kew accepted range; paper also mentions southwestern US, not adopted"
+    },
+    "plant_height_max": {
+      "value": 75,
+      "unit": "cm",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported",
+      "context": "regional wild description"
+    },
+    "stem_branching": {
+      "value": "simple or branched",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "leaf_arrangement": {
+      "value": "one basal leaf plus stem leaves",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "basal_leaf_length_max": {
+      "value": 45,
+      "unit": "cm",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "basal_leaf_width_max": {
+      "value": 7,
+      "unit": "mm",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "stem_leaf_length_max": {
+      "value": 35,
+      "unit": "cm",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "stem_leaf_width_max": {
+      "value": 7.5,
+      "unit": "mm",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "vegetative_propagules": {
+      "value": "small bulbils frequently form in leaf and bract axils",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "inflorescence": {
+      "value": "few flowers",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "pedicel_length_max": {
+      "value": 20,
+      "unit": "cm",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "flower_form": {
+      "value": "pendant bell",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "flower_color": {
+      "value": "yellow to reddish-yellow or purple-tinged yellow",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "tepal_count": {
+      "value": 6,
+      "unit": "count",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "inner_tepal_length_max": {
+      "value": 2.6,
+      "unit": "cm",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "inner_tepal_width_max": {
+      "value": 1.4,
+      "unit": "cm",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "inner_tepal_texture": {
+      "value": "densely hairy inner face with basal gland",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "outer_tepal_shape": {
+      "value": "elliptic to ovate-elliptic",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "fruit_type": {
+      "value": "dry narrow elliptic capsule",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "fruit_length_reported": {
+      "value": 6,
+      "unit": "cm",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "fruit_width_reported": {
+      "value": 9,
+      "unit": "mm",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "seed_note": {
+      "value": "flattened reddish brown seeds with fine surface dots",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "bulb_diameter_max": {
+      "value": 2.5,
+      "unit": "cm",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "bulb_coat": {
+      "value": "netted fibrous covering",
+      "source": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+      "verification": "source_supported"
+    },
+    "habitat": {
+      "value": "grasslands, pine-oak woodland, roadsides and disturbed sites",
+      "source": "https://www.scielo.org.mx/scielo.php?pid=S1870-34532010000300005&script=sci_arttext",
+      "verification": "source_supported"
+    },
+    "habitat_soil": {
+      "value": "often volcanic",
+      "source": "https://www.scielo.org.mx/scielo.php?pid=S1870-34532010000300005&script=sci_arttext",
+      "verification": "source_supported",
+      "context": "wild habitat, not garden recipe"
+    },
+    "flowering_fruiting_period": {
+      "value": "June to December",
+      "source": "https://www.scielo.org.mx/scielo.php?pid=S1870-34532010000300005&script=sci_arttext",
+      "verification": "source_supported",
+      "context": "regional literature cited in 2010 study, combined flowering and fruiting"
+    },
+    "native_elevation_mexico_valley": {
+      "value": [
+        2200,
+        3100
+      ],
+      "unit": "m",
+      "source": "https://www.scielo.org.mx/scielo.php?pid=S1870-34532010000300005&script=sci_arttext",
+      "verification": "source_supported"
+    },
+    "chromosome_count": {
+      "value": 36,
+      "unit": "count",
+      "source": "https://www.scielo.org.mx/scielo.php?pid=S1870-34532010000300005&script=sci_arttext",
+      "verification": "source_supported",
+      "context": "2n=4x=36 in studied reserve population"
+    }
+  },
+  "notes": [
+    "Cultivated mature dimensions, specific light and irrigation not established. Kew family classification takes precedence over municipal catalog's Calochortaceae."
+  ]
+}
