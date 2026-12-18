@@ -5347,6 +5347,189 @@
           },
           "limits": "No scientific records changed; no engine code, rendering, testing, paid APIs, purchases or merges."
         }
+      },
+      {
+        "comment_id": "7825259527",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7825259527",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Root-anchored tapered microfilament geometry; whole-tree, calyx macro and attachment diagnostic masters; no canonical job created.",
+        "pending": [
+          "No cultivar micrographs, measured strand lengths/radii, hair counts, distribution, curvature or pigmentation; all preview values artistic.",
+          "Cone is straight and capped; no actual hair curvature, taper variation, UV/texture, shader translucency, deformation following or minimum spacing verified.",
+          "Actual mesh bounds, rings=0 behavior, attachment, aliasing, wind and runtime resource limits not tested; prior 512 component guard needs explicit reconciliation with strand count."
+        ],
+        "checkpoint_key": "art:7825259527:prunus_x_yedoensis_akebono:root-anchored-microfilament-v1",
+        "art_spec_comment_id": "7825571571",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7825571571",
+        "candidate_spec": {
+          "key": "art:7825259527:prunus_x_yedoensis_akebono:root-anchored-microfilament-v1",
+          "engine_comment_id": 7825259527,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases; no new scientific record",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7823894825,
+            7824390866,
+            7822465909,
+            7823060300,
+            7819194320,
+            7820916103
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "species morphology; exterior floral cup and pedicel hairy, outer sepal hairy, inner sepal sparsely hairy, ovary hairless"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar spreading crown, soft pink bloom; single versus double/semi-double descriptions"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar crown development, pink fading white"
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "cultivar semi-double description"
+            }
+          ],
+          "documented": {
+            "cultivar": "Deciduous tree, spreading with maturity; OSU example 8 m tall and wide; pink flowers fading toward white; flower form varies among sources.",
+            "species": {
+              "flowers_per_cluster": [
+                2,
+                6
+              ],
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "cup_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ],
+              "petal_mm": [
+                13,
+                15
+              ],
+              "hair_distribution": "Outer cup, pedicel and outer sepals hairy; inner sepals sparsely hairy; ovary hairless. No cultivar-specific hair dimensions verified."
+            },
+            "cultivar_hair_length_mm": null,
+            "cultivar_hair_diameter_mm": null,
+            "cultivar_hair_density": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "single five-petal illustrative candidate; semi-double separate review",
+            "hair_geometry": {
+              "shared_mesh": "centered Y-axis unit straight cone, bottom radius 1, top radius 0, y endpoints ±0.5; bottom cap; no top cap; rings=0 as candidate; 6 radial sides preview",
+              "length_m": 0.0002,
+              "radius_m": 0.000006,
+              "material": "subtle ivory translucent matte, no artificial bloom",
+              "placement": "consume frozen exterior root arrays and outward unit normals; center at root + normal * half length, scale X/Z by radius and Y by length; base center at root and tip at root + normal * length. Shared mesh per organ, stable organ/root-slot IDs; LOD prefix 25/50/100%, no resampling",
+              "preview_counts": {
+                "cup": 128,
+                "pedicel": 96,
+                "outer_sepal_each": 32,
+                "inner_sepal_each": 0,
+                "ovary": 0
+              },
+              "inner_sepal_note": "Zero is an explicit incomplete preview, not a biological absence; sparse inner sepal hairs need separate eligible mask and review.",
+              "engine_guards": {
+                "max_slots": 4096,
+                "sides": [
+                  3,
+                  24
+                ],
+                "length_m": [
+                  0.000001,
+                  0.1
+                ],
+                "min_radius_m": 1e-7,
+                "max_radius_relative_to_length": 0.5,
+                "normal_tolerance": 0.001
+              }
+            },
+            "diagnostic": "Show root cyan, outward normal amber, tip green, base plane magenta only in separate debug asset. Inspect actual geometry not just mathematical centerline; mark unexecuted fixtures as expected."
+          },
+          "shots": [
+            {
+              "file": "akebono_7825259527_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter, 10% crown/trunk margin",
+              "lighting": "5500 K diffuse daylight, neutral matte backdrop, soft fill",
+              "zoom": "native master, no overlays or enlarged hairs"
+            },
+            {
+              "file": "akebono_7825259527_calyx_microfilament_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic 12 mm horizontal field oblique underside, plus optional native crop; metric scale bar only after calibration",
+              "lighting": "5500 K soft key with grazing rim and fill, no bloom",
+              "zoom": "full resolution mesh, no low-LOD upscaling"
+            },
+            {
+              "file": "akebono_7825259527_strand_attachment_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic 1 mm horizontal detail inset with side-on strand root and tip; matched LOD panels",
+              "lighting": "neutral diffuse fixed exposure",
+              "zoom": "diagnostic only; expected labels until executed"
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue-comment Godot candidate and proposed fixtures; not compiled or executed",
+            "required": [
+              "Verify actual CylinderMesh surface arrays: y extrema ±0.5, radial base extent 1, tip at zero radius, ring/cap behavior and winding; inspect visible normals and material culling.",
+              "Synthetic p=(0.002,0,0), n=UP, L=0.0002, r=0.000006: transformed endpoints match root and root+n*L within proposed 1e-8 m in rebased coordinates. Check UP/DOWN/RIGHT/FORWARD and normalized (1,2,3), positive determinant, perpendicular columns and expected column lengths.",
+              "Compare identical pose arrays and 16-prefix of 128; empty valid; reject mismatched counts, 4097 slots, nonfinite sizes, zero/non-unit normals, radius > half length, sides 2/25.",
+              "Review finite-radius base against curved cup/stalk surfaces for penetration or overhang; root-center equality is not proof of full base contact. Inspect spacing, visibility and thin-strand aliasing; no automatic repositioning.",
+              "Include full-resolution strands and transformed vertices in independent manifest and enclosure audit. A 4096-root capacity exceeds earlier 512-component audit guard if each hair is separate; explicitly partition audits or use reviewed aggregate geometry with complete organ-to-slot mapping; do not silently truncate or claim parity.",
+              "Record mesh/texture/root/pose hashes, engine build, topology, slot order, scale, material and render settings; compare actual LOD prefix, measure performance and deformed bounds separately."
+            ]
+          },
+          "gaps": [
+            "No cultivar micrographs, measured strand lengths/radii, hair counts, distribution, curvature or pigmentation; all preview values artistic.",
+            "Cone is straight and capped; no actual hair curvature, taper variation, UV/texture, shader translucency, deformation following or minimum spacing verified.",
+            "Actual mesh bounds, rings=0 behavior, attachment, aliasing, wind and runtime resource limits not tested; prior 512 component guard needs explicit reconciliation with strand count."
+          ],
+          "provenance": {
+            "asset_origin": "planned original procedural geometry",
+            "source_photos": "reference only; no copying without verified permission",
+            "geometry_hash": null,
+            "root_array_hash": null,
+            "pose_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "zoom_policy": "native 4096 masters, separate diagnostic; keep sources, author/license, revision, metric scale and asset hashes; no claims of demonstrated zoom"
+          },
+          "review": {
+            "owner": "asset approval pending; prior visual direction retained",
+            "community": "private submissions; owner approval for scientific or asset edits; no auto-publication",
+            "publish": false
+          },
+          "limits": "No render, tests, engine code, scientific record changes, purchases, paid API or merges performed."
+        }
       }
     ]
   },
