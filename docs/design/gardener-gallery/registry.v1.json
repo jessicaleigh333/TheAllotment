@@ -455,6 +455,238 @@
         "publish": false
       },
       "publish": false
+    },
+    {
+      "id": "heritage-monty-don",
+      "name": "Monty Don",
+      "birth_year": null,
+      "birth_year_qualifier": "unknown",
+      "death_year": null,
+      "regions": "United Kingdom",
+      "roles": [
+        "garden writer",
+        "broadcaster",
+        "educator"
+      ],
+      "plaque": "Shares practical gardening and the history and culture of gardens through writing and television.",
+      "biography": "Don presents BBC Gardeners’ World and has made documentary series exploring gardens internationally. Since 2011 his Longmeadow garden has been a programme setting. His books and broadcasts are useful leads for horticultural and historical research; check individual claims against relevant evidence.",
+      "related_plant_names": [],
+      "related_plant_ids": [],
+      "related_projects": [
+        "Longmeadow",
+        "Gardeners’ World"
+      ],
+      "sources": [
+        {
+          "url": "https://www.montydon.com/bio",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.penguin.co.uk/authors/210040/monty-don",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "nomination_status": "owner_requested",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Garden setting inspired by documented Longmeadow plants. Seek appropriate likeness review and publication permission.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    },
+    {
+      "id": "heritage-carol-klein",
+      "name": "Carol Klein",
+      "birth_year": 1945,
+      "birth_year_qualifier": "exact_year",
+      "death_year": null,
+      "regions": "United Kingdom",
+      "roles": [
+        "plantswoman",
+        "nursery owner",
+        "broadcaster",
+        "author"
+      ],
+      "plaque": "Shares a lifelong love of plants through propagation, nursery work, writing and television.",
+      "biography": "Klein ran Glebe Cottage Plants for over three decades and exhibited at the Chelsea Flower Show, winning multiple gold medals. Her gardening broadcasts and writing encourage gardeners to understand plants and create habitats. The RHS named her its 2023 Iconic Horticultural Hero.",
+      "related_plant_names": [],
+      "related_plant_ids": [],
+      "related_projects": [
+        "Glebe Cottage Plants",
+        "Gardeners’ World"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theenglishgarden.co.uk/author/carol-klein/",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.rhs.org.uk/shows-events/rhs-hampton-court-palace-garden-festival/news/2023/carol-klein-iconic-horticultural-hero",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.hachette.co.uk/contributor/carol-klein/",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://podcasts.apple.com/us/podcast/carol-klein-gardener/id342735925?i=1000720448977",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "nomination_status": "owner_requested",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Cottage garden and propagation bench. Seek appropriate likeness review and publication permission.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    },
+    {
+      "id": "heritage-joe-lampl",
+      "name": "Joe Lamp’l",
+      "birth_year": null,
+      "birth_year_qualifier": "unknown",
+      "death_year": null,
+      "regions": "United States",
+      "roles": [
+        "gardening educator",
+        "broadcaster",
+        "author"
+      ],
+      "plaque": "Promotes practical gardening education and environmentally conscious growing.",
+      "biography": "Lamp’l created and hosted Growing a Greener World and founded joegardener, sharing garden education through television, writing, audio, courses and video. His educational work spans home growing and horticultural practices.",
+      "related_plant_names": [],
+      "related_plant_ids": [],
+      "related_projects": [
+        "joegardener",
+        "Growing a Greener World"
+      ],
+      "sources": [
+        {
+          "url": "https://joegardener.com/about/",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.growingagreenerworld.com/joe-lampl/",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "nomination_status": "owner_requested",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Vegetable garden and soil demonstration. Seek appropriate likeness review and publication permission.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    },
+    {
+      "id": "heritage-laura-leboutillier",
+      "name": "Laura LeBoutillier",
+      "birth_year": null,
+      "birth_year_qualifier": "unknown",
+      "death_year": null,
+      "regions": "United States",
+      "roles": [
+        "garden creator",
+        "educator",
+        "video presenter"
+      ],
+      "plaque": "Shares ornamental and practical gardening with an online community through Garden Answer.",
+      "biography": "Laura and her husband Aaron began Garden Answer in 2014, documenting their gardening and sharing practical videos. The channel covers plants, design and everyday garden work; credit Aaron as co-creator and the team where appropriate.",
+      "related_plant_names": [],
+      "related_plant_ids": [],
+      "related_projects": [
+        "Garden Answer"
+      ],
+      "sources": [
+        {
+          "url": "https://www.gardenanswer.com/pages/about-us",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.gardenanswer.com/",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "nomination_status": "owner_requested",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Flowering borders and containers. Seek appropriate likeness review and publication permission.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    },
+    {
+      "id": "heritage-erin-benzakein",
+      "name": "Erin Benzakein",
+      "birth_year": null,
+      "birth_year_qualifier": "unknown",
+      "death_year": null,
+      "regions": "United States",
+      "roles": [
+        "flower farmer",
+        "floral designer",
+        "educator",
+        "flower breeder"
+      ],
+      "plaque": "Helps growers develop seasonal cut-flower gardens through research, education and breeding.",
+      "biography": "Erin and Chris Benzakein established Floret Flower Farm in Washington's Skagit Valley, developing it from a backyard cutting garden into a seed and flower business. Floret researches and breeds cut flowers and shares cultivation knowledge through books, educational resources and media. Credit Chris and the Floret team.",
+      "related_plant_names": [],
+      "related_plant_ids": [],
+      "related_projects": [
+        "Floret Flower Farm"
+      ],
+      "sources": [
+        {
+          "url": "https://www.floretflowers.com/about-us/meet-the-family/",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.floretflowers.com/small-business-saturday-meet-floret-team/",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.youtube.com/@floretflowerfarm",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "nomination_status": "assistant_suggestion_not_confirmed_favorite",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Seasonal cut flower field, dahlias and seed selection. Seek appropriate likeness review and publication permission.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
     }
   ]
 }
