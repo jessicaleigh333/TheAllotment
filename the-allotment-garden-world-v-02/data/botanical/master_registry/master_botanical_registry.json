@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1062,
-  "unique_id_count": 1044,
+  "source_record_rows": 1063,
+  "unique_id_count": 1045,
   "records": [
     {
       "plant_id": "apple",
@@ -46122,6 +46122,56 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only; winding stem length is not mature vertical height. Conflicting organ descriptions and regional height reports retained in pending research. No modeled values."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-gunnisonii",
+      "name": "Gunnison's mariposa lily",
+      "scientific_name": "Calochortus gunnisonii",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532413-1",
+        "https://plants.ces.ncsu.edu/plants/calochortus-gunnisonii/common-name/gunnisons-mariposa-lily/",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77172359-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101470",
+        "https://yavapaiplants.extension.arizona.edu/calochortus-gunnisonii",
+        "https://www.botanicgardens.org/blog/chance-mariposa-lily"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only; qualitative cultivation guidance is not a simulation coefficient. Regional variation and seed-to-flower estimate retained in pending research."
       }
     }
   ]
