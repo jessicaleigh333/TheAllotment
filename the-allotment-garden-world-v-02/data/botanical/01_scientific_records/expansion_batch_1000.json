@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 213,
+  "record_count": 214,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -44864,6 +44864,163 @@
       "natural_habitat": "Rocky serpentine slopes with sparse vegetation; wet at spring emergence, drying rapidly as season progresses",
       "size_note": "Wild flowering stem height 20–40 cm; not mature cultivated height.",
       "seed_shape": "Irregular"
+    },
+    {
+      "id": "species-calochortus-invenustus",
+      "scientific_name": "Calochortus invenustus",
+      "name": "Plain mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42604-2",
+        "https://www.wildflower.org/plants/result.php?id_plant=cain3",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473"
+      ],
+      "evidence_note": "Research only. Wild height and habitat are not cultivation targets. No modeled values. See individual pending research for detailed morphology.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42604-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/name": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cain3",
+          "source_name": "Lady Bird Johnson Wildflower Center, University of Texas at Austin",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42604-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42604-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/life_cycle": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cain3",
+          "source_name": "Lady Bird Johnson Wildflower Center, University of Texas at Austin",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "University profile explicitly lists perennial duration."
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42604-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_shape": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cain3",
+          "source_name": "Lady Bird Johnson Wildflower Center, University of Texas at Austin",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flowering_season": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cain3",
+          "source_name": "Lady Bird Johnson Wildflower Center, University of Texas at Austin",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Regional flowering months."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Converted from cm."
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Observed habitat, not cultivation targets."
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/seed_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        }
+      },
+      "family": "Liliaceae",
+      "native_range": "California and Nevada",
+      "life_cycle": "Perennial",
+      "habit": "Bulb-forming perennial herb",
+      "branching_pattern": "Thin stems generally neither branched nor twisted",
+      "leaf_arrangement": "Basal foliage, withering seasonally",
+      "leaf_shape": "Linear",
+      "flower_color": "White, muted lavender or purple; green central stripe, sometimes purple mark near gland",
+      "flower_shape": "Upright open bell",
+      "flowering_season": "May–August",
+      "fruit_type": "Upright narrow angled capsule",
+      "fruit_length_m": [
+        0.05,
+        0.07
+      ],
+      "natural_habitat": "Dry, usually granite-derived soil in montane conifer forest, 1500–3000 m elevation",
+      "size_note": "Wild stem height 20–50 cm; cultivated mature dimensions unknown.",
+      "seed_shape": "Flat"
     }
   ]
 }
