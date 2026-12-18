@@ -10093,6 +10093,252 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7853395539",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7853395539",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Prepare whole-tree and macro petal tangent-frame comparisons, including mirrored UVs, back faces, and normal-map compatibility; preserve prior geometry and normal checkpoints.",
+        "pending": [
+          "canonical registry match",
+          "actual Godot tangent and sign verification, bake parity and continuous transition review",
+          "cultivar microstructure and material calibration",
+          "render, zoom and owner review"
+        ],
+        "checkpoint_key": "art:7853395539:prunus_x_yedoensis_akebono:geomorph-uv-tangent-frames-v1",
+        "art_spec_comment_id": "7853747719",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7853747719",
+        "candidate_spec": {
+          "key": "art:7853395539:prunus_x_yedoensis_akebono:geomorph-uv-tangent-frames-v1",
+          "engine_comment_id": 7853395539,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7853395539",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "geomorph-uv-tangent-frames-v1",
+          "canonical_id": null,
+          "registry_status": "Unverified; Daybreak and Amerika reconciliation aliases only; no scientific record mutation.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7847578796,
+            7849117115,
+            7850372497,
+            7851816644,
+            7852254856
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar: broad deciduous spreading tree about 8 m in height and spread, soft pink single flowers; alternative semi-double/double reports."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "Cultivar: rounded spreading crown, pale pink single blooms fading white in clusters of 2–5; height 30–50 ft in field guide."
+            },
+            {
+              "url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Prunus+yedoensis",
+              "scope": "Hybrid-level broadly elliptic to obovate pink or white petals 13–15 mm, pre-leaf bloom; hairs documented on pedicels, hypanthium, sepals, not quantified on petals."
+            }
+          ],
+          "documented_parameters": {
+            "cultivar_habit": "Spreading deciduous; mature height variable",
+            "cultivar_cluster_count": [
+              2,
+              5
+            ],
+            "cultivar_bloom_color": "Pale pink fading white",
+            "hybrid_petal_length_mm": [
+              13,
+              15
+            ],
+            "cultivar_petal_width_mm": null,
+            "cultivar_petal_microstructure": null
+          },
+          "modeled_parameters": {
+            "tree_height_m": 8,
+            "tree_spread_m": 8,
+            "petals_per_fixture": 5,
+            "petal_length_m": 0.014,
+            "petal_width_m": 0.011,
+            "cup_m": 0.001,
+            "notch_fraction": 0.08,
+            "fixed_opening_pose": 0.5,
+            "opening_pose_samples": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "lod_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "alpha_samples": [
+              0,
+              0.25,
+              0.37,
+              0.5,
+              0.75,
+              1
+            ],
+            "alpha_meaning": "LOD blend, not elapsed growth time",
+            "uv_chart_policy": "Split opposite faces, mirrored charts, UV seams; fixed UV and same indexed fine topology during blend.",
+            "min_uv_det": null,
+            "min_derivative_m": null,
+            "min_handedness_cos": null,
+            "angular_tolerance_deg": null,
+            "threshold_policy": "Choose positive scale/precision calibrated thresholds with reviewer rationale; null blocks acceptance. Uniform face weighting is reference only.",
+            "detail_policy": "LOD 5 offline macro only; runtime costs unknown."
+          },
+          "existing_evidence": {
+            "engine_reported": "NumPy double precision, 2 clockwise triangles, 20 deformations each original/mirrored UV, 33 alpha and 4 vertices: 5280 tangent vector and 5280 handedness comparisons against direct intermediate derivative computation, maximum component difference 3.713e-16; all signs agreed. Not rerun by art worker.",
+            "godot_compiled": false,
+            "rejection_branches_tested": false,
+            "actual_mesh_audited": false,
+            "rendered": false,
+            "performance_tested": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "sRGB PNG beauty; linear EXR diagnostic; no imported source photographs",
+            "whole_camera": {
+              "projection": "orthographic",
+              "horizontal_span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 12,
+              "target": "entire spring tree including crown and trunk, margin"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "horizontal_span_m": 0.032,
+              "views": [
+                "front",
+                "65-degree grazing",
+                "back"
+              ],
+              "target": "same blossom and selected petal; fixed crop, scale, pose and exposure across method comparisons"
+            },
+            "lighting": {
+              "key": "large diffuse neutral 5500 K above-left",
+              "fill": "neutral 2:1 key/fill",
+              "background": "gray",
+              "diagnostic": "unlit local tangent/bitangent RGB=(axis+1)/2, sign heatmap and angular-error EXR; no tone mapping on data, DOF, motion blur or auto exposure; grazing key for seam comparison"
+            },
+            "shots": [
+              {
+                "filename": "akebono_7853395539_whole_bloom_r1.png",
+                "view": "Whole spring tree, normal map disabled until approved."
+              },
+              {
+                "filename": "akebono_7853395539_macro_lod03-04_alpha037_cached_r1.png",
+                "view": "Grazing beauty using cached frame with original synthetic directional normal-map test pattern only."
+              },
+              {
+                "filename": "akebono_7853395539_macro_lod03-04_alpha037_direct_r1.png",
+                "view": "Identical camera/material with direct derivative recomputation."
+              },
+              {
+                "filename": "akebono_7853395539_macro_lod03-04_alpha037_frame_error_r1.exr",
+                "view": "Tangent angular error and sign mismatch, exact vertex IDs in receipt."
+              },
+              {
+                "filename": "akebono_7853395539_macro_mirrored_uv_sign_r1.png",
+                "view": "Synthetic indexed mirror pair, original/mirrored tangent sign and directional test texture; no claim of biological feature."
+              },
+              {
+                "filename": "akebono_7853395539_macro_front_back_seam_r1.png",
+                "view": "Actual split charts and opposing faces, grazing and back views; inspect seam under rotating key."
+              },
+              {
+                "filename": "akebono_7853395539_macro_lod03-04_alpha000_handoff_r1.png",
+                "view": "Coarse authored vs coarse-shaped fine topology at alpha 0, fixed camera."
+              },
+              {
+                "filename": "akebono_7853395539_macro_lod03-04_alpha100_handoff_r1.png",
+                "view": "Fine endpoint vs independently authored/baked tangent frame; actual normal map disabled unless parity approved."
+              }
+            ],
+            "additional_output_pattern": "akebono_7853395539_macro_lod{low:02}-{high:02}_pose{percent:03}_alpha{percent:03}_{method}_{view}_r1.png; exact alpha, chart ID and camera in receipt; forward and reverse zoom."
+          },
+          "validation": {
+            "inputs": "Immutable endpoint position, fine index, UV and chart digests; same-alpha normals from 7851816644; clockwise front-face convention; fixed biological pose, no wind or shader displacement.",
+            "checks": [
+              "Separate position/displacement and area/orientation gates; never infer tangent safety from them.",
+              "Compare cached against direct UV derivatives at each sample using the same uniform weighting; report tangent and reconstructed bitangent angle, handedness, unit length and orthogonality; reject mixed chart orientation per index.",
+              "Compare against Godot SurfaceTool.generate_tangents and actual bake convention independently; verify mirrored and back-face signs with directional test texture, not flat map alone.",
+              "Inspect alpha endpoints against authored coarse/fine materials under matched grazing light; require seam and temporal review, including reversed and interrupted zoom.",
+              "Record min |UV determinant|, projected derivative length, handedness magnitude, worst vertices, exact alpha, thresholds, float precision and actual engine build. No arbitrary fallback tangent as pass."
+            ],
+            "fixtures": [
+              "original and mirrored indexed patch",
+              "mixed UV orientation at a shared index",
+              "degenerate UV",
+              "zero projected tangent",
+              "unused vertex",
+              "NaN or bad normal size",
+              "winding reversal",
+              "interior derivative cancellation despite valid endpoints",
+              "all actual petal LOD pairs at fixed opening poses"
+            ],
+            "limitations": [
+              "Uniform incident-face weighting is not MikkTSpace. Agreement with direct uniform computation does not imply compatibility with a normal map baked in another basis.",
+              "UV determinant threshold depends on chart scale; sampled handedness not continuous proof; refine near small projected derivatives and uncertain sign without treating exhaustion as pass.",
+              "Split chart vertices may still require coordinated normals and tangent basis; chart separation alone does not guarantee seamless lighting.",
+              "No tested Godot code, actual render, runtime timing or full-tree behavior."
+            ],
+            "texture_geometry_gaps": [
+              "No approved petal normal map, measured vein relief, thickness, translucency or cultivar-specific microstructure.",
+              "Use only synthetic nonbotanical directional test texture for diagnostics; beauty normal map disabled until bake parity and owner review.",
+              "Actual UV seam layout, front/back geometry, material tangent convention and coarse/fine shading parity unverified."
+            ]
+          },
+          "provenance": {
+            "asset_origin": "Original procedural candidate, unrendered; botanical URLs factual references only.",
+            "record_required": [
+              "source URL/scope/date",
+              "generator/topology revision and stable organ/vertex IDs",
+              "endpoint, index, UV, normal, material and texture digests",
+              "exact alpha, chart, pose, camera scale, crop, zoom, resolution and light setup",
+              "tangent method, bake convention, diagnostics and thresholds",
+              "reviewer and owner decision"
+            ],
+            "community": "Private contribution intake and review; owner approval required; no auto-publication; scientific records preserved separately."
+          },
+          "review": {
+            "botanical": "sources checked; microstructure unresolved",
+            "art": "pending",
+            "engine": "candidate only",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
