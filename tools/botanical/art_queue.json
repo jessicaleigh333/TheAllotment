@@ -9395,6 +9395,240 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7849117115",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7849117115",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Prepare whole-tree and locked-pose macro endpoint and exact worst-alpha witness images; inspect continuous projected doubled area, retain separate synthetic fixtures and block approval pending verified geometry.",
+        "pending": [
+          "No interval-arithmetic guarantee; independently bound precision errors for actual meter scale and triangle sizes.",
+          "Fixed start-normal projection may flag a nondegenerate rotating triangle; do not label negative q as confirmed collapse.",
+          "Per-face nondegeneracy is not global injectivity or collision clearance; inspect neighboring petals, seam vertices, attachment roots, normals/tangents, material filtering and temporal behavior separately.",
+          "Only actual linear endpoint blend at fixed opening pose covered; nonlinear deformation, live pose change, shader displacement and whole-tree behavior not certified.",
+          "A coarse global absolute area threshold may reject valid tiny high-LOD triangles; calibrate by resolution and coordinate precision, never lower solely to force acceptance."
+        ],
+        "checkpoint_key": "art:7849117115:prunus_x_yedoensis_akebono:continuous-projected-area-gate-v1",
+        "art_spec_comment_id": "7849389779",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7849389779",
+        "candidate_spec": {
+          "key": "art:7849117115:prunus_x_yedoensis_akebono:continuous-projected-area-gate-v1",
+          "engine_comment_id": 7849117115,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7849117115",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "continuous-projected-area-gate-v1",
+          "canonical_id": null,
+          "registry_status": "Unverified; Daybreak and Amerika aliases for reconciliation only, no registry mutation.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7847578796,
+            7847866392,
+            7845997803
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar spreading deciduous tree near 8 m tall and wide, soft pink single flowers; alternative semi-double/double descriptions."
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "Cultivar pink buds and mature white flowers with residual pink."
+            },
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species-level petals broadly elliptic to obovate, 13–15 mm, white or pink; flowering precedes leaves; hairs documented on pedicels, hypanthium and sepals, not quantified on petals."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "Cultivar spreading habit, single pale pink flowers fading white in clusters 2–5."
+            }
+          ],
+          "documented_parameters": {
+            "cultivar_habit": "Broad spreading deciduous tree; representative single form, not universal.",
+            "species_petal_length_mm": [
+              13,
+              15
+            ],
+            "cultivar_microstructure": null,
+            "cultivar_petal_width_mm": null
+          },
+          "modeled_parameters": {
+            "tree_height_m": 8,
+            "tree_spread_m": 8,
+            "petals_per_fixture": 5,
+            "petal_length_m": 0.014,
+            "petal_width_m": 0.011,
+            "cup_m": 0.001,
+            "notch_fraction": 0.08,
+            "lod_levels": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "fixed_opening_pose": 0.5,
+            "opening_pose_samples": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "lod_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "alpha_preview": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "alpha_meaning": "LOD blend, not biological growth time.",
+            "detail_policy": "Level 5 offline macro only; actual runtime performance unknown.",
+            "min_double_area_m2": null,
+            "numerical_margin_m2": null,
+            "threshold_policy": "Choose and record positive scale- and LOD-specific thresholds and independently justified floating-point margin before any acceptance; no default pass. Distinguish doubled area from area."
+          },
+          "existing_evidence": {
+            "engine_reported": "Independent JS scalar quadratic check: 5 analytic cases and 111843 dense grid comparisons; reported by handoff, not rerun by art worker.",
+            "godot_compiled": false,
+            "actual_mesh_audited": false,
+            "rendered": false,
+            "performance_tested": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "sRGB PNG, optional linear EXR diagnostic; no source photo imports",
+            "whole_camera": {
+              "projection": "orthographic",
+              "horizontal_span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 12,
+              "target": "whole spring tree, crown and trunk with margin"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "horizontal_span_m": 0.032,
+              "views": [
+                "front",
+                "65-degree grazing"
+              ],
+              "target": "same blossom/petal at locked pose, exposure and camera across blend"
+            },
+            "lighting": {
+              "key": "large neutral diffuse 5500 K above-left",
+              "fill": "neutral 2:1 key/fill",
+              "background": "gray",
+              "diagnostic": "unlit face ID overlay, signed projected doubled area in square micrometers; separate beauty output; no DOF/motion blur"
+            },
+            "shots": [
+              {
+                "filename": "akebono_7849117115_whole_bloom_r1.png",
+                "view": "whole plant spring beauty, single representative form"
+              },
+              {
+                "filename": "akebono_7849117115_macro_lod03-04_alpha000_r1.png",
+                "view": "start fine topology coarse-shaped endpoint"
+              },
+              {
+                "filename": "akebono_7849117115_macro_lod03-04_alpha100_r1.png",
+                "view": "actual fine endpoint"
+              },
+              {
+                "filename": "akebono_7849117115_macro_lod03-04_worst_alpha_r1.png",
+                "view": "worst face and exact reported alpha, front with signed doubled-area legend"
+              },
+              {
+                "filename": "akebono_7849117115_macro_lod03-04_worst_grazing_r1.png",
+                "view": "same witness alpha grazing, triangle orientation and adjacent faces"
+              },
+              {
+                "filename": "akebono_7849117115_macro_hidden_collapse_fixture_r1.png",
+                "view": "synthetic fixture only, not plant art; show endpoint-positive interior failure"
+              }
+            ],
+            "additional_output_pattern": "akebono_7849117115_macro_lod{low:02}-{high:02}_pose{percent:03}_alpha{percent:03}_{view}_r1.png; worst-alpha filename and exact unrounded alpha in JSON receipt; capture forward/reverse transitions separately"
+          },
+          "validation": {
+            "inputs": "Immutable actual start/finish positions and shared fine indices, same canonical organ, topology revision, fixed opening pose and meter frame; reject bad indices, nonfinite values and stale/mutated input. No shader displacement.",
+            "continuous_gate": "For each face project doubled area onto its own unit start normal. Evaluate quadratic q at 0, 1 and interior stationary point if convex. Require all estimated minima strictly greater than minimum doubled-area threshold plus validated numerical margin. ok=true only means calculation completed; require passes_projected_gate and trusted input evidence. Positive lower bound in exact arithmetic excludes zero area for this linear blend; negative/low projection is review flag, not proof of collapse.",
+            "witness": "Record face index, exact alpha, q minimum, threshold, margin, coefficients and endpoint digests; show worst witness even if between preview frames. Do not quantize alpha for reconstruction.",
+            "fixtures": [
+              "unchanged mesh",
+              "positive stretch",
+              "double-root collapse",
+              "q=1-5t+6t² min=-1/24 at 5/12 despite positive endpoints",
+              "edges scaled by 1-2.2t and 1-2.8t give hidden negative interval between .25 and .5",
+              "large normal rotation conservative flag",
+              "malformed/nonfinite input",
+              "all actual LOD pairs and petal poses"
+            ],
+            "limitations": [
+              "No interval-arithmetic guarantee; independently bound precision errors for actual meter scale and triangle sizes.",
+              "Fixed start-normal projection may flag a nondegenerate rotating triangle; do not label negative q as confirmed collapse.",
+              "Per-face nondegeneracy is not global injectivity or collision clearance; inspect neighboring petals, seam vertices, attachment roots, normals/tangents, material filtering and temporal behavior separately.",
+              "Only actual linear endpoint blend at fixed opening pose covered; nonlinear deformation, live pose change, shader displacement and whole-tree behavior not certified.",
+              "A coarse global absolute area threshold may reject valid tiny high-LOD triangles; calibrate by resolution and coordinate precision, never lower solely to force acceptance."
+            ],
+            "texture_geometry_gaps": [
+              "No approved actual mesh, material maps, petal thickness, translucency or cultivar-specific microstructure measurements.",
+              "No true bud unfolding/collision, runtime geomorph, seam shading or dynamic normal validation.",
+              "No claim of petal hairs based on documented pubescence of other organs."
+            ]
+          },
+          "provenance": {
+            "asset_origin": "Original procedural candidate, unrendered; source URLs factual only.",
+            "record_required": [
+              "source URL/scope/access date",
+              "generator/topology revision and organ/root IDs",
+              "immutable start/finish/index digests",
+              "material/texture digests",
+              "opening pose, exact alpha, camera, scale, resolution, crop and zoom",
+              "face-level audit receipt and precision/threshold rationale",
+              "reviewer and owner decision"
+            ],
+            "community": "Private submission review; owner approval required; no auto-publication; preserve scientific records separately from proposed art."
+          },
+          "review": {
+            "botanical": "sources checked; cultivar microstructure unresolved",
+            "art": "pending",
+            "engine": "candidate only",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
