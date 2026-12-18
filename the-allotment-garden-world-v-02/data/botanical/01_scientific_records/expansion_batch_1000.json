@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 199,
+  "record_count": 200,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -42287,6 +42287,146 @@
       "flowering_season": "March–May (Taiwan)",
       "fruit_type": "Oblong-ovoid six-ribbed capsule",
       "fruiting_season": "June–August (Taiwan)"
+    },
+    {
+      "id": "species-iris-nantouensis",
+      "scientific_name": "Iris nantouensis",
+      "name": "Nantou iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77107980-1",
+        "https://tbd.tbn.org.tw/botanic-taxon/5597"
+      ],
+      "evidence_note": "Research only. English display name is a descriptive translation of the documented Chinese name 南投鳶尾. Leaf and peduncle dimensions do not establish mature height. Species-specific cultivation and flowering-season evidence unavailable. Taiwan red-list category Data Deficient (2017); no runtime calibration or approval.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77107980-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77107980-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77107980-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77107980-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment."
+        },
+        "/habit": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description, not cultivation targets."
+        },
+        "/natural_habitat": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description, not cultivation targets."
+        },
+        "/leaf_shape": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description, not cultivation targets."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description, not cultivation targets."
+        },
+        "/flower_color": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description, not cultivation targets."
+        },
+        "/flower_shape": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description, not cultivation targets."
+        },
+        "/fruit_type": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description, not cultivation targets."
+        },
+        "/flower_diameter_m_approx": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Reported 4–6 cm converted to metres; not a runtime target."
+        },
+        "/name": {
+          "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+          "source_name": "National Taiwan University, Flora of Taiwan 2nd ed.",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "English display label translated from the documented Chinese common name; not asserted as established English vernacular."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Evansia nantouensis"
+      ],
+      "native_range": "Central Taiwan",
+      "habit": "Rhizomatous herbaceous perennial with thick creeping rhizomes and frequent stolons",
+      "natural_habitat": "Road verges and woodland margins at 1800–2300 m elevation",
+      "leaf_shape": "Swordlike, acute to acuminate, clasping at base; leathery with entire margins",
+      "leaf_arrangement": "Two-ranked",
+      "flower_color": "White; purple spots and yellow ridge on outer segments",
+      "flower_shape": "Rounded spoon-shaped outer tepals; narrower inner tepals; racemose to paniculate inflorescence",
+      "flower_diameter_m_approx": [
+        0.04,
+        0.06
+      ],
+      "fruit_type": "Elongated cylindrical capsule"
     }
   ]
 }
