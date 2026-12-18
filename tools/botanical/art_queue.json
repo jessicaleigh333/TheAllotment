@@ -5530,6 +5530,187 @@
           },
           "limits": "No render, tests, engine code, scientific record changes, purchases, paid API or merges performed."
         }
+      },
+      {
+        "comment_id": "7826451716",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7826451716",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Full-resolution shared microfilament streaming containment; whole-tree, calyx macro and diagnostic masters; no canonical job created.",
+        "pending": [
+          "No cultivar micrographs, measured strand dimensions, density, pigmentation or curvature; all hair dimensions and counts provisional.",
+          "Actual shared mesh/UVs, bark/petal textures, hair shader, root contact, render aliasing and animated bounds unverified.",
+          "Containment checks cannot prove biological realism, strand spacing or correct root order; no actual performance test. Independent envelope and manifest not yet produced."
+        ],
+        "checkpoint_key": "art:7826451716:prunus_x_yedoensis_akebono:streaming-hair-containment-v1",
+        "art_spec_comment_id": "7826796371",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7826796371",
+        "candidate_spec": {
+          "key": "art:7826451716:prunus_x_yedoensis_akebono:streaming-hair-containment-v1",
+          "engine_comment_id": 7826451716,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; Daybreak/Amerika aliases require reconciliation; no registry change",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7825259527,
+            7825571571,
+            7823894825,
+            7822465909,
+            7820916103
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "species morphology"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar habit and pink flowers; variable reported flower form"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar crown and bloom color"
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "semi-double cultivar description"
+            }
+          ],
+          "documented": {
+            "cultivar": "Deciduous spreading mature crown, pink flowers; OSU describes single flowers but notes other descriptions; Hoyt reports semi-double.",
+            "species": {
+              "cluster_flowers": [
+                2,
+                6
+              ],
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "cup_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ],
+              "petal_mm": [
+                13,
+                15
+              ],
+              "hair_distribution": "External cup, pedicel and abaxial sepals hairy; adaxial sepals sparsely hairy; ovary glabrous."
+            },
+            "cultivar_hair_length_mm": null,
+            "cultivar_hair_density": null,
+            "cultivar_hair_diameter_mm": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "single five-petal preview only; semi-double separate review",
+            "hair": {
+              "length_m": 0.0002,
+              "radius_m": 0.000006,
+              "radial_sides": 6,
+              "material": "matte translucent ivory, provisional",
+              "counts": {
+                "cup": 128,
+                "pedicel": 96,
+                "outer_sepal_each": 32,
+                "inner_sepal_each": 0,
+                "ovary": 0
+              },
+              "inner_sepal_note": "Zero is an incomplete preview; sparse hairs documented, do not treat as absence.",
+              "lod": "same frozen full-root IDs and poses, prefix 25/50/100%; no resampling"
+            },
+            "containment": {
+              "scope": "one organ-local shared hair mesh across every full-resolution ordered pose; aggregate organ remains in independent flower parity audit",
+              "expected_slots": "from independently approved root manifest, never pose count",
+              "bounds": "independent approved organ-local design envelope including strand base radius and tip extents; never derive acceptance bounds from same poses being audited",
+              "epsilon_m": 1e-7,
+              "guards": {
+                "max_slots": 4096,
+                "max_surfaces": 64,
+                "max_shared_vertices": 4096,
+                "max_transformed_checks": 2000000,
+                "max_epsilon_m": 0.00001
+              },
+              "diagnostic": "cyan accepted envelope edges, amber epsilon shell, red offending vertex and organ/slot/surface/vertex label; no overlay in catalog beauty images; do not automatically reposition or delete hairs"
+            }
+          },
+          "shots": [
+            {
+              "file": "akebono_7826451716_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter, 10% crown/trunk margin",
+              "lighting": "5500 K diffuse daylight, neutral backdrop, soft fill",
+              "zoom": "native master, no enlarged hairs"
+            },
+            {
+              "file": "akebono_7826451716_calyx_hair_containment_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic 12 mm horizontal field, oblique underside, focus on cup and sepal surfaces",
+              "lighting": "5500 K soft key, grazing rim, fill, no bloom",
+              "zoom": "full resolution geometry and native crop; scale bar only after metric calibration"
+            },
+            {
+              "file": "akebono_7826451716_streaming_audit_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "orthographic 1 mm strand inset plus 12 mm organ panel; matched camera for expected pass/fail panels",
+              "lighting": "fixed neutral diffuse exposure",
+              "zoom": "diagnostic only; label synthetic fixtures expected until run"
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue comment candidate, no execution or implementation verified",
+            "required": [
+              "Synthetic triangle fixture 4096 identity poses: expect 12288 vertex checks; last slot translated +2 X: expect fail slot 4095 surface 0 vertex 0 after 12285 checks. Mismatched 4095 poses versus 4096 independent slots fails before traversal.",
+              "Test multi-surface, rotated/scaled poses, boundary equality, outside by >epsilon, nonfinite input, invalid bounds, empty mesh, zero slots with valid mesh, 4097 slots and budget refusal; all are expected outcomes, not executed tests.",
+              "Inspect actual shared cone surface arrays and vertex count. At 4096 slots, 2M cap permits at most 488 stored vertices per instance; 489 requires 2002944 checks and fails. If over cap, reject publication until independently reviewed complete partitioning or optimized mesh; never audit only visible LOD or silently truncate.",
+              "Count and static AABB alone cannot establish slot identity, valid scale, winding, attachment, contact, or absence of collisions. Compare independent ordered organ/root IDs, pose hashes, parent transforms, shared mesh revision, actual base/tip geometry and flower-level aggregate component parity.",
+              "Freeze and record root/pose/mesh revisions, coordinate origin, expected bounds author and rationale, tolerance, all surface vertex counts, required and checked counts, failure slot and build. Require complete audit pass, separate topology/normal and deformed wind checks, independent botanical and owner review."
+            ]
+          },
+          "gaps": [
+            "No cultivar micrographs, measured strand dimensions, density, pigmentation or curvature; all hair dimensions and counts provisional.",
+            "Actual shared mesh/UVs, bark/petal textures, hair shader, root contact, render aliasing and animated bounds unverified.",
+            "Containment checks cannot prove biological realism, strand spacing or correct root order; no actual performance test. Independent envelope and manifest not yet produced."
+          ],
+          "provenance": {
+            "asset_origin": "planned original procedural geometry",
+            "source_photos": "reference only; verify permission before copying",
+            "mesh_hash": null,
+            "root_hash": null,
+            "pose_hash": null,
+            "bounds_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "zoom_policy": "native 4096 masters, no low-LOD enlargement; retain source, author/license, scale, revisions and asset hashes; no claimed demonstrated zoom"
+          },
+          "review": {
+            "owner": "pending",
+            "community": "private submissions; owner approves any asset or scientific edits; no auto-publication",
+            "publish": false
+          },
+          "limits": "No rendering, testing, engine code, science record edits, paid APIs, purchases or merges performed."
+        }
       }
     ]
   },
