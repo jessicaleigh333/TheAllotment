@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 208,
+  "record_count": 209,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -43949,6 +43949,190 @@
         0.03
       ],
       "size_note": "Wild stem height 20–60 cm; Theodore Payne lists 2 ft garden height without maturity specification."
+    },
+    {
+      "id": "species-calochortus-excavatus",
+      "scientific_name": "Calochortus excavatus",
+      "name": "Inyo County star-tulip",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/42590-2",
+        "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42847",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+        "https://rareplants.cnps.org/documents/CalochortusExcavatus_20110126_StsRevChg.pdf"
+      ],
+      "evidence_note": "Research only; no runtime approval. Wild measurements, not cultivated dimensions. FNA indexed treatment and World Flora Online mirror agree. Natural alkaline mesic habitat is not a cultivation prescription. Regional conservation concern; no wild collection guidance.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/42590-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "accepted"
+        },
+        "/name": {
+          "source_url": "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42847",
+          "source_name": "Integrated Taxonomic Information System",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "US government"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/42590-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "taxonomy"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/42590-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "heterotypic synonym"
+        },
+        "/native_range": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild; FNA indexed text"
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/42590-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "geophyte"
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild; FNA indexed text"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild; FNA indexed text"
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild; FNA indexed text"
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild; FNA indexed text"
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild; FNA indexed text"
+        },
+        "/seed_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild; FNA indexed text"
+        },
+        "/seed_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild; FNA indexed text"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild basal leaf length converted from cm to m; FNA indexed text"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild; FNA indexed text"
+        },
+        "/flowering_season": {
+          "source_url": "https://rareplants.cnps.org/documents/CalochortusExcavatus_20110126_StsRevChg.pdf",
+          "source_name": "CNPS/CNDDB rare plant status review",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "CNPS/CNDDB 2010 review; FNA spring: https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild capsule length converted from cm to m; FNA indexed text"
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild FNA measurement only; alternate historical measurement recorded as a discrepancy, not used for growth modeling."
+        }
+      },
+      "family": "Liliaceae",
+      "scientific_synonyms": [
+        "Calochortus campestris"
+      ],
+      "native_range": "Eastern California, Inyo and Mono counties",
+      "habit": "bulbous perennial",
+      "branching_pattern": "Slender single-axis stems without branches",
+      "leaf_arrangement": "Basal foliage",
+      "leaf_shape": "Linear",
+      "flower_color": "Lavender petals with a central green stripe on the outer surface; spots variable",
+      "fruit_type": "Upright brown narrow capsule with three angles",
+      "seed_shape": "Flattened",
+      "seed_color": "Pale beige, translucent",
+      "leaf_length_m": [
+        0.1,
+        0.2
+      ],
+      "flower_shape": "Upright open bell",
+      "flowering_season": "April–July (California regional review); spring in FNA.",
+      "fruit_length_m": [
+        0.02,
+        0.03
+      ],
+      "size_note": "FNA describes wild stems 10–30 cm tall. The 1998 Owens Basin USFWS recovery plan reports up to 75 cm and capsules up to 4 cm; indexed mirror: https://inyo-monowater.org/wp-content/uploads/2011/09/OV_Wetland_Aquatic_spp_Recovery_Plan_1998.pdf#page=63. Cultivated mature dimensions not established."
     }
   ]
 }
