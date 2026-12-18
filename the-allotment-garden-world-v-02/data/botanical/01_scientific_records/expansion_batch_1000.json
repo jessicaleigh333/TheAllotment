@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 215,
+  "record_count": 216,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -45182,6 +45182,183 @@
       "natural_habitat": "Open or shrubby flats and rocky desert slopes",
       "size_note": "Wild stem length typically 10–20 cm, occasionally to 50 cm; cultivated mature dimensions unknown.",
       "seed_shape": "Flattened"
+    },
+    {
+      "id": "species-calochortus-leichtlinii",
+      "scientific_name": "Calochortus leichtlinii",
+      "name": "Leichtlin's mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+        "https://itis.gov/servlet/SingleRpt/SingleRpt%3Bjsessionid%3D4101EF7AAD342DA010DC5D7D828493AA?search_topic=TSN&search_value=42854",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+        "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24"
+      ],
+      "evidence_note": "Research only. UC ANR cultivation guidance is regional; FNA species-specific flower description is preferred over the generalized guide text. No modeled values.",
+      "environment": {
+        "light": "Full sun",
+        "soil": "Sandy, well-drained",
+        "ph_range": null,
+        "water": "Suspend irrigation after foliage dies; resume in autumn",
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/life_cycle": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/name": {
+          "source_url": "https://itis.gov/servlet/SingleRpt/SingleRpt%3Bjsessionid%3D4101EF7AAD342DA010DC5D7D828493AA?search_topic=TSN&search_value=42854",
+          "source_name": "Integrated Taxonomic Information System",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/seed_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild stem height 20–60 cm; UC ANR reports a cultivated maximum of 2 ft, retained in pending research because the schema uses a two-ended range."
+        },
+        "/fruit_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Converted from 3–6 cm."
+        },
+        "/environment/light": {
+          "source_url": "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24",
+          "source_name": "University of California Agriculture and Natural Resources",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Regional cultivation guidance; not a quantitative species-wide threshold."
+        },
+        "/environment/soil": {
+          "source_url": "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24",
+          "source_name": "University of California Agriculture and Natural Resources",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Regional cultivation guidance; not a quantitative species-wide threshold."
+        },
+        "/environment/water": {
+          "source_url": "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24",
+          "source_name": "University of California Agriculture and Natural Resources",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Regional cultivation guidance; not a quantitative species-wide threshold."
+        }
+      },
+      "family": "Liliaceae",
+      "native_range": "California, Nevada, Oregon",
+      "life_cycle": "Perennial",
+      "habit": "Bulbous geophyte",
+      "branching_pattern": "Unbranched",
+      "leaf_arrangement": "Basal leaf documented",
+      "leaf_shape": "Linear",
+      "flower_color": "White to smoky blue, sometimes pink-tinged, with a dark red to black petal spot",
+      "flower_shape": "Upright open bell",
+      "flowering_season": "Late spring to late summer",
+      "fruit_type": "Upright, narrow capsule",
+      "fruit_length_m": [
+        0.03,
+        0.06
+      ],
+      "natural_habitat": "Gravelly openings, montane conifer forests and open chaparral; 1300–4000 m",
+      "size_note": "Wild stem height 20–60 cm; cultivated maximum reported separately in pending research.",
+      "seed_shape": "Flattened, inflated"
     }
   ]
 }

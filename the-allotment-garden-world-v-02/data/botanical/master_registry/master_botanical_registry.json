@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1066,
-  "unique_id_count": 1048,
+  "source_record_rows": 1067,
+  "unique_id_count": 1049,
   "records": [
     {
       "plant_id": "apple",
@@ -46319,6 +46319,54 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only. Wild height, regional bloom window, and rainfall-dependent dormancy preserved in pending research. No modeled values."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-leichtlinii",
+      "name": "Leichtlin's mariposa lily",
+      "scientific_name": "Calochortus leichtlinii",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+        "https://itis.gov/servlet/SingleRpt/SingleRpt%3Bjsessionid%3D4101EF7AAD342DA010DC5D7D828493AA?search_topic=TSN&search_value=42854",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+        "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. Wild dimensions and regional cultivation guidance documented; no modeled values."
       }
     }
   ]
