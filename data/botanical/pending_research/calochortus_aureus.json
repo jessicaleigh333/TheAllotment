@@ -1,0 +1,222 @@
+{
+  "scientific_name": "Calochortus aureus",
+  "accessed": "2026-12-17",
+  "integration_status": "archived_unmatched",
+  "id_match_verified": false,
+  "modeled_values": {},
+  "fields": {
+    "scientific_name": {
+      "value": "Calochortus aureus S.Watson",
+      "source": "https://powo.science.kew.org/taxon/532377-1",
+      "verification": "source_supported"
+    },
+    "common_name": {
+      "value": "golden mariposa lily",
+      "source": "https://itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=42836&source=to_print",
+      "verification": "source_supported"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source": "https://powo.science.kew.org/taxon/532377-1",
+      "verification": "source_supported"
+    },
+    "taxonomic_synonyms": {
+      "value": [
+        "Calochortus nuttallii var. aureus (S.Watson) Ownbey"
+      ],
+      "source": "https://powo.science.kew.org/taxon/532377-1",
+      "verification": "source_supported"
+    },
+    "growth_habit": {
+      "value": "bulbous geophyte",
+      "source": "https://powo.science.kew.org/taxon/532377-1",
+      "verification": "source_supported"
+    },
+    "native_range": {
+      "value": [
+        "Arizona",
+        "Colorado",
+        "New Mexico",
+        "Utah"
+      ],
+      "source": "https://powo.science.kew.org/taxon/532377-1",
+      "verification": "source_supported",
+      "context": "Kew checklist; FNA and USDA GRIN omit Colorado"
+    },
+    "bulb_coat": {
+      "value": "membranous when present",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "stem_height": {
+      "value": [
+        10,
+        30
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported",
+      "context": "wild flora description, not cultivated mature size"
+    },
+    "stem_branching": {
+      "value": "generally unbranched",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "stem_twisting": {
+      "value": "typically straight",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "leaf_arrangement": {
+      "value": "basal",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "leaf_shape": {
+      "value": "linear",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "basal_leaf_length": {
+      "value": [
+        10,
+        20
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "leaf_phenology": {
+      "value": "basal foliage senesces around flowering",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "inflorescence_form": {
+      "value": "upright, roughly umbel-like cluster",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "flower_count": {
+      "value": [
+        1,
+        4
+      ],
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "bract_length": {
+      "value": [
+        1,
+        6
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "flower_orientation": {
+      "value": "upright",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "flower_form": {
+      "value": "open bell",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "flower_color": {
+      "value": "lemon yellow with maroon marks above glands",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "petal_shape": {
+      "value": "broadly inverse-egg-shaped, wedge-shaped base",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "petal_length": {
+      "value": [
+        3,
+        3.5
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "sepal_length": {
+      "value": [
+        1,
+        4
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "sepal_shape": {
+      "value": "broad lance shape, tapering tip",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "petal_gland": {
+      "value": "round recessed gland with fringed rim and dense short hairs",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "flowering_season": {
+      "value": "late spring to mid summer",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported",
+      "context": "wild range"
+    },
+    "fruit_type": {
+      "value": "upright three-angled narrow capsule with tapered tip",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "fruit_length": {
+      "value": [
+        2.5,
+        5
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "fruit_color": {
+      "value": "pale tan to pale brown",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "seed_color": {
+      "value": "pale yellow",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "seed_shape": {
+      "value": "flattened",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported"
+    },
+    "habitat_soil": {
+      "value": "dry sandy to clayey ground",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported",
+      "context": "wild habitat, not irrigation or garden substrate prescription"
+    },
+    "native_elevation": {
+      "value": [
+        1200,
+        2000
+      ],
+      "unit": "m",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+      "verification": "source_supported",
+      "context": "FNA documented range"
+    }
+  },
+  "notes": [
+    "Cultivated mature height/spread, species-specific light and irrigation remain unknown. No genus-level defaults promoted to species facts.",
+    "FNA description corroborated by World Flora Online https://www.worldfloraonline.org/taxon/wfo-0000762664."
+  ]
+}
