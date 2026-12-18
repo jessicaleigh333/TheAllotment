@@ -1,0 +1,370 @@
+{
+  "scientific_name": "Calochortus nitidus",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "candidate_fields": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus nitidus Douglas",
+      "source_url": "https://powo.science.kew.org/taxon/532445-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "common_name",
+      "value": "Broadfruit mariposa lily",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CANI",
+      "verification": "source_verified"
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/532445-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Cyclobothra nitida (Douglas) Kunth"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/532445-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "historical_name_or_misapplication",
+      "value": "Calochortus pavonaceus Fern.",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified",
+      "scope": "Burke lists under synonyms and misapplications; not a Kew accepted synonym"
+    },
+    {
+      "field": "excluded_homonym",
+      "value": "Calochortus nitidus Torr.",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532444-1",
+      "verification": "source_verified",
+      "scope": "Later illegitimate homonym belongs to Calochortus monophyllus, not this species"
+    },
+    {
+      "field": "habit",
+      "value": "Perennial herb with a deep underground bulb",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_range",
+      "value": "Southeastern Washington to Idaho",
+      "source_url": "https://powo.science.kew.org/taxon/532445-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_range",
+      "value": "Washington, Idaho and northeastern Oregon",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified",
+      "scope": "Regional flora differs from Kew"
+    },
+    {
+      "field": "stem_height",
+      "value": {
+        "min": 20,
+        "max": 40
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified",
+      "unit": "cm",
+      "scope": "Wild stems; converted from dm"
+    },
+    {
+      "field": "stem_form",
+      "value": "Straight and upright",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "branching",
+      "value": "Unbranched",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "bulblets",
+      "value": "Rare",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Usually persistent basal leaf with one smaller leaf near mid-stem",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear; flat initially, narrowing at both ends, margins rolling inward",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": {
+        "min": 10,
+        "max": 30
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "basal_leaf_width",
+      "value": {
+        "min": 10,
+        "max": 25
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified",
+      "unit": "mm"
+    },
+    {
+      "field": "leaf_venation",
+      "value": "Parallel",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CANI",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_margin",
+      "value": "Entire",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CANI",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_complexity",
+      "value": "Simple",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CANI",
+      "verification": "source_verified"
+    },
+    {
+      "field": "inflorescence",
+      "value": "Approximately umbel-shaped",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_count",
+      "value": {
+        "min": 1,
+        "max": 4
+      },
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified",
+      "unit": "flowers per inflorescence"
+    },
+    {
+      "field": "flower_color",
+      "value": "Lavender-purple",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_markings",
+      "value": "Dark purple crescent above nectar gland on inner petal",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_orientation",
+      "value": "Upright",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_form",
+      "value": "Open bell",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_count",
+      "value": 3,
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified",
+      "unit": "petals"
+    },
+    {
+      "field": "petal_shape",
+      "value": "Obovate or oblanceolate with wedge-like base",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_surface",
+      "value": "Sparse long curved hairs above gland; lateral edge may be fringed",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "nectary_shape",
+      "value": "Triangular to crescent-like, shallowly depressed",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "nectary_surface",
+      "value": "Short stout hairs with a fringed membrane at lower edge",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "sepal_count",
+      "value": 3,
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified",
+      "unit": "sepals"
+    },
+    {
+      "field": "sepal_shape",
+      "value": "Ovate to lanceolate, pointed",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "stamen_count",
+      "value": 6,
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified",
+      "unit": "stamens"
+    },
+    {
+      "field": "anther_length",
+      "value": {
+        "min": 6,
+        "max": 10
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified",
+      "unit": "mm"
+    },
+    {
+      "field": "flowering_season",
+      "value": "Summer",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flowering_months",
+      "value": [
+        6,
+        7
+      ],
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified",
+      "unit": "calendar month",
+      "scope": "Washington regional flora"
+    },
+    {
+      "field": "flowering_months",
+      "value": [
+        6,
+        7,
+        8
+      ],
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CANI",
+      "verification": "source_verified",
+      "unit": "calendar month",
+      "scope": "Wildflower Center listing"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Capsule",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CANI",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_shape",
+      "value": "Broadly elliptical to almost spherical, three wings",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_orientation",
+      "value": "Upright",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_color",
+      "value": "Pale beige",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "chromosome_count",
+      "value": 40,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified",
+      "unit": "2n"
+    },
+    {
+      "field": "natural_habitat",
+      "value": "Low-elevation meadows alongside streams",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified"
+    },
+    {
+      "field": "natural_elevation",
+      "value": {
+        "min": 700,
+        "max": 900
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+      "verification": "source_verified",
+      "unit": "m",
+      "scope": "FNA habitat range"
+    },
+    {
+      "field": "natural_soil",
+      "value": "Wind-deposited silt (loess) and alluvial deposits",
+      "source_url": "https://www.dnr.wa.gov/publications/amp_nh_cani.pdf",
+      "verification": "source_verified",
+      "scope": "Wild Washington sites, not cultivation advice"
+    },
+    {
+      "field": "natural_moisture",
+      "value": "Grasslands including moist depressions between hills",
+      "source_url": "https://www.dnr.wa.gov/publications/amp_nh_cani.pdf",
+      "verification": "source_verified",
+      "scope": "Wild habitat, not watering requirement"
+    },
+    {
+      "field": "natural_light",
+      "value": "Open grassland and open woodland edges",
+      "source_url": "https://www.dnr.wa.gov/publications/amp_nh_cani.pdf",
+      "verification": "source_verified",
+      "scope": "Habitat description only; no cultivation recommendation"
+    },
+    {
+      "field": "pollinators",
+      "value": [
+        "Bees",
+        "Beetles"
+      ],
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "conservation_status",
+      "value": "Endangered in Washington",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "conservation_rank",
+      "value": "G3; Idaho S3",
+      "source_url": "https://idfg.idaho.gov/species/taxa/43237",
+      "verification": "source_verified"
+    }
+  ],
+  "notes": [
+    "Author-aware matching required: Douglas versus Torr. Unknown cultivated spread, light, irrigation and soil requirements intentionally omitted. Washington DNR PDF text was retrieved; page screenshot unavailable."
+  ]
+}
