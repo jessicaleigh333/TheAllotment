@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "purpose": "Catalog render jobs only; no approved scientific or simulation changes",
   "checkpoint": {
-    "last_batch": "2026-12-17: art:7827587816:prunus_x_yedoensis_akebono:root-pose-identity-v1",
+    "last_batch": "2026-12-15-cucurbits-002",
     "completed_spec_ids": [
       "rose-rosa-mundi",
       "rose-old-blush",
@@ -39,8 +39,7 @@
       "starter_peppers_shishito",
       "starter_cucurbits_marketmore_76_cucumber",
       "starter_cucurbits_lemon_cucumber",
-      "starter_cucurbits_black_beauty_zucchini",
-      "art:7827587816:prunus_x_yedoensis_akebono:root-pose-identity-v1"
+      "starter_cucurbits_black_beauty_zucchini"
     ],
     "next_action": "Continue starter_named_varieties_batch_001; skip queued IDs and verify cultivar-specific sources.",
     "engine_handoffs": [
