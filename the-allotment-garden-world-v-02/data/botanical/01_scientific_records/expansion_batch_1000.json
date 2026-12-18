@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 207,
+  "record_count": 208,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -43758,6 +43758,197 @@
       ],
       "seed_note": "Flat seeds",
       "size_note": "Wild stem length 30–60 cm; not cultivated mature dimensions."
+    },
+    {
+      "id": "species-calochortus-dunnii",
+      "scientific_name": "Calochortus dunnii",
+      "name": "Dunn's mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/42580-2",
+        "https://www.fws.gov/taxonomic-tree/16969",
+        "https://science.sandiegozoo.org/science-blog/rare-plant-seed-collections-san-diego-county",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+        "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_dunnii",
+        "https://rareplants.cnps.org/Plants/Details/115"
+      ],
+      "evidence_note": "Research only; no runtime calibration. Flowering seasons differ across sources; both retained. Cultivation guidance is descriptive, and garden mature dimensions are not established. Rare in California; no wild collecting guidance.",
+      "environment": {
+        "light": "partial shade",
+        "soil": "well draining",
+        "ph_range": null,
+        "water": "dry in summer; cease irrigation when foliage browns",
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/42580-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "accepted"
+        },
+        "/name": {
+          "source_url": "https://www.fws.gov/taxonomic-tree/16969",
+          "source_name": "US Fish and Wildlife Service",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "US government"
+        },
+        "/environment/light": {
+          "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_dunnii",
+          "source_name": "Theodore Payne Foundation native plant database",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "cultivation guidance"
+        },
+        "/environment/soil": {
+          "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_dunnii",
+          "source_name": "Theodore Payne Foundation native plant database",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "cultivation guidance"
+        },
+        "/environment/water": {
+          "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_dunnii",
+          "source_name": "Theodore Payne Foundation native plant database",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "cultivation guidance"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/42580-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "taxonomy"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/42580-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "homotypic synonym"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/42580-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "native"
+        },
+        "/habit": {
+          "source_url": "https://science.sandiegozoo.org/science-blog/rare-plant-seed-collections-san-diego-county",
+          "source_name": "San Diego Zoo Wildlife Alliance",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "field conservation program"
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild"
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild basal leaf length, converted from cm to m."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild"
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "wild"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild capsule length, converted from cm to m."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "FNA flower form and orientation."
+        },
+        "/flowering_season": {
+          "source_url": "https://rareplants.cnps.org/Plants/Details/115",
+          "source_name": "California Native Plant Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "California inventory; FNA reports midsummer: https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465"
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild height; separate garden observation: https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_dunnii"
+        }
+      },
+      "family": "Liliaceae",
+      "scientific_synonyms": [
+        "Calochortus palmeri var. dunnii"
+      ],
+      "native_range": "southwestern California and northern Baja California",
+      "habit": "perennial geophyte with seasonal dieback",
+      "branching_pattern": "thin stems, commonly branched, generally straight",
+      "leaf_arrangement": "basal foliage",
+      "leaf_shape": "narrow, tapering blade with longitudinal channel",
+      "leaf_length_m": [
+        0.1,
+        0.2
+      ],
+      "flower_color": "white, often pink tinted; reddish-brown markings beyond nectar gland",
+      "flower_shape": "Upright open bell",
+      "flowering_season": "April–June (occasionally February) in California; FNA describes midsummer.",
+      "fruit_type": "upright narrow capsule with angular cross-section",
+      "fruit_length_m": [
+        0.02,
+        0.03
+      ],
+      "size_note": "Wild stem height 20–60 cm; Theodore Payne lists 2 ft garden height without maturity specification."
     }
   ]
 }
