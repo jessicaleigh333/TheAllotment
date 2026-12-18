@@ -10571,6 +10571,250 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7855799931",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7855799931",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Whole-tree and macro adaptive exact-rational tangent conditioning diagnostics; distinguish unresolved from observed defects, preserve previous checkpoints.",
+        "pending": [
+          "canonical registry match",
+          "actual serialized controls and coverage receipts",
+          "calibrated minima",
+          "normal-map and seam parity",
+          "render and owner review"
+        ],
+        "checkpoint_key": "art:7855799931:prunus_x_yedoensis_akebono:adaptive-rational-tangent-conditioning-v1",
+        "art_spec_comment_id": "7856096345",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7856096345",
+        "candidate_spec": {
+          "key": "art:7855799931:prunus_x_yedoensis_akebono:adaptive-rational-tangent-conditioning-v1",
+          "engine_comment_id": 7855799931,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7855799931",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "adaptive-rational-tangent-conditioning-v1",
+          "canonical_id": null,
+          "registry_status": "Unverified; Daybreak and Amerika aliases only; preserve existing records",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7854602205,
+            7854496768,
+            7855012261,
+            7853395539
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar spreading deciduous habit approximately 8 m height and width, soft pink single flowers with alternative double/semi-double descriptions."
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "Cultivar pink buds and mature white flowers with pink tint."
+            },
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Hybrid-level petals broadly elliptic to obovate, pink or white, 13–15 mm long, pre-leaf bloom; 2–6 flowers per inflorescence."
+            }
+          ],
+          "documented_parameters": {
+            "cultivar_habit": "Spreading deciduous",
+            "cultivar_bud_color": "pink",
+            "cultivar_mature_color": "white with pink tint",
+            "hybrid_petal_length_mm": [
+              13,
+              15
+            ],
+            "hybrid_inflorescence_flower_count": [
+              2,
+              6
+            ],
+            "cultivar_petal_width_mm": null,
+            "cultivar_microstructure": null
+          },
+          "modeled_parameters": {
+            "tree_height_m": 8,
+            "tree_spread_m": 8,
+            "petals_per_fixture": 5,
+            "petal_length_m": 0.014,
+            "petal_width_m": 0.011,
+            "cup_m": 0.001,
+            "notch_fraction": 0.08,
+            "opening_pose_samples": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "lod_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "alpha_samples": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "alpha_meaning": "LOD geometry interpolation, not growth time; hold pose fixed per trial",
+            "chart_policy": "Fixed UV and matched fine indexed topology, split mirrored and underside charts",
+            "offline_depth_trials": [
+              0,
+              4,
+              8,
+              10
+            ],
+            "max_depth": 10,
+            "thresholds": {
+              "normal_m2": null,
+              "projected_u_m": null,
+              "v_m": null,
+              "signed_cosine": null
+            },
+            "threshold_policy": "Positive calibrated minima, cosine <1, exact serialized values and units; null blocks certification; synthetic fixture values not production minima. LOD5 offline only."
+          },
+          "existing_evidence": {
+            "engine_reported": "Upstream reports eight executed Python assertions, synthetic adaptive case unresolved at depth 0 then 30 certified leaves/59 visited nodes; mirror, zero vectors, wrong sign and invalid policy included. Not independently rerun.",
+            "godot_compiled": false,
+            "actual_mesh_validated": false,
+            "rendered": false,
+            "performance_tested": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "sRGB PNG beauty; separate unlit categorical diagnostic PNG and exact rational JSON sidecar",
+            "whole_camera": {
+              "projection": "orthographic",
+              "span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 15,
+              "target": "Full flowering crown and trunk"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "span_m": 0.024,
+              "target": "Same petal and attachment",
+              "views": [
+                "upper face normal",
+                "70 degree grazing",
+                "lower face"
+              ],
+              "locked_exposure": true
+            },
+            "lighting": {
+              "key": "large diffuse neutral 5500 K upper left",
+              "fill": "2:1 key/fill",
+              "background": "neutral gray",
+              "diagnostic": "unlit; no DOF or motion blur"
+            },
+            "shots": [
+              {
+                "filename": "prunus_x_yedoensis_akebono_7855799931_whole_r1.png",
+                "view": "Full tree beauty context"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7855799931_macro_alpha000_upper_r1.png",
+                "view": "Endpoint upper face"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7855799931_macro_alpha050_upper_r1.png",
+                "view": "Mid-blend upper face"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7855799931_macro_alpha100_upper_r1.png",
+                "view": "Other endpoint"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7855799931_macro_alpha050_grazing_r1.png",
+                "view": "Highlight and normal texture inspection"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7855799931_macro_alpha050_lower_r1.png",
+                "view": "Independent lower chart"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7855799931_macro_adaptive_depth000_r1.png",
+                "view": "Unresolved intervals at depth zero, actual status only"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7855799931_macro_adaptive_depth008_r1.png",
+                "view": "Adaptive interval coverage and unresolved mask"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7855799931_macro_mirrored_chart_r1.png",
+                "view": "Mirrored normal-map orientation diagnostic"
+              }
+            ],
+            "output_pattern": "prunus_x_yedoensis_akebono_7855799931_lod{from}-{to}_pose{pose}_alpha{alpha}_{view}_r1.png",
+            "sidecar_pattern": "prunus_x_yedoensis_akebono_7855799931_lod{from}-{to}_pose{pose}_chart{chart}_conditioning_r1.json"
+          },
+          "validation": {
+            "gates": [
+              "Retain exact serialized q quadratic and U,V linear Bernstein controls and expected sign per vertex/chart; hash source controls, serialization format, pose, topology, UV, material and engine revision; never mix certificates from different input sets.",
+              "For each synchronous dyadic interval, record L minimum signed quartic coefficient and Q,A,B squared norm maxima; require L>0 and positive maxima, then L²>=n²AB, p²QB, b²QA, c²QAB. Verify complete non-overlapping leaf coverage of [0,1] for any certified result. Report exact rational strings, depths, visited nodes, unresolved interval, and calibrated minima with units.",
+              "Upstream candidate returns only counts on success and first unresolved interval on failure; full coverage sidecar is a proposed offline inspection requirement, not currently emitted. Do not fabricate missing per-leaf data; mark unavailable and keep review pending.",
+              "Use synthetic ordinary/mirrored cases, near-parallel V, tiny projected U, zero interior, wrong sign, invalid/NaN and depth exhaustion; compare depth 0 vs 8. Then use actual petal LOD pairs at each fixed pose. Do not treat sample passes as continuous proofs.",
+              "Diagnostic legend: certified serialized controls green, unresolved amber, invalid gray; distinguish observed visual failure independently. Inspect seam parity, bake convention, lower faces, silhouettes and grazing highlights at fixed camera/material; no auto approval."
+            ],
+            "limits": [
+              "Exact rational certificate applies only to represented controls, not pre-serialization coefficient error, downstream engine floating-point arithmetic or shader behavior.",
+              "Depth 10 allows up to 2047 nodes per vertex; rational bit complexity unbounded by depth alone; trusted offline inputs only, no gameplay deployment without separate evaluation.",
+              "Noncertification is inconclusive, not proof of physical petal collapse. No collision, texture, MikkTSpace, seam or performance guarantee."
+            ]
+          },
+          "texture_geometry_gaps": [
+            "True petal thickness, width distribution, vein relief, translucency, roughness and cultivar-specific microstructure unverified.",
+            "Actual mesh/controls, serialization precision, complete leaf receipts, renderer output and normal map bake compatibility unavailable."
+          ],
+          "provenance": {
+            "asset_origin": "Original procedural candidate; factual sources only, no imported photos",
+            "record_required": [
+              "source URL/scope/access date",
+              "generator and oracle revisions, organ/vertex/chart IDs, input/serialization/mesh hashes",
+              "material/texture hashes and licenses",
+              "camera, scale, crop, zoom, resolution, renderer settings",
+              "exact rational sidecar, reviewer and owner decision"
+            ],
+            "zoom": "Native 1:1 inspection; no invented upscaled or measured microscopic detail",
+            "community": "Private contribution review; owner approval required, no auto-publication; scientific data preserved separately."
+          },
+          "review": {
+            "botanical": "source checked; cultivar microscopic detail pending",
+            "engine": "candidate with upstream synthetic test report only",
+            "art": "pending",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
