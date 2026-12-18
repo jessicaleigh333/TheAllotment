@@ -7078,6 +7078,291 @@
           },
           "limits": "No rendering, tests, engine code, scientific record modifications, paid APIs, purchases or merges."
         }
+      },
+      {
+        "comment_id": "7835790230",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7835790230",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Bind actual static shared-strand base geometry to capsule audit snapshot; preserve separate visual asset provenance and whole-tree, macro and diagnostic masters. No canonical job created.",
+        "pending": [
+          "Cultivar-specific microscopy and hair shape/density/color absent.",
+          "Actual shared mesh, caps, surface triangle topology, root/pose manifests, UVs, material and texture hashes, shader displacement, wind and zoom performance unverified.",
+          "Flower-form discrepancy and sparse inner sepal coverage unresolved.",
+          "Trusted receipt adapter, frozen manifest digest and execution provenance not implemented or verified; all window examples are synthetic.",
+          "Actual mesh digest adapter, immutable input enforcement and trusted receipt execution are unverified. A mutable row list can invalidate its cached digest; a fabricated matching receipt remains possible without a trusted adapter.",
+          "Actual mesh adapter not implemented or tested; digest does not include normals, UVs, materials, LOD buffers, shader or animated state. Identical base digest can correspond to visually different assets; separate asset manifest required."
+        ],
+        "checkpoint_key": "art:7835790230:prunus_x_yedoensis_akebono:actual-mesh-digest-v1",
+        "art_spec_comment_id": "7836069163",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7836069163",
+        "candidate_spec": {
+          "key": "art:7835790230:prunus_x_yedoensis_akebono:actual-mesh-digest-v1",
+          "engine_comment_id": 7835790230,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases; no scientific record mutation.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7834374528,
+            7834747619,
+            7832977297,
+            7832012623,
+            7830765335,
+            7825259527
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species morphology and organ-specific pubescence, not cultivar micrometry."
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar spreading habit, soft pink single flower description with alternative reports."
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "Cultivar early flowering, fading pink, bark and variable flower form."
+            }
+          ],
+          "documented": {
+            "species": {
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "hypanthium_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ],
+              "petal_mm": [
+                13,
+                15
+              ],
+              "cluster_flowers": [
+                2,
+                6
+              ],
+              "hair_distribution": "Pedicels and exterior of tubular floral cup pubescent; sepals hairy outside and sparsely hairy inside; ovary glabrous.",
+              "phenology": "Flowers precede leaves."
+            },
+            "cultivar": "Deciduous spreading crown, pale pink flowers fading white; single, semi-double and double forms reported.",
+            "cultivar_hair_length_mm": null,
+            "cultivar_hair_diameter_mm": null,
+            "cultivar_hair_density": null,
+            "cultivar_shaft_curvature": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "Five-petal single preview; not definitive cultivar.",
+            "hair": {
+              "length_m": 0.0002,
+              "nominal_base_radius_m": 0.000006,
+              "radial_sides": 6,
+              "material": "Provisional translucent ivory, diffuse",
+              "counts": {
+                "cup": 128,
+                "pedicel": 96,
+                "outer_sepal_each": 32,
+                "inner_sepal_each": 0,
+                "ovary": 0
+              },
+              "inner_sepal_note": "Zero is incomplete preview, not absence.",
+              "lod": "Native full resolution, immutable stable root IDs; nested 25/50/100% subsets only after full audit."
+            },
+            "capsule_witness": {
+              "frame": "Common tightly rebased metric frame; independent finite root/tip/radius snapshot plus actual affine instance transforms and mesh revision.",
+              "candidate_envelope_radius_m": 0.0000062,
+              "margin_m": 1e-7,
+              "policy": "Candidate radius leaves 0.2 micrometer slack over nominal straight base radius; cap overhang or nonuniform scale can invalidate it. Never silently inflate radius; review and re-run both radius and pair clearance on identical snapshot.",
+              "max_slots": 4096,
+              "max_shared_vertices": 4096,
+              "max_surfaces": 64,
+              "max_vertex_checks": 2000000,
+              "max_vertices_at_4096_slots": 488,
+              "max_endpoint_or_vertex_distance_m": 0.1,
+              "min_axis_length_m": 1e-8,
+              "diagnostic": "Cyan capsule, amber near boundary, magenta offending vertex; show slot/stable ID/surface/vertex, measured distance and required radius. A fail-fast result is incomplete, not a list of all defects."
+            },
+            "window_coverage": {
+              "scope": "One shared mesh per group; frozen independently ordered full-resolution instance manifest",
+              "max_slots": 4096,
+              "max_stored_vertices": 4096,
+              "max_checks_per_window": 2000000,
+              "window_rule": "Half-open contiguous ranges; capacity=floor(2000000/stored_vertices); exact ordered receipts with integer begin,end,required,checked and ok=true",
+              "synthetic_cases": [
+                {
+                  "slots": 4096,
+                  "vertices": 488,
+                  "windows": 1,
+                  "total_checks": 1998848
+                },
+                {
+                  "slots": 4096,
+                  "vertices": 489,
+                  "windows": [
+                    [
+                      0,
+                      4089
+                    ],
+                    [
+                      4089,
+                      4096
+                    ]
+                  ],
+                  "checks": [
+                    1999521,
+                    3423
+                  ],
+                  "total_checks": 2002944
+                },
+                {
+                  "slots": 4096,
+                  "vertices": 4096,
+                  "windows": 9,
+                  "total_checks": 16777216
+                }
+              ],
+              "diagnostic": "Cyan first window, amber last window, magenta missing or failed stable ID; overlay only. Render no proof of execution."
+            },
+            "snapshot_binding": {
+              "scope": "One frozen full-resolution mesh group, independently ordered stable-ID rows [stable_id, Transform3D, root, tip, radius_m]",
+              "hash": "SHA-256 of Godot var_to_bytes arrays; same build only; record build and serialization revision",
+              "snapshot_fields": [
+                "capsule_snapshot_v1",
+                "group_id",
+                "actual_mesh_digest",
+                "policy_revision",
+                "margin_m",
+                "ordered_rows"
+              ],
+              "window_fields": [
+                "capsule_window_v1",
+                "snapshot_digest",
+                "begin",
+                "end",
+                "ordered_slice_rows"
+              ],
+              "policy": "Digest must cover actual stored vertices, indices, primitive types and surface order; separately bind unit frame, engine/auditor build, policy limits, geometry and parent transforms. Rebuild before and after trusted invocation; reject any mutation, never trust provided hash alone.",
+              "diagnostic": "Cyan matching receipt; magenta stale or wrong snapshot; amber incomplete audit. Overlay only, not biological color."
+            },
+            "actual_mesh_digest": {
+              "scope": "Actual CPU-readable static full-resolution shared strand mesh, CylinderMesh or triangle ArrayMesh only; offline main thread",
+              "algorithm": "SHA-256 of same-build var_to_bytes([static_strand_base_geometry_v1, ordered_surface_rows])",
+              "surface_row": [
+                "surface_index",
+                "primitive_type",
+                "indexed_flag",
+                "ordered_packed_vertices",
+                "ordered_packed_indices"
+              ],
+              "limits": {
+                "surfaces": 64,
+                "stored_vertices": 4096,
+                "triangle_elements": 65536
+              },
+              "reject": [
+                "unsupported resource or primitive",
+                "empty or nonfinite vertices",
+                "bad index type or bounds",
+                "non-triangle element count",
+                "blend shapes",
+                "skin channels",
+                "budget overflow"
+              ],
+              "policy": "Independently capture actual mesh before and after each trusted audit; freeze resource and transforms; bind digest and actual stored vertex count into snapshot and window planner. Never substitute filename, generator settings, quantized preview, or supplied digest. Separate topology validity and capsule clearance. Exclude alternate LOD, shader displacement, and animation from static witness.",
+              "diagnostic": "Cyan matching base geometry; magenta stale digest; amber unsupported/uninspected. Overlay only."
+            }
+          },
+          "shots": [
+            {
+              "file": "akebono_7835790230_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70mm equivalent three-quarter mature crown, 10% border",
+              "lighting": "5500K diffuse key/fill, neutral background",
+              "zoom": "Native master, no exaggerated hairs"
+            },
+            {
+              "file": "akebono_7835790230_strand_geometry_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 1mm horizontal field, oblique floral cup and stalk; 12mm context inset",
+              "lighting": "5500K diffuse key and grazing rim, fixed exposure, bloom off",
+              "zoom": "Native full geometry and calibrated scale bar; no diagnostic overlay"
+            },
+            {
+              "file": "akebono_7835790230_mesh_digest_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 0.3mm horizontal field per panel, same strand pose; six vs eight radial sides, winding reversal, tiny vertex edit, label ordered surface/vertex/index counts and short digest",
+              "lighting": "Fixed neutral diffuse; wireframe and diagnostic pass separate",
+              "zoom": "Synthetic expected comparisons explicitly marked unexecuted; no interpolation"
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue #7835790230 proposed adapter and unexecuted fixtures only; no integrated or tested features verified.",
+            "required": [
+              "Reconcile independent organ and stable-ID counts, root/tip/radius witnesses, parent transforms, actual mesh arrays, indices, surface topology and ordered group IDs. Snapshot must be independently rebuilt from actual inputs; reject duplicate IDs, missing groups and invalid values. Record exact Godot build and auditor revision; hashes not portable across versions by assumption.",
+              "Proposed fixture: two slots hair_a and hair_b, synthetic mesh digest a repeated 64 times, cup group, radius-v1 policy, margin 1e-7 m. Receipt for [0,1) matches unchanged snapshot; wrong range, reversed rows, changed second radius 6 to 7 micrometers (outside slice), mesh digest b repeated 64 times, or duplicate ID must fail. Fake mesh digest is fixture only, not asset provenance.",
+              "Also test modified actual mesh with unchanged supplied digest, changed pose, group, policy, margin, invalid range/NaN, missing digests, final-window failure and mutable returned snapshot rows. Keep input private; prevent mutation during audit, rebuild from actual inputs before and after each invocation, reject any mismatch. Digest binding is not a signature, trusted execution proof or validation of geometry.",
+              "Apply prior exact ordered half-open coverage gate #7832977297 and radius auditor #7832012623; require ok and checked=required for every trusted receipt plus independent totals. At 4096 slots and 489 vertices two windows [0,4089), [4089,4096) with 1999521 and 3423 checks; 4096 vertices requires nine windows. Hash matching does not substitute for audit success.",
+              "Run full cross-group/cross-window shaft clearance #7830765335 on identical frozen manifest after all radius windows; retain independent base contact, triangle topology, curved/animated geometry, shader displacement, LOD and visual checks. If limits exceeded or completeness uncertain, block approval. Offline only.",
+              "Actual mesh digest fixtures: six-sided cone repeated capture should match; changing to eight sides should differ. On synthetic triangle reverse indices [0,1,2] to [0,2,1] and expect mismatch; sub-10 micrometer vertex edit, reordered distinct surfaces, cap change and indexed/unindexed change must invalidate digest if actual arrays differ. Reject empty mesh, non-triangle primitive, bad indices, skin/blend shape, invalid/nonfinite or excessive arrays. Verify installed Godot accessor behavior and CylinderMesh triangle assumption. These are expected tests only.",
+              "Fingerprint is not topology validity, material identity, proof of audit execution or visible animated mesh parity. In particular a flipped winding or degenerate triangle may hash successfully; require independent topology and normal/winding checks, material/UV/normal/texture provenance, no alternative LOD or shader displacement in audited pass, and separate deformed-pose validation. Same-build serialization only; record engine/build and schema revision."
+            ]
+          },
+          "gaps": [
+            "Cultivar-specific microscopy and hair shape/density/color absent.",
+            "Actual shared mesh, caps, surface triangle topology, root/pose manifests, UVs, material and texture hashes, shader displacement, wind and zoom performance unverified.",
+            "Flower-form discrepancy and sparse inner sepal coverage unresolved.",
+            "Trusted receipt adapter, frozen manifest digest and execution provenance not implemented or verified; all window examples are synthetic.",
+            "Actual mesh digest adapter, immutable input enforcement and trusted receipt execution are unverified. A mutable row list can invalidate its cached digest; a fabricated matching receipt remains possible without a trusted adapter.",
+            "Actual mesh adapter not implemented or tested; digest does not include normals, UVs, materials, LOD buffers, shader or animated state. Identical base digest can correspond to visually different assets; separate asset manifest required."
+          ],
+          "provenance": {
+            "asset_origin": "Planned original procedural artwork",
+            "source_photos": "Reference only; verify reuse rights",
+            "mesh_hash": null,
+            "pose_hash": null,
+            "root_tip_radius_manifest_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "zoom_policy": "Native 4096 masters; record source URL, author/license, metric scale, projection and immutable asset/render revisions; no demonstrated zoom claim.",
+            "receipt_manifest_hash": null,
+            "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7835790230",
+            "snapshot_digest": null,
+            "window_digests": null,
+            "godot_build": null,
+            "base_geometry_digest": null,
+            "actual_surface_manifest": null,
+            "visual_asset_manifest_hash": null,
+            "digest_schema": "static_strand_base_geometry_v1"
+          },
+          "review": {
+            "owner": "pending",
+            "community": "Private submissions only; owner approval before any scientific or asset publication; no auto-publication.",
+            "publish": false
+          },
+          "limits": "No rendering, testing, engine code, scientific record changes, paid APIs, purchases or merges; candidate only."
+        }
       }
     ]
   },
