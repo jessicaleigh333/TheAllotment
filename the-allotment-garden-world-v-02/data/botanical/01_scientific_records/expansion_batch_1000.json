@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 214,
+  "record_count": 215,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -45021,6 +45021,167 @@
       "natural_habitat": "Dry, usually granite-derived soil in montane conifer forest, 1500–3000 m elevation",
       "size_note": "Wild stem height 20–50 cm; cultivated mature dimensions unknown.",
       "seed_shape": "Flat"
+    },
+    {
+      "id": "species-calochortus-kennedyi",
+      "scientific_name": "Calochortus kennedyi",
+      "name": "Desert mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532420-1",
+        "https://www.wildflower.org/plants/result.php?id_plant=CAKE",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77169589-1",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42606-2",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+        "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+        "https://www.desertmuseum.org/books/nhsd_liliaceae.php?print=y"
+      ],
+      "evidence_note": "Research only. Wild height and habitat are not cultivation targets. Regional flowering and multi-year dormancy are preserved in individual pending research. No modeled values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532420-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/name": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CAKE",
+          "source_name": "Lady Bird Johnson Wildflower Center, University of Texas at Austin",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532420-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532420-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/life_cycle": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CAKE",
+          "source_name": "Lady Bird Johnson Wildflower Center, University of Texas at Austin",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/habit": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CAKE",
+          "source_name": "Lady Bird Johnson Wildflower Center, University of Texas at Austin",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+          "source_name": "University of Arizona Cooperative Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flowering_season": {
+          "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+          "source_name": "University of Arizona Cooperative Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Regional Arizona bloom window."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Converted from cm."
+        },
+        "/natural_habitat": {
+          "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+          "source_name": "University of Arizona Cooperative Extension",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Observed habitat, not cultivation targets."
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild stem lengths, not garden mature dimensions."
+        },
+        "/seed_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        }
+      },
+      "family": "Liliaceae",
+      "native_range": "Eastern California to southwestern Texas and northern Mexico",
+      "life_cycle": "Perennial",
+      "habit": "Bulb-forming perennial herb",
+      "branching_pattern": "Generally unbranched; may twist",
+      "leaf_arrangement": "Basal and alternate",
+      "leaf_shape": "Linear, tapering",
+      "flower_color": "Orange, red or yellow; often dark marking near petal base",
+      "flower_shape": "Upright open bell",
+      "flowering_season": "March–June (regional Arizona observations)",
+      "fruit_type": "Upright angled, longitudinally striped capsule",
+      "fruit_length_m": [
+        0.04,
+        0.06
+      ],
+      "natural_habitat": "Open or shrubby flats and rocky desert slopes",
+      "size_note": "Wild stem length typically 10–20 cm, occasionally to 50 cm; cultivated mature dimensions unknown.",
+      "seed_shape": "Flattened"
     }
   ]
 }
