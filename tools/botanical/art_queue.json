@@ -6243,6 +6243,191 @@
           },
           "limits": "No rendering, tests, engine code, scientific record changes, paid APIs, purchases or merges."
         }
+      },
+      {
+        "comment_id": "7830765335",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7830765335",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Full-shaft microfilament clearance; whole-tree, shaft macro and diagnostic masters; no canonical job created.",
+        "pending": [
+          "Cultivar micrographs, quantitative hair geometry, density, curvature and pigmentation missing.",
+          "Actual shaft/cap meshes, radius envelope, root-to-organ finite base contact, eligible triangles, UVs, textures, AA, wind and runtime unverified.",
+          "Single/semi-double form discrepancy remains unresolved."
+        ],
+        "checkpoint_key": "art:7830765335:prunus_x_yedoensis_akebono:full-shaft-clearance-v1",
+        "art_spec_comment_id": "7831119856",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7831119856",
+        "candidate_spec": {
+          "key": "art:7830765335:prunus_x_yedoensis_akebono:full-shaft-clearance-v1",
+          "engine_comment_id": 7830765335,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases; do not create or modify scientific record.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7823894825,
+            7825259527,
+            7826451716,
+            7827587816,
+            7828765077,
+            7829705602,
+            7822465909
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species floral anatomy, not cultivar micro-measurements"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar crown, color, single form with alternate reports"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "Cultivar early flowering, gray lenticellate bark, fading color, variable flower form"
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "Semi-double cultivar report"
+            }
+          ],
+          "documented": {
+            "species": {
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "hypanthium_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ],
+              "petal_mm": [
+                13,
+                15
+              ],
+              "cluster_flowers": [
+                2,
+                6
+              ],
+              "hair_distribution": "Hairy stalks and outer tubular floral cup; outer sepal faces hairy, inner faces sparsely hairy; ovary hairless.",
+              "phenology": "Flowers precede leaves."
+            },
+            "cultivar": "Spreading deciduous crown, soft pink blossoms fading pale; sources differ on single/semi-double/double form.",
+            "cultivar_hair_length_mm": null,
+            "cultivar_hair_diameter_mm": null,
+            "cultivar_hair_density": null,
+            "cultivar_shaft_curvature": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "Five-petal single preview only; not definitive cultivar.",
+            "hair": {
+              "length_m": 0.0002,
+              "radius_m": 0.000006,
+              "radial_sides": 6,
+              "material": "Provisional matte translucent ivory",
+              "counts": {
+                "cup": 128,
+                "pedicel": 96,
+                "outer_sepal_each": 32,
+                "inner_sepal_each": 0,
+                "ovary": 0
+              },
+              "inner_sepal_note": "Zero is incomplete preview, not botanical absence.",
+              "lod": "Frozen roots and geometry; audit native full resolution before nested 25/50/100% prefix, no resampling."
+            },
+            "shaft_clearance": {
+              "frame": "Independent full-resolution root/tip/radius and stable ID manifests in common tightly rebased metric frame; include cross-organ pairs.",
+              "envelope": "Finite straight centerline plus radius enclosing entire transformed shaft including cap geometry. Independently verify every shaft vertex against envelope; curved geometry needs conservative bound or separate audit.",
+              "clearance_m": 0.000002,
+              "margin_m": 1e-7,
+              "fixture_policy": "Use zero clearance/margin for original regression fixtures, then rerun with production review policy. These are engineering choices, not botanical measurements.",
+              "max_roots": 4096,
+              "max_pairs": 8386560,
+              "max_examples": 32,
+              "max_endpoint_distance_m": 0.1,
+              "min_axis_length_m": 1e-8,
+              "cross_axis_cutoff": 0.001,
+              "diagnostic": "Cyan capsule envelopes, amber unresolved pair and red only independently confirmed intersection; display stable IDs, radii, policy threshold, separating bound type and checked/warning totals. Bound type requires separate instrumentation; helper does not return it."
+            }
+          },
+          "shots": [
+            {
+              "file": "akebono_7830765335_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter, 10% framing margin",
+              "lighting": "5500 K diffuse key, soft fill, neutral backdrop",
+              "zoom": "Native master, no enlarged hairs."
+            },
+            {
+              "file": "akebono_7830765335_full_shaft_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 1 mm horizontal field, oblique cup/stalk junction, separate side inset and 12 mm context",
+              "lighting": "5500 K diffuse key, grazing rim, fixed exposure, bloom off",
+              "zoom": "Native mesh and calibrated projection-derived scale bar; no upscaling."
+            },
+            {
+              "file": "akebono_7830765335_shaft_clearance_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 0.5 mm field per panel; plan and side views of crossing, separated, skew and near-parallel fixture pairs",
+              "lighting": "Neutral diffuse fixed exposure",
+              "zoom": "Debug separate from beauty; predicted results labeled unexecuted; same metric scale across panels."
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Candidate code in issue only; no compilation, execution, integration or render verified.",
+            "required": [
+              "With 6 micrometer radii and zero margins, perpendicular centerlines from (-100,0,0) to (100,0,0) and (0,-100,0) to (0,100,0) in micrometers have roots far apart but expected one shaft warning; move second shaft 30 micrometers along Z, expected clear. Reproduce exact skew diagonal fixture in handoff with overlapping centerline boxes and separated projections; expected clear. Test parallel separated/overlap, near-parallel cutoff, touching with binary-exact fixture, unequal radii and positive margin.",
+              "Verify 4096 shafts produce 8,386,560 pair checks, warning count not limited by 32 examples; malformed/short/nonfinite axes and oversized arrays fail closed. Empty/single valid arrays are not completeness evidence. Compare warning counts after permutation; retain stable ID mapping independently.",
+              "AABB/projection gaps are lower bounds in exact arithmetic only; floating point near boundary can misclassify. Rebase and use independent higher precision adjudication; default margin not a certificate. A warning means unresolved, not confirmed intersection. Never auto-delete, reposition or reject natural overlaps without review.",
+              "Check actual transformed full shaft and caps against enclosing radius. Nominal base radius alone is insufficient when bent, scaled or displaced. Curved/wind-deformed assets require fresh conservative envelopes or independent mesh audit; static clearance is not animation proof.",
+              "Offline only; cross-batch and cross-organ pairs must be covered, otherwise mark incomplete. Inspect both ok and clear; require independent root identity #7827587816, contact witness #7828765077, base clearance #7829705602, streaming containment #7826451716 and component parity #7822465909. Do not use low LOD or only displayed examples as evidence. No publication while review or coverage incomplete."
+            ]
+          },
+          "gaps": [
+            "Cultivar micrographs, quantitative hair geometry, density, curvature and pigmentation missing.",
+            "Actual shaft/cap meshes, radius envelope, root-to-organ finite base contact, eligible triangles, UVs, textures, AA, wind and runtime unverified.",
+            "Single/semi-double form discrepancy remains unresolved."
+          ],
+          "provenance": {
+            "asset_origin": "Planned original procedural artwork",
+            "source_photos": "Reference only; verify reuse rights",
+            "eligible_mesh_hash": null,
+            "root_manifest_hash": null,
+            "shaft_manifest_hash": null,
+            "pose_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "zoom_policy": "Native 4096 masters, separate diagnostics; preserve source URLs, author/license, metric scale, camera, immutable source/mesh/shaft/render revisions and hashes; no demonstrated zoom claim."
+          },
+          "review": {
+            "owner": "pending",
+            "community": "Private contribution submissions only; owner approves scientific and asset changes before publication, no auto-publication.",
+            "publish": false
+          },
+          "limits": "No rendering, tests, engine code, scientific record changes, paid APIs, purchases or merges."
+        }
       }
     ]
   },
