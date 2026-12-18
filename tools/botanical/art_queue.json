@@ -7731,6 +7731,242 @@
           },
           "limits": "No rendering, testing, engine code, scientific record changes, paid APIs, purchases or merges; candidate only."
         }
+      },
+      {
+        "comment_id": "7838355784",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7838355784",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Audit complete local floral region across all group and radius-window boundaries using bounded block unions; separate unique pairs from repeated evaluations and retain whole-tree, macro and diagnostic masters. No canonical job created.",
+        "pending": [
+          "Cultivar-specific hair micrometry, shape, density, inner-sepal coverage and flower form unresolved.",
+          "Actual mesh, caps, topology, transforms, UV, texture/materials, wind animation and zoom performance not verified.",
+          "No trusted execution, group-completeness proof or cross-region policy implementation verified; proposed adapter does not recheck source meshes. Receipt counts alone cannot prove correct input.",
+          "Whole tree and macro renders do not exist; no geometry or texture assets supplied."
+        ],
+        "checkpoint_key": "art:7838355784:prunus_x_yedoensis_akebono:cross-group-clearance-v1",
+        "art_spec_comment_id": "7838952964",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7838952964",
+        "candidate_spec": {
+          "key": "art:7838355784:prunus_x_yedoensis_akebono:cross-group-clearance-v1",
+          "engine_comment_id": 7838355784,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7838355784",
+          "revision": "cross-group-clearance-v1",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; Daybreak/Amerika aliases require reconciliation; no scientific record mutation.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7837432522,
+            7837138009,
+            7830765335,
+            7832977297,
+            7832012623,
+            7835790230
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species floral anatomy and organ-specific pubescence; not cultivar micrometry."
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar approximately 8 m tall and wide, spreading, soft pink blossoms; variable flower-form reports."
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "Cultivar spreading with age, pink fading white, flowers before leaves, single/semi-double/double reported, gray bark with lenticels."
+            }
+          ],
+          "documented": {
+            "species": {
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "hypanthium_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ],
+              "petal_mm": [
+                13,
+                15
+              ],
+              "cluster_flowers": [
+                2,
+                6
+              ],
+              "hair_distribution": "Pedicel and outer floral cup pubescent; outer sepal pubescent, inner sepal sparsely pubescent; ovary glabrous."
+            },
+            "cultivar": "Spreading deciduous crown, pale pink blossoms fading white before leaf emergence. Single and fuller flower forms reported.",
+            "cultivar_hair_length_mm": null,
+            "cultivar_hair_density": null,
+            "cultivar_hair_diameter_mm": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "Five-petal single preview only; not definitive cultivar.",
+            "hair": {
+              "length_m": 0.0002,
+              "nominal_base_radius_m": 0.000006,
+              "envelope_radius_m": 0.0000062,
+              "radial_sides": 6,
+              "material": "Provisional translucent ivory",
+              "counts": {
+                "cup": 128,
+                "pedicel": 96,
+                "outer_sepal_each": 32,
+                "inner_sepal_each": 0,
+                "ovary": 0
+              },
+              "inner_sepal_note": "Zero is an incomplete preview, not botanical absence.",
+              "lod": "Audit native full-resolution geometry before nested 25/50/100% subsets."
+            },
+            "clearance": {
+              "scope": "Static capsule conservative clearance only; one complete independently reconciled local floral region in common metric frame; never claim whole-tree coverage from one local region.",
+              "max_groups": 64,
+              "max_slots": 8192,
+              "max_block_size": 2048,
+              "max_blocks": 16,
+              "max_pair_evaluations": 64000000,
+              "clearance_m": 0,
+              "margin_m": 1e-7,
+              "max_endpoint_distance_from_origin_m": 0.1,
+              "min_axis_length_m": 1e-8,
+              "algorithm": "Flatten frozen ordered rows using (group_id,local_stable_id) composite identities; make contiguous blocks; for B=1 audit block alone; otherwise audit each unordered block union. Cross-block pairs once, within-block pairs B-1 times. Keep all radius-window boundaries irrelevant to clearance. Require exact per-job integer pair count, ok=true, clear=true, warning_count=0. Reject incomplete jobs or exceeded cap; no partial approval.",
+              "diagnostic": "Cyan separated capsules, amber conservative unresolved pair, magenta rejected pair; label both group/local IDs, job and gap. Separate overlay from beauty pass.",
+              "fixtures": [
+                {
+                  "groups": [
+                    "cup",
+                    "pedicel"
+                  ],
+                  "q_m": 0.0001220703125,
+                  "radius_m": 0.000003814697265625,
+                  "x_in_q": [
+                    0,
+                    2,
+                    4,
+                    6
+                  ],
+                  "axis": "Y",
+                  "length_in_q": 1,
+                  "margin_m": 0,
+                  "block_sizes": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "expected_jobs": [
+                    6,
+                    1,
+                    1
+                  ],
+                  "expected_evaluations": [
+                    6,
+                    6,
+                    6
+                  ],
+                  "unique_pairs": 6,
+                  "negative": "Move last pedicel x to zero; expect warning for cross-group pair even at block size 1."
+                },
+                {
+                  "slots": 6,
+                  "block_size": 2,
+                  "jobs": 3,
+                  "evaluations": 18,
+                  "unique_pairs": 15
+                },
+                {
+                  "slots": 8192,
+                  "block_size": 2048,
+                  "jobs": 6,
+                  "evaluations": 50319360,
+                  "unique_pairs": 33550336
+                }
+              ]
+            }
+          },
+          "shots": [
+            {
+              "file": "akebono_7838355784_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70mm equivalent, three-quarter flowering mature crown, 10% margin",
+              "lighting": "5500K diffuse key/fill, neutral backdrop",
+              "zoom": "Native whole-plant master; no magnified hairs."
+            },
+            {
+              "file": "akebono_7838355784_floral_hair_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 1mm horizontal field at cup-pedicel interface, oblique; 12mm context inset",
+              "lighting": "5500K diffuse key plus grazing rim, fixed exposure, bloom off",
+              "zoom": "Native full-resolution geometry, calibrated scale bar, no overlay."
+            },
+            {
+              "file": "akebono_7838355784_cross_group_clearance_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 1mm horizontal field per panel, front and side views; identical positive and negative fixture framing; show group IDs and block union pairs",
+              "lighting": "Neutral fixed diffuse; capsule/wireframe overlay separate",
+              "zoom": "Synthetic expected outcomes, explicitly unexecuted; no proof of audit."
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue #7838355784 contains proposed composition adapter and unexecuted fixtures; no integration verified.",
+            "required": [
+              "Independently reconcile complete organ/group/slot manifest and transform/mesh/radius provenance. Pin exact trusted auditor and Godot build; use same private immutable inputs for full radius and clearance passes, same rebased metric frame, no concurrent or mutate-and-restore access. Hashes alone do not prove execution.",
+              "Check all radius windows from actual stored vertex counts (2m checks/window); independent contact, topology, cap/winding and root/pose checks. Preserve unique composite identity across batches; reject duplicate groups or repeated local IDs within group, malformed/nonfinite values, omitted groups, and short counts. Cross-group duplicate local IDs are allowed only when composite IDs differ.",
+              "Require each unordered block union and exact per-job receipt; separately record unique pair count vs repeated evaluations. For 8192 slots at 2048 block size, 6 jobs and 50,319,360 evaluations cover 33,550,336 unique pairs. Test missing jobs, wrong counts, warning and cross-boundary negative. Do not treat radius windows as collision partitions.",
+              "Conservative projection/AABB overlap warning is not proof of actual collision. Check geometry manually or with independently verified method; do not silently discard warnings. A disjoint parallel segment with lateral separation exceeding summed radii is clear; avoid ambiguous skew fixtures.",
+              "If region spans beyond 0.1 m rebased limit or exceeds budget, block approval until a separately verified spatial coverage scheme includes all boundary pairs; splitting without cross-region evidence is not approval. A local floral pass cannot certify a whole tree.",
+              "Check actual textures, normals, UV, shader displacement, alternate LOD and deformed wind poses separately. Static capsules and finite precision are not formal certificates. Keep scientific measurements separate from provisional geometry."
+            ]
+          },
+          "gaps": [
+            "Cultivar-specific hair micrometry, shape, density, inner-sepal coverage and flower form unresolved.",
+            "Actual mesh, caps, topology, transforms, UV, texture/materials, wind animation and zoom performance not verified.",
+            "No trusted execution, group-completeness proof or cross-region policy implementation verified; proposed adapter does not recheck source meshes. Receipt counts alone cannot prove correct input.",
+            "Whole tree and macro renders do not exist; no geometry or texture assets supplied."
+          ],
+          "provenance": {
+            "asset_origin": "Planned original procedural artwork",
+            "source_photos": "Reference only; verify author/license before reuse",
+            "engine_commit": null,
+            "godot_build": null,
+            "mesh_hash": null,
+            "texture_hash": null,
+            "pose_hash": null,
+            "manifest_hash": null,
+            "render_hash": null,
+            "receipt_manifest_hash": null,
+            "trusted_execution_log_hash": null,
+            "zoom_policy": "Retain native 4096 masters, metric scale, camera, lighting, source URL, author/license and immutable asset/revision hashes; no demonstrated zoom or upscaling claim."
+          },
+          "review": {
+            "owner": "pending",
+            "community": "Private contribution intake; owner approval required for scientific and art publication; no auto-publication.",
+            "publish": false
+          },
+          "limits": "No rendering, testing, engine code, scientific record changes, Blender, paid APIs, purchases or merges. All modeling values and fixtures provisional."
+        }
       }
     ]
   },
