@@ -232,6 +232,51 @@
       "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
       "verification": "source_verified",
       "units": "2n"
+    },
+    "regional_branching": {
+      "value": "Often branched",
+      "context": "Contrasts with FNA's rarely branched description",
+      "source_url": "https://oregonflora.org/pages/content/calhow2.pdf",
+      "verification": "source_verified"
+    },
+    "leaf_width": {
+      "value": {
+        "min": 5,
+        "max": 10
+      },
+      "units": "mm",
+      "source_url": "https://oregonflora.org/pages/content/calhow2.pdf",
+      "verification": "source_verified"
+    },
+    "regional_leaf_shape": {
+      "value": "Narrowly lanceolate, tapering",
+      "source_url": "https://oregonflora.org/pages/content/calhow2.pdf",
+      "verification": "source_verified"
+    },
+    "regional_stem_height": {
+      "value": {
+        "min": 30,
+        "max": 40
+      },
+      "units": "cm",
+      "source_url": "https://oregonflora.org/pages/content/calhow2.pdf",
+      "verification": "source_verified"
+    },
+    "regional_elevation": {
+      "value": {
+        "min": 300,
+        "max": 800
+      },
+      "units": "m",
+      "source_url": "https://oregonflora.org/pages/content/calhow2.pdf",
+      "verification": "source_verified"
+    },
+    "regional_fruit_length": {
+      "value": 2,
+      "units": "mm",
+      "context": "Printed as 2 mm in OregonFlora; FNA and ODA agree on ~2 cm. Do not use this conflicting figure for modeling.",
+      "source_url": "https://oregonflora.org/pages/content/calhow2.pdf",
+      "verification": "source_verified"
     }
   }
 }
