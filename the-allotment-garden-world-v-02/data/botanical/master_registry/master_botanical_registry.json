@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1069,
-  "unique_id_count": 1051,
+  "source_record_rows": 1070,
+  "unique_id_count": 1052,
   "records": [
     {
       "plant_id": "apple",
@@ -46465,6 +46465,57 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only. Wild stem size is not cultivated mature size; USDA seed-pot recommendations are stage-specific. Conflicting flower counts retained in pending research. C. concolor is a separate accepted species. No modeled values."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-lyallii",
+      "name": "Lyall's mariposa lily",
+      "scientific_name": "Calochortus lyallii",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/532429-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101478",
+        "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+        "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+        "https://www.wildflower.org/plants/result.php?id_plant=CALY",
+        "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+lyallii",
+        "https://a100.gov.bc.ca/pub/eswp/speciesSummary.do?id=20029"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. Wild stem height is not cultivated mature size. Canadian habitat has little shading, whereas Wildflower Center lists part shade or shade; light left unfilled. Habitat soil and moisture are not controlled irrigation guidance. Source-specific flower and petal ranges retained in pending research. No modeled values."
       }
     }
   ]
