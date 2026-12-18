@@ -9629,6 +9629,239 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7850372497",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7850372497",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Prepare whole-tree, locked-pose macro blend previews and separate magnitude/projected-area diagnostic receipts; classify unresolved faces without inventing collapse witnesses.",
+        "pending": [
+          "canonical registry match",
+          "actual immutable mesh evidence and validated numerical area policy",
+          "render and complete per-face diagnostic coverage",
+          "texture/geometry/zoom review and profiling",
+          "private owner approval"
+        ],
+        "checkpoint_key": "art:7850372497:prunus_x_yedoensis_akebono:continuous-area-magnitude-gate-v1",
+        "art_spec_comment_id": "7851023028",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7851023028",
+        "candidate_spec": {
+          "key": "art:7850372497:prunus_x_yedoensis_akebono:continuous-area-magnitude-gate-v1",
+          "engine_comment_id": 7850372497,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7850372497",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "continuous-area-magnitude-gate-v1",
+          "canonical_id": null,
+          "registry_status": "Unverified; aliases Daybreak and Amerika for reconciliation only.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7847578796,
+            7847866392,
+            7849117115,
+            7849389779
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar spreading deciduous tree approximately 8 m tall and wide; soft pink single blossoms, with alternate double/semi-double reports; oval doubly serrate leaves 6–10 by 4–6.5 cm."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "Cultivar broad rounded spreading crown; single pale pink flowers fading white in groups of 2–5; reported mature height 30–50 ft, differs from OSU example."
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis",
+              "scope": "Hybrid-level flowers before leaves, pink bud to white open, single flowers 3.5 cm across; not a cultivar-specific size measurement."
+            }
+          ],
+          "documented_parameters": {
+            "cultivar_habit": "Broad spreading; height varies by source",
+            "cultivar_cluster_count": [
+              2,
+              5
+            ],
+            "cultivar_color": "Pale pink fading white",
+            "species_flower_diameter_cm": 3.5,
+            "cultivar_petal_dimensions": null,
+            "cultivar_microstructure": null
+          },
+          "modeled_parameters": {
+            "tree_height_m": 8,
+            "tree_spread_m": 8,
+            "petals_per_fixture": 5,
+            "petal_length_m": 0.014,
+            "petal_width_m": 0.011,
+            "pose_samples": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "blend_preview_samples": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "lod_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "triangle_counts": [
+              10,
+              40,
+              160,
+              640,
+              2560,
+              10240
+            ],
+            "max_recursion_depth": 8,
+            "min_double_area_m2": null,
+            "numerical_margin_m2": null,
+            "policy": "Provisional art parameters, normalized pose not biological duration. Threshold and validated precision margin must be supplied before acceptance; do not tune to force pass."
+          },
+          "existing_evidence": {
+            "engine_reported": "Independent JS implementation: six synthetic fixtures; 342/343 additional synthetic control triples accepted and 87,894 dense sample comparisons on accepted curves without observed violation. Not independently rerun; not a proof of machine precision or actual mesh behavior.",
+            "godot_compiled": false,
+            "actual_mesh_tested": false,
+            "rendered": false,
+            "performance_tested": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "PNG sRGB; linear EXR optional diagnostic; no imported source photography",
+            "whole_camera": {
+              "projection": "orthographic",
+              "horizontal_span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 12,
+              "target": "spring canopy/trunk, full silhouette"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "horizontal_span_m": 0.04,
+              "views": [
+                "front",
+                "grazing 65 degrees from front"
+              ],
+              "target": "same blossom and petal; fixed opening pose, lock camera/exposure across blend"
+            },
+            "lighting": {
+              "key": "large diffuse 5500 K above-left",
+              "fill": "neutral soft fill",
+              "key_fill_ratio": 2,
+              "background": "neutral gray",
+              "diagnostic": "unlit face IDs/area class; no depth of field, motion blur or shader displacement; separate beauty output"
+            },
+            "shots": [
+              {
+                "filename": "akebono_7850372497_whole_bloom_r1.png",
+                "view": "whole spring specimen"
+              },
+              {
+                "filename": "akebono_7850372497_macro_blend000_r1.png",
+                "view": "LOD 4→5 at fixed opening pose .5, blend start"
+              },
+              {
+                "filename": "akebono_7850372497_macro_blend050_r1.png",
+                "view": "same pose and camera, midpoint"
+              },
+              {
+                "filename": "akebono_7850372497_macro_blend100_r1.png",
+                "view": "same pose and camera, finish"
+              },
+              {
+                "filename": "akebono_7850372497_macro_area_gate_r1.png",
+                "view": "diagnostic face classification: magnitude and projected gate separate; green proven under documented numeric policy, amber inconclusive, red independently confirmed violation; unknown gray"
+              },
+              {
+                "filename": "akebono_7850372497_macro_grazing_blend050_r1.png",
+                "view": "grazing detail at midpoint"
+              },
+              {
+                "filename": "akebono_7850372497_macro_flagged_face_r1.png",
+                "view": "first unresolved face or independently identified witness; omit if unavailable; never invent exact collapse alpha"
+              }
+            ],
+            "additional_outputs": "For each pair and pose, save locked blend previews with pair/pose/alpha in filename and JSON receipt. Diagnostic per-face coverage and any interval witness are separate proposed outputs, not supplied by current engine return."
+          },
+          "validation": {
+            "inputs": "Immutable actual fine topology start/finish positions and index array; same organ, fixed opening pose, meter frame, generator revision; no shader deformation. Verify input digests, matched vertex order and face count.",
+            "method": "Quadratic Bezier cross-product vector controls A=e0×f0, B=(e0×f1+e1×f0)/2, C=e1×f1. Distance from origin to control AABB gives conservative lower bound in exact arithmetic. Recursively split both halves if insufficient; require both children to pass.",
+            "gate": "Record ok, passes_magnitude_gate, passes_projected_gate separately. If magnitude true but projection false, review orientation; never auto-waive. Exhaustion means inconclusive. Engine returns first unresolved face, not full audit or interval witness; do not fabricate other face results. A per-face diagnostic map needs additional complete receipt collection.",
+            "fixtures": [
+              "constant triangle",
+              "rotating triangle e0=e1=(1,0,0), f0=(0,1,0), f1=(0,0,1): magnitude >= sqrt(.5), projection reaches zero",
+              "e1=-e0 and f1=-f0: collapse at .5",
+              "rotation beyond 90 degrees",
+              "below threshold",
+              "malformed indices/nonfinite coordinates",
+              "depth exhaustion",
+              "actual fixed-pose LOD pairs"
+            ],
+            "limits": [
+              "Synthetic unit-scale fixtures are not botanical-size assets; scale consistently and adjust area policy by squared length.",
+              "At depth 8 up to 511 recursion nodes/face, 5,232,640 for 10,240 faces per petal; offline only pending profiling.",
+              "Axis-aligned bound may be loose and basis-dependent; false is not proof of collapse. Positive gate in exact arithmetic is not certified floating-point proof. Validate conservative numerical margin for actual coordinate scale.",
+              "No proof of orientation, global collision clearance, seams, normals/tangents, material continuity, nonlinear motion or whole-tree behavior. Inspect separately."
+            ]
+          },
+          "texture_geometry_gaps": [
+            "No approved actual meshes, petal thickness, cultivar vein microstructure, translucency or material maps; do not present estimates as measurements.",
+            "No verified true bud unfolding, collision clearance or runtime zoom performance.",
+            "No quantified petal hairs from cited sources."
+          ],
+          "provenance": {
+            "asset_origin": "Original procedural candidate, unrendered; factual source links only",
+            "record_required": [
+              "source URL/scope/date",
+              "generator/topology revision and organ ID",
+              "immutable endpoint/index digests",
+              "material and texture digests",
+              "opening pose, blend alpha, camera/projection, crop, scale, zoom",
+              "both gate receipts, coverage, precision rationale and reviewer",
+              "owner approval"
+            ],
+            "community": "Private contribution intake; owner approval required; no auto-publication; preserve scientific records separately."
+          },
+          "review": {
+            "botanical": "source checked; cultivar microstructure unresolved",
+            "art": "pending",
+            "engine": "candidate only",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
