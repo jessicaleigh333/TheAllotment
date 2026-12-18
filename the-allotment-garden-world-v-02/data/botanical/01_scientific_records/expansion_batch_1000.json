@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 221,
+  "record_count": 222,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -46258,6 +46258,195 @@
       "seed_note": "Irregular shape",
       "natural_habitat": "Moist grassy woodland openings and lake margins at 1200–3000 m",
       "size_note": "Wild flowering stems less than 10 cm; mature cultivated dimensions unknown."
+    },
+    {
+      "id": "species-calochortus-monophyllus",
+      "scientific_name": "Calochortus monophyllus",
+      "name": "Yellow star-tulip",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+        "https://oregonflora.org/taxa/index.php?taxon=3516",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42860",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=480921",
+        "https://www.calflora.org/app/taxon?crn=1294"
+      ],
+      "evidence_note": "Research only. Wild flowering stems 8–20 cm; cultivated mature dimensions unverified. Woodland and clay-loam habitat is not a cultivation prescription. Kew gives California, USDA GRIN also southern Oregon. Illegitimate later homonyms are retained with authorities to avoid false merges. No modeled values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/name": {
+          "source_url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42860",
+          "source_name": "ITIS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Later homonyms retained with authorities."
+        },
+        "/native_range": {
+          "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=480921",
+          "source_name": "USDA GRIN",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Kew differs; both sources in reference URLs."
+        },
+        "/life_cycle": {
+          "source_url": "https://www.calflora.org/app/taxon?crn=1294",
+          "source_name": "Calflora",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+          "source_name": "OregonFlora",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_shape": {
+          "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+          "source_name": "OregonFlora",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+          "source_name": "OregonFlora",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Basal leaf length converted from 10–30 cm."
+        },
+        "/branching": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flowering_season": {
+          "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+          "source_name": "OregonFlora",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Converted from 1–2 cm."
+        },
+        "/seed_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Additional mineral/serpentine soils from OregonFlora."
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Converted from 0.8–2 dm; wild stems."
+        }
+      },
+      "family": "Liliaceae",
+      "scientific_synonyms": [
+        "Cyclobothra monophylla",
+        "Calochortus benthamii",
+        "Calochortus benthamii var. wallacei",
+        "Calochortus maculatus",
+        "Calochortus nitidus Torr.",
+        "Calochortus nitidus var. cornutus",
+        "Calochortus pulchellus var. parviflorus",
+        "Cyclobothra elegans var. lutea",
+        "Cyclobothra nitida Torr."
+      ],
+      "native_range": "California and southern Oregon (USDA GRIN; Kew lists California only)",
+      "life_cycle": "Perennial",
+      "habit": "Bulbous geophyte",
+      "leaf_arrangement": "One persistent basal leaf; 0–3 stem leaves",
+      "leaf_shape": "Basal blade flat and linear; stem leaves linear to lanceolate",
+      "leaf_length_m": [
+        0.1,
+        0.3
+      ],
+      "branching": "Slender stem, branched or unbranched",
+      "flower_color": "Deep yellow, often with a reddish-brown mark above the petal base",
+      "flower_shape": "Generally upright, open bell; inner petal surface densely hairy",
+      "flowering_season": "Spring (April–May in Oregon)",
+      "fruit_type": "Nodding winged oblong capsule",
+      "fruit_length_m": [
+        0.01,
+        0.02
+      ],
+      "seed_note": "Dark brown, irregular shape",
+      "natural_habitat": "Wooded slopes, clay loam; conifer forest on mineral soils, sometimes serpentine",
+      "size_note": "Wild flowering stems 8–20 cm; mature cultivated dimensions unknown."
     }
   ]
 }
