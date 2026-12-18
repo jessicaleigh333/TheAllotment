@@ -17,6 +17,11 @@ class FoundationTests(unittest.TestCase):
         cls.temp = tempfile.TemporaryDirectory()
         cls.root = Path(cls.temp.name)
         cls.build = cls.root / "baseline"
+        cls.registry = f.strict_json((f.DEFAULT_PROJECT / "data/botanical/master_registry/master_botanical_registry.json").read_text(encoding="utf-8"))
+        cls.expected_plant_ids = [record["plant_id"] for record in cls.registry["records"]]
+        cls.expected_source_pairs = [(record["plant_id"], path)
+                                     for record in cls.registry["records"]
+                                     for path in record["source_files"]]
         cls.report = f.build(f.DEFAULT_PROJECT, cls.build)
 
     @classmethod
@@ -60,9 +65,18 @@ class FoundationTests(unittest.TestCase):
         return path
 
     def test_expected_counts_and_foreign_keys(self):
-        self.assertEqual(self.report["counts"]["plant"],1013)
-        self.assertEqual(self.report["counts"]["source_record"],1020)
+        # The registry is the declared input contract, not the generated report.
+        # Preserve the verified minimum intake while permitting future additions.
+        self.assertGreaterEqual(len(self.expected_plant_ids),1034)
+        self.assertGreaterEqual(len(self.expected_source_pairs),1052)
+        self.assertEqual(len(set(self.expected_plant_ids)),len(self.expected_plant_ids))
+        self.assertEqual(self.registry["unique_id_count"],len(self.expected_plant_ids))
+        self.assertEqual(self.registry["source_record_rows"],len(self.expected_source_pairs))
+        self.assertEqual(self.report["counts"]["plant"],len(self.expected_plant_ids))
+        self.assertEqual(self.report["counts"]["source_record"],len(self.expected_source_pairs))
         with self.database() as db:
+            self.assertCountEqual([row[0] for row in db.execute("SELECT plant_id FROM plant")],self.expected_plant_ids)
+            self.assertCountEqual(db.execute("SELECT plant_id,source_path FROM source_record").fetchall(),self.expected_source_pairs)
             self.assertEqual(db.execute("PRAGMA foreign_key_check").fetchall(),[])
             self.assertEqual(db.execute("SELECT count(*) FROM gameplay_binding").fetchone()[0],16)
             self.assertEqual(db.execute("SELECT count(*) FROM gameplay_binding WHERE plant_id IS NULL").fetchone()[0],4)
@@ -99,7 +113,7 @@ class FoundationTests(unittest.TestCase):
             for left,right in db.execute("SELECT left_id,right_id FROM duplicate_candidate"):
                 self.assertFalse("chandler" in left or "chandler" in right)
                 self.assertFalse("heritage" in left or "heritage" in right)
-            self.assertEqual(db.execute("SELECT count(*) FROM plant").fetchone()[0],1013)
+            self.assertCountEqual([row[0] for row in db.execute("SELECT plant_id FROM plant")],self.expected_plant_ids)
             self.assertEqual(db.execute("SELECT count(*) FROM source_record WHERE plant_id='rose-rosa-mundi'").fetchone()[0],2)
 
     def test_no_art_or_simulation_approval_inferred(self):
@@ -135,6 +149,18 @@ class FoundationTests(unittest.TestCase):
         out=project.parent/"out"
         with self.assertRaises(f.IntegrityError):f.build(project,out)
         self.assertFalse(out.exists())
+
+    def test_registry_declared_counts_mismatch_rejected(self):
+        for field in ("unique_id_count","source_record_rows"):
+            with self.subTest(field=field):
+                project=self.project_copy(field)
+                path=project/"data/botanical/master_registry/master_botanical_registry.json"
+                registry=json.loads(path.read_text(encoding="utf-8"))
+                registry[field]+=1
+                path.write_text(json.dumps(registry),encoding="utf-8")
+                out=project.parent/(field+"-out")
+                with self.assertRaises(f.IntegrityError):f.build(project,out)
+                self.assertFalse(out.exists())
 
     def test_duplicate_source_row_rejected(self):
         project=self.mutate("botanical_library.json",lambda d:d["entries"].append(d["entries"][0]))
@@ -271,7 +297,10 @@ class FoundationTests(unittest.TestCase):
         workbook(self.build,out)
         book=load_workbook(out,read_only=True)
         self.assertTrue({"Plants","Fields","Sources","Assets","Changes","IdentityAssertions"}.issubset(book.sheetnames))
-        self.assertEqual(book["Plants"].max_row,1013)
+        self.assertEqual(book["Plants"].max_row,len(self.expected_plant_ids)+1)
+        plant_rows=book["Plants"].iter_rows(min_col=1,max_col=1,values_only=True)
+        self.assertEqual(next(plant_rows),("plant_id",))
+        self.assertCountEqual([row[0] for row in plant_rows],self.expected_plant_ids)
         for sheet in book:
             for row in sheet:
                 self.assertFalse(any(cell.data_type=="f" for cell in row))
