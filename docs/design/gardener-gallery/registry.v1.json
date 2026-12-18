@@ -184,11 +184,19 @@
       "portrait": {
         "status": "concept_preview_pending_review",
         "kind": "generated_artistic_interpretation",
-        "asset_path": null,
-        "reference_sources": [],
+        "asset_path": "docs/design/gardener-gallery/portraits/george-washington-carver.concept.jpg",
+        "reference_sources": [
+          "https://www.nal.usda.gov/collections/special-collections/george-washington-carver-correspondence-collection"
+        ],
         "art_direction": "Agricultural lab, peanut plant; original AI-generated preview, not archival or verified exact likeness.",
         "rights_status": "pending_review",
-        "publish": false
+        "publish": false,
+        "asset_dimensions_px": [
+          1086,
+          1448
+        ],
+        "asset_git_blob_sha": "0e01e7c668711444afe8239e7bee8f66c6601ca9",
+        "reference_note": "Archive contains an authentic signed photograph; preview was created from a descriptive prompt, not directly matched to an archival photo. Review likeness and botanical details before publication."
       },
       "publish": false
     },
