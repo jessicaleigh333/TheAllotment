@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 223,
+  "record_count": 224,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -46630,6 +46630,172 @@
       "seed_note": "Pale beige",
       "natural_habitat": "Low meadows by streams; grasslands, moist swales and open woodland margins; loess and alluvium in Washington",
       "size_note": "Wild flowering stems 20–40 cm; mature cultivated dimensions unknown"
+    },
+    {
+      "id": "species-calochortus-nudus",
+      "scientific_name": "Calochortus nudus",
+      "name": "Naked mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532446-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+        "https://calflora.org/app/taxon?crn=1295"
+      ],
+      "evidence_note": "Research only. Wild flowering stems 10–30 cm; cultivated dimensions unverified. Kew and FNA include Oregon; Calflora describes California endemism. Natural moisture does not establish irrigation requirements. No modeled values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532446-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/name": {
+          "source_url": "https://calflora.org/app/taxon?crn=1295",
+          "source_name": "Calflora",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532446-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532446-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532446-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/life_cycle": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532446-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532446-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Basal leaf, converted from dm."
+        },
+        "/branching": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/seed_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild habitat, not irrigation guidance."
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Converted from dm."
+        }
+      },
+      "family": "Liliaceae",
+      "scientific_synonyms": [
+        "Calochortus nudus var. shastensis (Purdy) Jeps.",
+        "Calochortus shastensis Purdy"
+      ],
+      "native_range": "Southwestern Oregon to northern California",
+      "life_cycle": "Perennial",
+      "habit": "Bulb-bearing herb",
+      "leaf_arrangement": "Persistent basal foliage",
+      "leaf_shape": "Flat, lance-shaped, narrowing toward base; upper surface hairless",
+      "leaf_length_m": [
+        0.05,
+        0.2
+      ],
+      "branching": "Typically unbranched",
+      "flower_color": "Light lavender",
+      "flower_shape": "Upward-facing open bell; broad petals with little or no inner hair",
+      "flowering_season": "Late spring to midsummer",
+      "fruit_type": "Upright three-winged capsule, 1–2 cm long",
+      "seed_note": "Light brown, irregular shape",
+      "natural_habitat": "Moist grassy sites, meadows, margins of lakes and bogs; 1,200–2,500 m elevation",
+      "size_note": "Wild stems 10–30 cm; cultivated mature dimensions unknown"
     }
   ]
 }
