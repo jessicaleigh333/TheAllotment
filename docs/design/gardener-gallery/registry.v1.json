@@ -365,6 +365,96 @@
         "publish": false
       },
       "publish": false
+    },
+    {
+      "id": "heritage-bill-mollison",
+      "name": "Bruce Charles (Bill) Mollison",
+      "birth_year": 1928,
+      "birth_year_qualifier": "exact_year",
+      "death_year": 2016,
+      "regions": "Australia; international",
+      "roles": [
+        "permaculture co-originator",
+        "educator",
+        "author"
+      ],
+      "plaque": "Co-developed permaculture with David Holmgren and helped spread its design principles worldwide.",
+      "biography": "Born in Tasmania, Mollison worked in environmental research and education. He developed the permaculture design concept with David Holmgren in the 1970s, advocating productive landscapes that take inspiration from ecosystems. He established the Permaculture Institute in 1978, taught internationally, and received the Right Livelihood Award in 1981. Distinguish his design philosophy from independently tested claims about particular horticultural practices.",
+      "related_projects": [
+        "Permaculture Institute",
+        "Permaculture One (with David Holmgren)"
+      ],
+      "related_plant_names": [],
+      "related_plant_ids": [],
+      "sources": [
+        {
+          "url": "https://www.utas.edu.au/tasmanian-companion/biogs/E000620b.htm",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://rightlivelihood.org/the-change-makers/find-a-laureate/bill-mollison/",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://permacultureaustralia.org.au/bill-mollison/",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Diverse edible landscape, trees and water systems; use verified archival reference before approval.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    },
+    {
+      "id": "heritage-geoff-lawton",
+      "name": "Geoff Lawton",
+      "birth_year": null,
+      "birth_year_qualifier": "unknown",
+      "death_year": null,
+      "regions": "Australia; Jordan; international",
+      "roles": [
+        "permaculture designer",
+        "educator",
+        "consultant"
+      ],
+      "plaque": "Teaches permaculture design and applies it to landscape restoration projects in challenging climates.",
+      "biography": "Lawton works in permaculture education, consulting and design; his educational organization describes his involvement with the Permaculture Research Institute and Greening the Desert projects in Jordan. His project site identifies his training under Bill Mollison. Credit collaborating local communities and teams; do not make unsupported claims about yields, restoration outcomes or universal applicability of a technique.",
+      "related_projects": [
+        "Permaculture Research Institute",
+        "Greening the Desert Project"
+      ],
+      "related_plant_names": [],
+      "related_plant_ids": [],
+      "sources": [
+        {
+          "url": "https://www.discoverpermaculture.com/pages/about-us",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.greeningthedesertproject.org/permaculture-courses/course-test-page/",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Dryland garden with water-harvesting landscape and plantings, grounded in documented site imagery; seek portrait approval.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
     }
   ]
 }
