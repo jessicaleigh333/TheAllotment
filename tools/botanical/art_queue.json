@@ -8706,6 +8706,200 @@
           },
           "limits": "No engine edits, Blender/local software, render, test execution, paid API, purchase, scientific record edits or merge."
         }
+      },
+      {
+        "comment_id": "7844256139",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7844256139",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Prepare native whole-tree and flower masters and material-coordinate remap/contact diagnostics at multiple petal subdivision levels; preserve root IDs and invalidate outdated audits.",
+        "pending": [
+          "Cultivar-specific petal microstructure, vein pattern, thickness, calibrated pigment and petal pubescence unverified. Do not transplant sepal/pedicel hairs to petals.",
+          "Material-coordinate parity does not ensure smooth world-space transition: quadratic cup resampling and bending move surface and normal. Need measured frame-to-frame displacement and independent visual review.",
+          "Actual meshes, UVs, materials, LOD transition behavior, collision results and performance unknown."
+        ],
+        "checkpoint_key": "art:7844256139:prunus_x_yedoensis_akebono:subdivision-attachment-remap-v1",
+        "art_spec_comment_id": "7844688512",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7844688512",
+        "candidate_spec": {
+          "key": "art:7844256139:prunus_x_yedoensis_akebono:subdivision-attachment-remap-v1",
+          "engine_comment_id": 7844256139,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7844256139",
+          "revision": "subdivision-attachment-remap-v1",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; retain alias reconciliation (Daybreak, Amerika); do not edit registry.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7842531475,
+            7843027040,
+            7841068046
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar spreading approximately 8 m tall and wide, soft pink single blossoms, alternate semi-double/double descriptions."
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "Cultivar pink buds, open flowers white tinged pink."
+            },
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species-level floral shape, scale and organ-specific pubescence; no petal attachment density or LOD measurements."
+            }
+          ],
+          "documented": {
+            "cultivar": "Spreading deciduous tree; pink buds and pale open flowers; single form illustrated, not exclusive.",
+            "species": {
+              "petal_length_mm": [
+                13,
+                15
+              ],
+              "petal_shape": "Broadly elliptic to obovate",
+              "cluster_count": [
+                2,
+                6
+              ],
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "pubescence": "Hairy pedicels and outer floral cup, sepal underside hairy and inner surface sparsely hairy, ovary hairless; petal hairs not established by this description.",
+              "flowering": "Before leaf emergence"
+            },
+            "petal_hair_distribution": null,
+            "petal_vein_density": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "petal_length_mm": 14,
+            "petal_width_mm": 11,
+            "flower_variant": "Illustrative single five-petal flower",
+            "levels": [
+              0,
+              1,
+              3,
+              5
+            ],
+            "triangles_per_petal": [
+              10,
+              40,
+              640,
+              10240
+            ],
+            "opening_fractions": [
+              0,
+              0.5,
+              1
+            ],
+            "attachment_records": "Canonical level-0 face ordinal, barycentric weights, organ and root ID, outline parameters and subdivision revision. Target child ordering [a,ab,ca],[ab,b,bc],[ca,bc,c],[ab,bc,ca]; deterministic A/B/C/center ties. Reconstruct target position and normal on actual bent surface; normalize normals; never re-use coarse 3D points or clearance receipts.",
+            "diagnostic_markers": "Synthetic markers only; no invented petal hairs. Cyan canonical UV, amber remapped surface marker, magenta detached/duplicate/invalid marker. Hide diagnostics in beauty renders.",
+            "fixture": {
+              "scope": "Proposed visual and analytic fixture, unexecuted by art worker",
+              "root_face": 2,
+              "root_weights": [
+                0.5,
+                0.25,
+                0.25
+              ],
+              "expected_level1_face": 8,
+              "expected_level1_weights": [
+                0,
+                0.5,
+                0.5
+              ],
+              "expected_level2_face": 33,
+              "expected_level2_weights": [
+                0,
+                0,
+                1
+              ],
+              "note": "Tie on B/C resolves to B in level 2. Preserve root ID; neighboring triangle may encode same location with different ordinal. Verify against actual ordered mesh.",
+              "uv_tolerance": 0.000001,
+              "contact_tolerance_m": 0.000001
+            }
+          },
+          "shots": [
+            {
+              "file": "akebono_7844256139_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter mature flowering crown; 10% margin",
+              "lighting": "5500 K soft diffuse key/fill, fixed exposure",
+              "zoom": "Native whole-plant master; no markers"
+            },
+            {
+              "file": "akebono_7844256139_flower_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 45 mm horizontal field, 3/4 open blossom; 5 mm scale bar",
+              "lighting": "5500 K diffuse plus grazing fill, fixed exposure",
+              "zoom": "Native macro, level 5 candidate offline only; no synthetic hairs"
+            },
+            {
+              "file": "akebono_7844256139_uv_remap_compare_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 20 mm horizontal field, front-on petal; four equal-scale panels levels 0/1/3/5, same roots and phase 1; 2 mm scale bar per panel calibrated after composition",
+              "lighting": "Neutral diffuse, wireframe and diagnostic markers",
+              "zoom": "Diagnostic comparison; preserve full-resolution source frames separately"
+            },
+            {
+              "file": "akebono_7844256139_bent_contact_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 20 mm field, oblique petal, phase .5; actual remapped root positions, normals and contact overlays; 2 mm scale",
+              "lighting": "Neutral grazing key, fixed exposure; no bloom",
+              "zoom": "Native diagnostic, not evidence of a pass"
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Engine comment reports executed JS synthetic simplex mapping check (3366 cases, maximum XY error 0); not independently reproduced by art worker, not a Godot integration or render test.",
+            "required": [
+              "Verify topology/order and actual mesh digests before remap; reject changed outline, incompatible revisions, invalid weights/face counts and direct coarsening; rebuild from verified canonical level-0 record when returning to a lower level.",
+              "Check exact tie fixtures, boundaries from neighboring parent faces, original vertices, direct versus staged mapping, root counts/IDs and UV parity. Root identity must not depend on target face ID; avoid duplicate markers at shared edges.",
+              "Compare reconstructed position/normal on actual target mesh at phases 0,.5,1 and dense intermediate stages; remap preserves planar material coordinates, not world position. Re-run contact and clearance audits for affected geometry and invalidate old receipts.",
+              "Inspect silhouettes, UV seams, tangents, vein registration, transparency and LOD transitions; record displacement rather than hiding it; no scientific claim from synthetic markers. L5 is offline macro only pending performance evidence."
+            ]
+          },
+          "gaps": [
+            "Cultivar-specific petal microstructure, vein pattern, thickness, calibrated pigment and petal pubescence unverified. Do not transplant sepal/pedicel hairs to petals.",
+            "Material-coordinate parity does not ensure smooth world-space transition: quadratic cup resampling and bending move surface and normal. Need measured frame-to-frame displacement and independent visual review.",
+            "Actual meshes, UVs, materials, LOD transition behavior, collision results and performance unknown."
+          ],
+          "provenance": {
+            "asset_origin": "Planned original procedural artwork",
+            "source_photos": "Reference only; check licenses before reuse",
+            "engine_commit": null,
+            "godot_build": null,
+            "mesh_hash": null,
+            "root_manifest_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "zoom_policy": "Retain native 4096 masters, physical field and scale, full-resolution diagnostic panels, source URLs, phase, camera/light settings, stable IDs, revisions and hashes. No upscale or demonstrated zoom claim."
+          },
+          "review": {
+            "owner": "pending",
+            "community": "Private contribution intake; owner approval required for scientific or artwork publication; no auto-publication.",
+            "publish": false
+          },
+          "limits": "No new engine code, render, local software, tests by art worker, paid API, purchase, scientific record changes or merge."
+        }
       }
     ]
   },
