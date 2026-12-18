@@ -8900,6 +8900,247 @@
           },
           "limits": "No new engine code, render, local software, tests by art worker, paid API, purchase, scientific record changes or merge."
         }
+      },
+      {
+        "comment_id": "7845997803",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7845997803",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Prepare fixed-pose whole-tree and locked camera macro LOD comparisons, per-pair displacement receipts and zoom review; diagnostic only until verified error margin and actual assets.",
+        "pending": [
+          "Convexity bound applies to matched piecewise linear positions at a fixed pose in exact arithmetic; floating point output is an estimate.",
+          "No guarantee for normals, tangents, material filtering, root orientation, collisions, intermediate poses, other organs or whole tree.",
+          "Check silhouettes, shading, texture seams, root motion, occlusion and temporal transition separately; a static geometric pass cannot certify no visible pop.",
+          "No runtime use or approval until actual mesh evidence, measured numerical margin and performance review."
+        ],
+        "checkpoint_key": "art:7845997803:prunus_x_yedoensis_akebono:full-surface-lod-displacement-v1",
+        "art_spec_comment_id": "7846255213",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7846255213",
+        "candidate_spec": {
+          "key": "art:7845997803:prunus_x_yedoensis_akebono:full-surface-lod-displacement-v1",
+          "engine_comment_id": 7845997803,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7845997803",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "full-surface-lod-displacement-v1",
+          "canonical_id": null,
+          "registry_status": "Not verified; aliases Daybreak and Amerika for reconciliation only; no registry mutation.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7842531475,
+            7844256139,
+            7844688512
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar broad spreading deciduous habit near 8 m height and spread; soft pink flowers, single description with alternate semi-double/double reports."
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "Cultivar buds pink, expanded flowers white tinged pink."
+            },
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species-level petal length 13–15 mm, broad elliptic to obovate, pink or white; flowers precede leaves. Hair documented on pedicels, hypanthium and sepals, not quantified petal hairs."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "Cultivar single pale-pink flowers fading white, clusters 2–5, wide spreading habit."
+            }
+          ],
+          "documented_parameters": {
+            "cultivar_single_form": "Supported representative form, not universal",
+            "species_petal_length_mm": [
+              13,
+              15
+            ],
+            "cultivar_petal_width_mm": null,
+            "cultivar_microstructure_measurements": null
+          },
+          "modeled_parameters": {
+            "tree_height_m": 8,
+            "tree_spread_m": 8,
+            "petals_per_fixture": 5,
+            "petal_length_m": 0.014,
+            "petal_width_m": 0.011,
+            "cup_m": 0.001,
+            "notch_fraction": 0.08,
+            "levels": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "triangle_counts": [
+              10,
+              40,
+              160,
+              640,
+              2560,
+              10240
+            ],
+            "phase_samples": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "phase_meaning": "Normalized artistic pose, not measured duration; same phase for each LOD comparison.",
+            "lod_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "geometry_high_detail": "Offline only pending profiling; no shader displacement during audit."
+          },
+          "existing_evidence": {
+            "engine_reported_test": "Independent JS simplex ordinal walk levels 1–5, 4092 corners, zero coordinate discrepancy; synthetic z=x*y maximum 0.25 and one interior convex combination per fine triangle checked. Reported by handoff, not independently rerun.",
+            "godot_compiled": false,
+            "actual_mesh_audited": false,
+            "rendered": false,
+            "performance_tested": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "PNG sRGB; separate linear EXR diagnostic if supported; no baked source photos",
+            "whole_camera": {
+              "projection": "orthographic",
+              "horizontal_span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 12,
+              "target": "canopy center and trunk with margins"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "horizontal_span_m": 0.032,
+              "views": [
+                "front normal",
+                "grazing 65 degrees from front"
+              ],
+              "target": "same blossom/petal; lock camera, pose, exposure and framing across pair"
+            },
+            "lighting": {
+              "key": "large neutral diffuse 5500 K above-left",
+              "fill": "neutral soft fill",
+              "key_fill_ratio": 2,
+              "background": "neutral gray",
+              "diagnostic": "unlit identical material-coordinate grid; beauty render separate; no depth of field or motion blur in audit"
+            },
+            "shots": [
+              {
+                "filename": "akebono_7845997803_whole_bloom_r1.png",
+                "view": "whole plant spring, representative single flower form"
+              },
+              {
+                "filename": "akebono_7845997803_macro_lod03_phase050_r1.png",
+                "view": "coarse fixed pose front"
+              },
+              {
+                "filename": "akebono_7845997803_macro_lod04_phase050_r1.png",
+                "view": "fine identical pose front"
+              },
+              {
+                "filename": "akebono_7845997803_macro_lod03_grazing_phase050_r1.png",
+                "view": "coarse grazing"
+              },
+              {
+                "filename": "akebono_7845997803_macro_lod04_grazing_phase050_r1.png",
+                "view": "fine grazing"
+              },
+              {
+                "filename": "akebono_7845997803_macro_displacement_phase050_r1.png",
+                "view": "matched material-point displacement heatmap, legend in micrometers; highlight worst face/corner, no beauty reuse"
+              }
+            ],
+            "additional_pair_phase_outputs": "For each listed pair and phase save locked comparison as akebono_7845997803_macro_lod{from:02}-{to:02}_phase{percent:03}_r1.png and corresponding JSON receipt."
+          },
+          "validation": {
+            "required_inputs": "Actual post-bend ArrayMesh vertex/UV/index arrays, canonical ordered midpoint topology and same organ, rest parameters, pose, meter frame and mesh revisions; verify separately; reject stale or mutated arrays; no shader displacement.",
+            "expected_corner_checks": "3*10*4^to_level; at level 5 = 30720 per pair",
+            "uv_eps": 0.000001,
+            "uv_limit_scope": "Correspondence diagnostic only; not topology proof.",
+            "audit_ok_meaning": "Audit completed only, not acceptance.",
+            "pixel_budget": {
+              "macro_orthographic_m_per_px": 0.0000078125,
+              "proposed_max_jump_px": 0.5,
+              "proposed_max_displacement_m": 0.00000390625,
+              "provisional_numerical_margin_m": 0.000001,
+              "gate": "Require estimate + validated conservative error margin <= budget for the locked orthographic view. Margin is provisional and not certified; without validated bound classify as diagnostic, not pass. For perspective or differing camera derive separate budget from projection and depth."
+            },
+            "fixtures": [
+              "flat nested mesh zero",
+              "quadratic cup",
+              "matched bend phase",
+              "nonzero parent face",
+              "direct 0→5 and 3→5",
+              "reordered child/UV mismatch rejection",
+              "bad arrays and nonfinite rejection",
+              "shared-edge continuity",
+              "compare same material-point markers to max estimate"
+            ],
+            "limitations": [
+              "Convexity bound applies to matched piecewise linear positions at a fixed pose in exact arithmetic; floating point output is an estimate.",
+              "No guarantee for normals, tangents, material filtering, root orientation, collisions, intermediate poses, other organs or whole tree.",
+              "Check silhouettes, shading, texture seams, root motion, occlusion and temporal transition separately; a static geometric pass cannot certify no visible pop.",
+              "No runtime use or approval until actual mesh evidence, measured numerical margin and performance review."
+            ],
+            "texture_geometry_gaps": [
+              "Cultivar-specific petal microstructure, thickness, vein maps and translucency unmeasured; don't invent scientific values.",
+              "No approved albedo/roughness/transmission/normal maps, actual mesh, true bud collision/unfolding or validated LOD switching.",
+              "No petal hair claim from species descriptions of other organs."
+            ]
+          },
+          "provenance": {
+            "asset_origin": "Procedural original, proposed only; source URLs are factual references, not licensed asset imports.",
+            "record_required": [
+              "source URL/scope/access date",
+              "generator and topology revision",
+              "canonical organ/root IDs",
+              "geometry and texture/material digests",
+              "pose and camera/projection/resolution/exposure",
+              "actual input snapshot IDs and audit receipt",
+              "zoom crop and scale",
+              "reviewer/approval"
+            ],
+            "community": "Private contribution intake; owner approval required, no auto-publication; separate proposed edits from scientific records."
+          },
+          "review": {
+            "botanical": "source checked; cultivar microstructure unresolved",
+            "art": "pending",
+            "engine": "candidate only",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
