@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 203,
+  "record_count": 204,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -43051,6 +43051,157 @@
       "fruit_type": "upright three-angled narrow capsule with tapered tip",
       "seed_color": "pale yellow",
       "seed_note": "Flattened seeds"
+    },
+    {
+      "id": "species-calochortus-barbatus",
+      "scientific_name": "Calochortus barbatus",
+      "name": "Ayatito",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42557-2",
+        "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+        "https://www.scielo.org.mx/scielo.php?pid=S1870-34532010000300005&script=sci_arttext"
+      ],
+      "evidence_note": "Research only. Regional wild observations not cultivated mature dimensions or runtime calibration. Kew native range and family used; older regional literature differs. Common name retained in Spanish. Garden light, soil and water remain unverified. No modeled values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42557-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted name."
+        },
+        "/name": {
+          "source_url": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+          "source_name": "El Marqués municipal biodiversity catalog",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Regional Spanish common name."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42557-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild botanical description; not runtime calibration."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42557-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild botanical description; not runtime calibration."
+        },
+        "/habit": {
+          "source_url": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+          "source_name": "El Marqués municipal biodiversity catalog",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild botanical description; not runtime calibration."
+        },
+        "/natural_habitat": {
+          "source_url": "https://www.scielo.org.mx/scielo.php?pid=S1870-34532010000300005&script=sci_arttext",
+          "source_name": "Tapia-Pastrana (2010), Revista Mexicana de Biodiversidad",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild botanical description; not runtime calibration."
+        },
+        "/branching_pattern": {
+          "source_url": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+          "source_name": "El Marqués municipal biodiversity catalog",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild botanical description; not runtime calibration."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+          "source_name": "El Marqués municipal biodiversity catalog",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild botanical description; not runtime calibration."
+        },
+        "/inflorescence": {
+          "source_url": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+          "source_name": "El Marqués municipal biodiversity catalog",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild botanical description; not runtime calibration."
+        },
+        "/flower_color": {
+          "source_url": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+          "source_name": "El Marqués municipal biodiversity catalog",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild botanical description; not runtime calibration."
+        },
+        "/flower_shape": {
+          "source_url": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+          "source_name": "El Marqués municipal biodiversity catalog",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild botanical description; not runtime calibration."
+        },
+        "/flowering_season": {
+          "source_url": "https://www.scielo.org.mx/scielo.php?pid=S1870-34532010000300005&script=sci_arttext",
+          "source_name": "Tapia-Pastrana (2010), Revista Mexicana de Biodiversidad",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Combined interval in cited regional literature; not exclusive blooming window."
+        },
+        "/fruit_type": {
+          "source_url": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+          "source_name": "El Marqués municipal biodiversity catalog",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild botanical description; not runtime calibration."
+        },
+        "/seed_note": {
+          "source_url": "https://elmarques.gob.mx/biodiversidad/portfolio-items/calochortus-barbatus/",
+          "source_name": "El Marqués municipal biodiversity catalog",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild botanical description; not runtime calibration."
+        },
+        "/chromosome_count": {
+          "source_url": "https://www.scielo.org.mx/scielo.php?pid=S1870-34532010000300005&script=sci_arttext",
+          "source_name": "Tapia-Pastrana (2010), Revista Mexicana de Biodiversidad",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Somatic count from studied Mexican reserve population."
+        }
+      },
+      "family": "Liliaceae",
+      "native_range": "Mexico",
+      "habit": "upright bulbous perennial",
+      "natural_habitat": "grasslands, pine-oak woodland, roadsides and disturbed sites",
+      "branching_pattern": "simple or branched",
+      "leaf_arrangement": "one basal leaf plus stem leaves",
+      "inflorescence": "few flowers",
+      "flower_color": "yellow to reddish-yellow or purple-tinged yellow",
+      "flower_shape": "Pendant bell, six tepals; inner surfaces densely hairy",
+      "flowering_season": "June–December combined flowering and fruiting",
+      "fruit_type": "dry narrow elliptic capsule",
+      "seed_note": "flattened reddish brown seeds with fine surface dots",
+      "chromosome_count": 36
     }
   ]
 }
