@@ -1,0 +1,210 @@
+{
+  "scientific_name": "Calochortus clavatus",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "candidate_fields": {
+    "scientific_name": {
+      "value": "Calochortus clavatus",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532389-1",
+      "verification": "source_supported"
+    },
+    "authority": {
+      "value": "S.Watson",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532389-1",
+      "verification": "source_supported"
+    },
+    "common_name": {
+      "value": "Clubhair mariposa lily",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CACL",
+      "verification": "source_supported"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532389-1",
+      "verification": "source_supported"
+    },
+    "synonyms": {
+      "value": [
+        "Mariposa clavata"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532389-1",
+      "verification": "source_supported"
+    },
+    "habit": {
+      "value": "Bulb-forming perennial herb",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532389-1",
+      "verification": "source_supported"
+    },
+    "native_range": {
+      "value": "California",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532389-1",
+      "verification": "source_supported"
+    },
+    "wild_stem_height": {
+      "value": {
+        "min": 30,
+        "max": 100
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported",
+      "unit": "cm",
+      "context": "Wild stems, not cultivated mature size"
+    },
+    "branching": {
+      "value": "May be branched or unbranched; stems often zigzag",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 10,
+        "max": 20
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "leaf_shape": {
+      "value": "Linear",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported"
+    },
+    "leaf_position": {
+      "value": "Basal foliage withers",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported"
+    },
+    "flowers_per_inflorescence": {
+      "value": {
+        "min": 1,
+        "max": 6
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported",
+      "unit": "count"
+    },
+    "flower_orientation": {
+      "value": "Upright",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported"
+    },
+    "flower_form": {
+      "value": "Open cup",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported"
+    },
+    "petal_color": {
+      "value": "Lemon to golden yellow",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported"
+    },
+    "petal_length": {
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "petal_shape": {
+      "value": "Broadly wedge-shaped to obovate",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported"
+    },
+    "nectary": {
+      "value": "Sunken round gland with short branched hairs, fringed rim and club-tipped hairs",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 2,
+        "max": 4
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "sepal_color_marking": {
+      "value": "Often reddish-brown basal mark",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported"
+    },
+    "anther_length": {
+      "value": {
+        "min": 4,
+        "max": 10
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported",
+      "unit": "mm"
+    },
+    "flowering_months": {
+      "value": [
+        5,
+        6
+      ],
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CACL",
+      "verification": "source_supported",
+      "unit": "calendar month",
+      "context": "Regional record"
+    },
+    "fruit_type": {
+      "value": "Upright narrow angled capsule tapering to a point",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 6,
+        "max": 9
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "seed_appearance": {
+      "value": "Flat, translucent, pale yellow",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+      "verification": "source_supported"
+    },
+    "var_clavatus_garden_height": {
+      "value": 2,
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_clavatus_var._clavatus",
+      "verification": "source_supported",
+      "unit": "ft",
+      "context": "Nominate variety only"
+    },
+    "var_clavatus_garden_light": {
+      "value": "Partial shade",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_clavatus_var._clavatus",
+      "verification": "source_supported",
+      "context": "Nominate variety only"
+    },
+    "var_clavatus_garden_water": {
+      "value": "Dry during summer dormancy",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_clavatus_var._clavatus",
+      "verification": "source_supported",
+      "context": "Nominate variety only"
+    },
+    "var_clavatus_garden_soil": {
+      "value": "Free draining",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_clavatus_var._clavatus",
+      "verification": "source_supported",
+      "context": "Nominate variety only"
+    },
+    "var_clavatus_dormancy": {
+      "value": "Summer",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_clavatus_var._clavatus",
+      "verification": "source_supported",
+      "context": "Nominate variety only"
+    }
+  },
+  "modeled_values": {},
+  "notes": [
+    "Cultivation guidance is for var. clavatus only; do not generalize across the five accepted varieties.",
+    "Mature species-wide garden dimensions, soil pH, and irrigation quantities not verified."
+  ]
+}
