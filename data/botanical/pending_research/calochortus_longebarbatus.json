@@ -1,0 +1,320 @@
+{
+  "scientific_name": "Calochortus longebarbatus",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "candidate_fields": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus longebarbatus S.Watson",
+      "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532425-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "common_name",
+      "value": "Long-haired star-tulip",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "common_name",
+      "value": "Long-bearded sego-lily",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "common_name",
+      "value": "Longbeard mariposa lily",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CALOL",
+      "verification": "source_verified",
+      "scope": "var. longebarbatus"
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532425-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "habit",
+      "value": "Bulbous perennial herb",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_range",
+      "value": [
+        "Washington",
+        "Oregon",
+        "California"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532425-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_stem_height",
+      "value": [
+        10,
+        30
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_stem_height",
+      "value": [
+        10,
+        50
+      ],
+      "unit": "cm",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified",
+      "scope": "regional description; differs from FNA"
+    },
+    {
+      "field": "branching",
+      "value": "Usually simple; basal internodes compressed",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "stem_orientation",
+      "value": "Erect",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "One persistent basal leaf; low stem leaf",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": [
+        20,
+        30
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "basal_leaf_width",
+      "value": [
+        5,
+        10
+      ],
+      "unit": "mm",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_cross_section",
+      "value": "Flat",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "vegetative_propagation",
+      "value": "Axillary bulblet at or below soil surface",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_count",
+      "value": [
+        1,
+        4
+      ],
+      "unit": "flowers per inflorescence",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_color",
+      "value": "Pale pink to lavender",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_marking",
+      "value": "Reddish-purple crescent above nectary",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_form",
+      "value": "Upright open bell",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_count",
+      "value": 3,
+      "unit": "count",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_length",
+      "value": [
+        20,
+        30
+      ],
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_shape",
+      "value": "Broad obovate, wedge-shaped base",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_hairs",
+      "value": "Sparse long hairs",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "sepal_length",
+      "value": [
+        15,
+        20
+      ],
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "sepal_count",
+      "value": 3,
+      "unit": "count",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "stamen_count",
+      "value": 6,
+      "unit": "count",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flowering_months",
+      "value": [
+        6,
+        7
+      ],
+      "unit": "month number",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified",
+      "scope": "Washington"
+    },
+    {
+      "field": "flowering_months",
+      "value": [
+        5,
+        6,
+        7
+      ],
+      "unit": "month number",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CALOL",
+      "verification": "source_verified",
+      "scope": "var. longebarbatus"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Upright three-winged capsule; nearly round to ellipsoid",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_length",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_color",
+      "value": "Light brown",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_shape",
+      "value": "Irregular",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101476",
+      "verification": "source_verified"
+    },
+    {
+      "field": "pollinators",
+      "value": [
+        "bees",
+        "beetles"
+      ],
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+longebarbatus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_habitat",
+      "value": "Open meadows and partially open conifer woodland edges",
+      "source_url": "https://www.dnr.wa.gov/publications/amp_nh_calol.pdf#page=1",
+      "verification": "source_verified",
+      "scope": "var. longebarbatus"
+    },
+    {
+      "field": "wild_moisture",
+      "value": "Moist in spring",
+      "source_url": "https://www.dnr.wa.gov/publications/amp_nh_calol.pdf#page=1",
+      "verification": "source_verified",
+      "scope": "var. longebarbatus; not irrigation guidance"
+    },
+    {
+      "field": "wild_elevation",
+      "value": [
+        550,
+        915
+      ],
+      "unit": "m",
+      "source_url": "https://www.dnr.wa.gov/publications/amp_nh_calol.pdf#page=1",
+      "verification": "source_verified",
+      "scope": "Washington, var. longebarbatus"
+    },
+    {
+      "field": "flowering_response",
+      "value": "Dry years may suppress flowering across populations",
+      "source_url": "https://www.dnr.wa.gov/publications/amp_nh_calol.pdf#page=1",
+      "verification": "source_verified",
+      "scope": "var. longebarbatus"
+    },
+    {
+      "field": "accepted_infraspecific_taxa",
+      "value": [
+        "Calochortus longebarbatus var. longebarbatus",
+        "Calochortus longebarbatus var. peckii"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532425-1",
+      "verification": "source_verified"
+    }
+  ],
+  "notes": [
+    "Kew lists two accepted varieties; do not treat them as species-level synonyms.",
+    "Cultivated spread, light, water and soil targets omitted. Habitat evidence is not cultivation guidance.",
+    "Washington DNR PDF text accessible; screenshot unavailable."
+  ]
+}
