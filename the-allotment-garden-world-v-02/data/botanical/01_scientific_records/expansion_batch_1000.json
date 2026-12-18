@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 217,
+  "record_count": 218,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -45518,6 +45518,197 @@
       "natural_habitat": "Open meadows at low to middle elevations",
       "size_note": "Wild stem height 10–30 cm (FNA); regional account 10–50 cm (Burke Herbarium).",
       "seed_shape": "Irregular"
+    },
+    {
+      "id": "species-calochortus-luteus",
+      "scientific_name": "Calochortus luteus",
+      "name": "Yellow mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532428-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+        "https://www.wildflower.org/plants/result.php?id_plant=CALU9"
+      ],
+      "evidence_note": "Research only. Wild stem size is not cultivated mature size; USDA seed-pot recommendations are stage-specific. Conflicting flower counts retained in pending research. C. concolor is a separate accepted species. No modeled values.",
+      "environment": {
+        "light": "Full sun for established outdoor plants",
+        "soil": "Excellent drainage for seed pots",
+        "ph_range": null,
+        "water": "Keep seed pots slightly damp during winter; stop when leaf tips yellow and resume in autumn",
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532428-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/name": {
+          "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+          "source_name": "USDA NRCS Plant Guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532428-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532428-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532428-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/life_cycle": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CALU9",
+          "source_name": "Lady Bird Johnson Wildflower Center, UT Austin",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532428-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+          "source_name": "USDA NRCS Plant Guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+          "source_name": "USDA NRCS Plant Guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Basal leaves; converted from 10–20 cm."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_shape": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CALU9",
+          "source_name": "Lady Bird Johnson Wildflower Center, UT Austin",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+          "source_name": "USDA NRCS Plant Guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Converted from 3–6 cm."
+        },
+        "/seed_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/natural_habitat": {
+          "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+          "source_name": "USDA NRCS Plant Guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild stem height, converted from 2–5 dm."
+        },
+        "/environment/light": {
+          "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+          "source_name": "USDA NRCS Plant Guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Established outdoor plants; winter seed pots in partial shade."
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+          "source_name": "USDA NRCS Plant Guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Seed pot drainage, not a universal texture prescription."
+        },
+        "/environment/water": {
+          "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+          "source_name": "USDA NRCS Plant Guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Propagation protocol; no irrigation volume specified."
+        }
+      },
+      "family": "Liliaceae",
+      "scientific_synonyms": [
+        "Cyclobothra lutea",
+        "Mariposa lutea"
+      ],
+      "native_range": "California",
+      "life_cycle": "Perennial",
+      "habit": "Bulbous geophyte",
+      "leaf_arrangement": "Basal leaves",
+      "leaf_shape": "Linear",
+      "leaf_length_m": [
+        0.1,
+        0.2
+      ],
+      "flower_color": "Deep yellow, often with red-brown markings near the petal base",
+      "flower_shape": "Upward-facing open bell",
+      "flowering_season": "Late spring to midsummer",
+      "fruit_type": "Upright narrow angled capsule",
+      "fruit_length_m": [
+        0.03,
+        0.06
+      ],
+      "seed_note": "Flat, pale beige seeds",
+      "natural_habitat": "Heavy soils in grasslands, woodlands and mixed evergreen forest below 700 m",
+      "size_note": "Wild stems 20–50 cm; cultivated mature dimensions not verified."
     }
   ]
 }

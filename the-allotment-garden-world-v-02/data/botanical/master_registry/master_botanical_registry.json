@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1068,
-  "unique_id_count": 1050,
+  "source_record_rows": 1069,
+  "unique_id_count": 1051,
   "records": [
     {
       "plant_id": "apple",
@@ -46417,6 +46417,54 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only. Wild height differs between regional and floristic accounts; variety-specific habitat and flowering observations remain in pending research. No modeled values."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-luteus",
+      "name": "Yellow mariposa lily",
+      "scientific_name": "Calochortus luteus",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532428-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+        "https://www.wildflower.org/plants/result.php?id_plant=CALU9"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. Wild stem size is not cultivated mature size; USDA seed-pot recommendations are stage-specific. Conflicting flower counts retained in pending research. C. concolor is a separate accepted species. No modeled values."
       }
     }
   ]
