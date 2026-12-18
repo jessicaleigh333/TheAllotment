@@ -9862,6 +9862,237 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7775218120",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7775218120",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Prepare Christmas fern whole-clump and controlled transverse strip macro topology and shading audit; preserve existing underside spec.",
+        "pending": [
+          "canonical registry match",
+          "species outline and material calibration",
+          "actual mesh winding and incidence, UV/tangent validation",
+          "render, zoom and owner review"
+        ],
+        "checkpoint_key": "art:7775218120:polystichum_acrostichoides:smooth-strip-topology-v1",
+        "art_spec_comment_id": "7852362455",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7852362455",
+        "candidate_spec": {
+          "key": "art:7775218120:polystichum_acrostichoides:smooth-strip-topology-v1",
+          "engine_comment_id": 7775218120,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7775218120",
+          "scientific_name": "Polystichum acrostichoides",
+          "revision": "smooth-strip-topology-v1",
+          "canonical_id": null,
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7773308009,
+            7769954889,
+            7773292489,
+            7777058964,
+            7777778813
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=200004550",
+              "scope": "Flora of North America: sterile fronds arching 30–80 cm; pinnae 2–6 cm, oblong to curved, nonoverlapping, with asymmetric basal auricle and fine spiny teeth; reduced distal fertile pinnae."
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/",
+              "scope": "NC State Extension: deep green leathery once-pinnate fronds, 20–35 pinna pairs, chaffy rachis; spores restricted to fertile terminal region."
+            },
+            {
+              "url": "https://www.dnr.state.mn.us/rsg/profile.html?action=elementDetail&selectedElement=PPDRY0R010",
+              "scope": "Minnesota DNR: alternate pinnae, upper basal auricle, paler underside with fine scales; fertile upper pinnae abruptly smaller."
+            }
+          ],
+          "documented_parameters": {
+            "sterile_frond_length_m": [
+              0.3,
+              0.8
+            ],
+            "pinna_length_m": [
+              0.02,
+              0.06
+            ],
+            "pinna_pair_count": [
+              20,
+              35
+            ],
+            "habit": "Tufted crown with arching sterile and more upright fertile fronds; non-flowering",
+            "outline": "Asymmetric tipward basal ear and ascending serrulate bristle teeth; not overlapping",
+            "pinna_thickness_m": null,
+            "transverse_cup_ratio": null
+          },
+          "modeled_parameters": {
+            "frond_length_m": 0.55,
+            "pinna_length_m": 0.04,
+            "pairs": 24,
+            "frond_count": 9,
+            "interior_rows": 16,
+            "k_values": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "edge_lift_ratio_trials": [
+              [
+                0,
+                0
+              ],
+              [
+                0.15,
+                0.15
+              ],
+              [
+                0.15,
+                -0.1
+              ]
+            ],
+            "outline_knots_fraction_left_right_m": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.08,
+                0.003,
+                0.006
+              ],
+              [
+                0.18,
+                0.004,
+                0.0038
+              ],
+              [
+                0.45,
+                0.004,
+                0.0035
+              ],
+              [
+                0.75,
+                0.0025,
+                0.0023
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ],
+            "outline_note": "Synthetic asymmetric coarse auricle proxy, not traced or validated botanical shape. Mirror anatomical tipward ear according to rachis frame, not arbitrary local right on both sides. Keep authored knot fractions in 16 interior rows; separate serration refinement required.",
+            "fixture_k4_vertices": 146,
+            "fixture_k4_triangles": 256,
+            "highest_detail": "Offline macro pending performance checks"
+          },
+          "existing_evidence": {
+            "engine": "Comment supplies candidate strip index generator and proposed regression cases; no executed tests reported",
+            "godot_compiled": false,
+            "mesh_validated": false,
+            "rendered": false,
+            "performance_tested": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "sRGB PNG beauty; separate wireframe and normal diagnostic; no source photo imports",
+            "whole_camera": {
+              "projection": "orthographic",
+              "span_m": 1.2,
+              "azimuth_deg": 35,
+              "elevation_deg": 25,
+              "target": "entire clump with crown visible"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "span_m": 0.065,
+              "views": [
+                "top normal to blade",
+                "grazing 70 degrees from normal",
+                "underside"
+              ],
+              "target": "same sterile middle pinna at fixed camera and scale; basal ear within frame"
+            },
+            "lighting": {
+              "key": "large diffuse neutral 5500 K upper left",
+              "fill": "2:1 key/fill",
+              "background": "neutral gray",
+              "diagnostic": "unlit wireframe and separate local-space normal pass; no depth-of-field or motion blur"
+            },
+            "shots": [
+              {
+                "filename": "polystichum_acrostichoides_7775218120_whole_r1.png",
+                "view": "full rosette beauty"
+              },
+              {
+                "filename": "polystichum_acrostichoides_7775218120_macro_k1_top_r1.png",
+                "view": "three-column baseline"
+              },
+              {
+                "filename": "polystichum_acrostichoides_7775218120_macro_k4_top_r1.png",
+                "view": "nine-column same outline and midrib"
+              },
+              {
+                "filename": "polystichum_acrostichoides_7775218120_macro_k4_grazing_r1.png",
+                "view": "smooth transverse lift, fixed diagonal wire overlay separate from beauty"
+              },
+              {
+                "filename": "polystichum_acrostichoides_7775218120_macro_k8_grazing_r1.png",
+                "view": "17-column convergence comparison"
+              },
+              {
+                "filename": "polystichum_acrostichoides_7775218120_macro_k4_underside_r1.png",
+                "view": "sterile lower surface, no sori; underside adapter dependency"
+              }
+            ],
+            "output_pattern": "polystichum_acrostichoides_7775218120_macro_k{k}_trial{trial}_{view}_r1.png"
+          },
+          "validation": {
+            "inputs": "Use uncapped planar authored outline rows and smooth row helper; preserve single base and tip; immutable shared silhouette and row order, local meters; +Y longitudinal, +Z upper face.",
+            "gates": [
+              "Verify V=2+n(2k+1), F=4kn; for n=16 and k=4 expect 146 vertices, 256 triangles. Check all indices and edge incidence, clockwise projected winding from +Z, positive nonzero 3D area and normal orientation; verify base/tip no duplicates.",
+              "Compare projected silhouette, midrib and authored knot positions across k with same camera; compare sampled quadratic edge lift and grazing highlights. Log maximum errors; numerical tolerances must be calibrated before approval.",
+              "Inspect actual Godot culling and reverse underside winding, normal and tangent handedness separately; no smoothing across opposing faces.",
+              "Verify auricle points toward rachis tip on both sides, nonoverlap in full frond; no sori on sterile test pinna. Preserve previous underside plan; do not treat this as a new plant record."
+            ],
+            "limits": [
+              "Fixed diagonals may create anisotropic highlight artifacts even with valid topology; compare grazing light and alternative diagonal offline before acceptance, not a requested engine change.",
+              "Finite mesh only approximates quadratic curve; smooth analytical midrib slope does not imply smooth sampled normals.",
+              "A width envelope alone cannot establish exact auricle or serration morphology; source-backed outline review required.",
+              "Geometry validity does not establish actual shader, UV/tangent correctness or performance."
+            ]
+          },
+          "texture_geometry_gaps": [
+            "Unverified species-specific outline, true pinna thickness and cup, bristle tooth geometry, lower surface microscale dimensions, vein relief, measured material roughness/translucency.",
+            "Generalized front UVs/tangents and actual double-sided rendering not validated."
+          ],
+          "provenance": {
+            "asset_origin": "Original procedural candidate, unrendered; factual morphology links only",
+            "record_required": [
+              "source URL/scope/access date",
+              "generator and topology revision, organ IDs, row/vertex/index hashes",
+              "material and texture hashes and licenses",
+              "camera, scale, crop, zoom, native resolution and render settings",
+              "per-shot validation receipt, reviewer, owner decision"
+            ],
+            "zoom": "Native 1:1 pixels; no claim of microscopic fidelity or invented detail from upscaling.",
+            "community": "Private contribution intake; owner approval required; no auto-publication; scientific records preserved separately."
+          },
+          "review": {
+            "botanical": "source checked; outline and microstructure pending",
+            "engine": "candidate only",
+            "art": "pending",
+            "owner": "pending asset review",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
