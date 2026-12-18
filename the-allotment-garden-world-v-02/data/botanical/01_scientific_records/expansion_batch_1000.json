@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 219,
+  "record_count": 220,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -45887,6 +45887,203 @@
       "seed_note": "Numerous straw-colored seeds",
       "natural_habitat": "Dry slopes and open conifer woodland at 300–1500 m",
       "size_note": "Wild flowering stems 10–50 cm; cultivated mature dimensions not verified."
+    },
+    {
+      "id": "species-calochortus-macrocarpus",
+      "scientific_name": "Calochortus macrocarpus",
+      "name": "Sagebrush mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/532431-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+        "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+        "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+        "https://fieldguide.mt.gov/%5C/speciesDetail.aspx?elcode=PMLIL0D0U0"
+      ],
+      "evidence_note": "Research only. Wild stem height is not cultivated mature size. Regional height and flowering ranges and variety-specific synonyms are retained in pending research. Cultivation light and moisture follow Wildflower Center qualitative guidance; no numeric irrigation or modeled values.",
+      "environment": {
+        "light": "Partial shade",
+        "soil": "Dry, often volcanic soil",
+        "ph_range": null,
+        "water": "Low water use; dry soil",
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/532431-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/name": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/532431-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/532431-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/532431-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/life_cycle": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/habit": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://fieldguide.mt.gov/%5C/speciesDetail.aspx?elcode=PMLIL0D0U0",
+          "source_name": "Montana Natural Heritage Program",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Montana population, var. macrocarpus."
+        },
+        "/leaf_shape": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Basal leaf, converted from 5–10 cm."
+        },
+        "/branching": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_color": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flowering_season": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Pacific Northwest; Wildflower Center reports July–August."
+        },
+        "/fruit_type": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Converted from 4–5 cm."
+        },
+        "/seed_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/natural_habitat": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/environment/light": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+          "source_name": "Lady Bird Johnson Wildflower Center",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Species cultivation listing."
+        },
+        "/environment/soil": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+          "source_name": "Lady Bird Johnson Wildflower Center",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/environment/water": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+          "source_name": "Lady Bird Johnson Wildflower Center",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        }
+      },
+      "family": "Liliaceae",
+      "scientific_synonyms": [
+        "Mariposa macrocarpa"
+      ],
+      "native_range": "Western Canada to western United States",
+      "life_cycle": "Perennial",
+      "habit": "Bulbous perennial herb",
+      "leaf_arrangement": "Basal and alternate along stem",
+      "leaf_shape": "Linear, reduced upward, margins rolled inward and tip curled",
+      "leaf_length_m": [
+        0.05,
+        0.1
+      ],
+      "branching": "Usually unbranched",
+      "flower_color": "Lavender to white; green stripe on outer petal surface",
+      "flower_shape": "Upward-facing open bell",
+      "flowering_season": "May to July",
+      "fruit_type": "Upright, pointed, three-angled capsule",
+      "fruit_length_m": [
+        0.04,
+        0.05
+      ],
+      "seed_note": "Flattened and inflated",
+      "natural_habitat": "Dry grassland, hillsides, sagebrush and open forest",
+      "size_note": "Wild stems 20–50 cm (FNA); regional observations up to 70 cm (Burke). Cultivated dimensions unknown."
     }
   ]
 }
