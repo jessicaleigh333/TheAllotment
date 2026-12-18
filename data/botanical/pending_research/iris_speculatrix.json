@@ -1,0 +1,279 @@
+{
+  "Iris speculatrix": {
+    "research_date": "2026-12-17",
+    "status": "pending_research",
+    "registry_match": "unmatched",
+    "modeled_values": [],
+    "fields": {
+      "scientific_name": {
+        "value": "Iris speculatrix Hance",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439114-1",
+        "verification": "verified_source"
+      },
+      "common_name": {
+        "value": "Hong Kong iris",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "common_name_zh": {
+        "value": "小花鳶尾",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "synonyms": {
+        "value": [
+          "Evansia speculathrix",
+          "Portiodora speculatrix",
+          "Zhaoanthus speculatrix",
+          "Iris cavaleriei",
+          "Iris grijsii",
+          "Iris speculatrix var. alba",
+          "Limniris grijsii",
+          "Portiodora speculatrix f. alba"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439114-1",
+        "verification": "verified_source"
+      },
+      "habit": {
+        "value": "Rhizomatous herbaceous perennial",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "rhizome": {
+        "value": "Creeping",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "root_form": {
+        "value": "Thick roots",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "leaf_persistence": {
+        "value": "Evergreen in botanical garden cultivation",
+        "source_url": "https://www.juniperlevelbotanicgarden.org/speculation-about-iris/",
+        "verification": "verified_source"
+      },
+      "mature_height_observed": {
+        "value": 1,
+        "unit": "ft",
+        "source_url": "https://www.juniperlevelbotanicgarden.org/speculation-about-iris/",
+        "verification": "verified_source",
+        "context": "Upper cultivated height reported at Juniper Level Botanic Garden"
+      },
+      "leaf_shape": {
+        "value": "Linear, slightly curved",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "leaf_length": {
+        "value": [
+          15,
+          30
+        ],
+        "unit": "cm",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "leaf_width": {
+        "value": [
+          0.6,
+          1.2
+        ],
+        "unit": "cm",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "leaf_length_flora": {
+        "value": [
+          15,
+          40
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028216",
+        "verification": "verified_source"
+      },
+      "leaf_width_flora": {
+        "value": [
+          4,
+          12
+        ],
+        "unit": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028216",
+        "verification": "verified_source"
+      },
+      "leaf_surface": {
+        "value": "Dark green, glossy; sheathing base",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "leaf_vein_count": {
+        "value": [
+          3,
+          5
+        ],
+        "unit": "count",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "flowering_stem_height": {
+        "value": [
+          20,
+          25
+        ],
+        "unit": "cm",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "flowering_stem_height_flora": {
+        "value": [
+          12,
+          25
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028216",
+        "verification": "verified_source"
+      },
+      "stem_leaf_count": {
+        "value": [
+          1,
+          2
+        ],
+        "unit": "count",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "flowers_per_spathe": {
+        "value": [
+          1,
+          2
+        ],
+        "unit": "count",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "flower_color": {
+        "value": "Violet or light blue; yellow ridge and dark purple marking on outer segments",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "flower_diameter": {
+        "value": [
+          5.6,
+          6
+        ],
+        "unit": "cm",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "outer_segment_shape": {
+        "value": "Spreading, spoon-shaped",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028216",
+        "verification": "verified_source"
+      },
+      "inner_segment_shape": {
+        "value": "Upright, narrow and broadest toward the tip",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028216",
+        "verification": "verified_source"
+      },
+      "perianth_tube_length": {
+        "value": 5,
+        "unit": "mm",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source",
+        "approximate": true
+      },
+      "flowering_season": {
+        "value": [
+          "May"
+        ],
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "fruiting_season": {
+        "value": [
+          "July",
+          "August"
+        ],
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "fruit_shape": {
+        "value": "Ellipsoid capsule with elongated beak",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "fruit_length": {
+        "value": [
+          5,
+          5.5
+        ],
+        "unit": "cm",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "fruit_length_flora": {
+        "value": 3,
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028216",
+        "verification": "verified_source",
+        "approximate": true
+      },
+      "fruit_diameter": {
+        "value": 2,
+        "unit": "cm",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "fruit_orientation": {
+        "value": "At right angle to the fruit stalk",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028216",
+        "verification": "verified_source"
+      },
+      "seed_form": {
+        "value": "Angular dark brown seeds; aril dries into a pale brown wing",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028216",
+        "verification": "verified_source"
+      },
+      "light_cultivation": {
+        "value": "Grown in full sun and part-day sun",
+        "source_url": "https://www.juniperlevelbotanicgarden.org/speculation-about-iris/",
+        "verification": "verified_source"
+      },
+      "habitat": {
+        "value": "Forest and moist grassland",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "habitat_flora": {
+        "value": "Forest edges, open woodland and roadsides",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028216",
+        "verification": "verified_source"
+      },
+      "native_range": {
+        "value": "China",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439114-1",
+        "verification": "verified_source"
+      },
+      "biome": {
+        "value": "Subtropical",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439114-1",
+        "verification": "verified_source"
+      },
+      "conservation_status_china": {
+        "value": "Least Concern (as reported by Hong Kong Herbarium)",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      },
+      "regional_protection": {
+        "value": "Protected under Hong Kong Forestry Regulations, as reported by Hong Kong Herbarium",
+        "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "verification": "verified_source"
+      }
+    },
+    "notes": [
+      "Wild dimensions from the two floras are separate observations; capsule length conflict not resolved. No verified spread, branch counts, quantitative water targets or soil pH/texture. Habitat moisture is not a prescribed watering schedule.",
+      "Cultivated height and light are observations at one botanical garden. No modeled values. Avoid wild collection."
+    ]
+  }
+}
