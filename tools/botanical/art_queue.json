@@ -6607,6 +6607,228 @@
           },
           "limits": "No rendering, tests, engine code, scientific record modifications, paid APIs, purchases or merges."
         }
+      },
+      {
+        "comment_id": "7832977297",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7832977297",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Budgeted capsule audit window coverage; whole-tree, macro and diagnostic masters; no canonical job created.",
+        "pending": [
+          "Cultivar-specific microscopy and hair shape/density/color absent.",
+          "Actual shared mesh, caps, surface triangle topology, root/pose manifests, UVs, material and texture hashes, shader displacement, wind and zoom performance unverified.",
+          "Flower-form discrepancy and sparse inner sepal coverage unresolved.",
+          "Trusted receipt adapter, frozen manifest digest and execution provenance not implemented or verified; all window examples are synthetic."
+        ],
+        "checkpoint_key": "art:7832977297:prunus_x_yedoensis_akebono:capsule-window-coverage-v1",
+        "art_spec_comment_id": "7833301976",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7833301976",
+        "candidate_spec": {
+          "key": "art:7832977297:prunus_x_yedoensis_akebono:capsule-window-coverage-v1",
+          "engine_comment_id": 7832977297,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases; no scientific record mutation.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7832012623,
+            7832173891,
+            7830765335,
+            7822465909
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species morphology and organ-specific pubescence, not cultivar micrometry."
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar spreading habit, soft pink single flower description with alternative reports."
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "Cultivar early flowering, fading pink, bark and variable flower form."
+            }
+          ],
+          "documented": {
+            "species": {
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "hypanthium_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ],
+              "petal_mm": [
+                13,
+                15
+              ],
+              "cluster_flowers": [
+                2,
+                6
+              ],
+              "hair_distribution": "Pedicels and exterior of tubular floral cup pubescent; sepals hairy outside and sparsely hairy inside; ovary glabrous.",
+              "phenology": "Flowers precede leaves."
+            },
+            "cultivar": "Deciduous spreading crown, pale pink flowers fading white; single, semi-double and double forms reported.",
+            "cultivar_hair_length_mm": null,
+            "cultivar_hair_diameter_mm": null,
+            "cultivar_hair_density": null,
+            "cultivar_shaft_curvature": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "Five-petal single preview; not definitive cultivar.",
+            "hair": {
+              "length_m": 0.0002,
+              "nominal_base_radius_m": 0.000006,
+              "radial_sides": 6,
+              "material": "Provisional translucent ivory, diffuse",
+              "counts": {
+                "cup": 128,
+                "pedicel": 96,
+                "outer_sepal_each": 32,
+                "inner_sepal_each": 0,
+                "ovary": 0
+              },
+              "inner_sepal_note": "Zero is incomplete preview, not absence.",
+              "lod": "Native full resolution, immutable stable root IDs; nested 25/50/100% subsets only after full audit."
+            },
+            "capsule_witness": {
+              "frame": "Common tightly rebased metric frame; independent finite root/tip/radius snapshot plus actual affine instance transforms and mesh revision.",
+              "candidate_envelope_radius_m": 0.0000062,
+              "margin_m": 1e-7,
+              "policy": "Candidate radius leaves 0.2 micrometer slack over nominal straight base radius; cap overhang or nonuniform scale can invalidate it. Never silently inflate radius; review and re-run both radius and pair clearance on identical snapshot.",
+              "max_slots": 4096,
+              "max_shared_vertices": 4096,
+              "max_surfaces": 64,
+              "max_vertex_checks": 2000000,
+              "max_vertices_at_4096_slots": 488,
+              "max_endpoint_or_vertex_distance_m": 0.1,
+              "min_axis_length_m": 1e-8,
+              "diagnostic": "Cyan capsule, amber near boundary, magenta offending vertex; show slot/stable ID/surface/vertex, measured distance and required radius. A fail-fast result is incomplete, not a list of all defects."
+            },
+            "window_coverage": {
+              "scope": "One shared mesh per group; frozen independently ordered full-resolution instance manifest",
+              "max_slots": 4096,
+              "max_stored_vertices": 4096,
+              "max_checks_per_window": 2000000,
+              "window_rule": "Half-open contiguous ranges; capacity=floor(2000000/stored_vertices); exact ordered receipts with integer begin,end,required,checked and ok=true",
+              "synthetic_cases": [
+                {
+                  "slots": 4096,
+                  "vertices": 488,
+                  "windows": 1,
+                  "total_checks": 1998848
+                },
+                {
+                  "slots": 4096,
+                  "vertices": 489,
+                  "windows": [
+                    [
+                      0,
+                      4089
+                    ],
+                    [
+                      4089,
+                      4096
+                    ]
+                  ],
+                  "checks": [
+                    1999521,
+                    3423
+                  ],
+                  "total_checks": 2002944
+                },
+                {
+                  "slots": 4096,
+                  "vertices": 4096,
+                  "windows": 9,
+                  "total_checks": 16777216
+                }
+              ],
+              "diagnostic": "Cyan first window, amber last window, magenta missing or failed stable ID; overlay only. Render no proof of execution."
+            }
+          },
+          "shots": [
+            {
+              "file": "akebono_7832977297_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70mm equivalent, three-quarter crown, 10% margin",
+              "lighting": "5500K soft key and fill; neutral background",
+              "zoom": "Native resolution, unchanged biological scale"
+            },
+            {
+              "file": "akebono_7832977297_window_coverage_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 1mm field, oblique stalk and floral cup, 12mm context inset",
+              "lighting": "5500K diffuse key, grazing rim, fixed exposure, bloom off",
+              "zoom": "Native full resolution; metric scale bar; clean beauty without overlays"
+            },
+            {
+              "file": "akebono_7832977297_receipt_boundary_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 0.5mm field per panel; fixed crop of boundary IDs and last-slot corruption, plus manifest coverage strip",
+              "lighting": "Fixed neutral diffuse; separate cyan/amber/magenta ID overlay",
+              "zoom": "No upscaling; synthetic expected outcomes explicitly labeled; crop cannot establish complete coverage"
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue #7832977297 contains candidate planner and unexecuted fixtures only.",
+            "required": [
+              "Independently count stored vertices across all mesh surfaces (not triangle indices); freeze mesh, topology, stable IDs, ordered slots, transforms, root/tip/radius witnesses and policy. Hash each frozen snapshot and each expected slice; bind receipt to snapshot, mesh group and exact slice digest; obtain receipts from trusted audit invocation, not community input.",
+              "Check exact half-open ordered ranges with no gaps/overlap; each receipt must report ok=true and checked=required; verify expected total independently. At 4096 slots and 489 vertices, expected [0,4089) and [4089,4096) with 1999521 and 3423 checks. 488 vertices fit one window; 4096 vertices require nine. These counts are synthetic engineering fixtures, not morphology.",
+              "Proposed negative fixtures: missing, extra, reordered, repeated and partial receipts, same counts with wrong snapshot/ID order, invalid counts and final-window corrupted pose. Empty organs require independent expected-zero evidence. Do not treat audit failure as permission to remove hair.",
+              "After all per-mesh full-resolution capsule radius windows pass, reconcile IDs across groups and run full cross-window and cross-organ shaft clearance #7830765335 on same frozen manifest. Include all cross-group pairs; if 4096-slot limit exceeded or completeness cannot be proved, mark incomplete. Independent surface contact, base clearance, actual triangle topology, curved or animated shafts, shader displacement and LOD validation still required.",
+              "Receipt metadata alone does not demonstrate that audit ran or geometry passed; retain actual audit provenance, failure details and stable ID mapping. Review actual implementation and precision before approving. Offline only; per-call cap not aggregate workload cap."
+            ]
+          },
+          "gaps": [
+            "Cultivar-specific microscopy and hair shape/density/color absent.",
+            "Actual shared mesh, caps, surface triangle topology, root/pose manifests, UVs, material and texture hashes, shader displacement, wind and zoom performance unverified.",
+            "Flower-form discrepancy and sparse inner sepal coverage unresolved.",
+            "Trusted receipt adapter, frozen manifest digest and execution provenance not implemented or verified; all window examples are synthetic."
+          ],
+          "provenance": {
+            "asset_origin": "Planned original procedural artwork",
+            "source_photos": "Reference only; verify reuse rights",
+            "mesh_hash": null,
+            "pose_hash": null,
+            "root_tip_radius_manifest_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "zoom_policy": "Native 4096 masters; record source URL, author/license, metric scale, projection and immutable asset/render revisions; no demonstrated zoom claim.",
+            "receipt_manifest_hash": null,
+            "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7832977297"
+          },
+          "review": {
+            "owner": "pending",
+            "community": "Private submissions only; owner approval before any scientific or asset publication; no auto-publication.",
+            "publish": false
+          },
+          "limits": "No rendering, tests, engine code, scientific record modifications, paid APIs, purchases or merges."
+        }
       }
     ]
   },
