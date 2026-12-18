@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1071,
-  "unique_id_count": 1053,
+  "source_record_rows": 1072,
+  "unique_id_count": 1054,
   "records": [
     {
       "plant_id": "apple",
@@ -46565,6 +46565,53 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only. Wild stem height is not cultivated mature size. Regional height and flowering ranges and variety-specific synonyms are retained in pending research. Cultivation light and moisture follow Wildflower Center qualitative guidance; no numeric irrigation or modeled values."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-minimus",
+      "name": "Sierra mariposa lily",
+      "scientific_name": "Calochortus minimus",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/532436-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101480",
+        "https://www.calflora.org/app/taxon?crn=1292"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. Wild flowering stems under 10 cm; cultivated mature dimensions are not verified. Moist woodland/lake-edge habitat is not an irrigation or light prescription. Hybridization with C. nudus is not synonymy. No modeled values."
       }
     }
   ]
