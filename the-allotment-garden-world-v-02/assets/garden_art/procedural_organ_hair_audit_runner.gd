@@ -1,6 +1,6 @@
 extends RefCounted
 const MeshHelper := preload("res://assets/garden_art/procedural_organ_hair_mesh_digest.gd")
-const Binding := preload("res://assets/garden_art/procedural_organ_hair_snapshot_Binding.gd")
+const Binding := preload("res://assets/garden_art/procedural_organ_hair_snapshot_binding.gd")
 const Planner := preload("res://assets/garden_art/procedural_organ_hair_audit_windows.gd")
 const Auditor := preload("res://assets/garden_art/procedural_organ_hair_capsule_audit.gd")
 # Internal offline composition of the four existing candidate helpers.
