@@ -226,9 +226,43 @@
       "value": "Regional report notes uncertain taxon boundaries; Kew accepts the species",
       "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
       "verification": "source_verified"
+    },
+    "cultivated_height": {
+      "value": 2,
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+      "verification": "source_verified",
+      "units": "ft",
+      "context": "Theodore Payne Foundation garden listing; no spread given"
+    },
+    "light": {
+      "value": "Partial shade",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+      "verification": "source_verified"
+    },
+    "soil": {
+      "value": "Free-draining soil",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+      "verification": "source_verified"
+    },
+    "water": {
+      "value": "Dry in summer; stop watering when foliage browns",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+      "verification": "source_verified",
+      "context": "Qualitative horticultural guidance"
+    },
+    "dormancy": {
+      "value": "Summer dormant",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+      "verification": "source_verified"
+    },
+    "cultivated_flowering_season": {
+      "value": "June–July",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+      "verification": "source_verified",
+      "context": "Regional cultivation; CNPS gives June–August"
     }
   },
   "notes": [
-    "No cultivated spread, species-specific light or irrigation target established. No modeled values."
+    "Cultivated height is a descriptive horticultural observation, not a modeled target. Spread and quantitative irrigation remain unknown. No modeled values."
   ]
 }
