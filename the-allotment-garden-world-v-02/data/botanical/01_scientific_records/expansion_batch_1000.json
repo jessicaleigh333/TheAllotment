@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 209,
+  "record_count": 210,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -44133,6 +44133,213 @@
         0.03
       ],
       "size_note": "FNA describes wild stems 10–30 cm tall. The 1998 Owens Basin USFWS recovery plan reports up to 75 cm and capsules up to 4 cm; indexed mirror: https://inyo-monowater.org/wp-content/uploads/2011/09/OV_Wetland_Aquatic_spp_Recovery_Plan_1998.pdf#page=63. Cultivated mature dimensions not established."
+    },
+    {
+      "id": "species-calochortus-fimbriatus",
+      "scientific_name": "Calochortus fimbriatus",
+      "name": "Late-flowered mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A321885-2",
+        "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+        "https://rareplants.cnps.org/plants/1601",
+        "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus"
+      ],
+      "evidence_note": "Research only. Wild stem measurements distinguished from garden listing. CNPS current rarity rank supersedes older Theodore Payne listing. Horticultural guidance is descriptive, not runtime coefficients; no modeled values.",
+      "environment": {
+        "light": "Partial shade",
+        "soil": "Well-drained soil",
+        "ph_range": null,
+        "water": "Summer dry; stop watering as leaves turn brown",
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A321885-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and native distribution"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A321885-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and native distribution"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A321885-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and native distribution"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A321885-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and native distribution"
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A321885-2",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and native distribution"
+        },
+        "/name": {
+          "source_url": "https://rareplants.cnps.org/plants/1601",
+          "source_name": "CNPS Rare Plant Inventory",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "California species account; alternative regional phenology in reference URLs"
+        },
+        "/flowering_season": {
+          "source_url": "https://rareplants.cnps.org/plants/1601",
+          "source_name": "CNPS Rare Plant Inventory",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "California species account; alternative regional phenology in reference URLs"
+        },
+        "/natural_habitat": {
+          "source_url": "https://rareplants.cnps.org/plants/1601",
+          "source_name": "CNPS Rare Plant Inventory",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "California species account; alternative regional phenology in reference URLs"
+        },
+        "/life_cycle": {
+          "source_url": "https://rareplants.cnps.org/plants/1601",
+          "source_name": "CNPS Rare Plant Inventory",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "California species account; alternative regional phenology in reference URLs"
+        },
+        "/branching_pattern": {
+          "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+          "source_name": "Santa Barbara Botanic Garden 2019 report, figure 2",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; centimetres converted to metres where applicable; size note also uses Theodore Payne listing"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+          "source_name": "Santa Barbara Botanic Garden 2019 report, figure 2",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; centimetres converted to metres where applicable; size note also uses Theodore Payne listing"
+        },
+        "/leaf_shape": {
+          "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+          "source_name": "Santa Barbara Botanic Garden 2019 report, figure 2",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; centimetres converted to metres where applicable; size note also uses Theodore Payne listing"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+          "source_name": "Santa Barbara Botanic Garden 2019 report, figure 2",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; centimetres converted to metres where applicable; size note also uses Theodore Payne listing"
+        },
+        "/flower_color": {
+          "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+          "source_name": "Santa Barbara Botanic Garden 2019 report, figure 2",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; centimetres converted to metres where applicable; size note also uses Theodore Payne listing"
+        },
+        "/flower_shape": {
+          "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+          "source_name": "Santa Barbara Botanic Garden 2019 report, figure 2",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; centimetres converted to metres where applicable; size note also uses Theodore Payne listing"
+        },
+        "/fruit_type": {
+          "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+          "source_name": "Santa Barbara Botanic Garden 2019 report, figure 2",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; centimetres converted to metres where applicable; size note also uses Theodore Payne listing"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+          "source_name": "Santa Barbara Botanic Garden 2019 report, figure 2",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; centimetres converted to metres where applicable; size note also uses Theodore Payne listing"
+        },
+        "/size_note": {
+          "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+          "source_name": "Santa Barbara Botanic Garden 2019 report, figure 2",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; centimetres converted to metres where applicable; size note also uses Theodore Payne listing"
+        },
+        "/environment/light": {
+          "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+          "source_name": "Theodore Payne Foundation Native Plant Database",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Qualitative cultivated guidance, not simulation coefficients"
+        },
+        "/environment/soil": {
+          "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+          "source_name": "Theodore Payne Foundation Native Plant Database",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Qualitative cultivated guidance, not simulation coefficients"
+        },
+        "/environment/water": {
+          "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+          "source_name": "Theodore Payne Foundation Native Plant Database",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Qualitative cultivated guidance, not simulation coefficients"
+        }
+      },
+      "family": "Liliaceae",
+      "scientific_synonyms": [
+        "Calochortus weedii var. purpurascens",
+        "Calochortus weedii var. vestus",
+        "Cyclobothra vesta"
+      ],
+      "native_range": "West-central California",
+      "habit": "Bulbous perennial",
+      "branching_pattern": "Slender upright stems, typically branched",
+      "leaf_arrangement": "Basal leaves plus progressively smaller stem leaves",
+      "leaf_shape": "Inrolled stem leaves",
+      "leaf_length_m": [
+        0.2,
+        0.4
+      ],
+      "flower_color": "Cream, yellowish, purplish or dark red-brown; hairy petals",
+      "flower_shape": "Broad upright bell",
+      "flowering_season": "June–August (CNPS); July–August in regional field report; June–July in cultivation listing.",
+      "fruit_type": "Upright narrow angled capsule with tapered tip",
+      "fruit_length_m": [
+        0.04,
+        0.05
+      ],
+      "size_note": "Wild flowering stems 30–90 cm; Theodore Payne garden listing 2 ft (0.6096 m), descriptive height only, no spread.",
+      "natural_habitat": "Chaparral, cismontane and riparian woodland; sometimes serpentine",
+      "life_cycle": "Perennial"
     }
   ]
 }

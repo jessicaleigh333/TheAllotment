@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1060,
-  "unique_id_count": 1042,
+  "source_record_rows": 1061,
+  "unique_id_count": 1043,
   "records": [
     {
       "plant_id": "apple",
@@ -46025,6 +46025,54 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only. Rare California species; no wild collection guidance. Natural soil and moisture observations not cultivation targets; no modeled values."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-fimbriatus",
+      "name": "Late-flowered mariposa lily",
+      "scientific_name": "Calochortus fimbriatus",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A321885-2",
+        "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+        "https://rareplants.cnps.org/plants/1601",
+        "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. California rare species; no wild collection guidance. Cultivation observations are not runtime coefficients."
       }
     }
   ]
