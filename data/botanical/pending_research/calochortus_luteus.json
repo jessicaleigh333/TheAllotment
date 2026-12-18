@@ -1,0 +1,305 @@
+{
+  "scientific_name": "Calochortus luteus",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "candidate_fields": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus luteus Douglas ex Lindl.",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532428-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "common_name",
+      "value": "Yellow mariposa lily",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532428-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Cyclobothra lutea",
+        "Mariposa lutea"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532428-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "habit",
+      "value": "Bulb-forming perennial herb",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532428-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_range",
+      "value": "California",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532428-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_stem_height",
+      "value": [
+        20,
+        50
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified",
+      "unit": "cm",
+      "scope": "Converted from 2–5 dm"
+    },
+    {
+      "field": "stem_form",
+      "value": "Slender",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Basal foliage senesces; a few narrow stem leaves reported",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CALU9",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified"
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": [
+        10,
+        20
+      ],
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "leaf_persistence",
+      "value": "Basal foliage withers",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_count",
+      "value": [
+        1,
+        4
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified",
+      "unit": "flowers per inflorescence"
+    },
+    {
+      "field": "flower_count",
+      "value": [
+        1,
+        7
+      ],
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified",
+      "unit": "flowers per stem",
+      "scope": "Different source and counting scope"
+    },
+    {
+      "field": "inflorescence",
+      "value": "Umbel-like cluster",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CALU9",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_color",
+      "value": "Rich yellow",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_marking",
+      "value": "Brown-red lines toward base; sometimes central blotch",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_form",
+      "value": "Upward-facing open bell",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CALU9",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_length",
+      "value": [
+        2,
+        4
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "petal_shape",
+      "value": "Wedge-shaped to inversely egg-shaped",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_hairs",
+      "value": "Sparse fine hairs adjacent to nectar gland",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "nectary_shape",
+      "value": "Crescent-shaped, not sunken",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "sepal_length",
+      "value": [
+        2,
+        3
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "flowering_season",
+      "value": "Late spring through midsummer",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Upright narrow angular capsule",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_length",
+      "value": [
+        3,
+        6
+      ],
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "seed_color",
+      "value": "Light beige",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_shape",
+      "value": "Flat",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_soil",
+      "value": "Heavy soils",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_habitat",
+      "value": "Grassland, woodland and mixed evergreen forest",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_elevation",
+      "value": [
+        0,
+        700
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101477",
+      "verification": "source_verified",
+      "unit": "m"
+    },
+    {
+      "field": "cultivation_light",
+      "value": "Full sun for established outdoor plants",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seedling_light",
+      "value": "Partial shade during outdoor winter pot culture",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "cultivation_soil",
+      "value": "Excellent drainage for seed pots",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_sowing_season",
+      "value": "Autumn",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_stratification_required",
+      "value": false,
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seedling_water",
+      "value": "Maintain slight moisture during winter; cease irrigation when leaf tips yellow; resume autumn watering",
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "typical_germination_month",
+      "value": 2,
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified",
+      "unit": "month number",
+      "scope": "California propagation guidance"
+    },
+    {
+      "field": "vegetative_propagation",
+      "value": "Axillary bulbils can fall and establish new plants",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CALU9",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_pot_minimum_depth",
+      "value": 5,
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified",
+      "unit": "in"
+    },
+    {
+      "field": "outplanting_age",
+      "value": [
+        3,
+        4
+      ],
+      "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_calu9.pdf#page=1",
+      "verification": "source_verified",
+      "unit": "years",
+      "scope": "USDA propagation protocol"
+    }
+  ],
+  "notes": [
+    "Kew lists two homotypic synonyms. Distinguish the accepted separate species Calochortus concolor from historical varietal names.",
+    "Flower counts differ between authorities and are retained separately.",
+    "Branching, mature cultivated spread and quantitative irrigation not established by selected authorities; omitted. USDA propagation guide page 1 checked visually. No synthetic inputs included."
+  ]
+}
