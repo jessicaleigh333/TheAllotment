@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 201,
+  "record_count": 202,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -42620,6 +42620,243 @@
       "flowering_season": "May (Hong Kong Herbarium and Flora of China)",
       "fruit_type": "Ellipsoid capsule with long beak",
       "fruiting_season": "July–August (Hong Kong Herbarium and Flora of China)"
+    },
+    {
+      "id": "species-calochortus-apiculatus",
+      "scientific_name": "Calochortus apiculatus",
+      "name": "Pointedtip mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/532376-1",
+        "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+apiculatus",
+        "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101456",
+        "https://www.wildflower.org/plants/result.php?id_plant=CAAP"
+      ],
+      "evidence_note": "Research only. Wild flowering stalk and leaf measurements are descriptive observations, not cultivated mature dimensions or runtime coefficients. Regional bloom timing retained. Garden light, soil and water targets unverified; no modeled values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/532376-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic name."
+        },
+        "/name": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CAAP",
+          "source_name": "Lady Bird Johnson Wildflower Center",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Common name."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/532376-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/532376-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/biome": {
+          "source_url": "https://powo.science.kew.org/taxon/532376-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/habit": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/natural_habitat": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/branching_pattern": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+apiculatus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/flower_stalk_height_m": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild flowering stalk range converted from cm."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/leaf_shape": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Observed length converted from cm."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Observed width converted from mm."
+        },
+        "/inflorescence": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+apiculatus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/flowers_per_cluster": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/flower_color": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+apiculatus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/flower_shape": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/flower_petals": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/flowering_season": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+apiculatus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Washington phenology; broader listing also saved in pending research."
+        },
+        "/fruit_type": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/fruit_length_m_approx": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Approximate reported capsule length converted from cm."
+        },
+        "/seed_color": {
+          "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+          "source_name": "University of British Columbia E-Flora BC",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/seed_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101456",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        },
+        "/pollination": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+apiculatus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; not runtime calibration."
+        }
+      },
+      "family": "Liliaceae",
+      "native_range": "Western Canada to northwestern United States",
+      "biome": "Temperate",
+      "habit": "Bulbous herbaceous perennial",
+      "natural_habitat": "Dry to moderately moist meadows, grassy slopes and open forest",
+      "branching_pattern": "Usually unbranched upright flower stalk",
+      "flower_stalk_height_m": [
+        0.1,
+        0.3
+      ],
+      "leaf_arrangement": "Single basal leaf; no stem leaves in BC flora description",
+      "leaf_shape": "Flat linear to lanceolate, tapered at both ends",
+      "leaf_length_m": [
+        0.1,
+        0.3
+      ],
+      "leaf_width_m": [
+        0.005,
+        0.015
+      ],
+      "inflorescence": "Terminal loose umbel",
+      "flowers_per_cluster": [
+        1,
+        5
+      ],
+      "flower_color": "Yellowish white, sometimes streaked with purple",
+      "flower_shape": "Open bowl-shaped flower with three fringed, internally hairy petals and a small dark nectar gland",
+      "flower_petals": 3,
+      "flowering_season": "June–July in Washington",
+      "fruit_type": "Nodding three-winged ellipsoid capsule",
+      "fruit_length_m_approx": 0.025,
+      "seed_color": "Straw-colored",
+      "seed_note": "Irregular in outline",
+      "pollination": "Bees and beetles"
     }
   ]
 }
