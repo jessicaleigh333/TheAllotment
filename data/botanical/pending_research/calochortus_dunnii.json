@@ -1,0 +1,291 @@
+{
+  "scientific_name": "Calochortus dunnii",
+  "research_date": "2026-12-18",
+  "status": "pending_registry_match",
+  "integration_status": "unmatched",
+  "candidate_fields": {
+    "scientific_name": {
+      "value": "Calochortus dunnii",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/42580-2",
+      "verification": "source_documented",
+      "context": "accepted"
+    },
+    "authority": {
+      "value": "Purdy",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/42580-2",
+      "verification": "source_documented",
+      "context": "taxonomy"
+    },
+    "common_name": {
+      "value": "Dunn's mariposa lily",
+      "unit": null,
+      "source_url": "https://www.fws.gov/taxonomic-tree/16969",
+      "verification": "source_documented",
+      "context": "US government"
+    },
+    "synonyms": {
+      "value": [
+        "Calochortus palmeri var. dunnii"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/42580-2",
+      "verification": "source_documented",
+      "context": "homotypic synonym"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/42580-2",
+      "verification": "source_documented",
+      "context": "taxonomy"
+    },
+    "habit": {
+      "value": "perennial geophyte with seasonal dieback",
+      "unit": null,
+      "source_url": "https://science.sandiegozoo.org/science-blog/rare-plant-seed-collections-san-diego-county",
+      "verification": "source_documented",
+      "context": "field conservation program"
+    },
+    "native_range": {
+      "value": "southwestern California and northern Baja California",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/42580-2",
+      "verification": "source_documented",
+      "context": "native"
+    },
+    "wild_stem_height": {
+      "value": {
+        "min": 20,
+        "max": 60
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild stem, not garden mature spread"
+    },
+    "garden_height": {
+      "value": 2,
+      "unit": "ft",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_dunnii",
+      "verification": "source_documented",
+      "context": "descriptive cultivation height"
+    },
+    "branching": {
+      "value": "thin stems, commonly branched, generally straight",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "leaf_arrangement": {
+      "value": "basal foliage",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 10,
+        "max": 20
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "leaf_shape": {
+      "value": "narrow, tapering blade with longitudinal channel",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "leaf_senescence": {
+      "value": "basal foliage withers",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "flower_count": {
+      "value": {
+        "min": 2,
+        "max": 6
+      },
+      "unit": "flowers per inflorescence",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "flower_orientation": {
+      "value": "upright",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "flower_form": {
+      "value": "open bell",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "flower_color": {
+      "value": "white, often pink tinted; reddish-brown markings beyond nectar gland",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "petal_length": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "petal_shape": {
+      "value": "inverted egg to wedge shaped, typically rounded tip",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "petal_texture": {
+      "value": "yellow-toned hairs around the nectar gland",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "nectar_gland": {
+      "value": "rounded, not sunken, with narrow yellow hairs",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "anther_color": {
+      "value": "white",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "fruit_type": {
+      "value": "upright narrow capsule with angular cross-section",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "wild"
+    },
+    "flowering_period_california": {
+      "value": "April–June; occasionally February",
+      "unit": null,
+      "source_url": "https://rareplants.cnps.org/Plants/Details/115",
+      "verification": "source_documented",
+      "context": "regional inventory"
+    },
+    "flowering_period_fna": {
+      "value": "midsummer",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101465",
+      "verification": "source_documented",
+      "context": "flora treatment; differs from regional inventory"
+    },
+    "light": {
+      "value": "partial shade",
+      "unit": null,
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_dunnii",
+      "verification": "source_documented",
+      "context": "cultivation guidance"
+    },
+    "soil_drainage": {
+      "value": "well draining",
+      "unit": null,
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_dunnii",
+      "verification": "source_documented",
+      "context": "cultivation guidance"
+    },
+    "water_seasonality": {
+      "value": "dry in summer; cease irrigation when foliage browns",
+      "unit": null,
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_dunnii",
+      "verification": "source_documented",
+      "context": "cultivation guidance"
+    },
+    "rainfall_response": {
+      "value": "winter rain stimulates foliage; drought may suppress growth for a season",
+      "unit": null,
+      "source_url": "https://science.sandiegozoo.org/science-blog/rare-plant-seed-collections-san-diego-county",
+      "verification": "source_documented",
+      "context": "observed ecology"
+    },
+    "dormancy": {
+      "value": "summer",
+      "unit": null,
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_dunnii",
+      "verification": "source_documented",
+      "context": "cultivation guidance"
+    },
+    "native_soil": {
+      "value": "rocky; sometimes gabbroic or metavolcanic",
+      "unit": null,
+      "source_url": "https://rareplants.cnps.org/Plants/Details/115",
+      "verification": "source_documented",
+      "context": "habitat, not required potting medium"
+    },
+    "habitat": {
+      "value": [
+        "chaparral",
+        "closed-cone conifer forest",
+        "valley and foothill grassland"
+      ],
+      "unit": null,
+      "source_url": "https://rareplants.cnps.org/Plants/Details/115",
+      "verification": "source_documented",
+      "context": "regional inventory"
+    },
+    "conservation_status_california": {
+      "value": "state listed rare (CR); California Rare Plant Rank 1B.2",
+      "unit": null,
+      "source_url": "https://rareplants.cnps.org/Plants/Details/115",
+      "verification": "source_documented",
+      "context": "regional conservation status"
+    }
+  },
+  "modeled_values": {},
+  "notes": [
+    "FNA describes bulbs as uncommon in its treatment whereas Kew and the regional conservation sources describe a bulbous geophyte; do not infer bulb frequency.",
+    "Regional flowering descriptions differ; retain separate records rather than extrapolate.",
+    "Theodore Payne Foundation page heading has correct spelling but species-name line has a typo; cultivation guidance attributed to that page only.",
+    "Cultivated mature spread and seed morphology not verified; no wild collection guidance."
+  ]
+}
