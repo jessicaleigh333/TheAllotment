@@ -1,0 +1,169 @@
+{
+  "Iris nantouensis": {
+    "research_date": "2026-12-17",
+    "status": "pending_research",
+    "registry_match": "unmatched",
+    "modeled_values": [],
+    "fields": {
+      "scientific_name": {
+        "value": "Iris nantouensis S.S.Ying",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77107980-1",
+        "verification": "verified_source"
+      },
+      "synonyms": {
+        "value": [
+          "Evansia nantouensis (S.S.Ying) M.B.Crespo, Mart.-Azorín & Mavrodiev"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77107980-1",
+        "verification": "verified_source"
+      },
+      "common_name_zh": {
+        "value": "南投鳶尾",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "habit": {
+        "value": "Rhizomatous herbaceous perennial",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "rhizome": {
+        "value": "Thickened, creeping; often produces stolons",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "leaf_shape": {
+        "value": "Swordlike, tapering to a pointed tip",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "leaf_arrangement": {
+        "value": "Two-ranked",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "leaf_length": {
+        "value": [
+          60,
+          120
+        ],
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "leaf_width": {
+        "value": [
+          3,
+          4.5
+        ],
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "leaf_surface": {
+        "value": "Green, leathery, smooth on both sides; unbroken margins",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "peduncle_length": {
+        "value": [
+          40,
+          60
+        ],
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "inflorescence": {
+        "value": "Raceme or branched raceme-like panicle",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "flowers_per_spathe": {
+        "value": [
+          3,
+          4
+        ],
+        "unit": "count",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "flower_diameter": {
+        "value": [
+          4,
+          6
+        ],
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "flower_color": {
+        "value": "White, outer segments with purple spots and yellow ridge",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "outer_segment_shape": {
+        "value": "Spoon-shaped, rounded at tip",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "inner_segment_shape": {
+        "value": "Narrow, broadest toward tip or lance-shaped",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "fruit_shape": {
+        "value": "Elongated cylindrical capsule",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "fruit_length": {
+        "value": [
+          3,
+          3.5
+        ],
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "seed_shape": {
+        "value": "Spherical",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "native_range": {
+        "value": "Central Taiwan",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77107980-1",
+        "verification": "verified_source"
+      },
+      "habitat": {
+        "value": "Road verges and woodland margins",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "elevation": {
+        "value": [
+          1800,
+          2300
+        ],
+        "unit": "m",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      },
+      "regional_conservation_status": {
+        "value": "Data Deficient (Taiwan 2017 vascular plant red list)",
+        "source_url": "https://tbd.tbn.org.tw/botanic-taxon/5597",
+        "verification": "verified_source"
+      },
+      "type_collection_date": {
+        "value": "1987-04-30",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "verification": "verified_source"
+      }
+    },
+    "notes": [
+      "Nantou iris is a descriptive English translation, not a verified established common name.",
+      "Leaf and peduncle lengths are not mature plant height. Type collection date is not a verified flowering season. Cultivation parameters omitted for lack of species-specific evidence."
+    ]
+  }
+}
