@@ -5883,6 +5883,186 @@
           },
           "limits": "No rendering, testing, engine code, scientific record mutation, paid APIs, purchases or merges performed."
         }
+      },
+      {
+        "comment_id": "7828765077",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7828765077",
+        "date": "2026-12-17",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Independent eligible-triangle root center contact witness; whole-tree, surface macro and diagnostic masters; no canonical job created.",
+        "pending": [
+          "Cultivar-specific hair micrographs, quantitative density, length, curvature, color absent.",
+          "Actual mesh, eligible triangle labels, root ring contact, normals/winding, UVs, textures, wind deformation, runtime and AA unverified.",
+          "Single/semi-double reference disagreement unresolved."
+        ],
+        "checkpoint_key": "art:7828765077:prunus_x_yedoensis_akebono:eligible-triangle-contact-v1",
+        "art_spec_comment_id": "7829036128",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7829036128",
+        "candidate_spec": {
+          "key": "art:7828765077:prunus_x_yedoensis_akebono:eligible-triangle-contact-v1",
+          "engine_comment_id": 7828765077,
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases; no new scientific record.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7823894825,
+            7825259527,
+            7826451716,
+            7827587816,
+            7822465909
+          ],
+          "source_checked": "2026-12-17",
+          "sources": [
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "species morphology, not cultivar measurements"
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar habit, soft pink bloom, single vs alternate double reports"
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "cultivar semi-double description"
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar form variation, color fade and early bloom"
+            }
+          ],
+          "documented": {
+            "species": {
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "hypanthium_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ],
+              "petal_mm": [
+                13,
+                15
+              ],
+              "cluster_flowers": [
+                2,
+                6
+              ],
+              "hair_distribution": "Pedicels and external floral cup pubescent; outer sepal surfaces hairy, inner sparsely so; ovary glabrous.",
+              "phenology": "Flowers precede leaves."
+            },
+            "cultivar": "Spreading deciduous crown; soft pink flowers, fading with age; reports vary between single and semi-double/double.",
+            "cultivar_hair_length_mm": null,
+            "cultivar_hair_diameter_mm": null,
+            "cultivar_hair_density": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "Single five-petal preview, not definitive cultivar form.",
+            "hair": {
+              "length_m": 0.0002,
+              "radius_m": 0.000006,
+              "radial_sides": 6,
+              "material": "provisional matte translucent ivory",
+              "counts": {
+                "cup": 128,
+                "pedicel": 96,
+                "outer_sepal_each": 32,
+                "inner_sepal_each": 0,
+                "ovary": 0
+              },
+              "inner_sepal_note": "Zero is incomplete preview, not botanical absence.",
+              "lod": "Frozen roots; full audit before 25/50/100% nested prefix; no resampling."
+            },
+            "contact_witness": {
+              "frame": "Rebased organ-local meters; immutable eligible full-resolution mesh and independent ordered root manifest.",
+              "inputs": "Frozen vertices, unit authored normals, index buffer and triangle ordinals (not index offsets); independent eligibility mask and revision/hash mapping; root positions and directions; no deriving acceptance geometry from hair poses.",
+              "tolerance_m": 1e-7,
+              "max_tolerance_m": 0.00001,
+              "relative_gram_threshold": 0.000001,
+              "normal_chord_tolerance": 0.001,
+              "max_vertices": 250000,
+              "max_indices": 750000,
+              "max_roots": 4096,
+              "diagnostic": "Cyan eligible triangle, green witness/normal, amber root center and red residual line for failure; show root ID, triangle ordinal, metric residual and mesh revision. Debug overlays separate; magnified residual vectors explicitly labeled with magnification."
+            }
+          },
+          "shots": [
+            {
+              "file": "akebono_7828765077_whole_tree_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70 mm equivalent three-quarter, 10% framing margin",
+              "lighting": "5500 K diffuse daylight and soft fill, neutral backdrop",
+              "zoom": "Native master; no enlarged hairs on whole tree."
+            },
+            {
+              "file": "akebono_7828765077_eligible_surface_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 12 mm field oblique underside cup and stalk; separate native 1 mm field inset of root bases",
+              "lighting": "5500 K diffuse key with grazing rim, fixed exposure, no bloom",
+              "zoom": "Full-resolution geometry; metric scale bar from projection, no resampling."
+            },
+            {
+              "file": "akebono_7828765077_triangle_contact_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 2.5 mm field, plan and side views of identical fixture; valid interior, edge, displaced and wrong-triangle panels",
+              "lighting": "Neutral diffuse, fixed exposure",
+              "zoom": "Debug only; label predicted results unexecuted; residual magnification stated."
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue candidate reviewed; no compilation, execution or integration verified.",
+            "required": [
+              "Fixture triangle vertices (0,0,0),(0.002,0,0),(0,0,0.002), all normals UP, ordinal 0. Root (0.0005,0,0.0005) UP gives expected weights (0.5,0.25,0.25), distance zero; edge and corner pass. Root shifted UP 2e-7 m fails at default tolerance; (0.0015,0,0.0015) coplanar outside fails. These are expected, not measured.",
+              "Disjoint wrong triangle, reversed normal, nonunit input, invalid index/ordinal, nonfinite values, referenced degenerate/sliver and 4097 roots must fail. Vary unit normals on second triangle with independently calculated weighted direction. Test empty and 4096 slots; empty success is not proof of organ completeness.",
+              "Clipping/renormalizing barycentric coordinates produces a feasible witness, not necessarily nearest point; near-edge false negatives possible. Do not widen tolerance to force acceptance; log and review. Authored interpolated normal may disagree with outward geometric normal; independently check winding and exterior eligibility.",
+              "The root center can lie on a triangle while the finite-radius base ring bridges or penetrates neighboring triangles. Require side macro and independent finite-base contact inspection, actual mesh axis/scale, geometry/winding, and spacing checks; no auto deletion/movement.",
+              "Require independent root/pose identity #7827587816, streaming containment #7826451716 and aggregate component parity #7822465909; independently expected root counts and IDs, no LOD substitutes. Preserve exact triangle mapping across mesh reindexing; invalidate/re-author manifest when source revision changes. No publication on budget refusal or partial audit."
+            ]
+          },
+          "gaps": [
+            "Cultivar-specific hair micrographs, quantitative density, length, curvature, color absent.",
+            "Actual mesh, eligible triangle labels, root ring contact, normals/winding, UVs, textures, wind deformation, runtime and AA unverified.",
+            "Single/semi-double reference disagreement unresolved."
+          ],
+          "provenance": {
+            "asset_origin": "planned original procedural artwork",
+            "source_photos": "reference only; verify reuse rights",
+            "eligible_mesh_hash": null,
+            "root_manifest_hash": null,
+            "pose_hash": null,
+            "texture_hash": null,
+            "render_hash": null,
+            "triangle_mapping_hash": null,
+            "zoom_policy": "Native 4096 masters; separate diagnostic overlays; preserve source links, author/license, scale, source revision, camera, render and mesh hashes; no demonstrated zoom claim."
+          },
+          "review": {
+            "owner": "pending",
+            "community": "Private contributions only; owner approves scientific and asset edits before publication; no auto-publication.",
+            "publish": false
+          },
+          "limits": "No rendering, tests, engine code, scientific record changes, paid APIs, purchases or merges."
+        }
       }
     ]
   },
