@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 222,
+  "record_count": 223,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -46447,6 +46447,189 @@
       "seed_note": "Dark brown, irregular shape",
       "natural_habitat": "Wooded slopes, clay loam; conifer forest on mineral soils, sometimes serpentine",
       "size_note": "Wild flowering stems 8–20 cm; mature cultivated dimensions unknown."
+    },
+    {
+      "id": "species-calochortus-nitidus",
+      "scientific_name": "Calochortus nitidus",
+      "name": "Broadfruit mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/532445-1",
+        "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+        "https://www.wildflower.org/plants/result.php?id_plant=CANI",
+        "https://www.dnr.wa.gov/publications/amp_nh_cani.pdf",
+        "https://idfg.idaho.gov/species/taxa/43237",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532444-1"
+      ],
+      "evidence_note": "Research only. Wild flowering stems 20–40 cm; cultivated dimensions unverified. Kew lists WA and ID; regional flora also OR. C. nitidus Torr. is a later homonym of C. monophyllus, excluded from matching. Natural habitats are not cultivation instructions. No modeled values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/532445-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/name": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CANI",
+          "source_name": "Lady Bird Johnson Wildflower Center",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/532445-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/532445-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/532445-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Regional difference retained; Burke source also listed."
+        },
+        "/life_cycle": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/habit": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Basal leaf, converted from dm."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Basal leaf, converted from mm."
+        },
+        "/branching": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_color": {
+          "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Petal count corroborated by Burke."
+        },
+        "/flowering_season": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CANI",
+          "source_name": "Lady Bird Johnson Wildflower Center",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Regional sources differ."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/seed_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/natural_habitat": {
+          "source_url": "https://www.dnr.wa.gov/publications/amp_nh_cani.pdf",
+          "source_name": "Washington Department of Natural Resources",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Low meadows also described by FNA; wild habitat only."
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Converted from 2–4 dm."
+        }
+      },
+      "family": "Liliaceae",
+      "scientific_synonyms": [
+        "Cyclobothra nitida (Douglas) Kunth"
+      ],
+      "native_range": "Southeastern Washington to Idaho (Kew); northeastern Oregon also reported by Burke Herbarium",
+      "life_cycle": "Perennial",
+      "habit": "Herb with deep underground bulb",
+      "leaf_arrangement": "Persistent basal leaf and single reduced mid-stem leaf",
+      "leaf_shape": "Linear; flat with inward-rolling margins, tapering at both ends",
+      "leaf_length_m": [
+        0.1,
+        0.3
+      ],
+      "leaf_width_m": [
+        0.01,
+        0.025
+      ],
+      "branching": "Straight unbranched stem",
+      "flower_color": "Lavender with a dark purple crescent above the nectary",
+      "flower_shape": "Upright open bell; three petals",
+      "flowering_season": "Summer; June–July in Burke, June–August in Wildflower Center",
+      "fruit_type": "Upright, three-winged capsule, broadly elliptical to nearly spherical",
+      "seed_note": "Pale beige",
+      "natural_habitat": "Low meadows by streams; grasslands, moist swales and open woodland margins; loess and alluvium in Washington",
+      "size_note": "Wild flowering stems 20–40 cm; mature cultivated dimensions unknown"
     }
   ]
 }

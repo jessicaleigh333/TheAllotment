@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1073,
-  "unique_id_count": 1055,
+  "source_record_rows": 1074,
+  "unique_id_count": 1056,
   "records": [
     {
       "plant_id": "apple",
@@ -46662,6 +46662,57 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only. Wild flowering stems 8–20 cm; cultivated mature dimensions unverified. Woodland and clay-loam habitat is not a cultivation prescription. Kew gives California, USDA GRIN also southern Oregon. Illegitimate later homonyms are retained with authorities to avoid false merges. No modeled values."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-nitidus",
+      "name": "Broadfruit mariposa lily",
+      "scientific_name": "Calochortus nitidus",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/532445-1",
+        "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+nitidus",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101483",
+        "https://www.wildflower.org/plants/result.php?id_plant=CANI",
+        "https://www.dnr.wa.gov/publications/amp_nh_cani.pdf",
+        "https://idfg.idaho.gov/species/taxa/43237",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532444-1"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. Wild flowering stems 20–40 cm; cultivated dimensions unverified. Kew lists WA and ID; regional flora also OR. C. nitidus Torr. is a later homonym of C. monophyllus, excluded from matching. Natural habitats are not cultivation instructions. No modeled values."
       }
     }
   ]
