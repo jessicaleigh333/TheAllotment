@@ -7967,6 +7967,264 @@
           },
           "limits": "No rendering, testing, engine code, scientific record changes, Blender, paid APIs, purchases or merges. All modeling values and fixtures provisional."
         }
+      },
+      {
+        "comment_id": "7839717098",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7839717098",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Prepare five fixed-camera petal opening phases, native whole-tree and macro masters, and separate hinge diagnostic. Stable attachment and pose review required; no canonical job or simulation clock change.",
+        "pending": [
+          "True bud enclosure, curved petal unfolding, changes in dimensions, pigment timing and cultivar-specific angle/time measurements unavailable.",
+          "Mesh topology, attachment axis conventions, stamen/sepals clearance, UVs, texture maps, translucent petals, hair geometry and wind animation unverified.",
+          "No actual renders or runtime profiling; color palette and geometric values are modeled choices."
+        ],
+        "checkpoint_key": "art:7839717098:prunus_x_yedoensis_akebono:hinged-petal-opening-v1",
+        "art_spec_comment_id": "7840124639",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7840124639",
+        "candidate_spec": {
+          "key": "art:7839717098:prunus_x_yedoensis_akebono:hinged-petal-opening-v1",
+          "engine_comment_id": 7839717098,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7839717098",
+          "engine_commit": null,
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; aliases Daybreak/Amerika must be reconciled before catalog assignment.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar crown, flower color/form and photographic reference series of buds, opening flowers and petal fall."
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "Cultivar pink buds, mature white flowers retaining pink tint."
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/common-name/daybreak-yoshino-cherry/",
+              "scope": "Cultivar pre-leaf spring bloom, variable single to double flowers and spreading mature crown."
+            },
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species-level dimensions, floral morphology and pubescence; not cultivar-specific measurements."
+            }
+          ],
+          "documented": {
+            "cultivar": "Deciduous, spreading mature crown, pink buds and pale pink blossoms that fade to near white; single, semi-double and double forms reported. Flowers precede leaves.",
+            "species": {
+              "cluster_flowers": [
+                2,
+                6
+              ],
+              "petal_length_mm": [
+                13,
+                15
+              ],
+              "petal_shape": "Broad elliptical to obovate",
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "hypanthium_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ],
+              "pubescence": "Hairy pedicels and exterior floral cup; outer sepal hairy, inner sepal sparsely hairy; ovary hairless."
+            },
+            "opening_angle_deg": null,
+            "opening_curve": null,
+            "opening_duration": null,
+            "cultivar_hair_micrometry": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "Single five-petal visual proxy, not exhaustive cultivar form.",
+            "cluster_preview_count": 4,
+            "petal_length_mm": 14,
+            "petal_width_mm": 11,
+            "petal_shape": "Existing cupped petal mesh, no change to stored geometry across phases",
+            "opening": {
+              "fractions": [
+                0,
+                0.25,
+                0.5,
+                0.75,
+                1
+              ],
+              "easing": "u*u*(3-2*u)",
+              "closed_offset_deg": 65,
+              "axis": "Per-petal tangent at attachment; choose sign so tip tilts toward flower axis when closed; verify each transformed axis, not global axis",
+              "hinge": "Mesh-local petal base, preserve its flower-space position; all dependent microgeometry inherits same pose",
+              "stable_ids": "Same flower and petal IDs across phases and nonmonotonic queries",
+              "phase_mapping": "0=stylized inward late bud/incipient opening, 0.25/0.5/0.75=illustrative partial opening, 1=rest open; not true enclosed bud, not calendar or biological timing; no simulation clock changes",
+              "color": "Provisional linear-light blend of pink #D88FA9 at fraction 0 to pale blush #FFF1F3 at 1 for preview only; color maturation may lag opening, decouple before release; no pigment calibration",
+              "geometry": "Keep sepals, stamens and pistil visible only where physically uncovered; do not hide intersections by clipping or transparency."
+            },
+            "fixture": {
+              "open_pose": "identity",
+              "hinge_m": [
+                0.002,
+                0,
+                0
+              ],
+              "axis": [
+                0,
+                0,
+                -1
+              ],
+              "closed_angle_deg": 90,
+              "point_m": [
+                0.005,
+                0,
+                0
+              ],
+              "expected_points_m": {
+                "0": [
+                  0.002,
+                  -0.003,
+                  0
+                ],
+                "1": [
+                  0.005,
+                  0,
+                  0
+                ],
+                "0.5": [
+                  0.004121320344,
+                  -0.002121320344,
+                  0
+                ]
+              },
+              "hinge_tolerance_m": 1e-7,
+              "scope": "Analytic synthetic fixture, not executed; separate from artistic 65 degree pose."
+            }
+          },
+          "shots": [
+            {
+              "file": "akebono_7839717098_whole_tree_open_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70mm equivalent, 3/4 mature flowering crown, 10% margin, fixed view; late bud/partial/open mixture only as illustrative nonuniform preview",
+              "lighting": "5500K diffuse key/fill, neutral backdrop, fixed exposure",
+              "zoom": "Native whole-plant master; no enlarged hairs"
+            },
+            {
+              "file": "akebono_7839717098_opening_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 45mm horizontal field, 3/4 flower view, fraction 0.5; 5mm calibrated scale bar",
+              "lighting": "5500K diffuse key and grazing fill, fixed exposure, no bloom",
+              "zoom": "Native macro geometry; no artificial detail or upscaling"
+            },
+            {
+              "file": "akebono_7839717098_opening_phase_0_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Identical orthographic 45mm horizontal field, same flower center and scale, same 3/4 orientation; fraction 0",
+              "lighting": "Identical 5500K fixed diffuse key/fill and exposure",
+              "zoom": "Native phase master, no camera reframing or geometry exaggeration"
+            },
+            {
+              "file": "akebono_7839717098_opening_phase_1_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Identical orthographic 45mm horizontal field, same flower center and scale, same 3/4 orientation; fraction 0.25",
+              "lighting": "Identical 5500K fixed diffuse key/fill and exposure",
+              "zoom": "Native phase master, no camera reframing or geometry exaggeration"
+            },
+            {
+              "file": "akebono_7839717098_opening_phase_2_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Identical orthographic 45mm horizontal field, same flower center and scale, same 3/4 orientation; fraction 0.5",
+              "lighting": "Identical 5500K fixed diffuse key/fill and exposure",
+              "zoom": "Native phase master, no camera reframing or geometry exaggeration"
+            },
+            {
+              "file": "akebono_7839717098_opening_phase_3_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Identical orthographic 45mm horizontal field, same flower center and scale, same 3/4 orientation; fraction 0.75",
+              "lighting": "Identical 5500K fixed diffuse key/fill and exposure",
+              "zoom": "Native phase master, no camera reframing or geometry exaggeration"
+            },
+            {
+              "file": "akebono_7839717098_opening_phase_4_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Identical orthographic 45mm horizontal field, same flower center and scale, same 3/4 orientation; fraction 1",
+              "lighting": "Identical 5500K fixed diffuse key/fill and exposure",
+              "zoom": "Native phase master, no camera reframing or geometry exaggeration"
+            },
+            {
+              "file": "akebono_7839717098_hinge_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 45mm field side view; overlaid outlines at all five fractions and synthetic hinge fixture inset",
+              "lighting": "Neutral diffuse, cyan rest outline, amber intermediate outlines, magenta displaced hinge/error; overlays not plant colors",
+              "zoom": "Expected diagnostics only, no pass implied"
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Issue comment 7839717098 proposes rigid hinge adapter and analytic fixtures; compilation, rendering and integration not verified.",
+            "required": [
+              "Verify hinge invariance <=1e-7 m in rebased metric frame, preserved rest distances and mapped axis points, exact rest transform at fraction 1, deterministic repeated and out-of-order phase queries; test translated rotated nonuniform positive scale, negative/zero angle, invalid fraction and degenerate/reflected inputs.",
+              "Review each petal's base attachment, silhouette and signed hinge direction at all five phases; inspect dense intermediate sweep for petal-petal, petal-stamen, petal-pistil and petal-sepal collisions; five images alone cannot certify continuous clearance.",
+              "Check root/pose and actual mesh/UV/normal/material provenance; repeat applicable static capsule and cross-group clearance checks for moved attached microgeometry, including previous handoff 7838355784; no static result certifies movement.",
+              "Do not equate fraction 0 with authentic enclosed bud: rigid full-size petals cannot reproduce unfolding or cell expansion. Obtain cultivar-specific bud and opening reference and independent phase mapping before connecting to growth/phenology; no fixed duration inferred.",
+              "Preserve source measurements separately; validate phase-independent stable IDs, no save changes, no petal detachment, no automatic approval."
+            ]
+          },
+          "gaps": [
+            "True bud enclosure, curved petal unfolding, changes in dimensions, pigment timing and cultivar-specific angle/time measurements unavailable.",
+            "Mesh topology, attachment axis conventions, stamen/sepals clearance, UVs, texture maps, translucent petals, hair geometry and wind animation unverified.",
+            "No actual renders or runtime profiling; color palette and geometric values are modeled choices."
+          ],
+          "provenance": {
+            "asset_origin": "Planned original procedural artwork",
+            "source_photos": "Reference only; verify author and license before reuse",
+            "engine_commit": null,
+            "godot_build": null,
+            "mesh_hash": null,
+            "texture_hash": null,
+            "pose_hash": null,
+            "render_hash": null,
+            "phase_manifest_hash": null,
+            "zoom_policy": "Keep native 4096 masters, calibrated scale, camera, lighting, source URL, author/license and exact asset revisions/hashes. Record phase fraction, petal IDs, pose and color for each frame; no claim of demonstrated zoom."
+          },
+          "review": {
+            "owner": "pending",
+            "community": "Private contribution intake; owner approval required for scientific/art publication; no auto-publication.",
+            "publish": false
+          },
+          "limits": "No engine code, rendering, tests, Blender, paid APIs, purchases, scientific record changes or merges."
+        }
       }
     ]
   },
