@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 200,
+  "record_count": 201,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -42427,6 +42427,199 @@
         0.06
       ],
       "fruit_type": "Elongated cylindrical capsule"
+    },
+    {
+      "id": "species-iris-speculatrix",
+      "scientific_name": "Iris speculatrix",
+      "name": "Hong Kong iris",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439114-1",
+        "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+        "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028216",
+        "https://www.juniperlevelbotanicgarden.org/speculation-about-iris/"
+      ],
+      "evidence_note": "Research only. Hong Kong and Flora of China dimensions are regional botanical observations, not runtime targets; conflicting capsule lengths retained in pending research. Garden light observation is local; single reported upper height not promoted to a mature range. No verified soil or watering targets. Protected in Hong Kong per Herbarium; avoid wild collection.",
+      "environment": {
+        "light": "Full sun and part-day sun in Juniper Level Botanic Garden cultivation",
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439114-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439114-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439114-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439114-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Accepted taxonomic treatment."
+        },
+        "/name": {
+          "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+          "source_name": "Hong Kong Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; no simulation calibration."
+        },
+        "/habit": {
+          "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+          "source_name": "Hong Kong Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; no simulation calibration."
+        },
+        "/natural_habitat": {
+          "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+          "source_name": "Hong Kong Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; no simulation calibration."
+        },
+        "/leaf_shape": {
+          "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+          "source_name": "Hong Kong Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; no simulation calibration."
+        },
+        "/leaf_color": {
+          "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+          "source_name": "Hong Kong Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; no simulation calibration."
+        },
+        "/flower_color": {
+          "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+          "source_name": "Hong Kong Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; no simulation calibration."
+        },
+        "/flowering_season": {
+          "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+          "source_name": "Hong Kong Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; no simulation calibration."
+        },
+        "/fruit_type": {
+          "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+          "source_name": "Hong Kong Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; no simulation calibration."
+        },
+        "/fruiting_season": {
+          "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+          "source_name": "Hong Kong Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description; no simulation calibration."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+          "source_name": "Hong Kong Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Regional observed ranges converted from centimetres to metres."
+        },
+        "/leaf_width_m": {
+          "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+          "source_name": "Hong Kong Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Regional observed ranges converted from centimetres to metres."
+        },
+        "/flower_diameter_m_approx": {
+          "source_url": "https://www.herbarium.gov.hk/en/publications/books/book2/text/iris-speculatrix/index.html",
+          "source_name": "Hong Kong Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Regional observed ranges converted from centimetres to metres."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028216",
+          "source_name": "Flora of China",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Wild species description."
+        },
+        "/environment/light": {
+          "source_url": "https://www.juniperlevelbotanicgarden.org/speculation-about-iris/",
+          "source_name": "Juniper Level Botanic Garden",
+          "classification": "academically_verified",
+          "accessed": "2026-12-17",
+          "scope_note": "Garden staff observation; not universal light requirement."
+        }
+      },
+      "family": "Iridaceae",
+      "scientific_synonyms": [
+        "Evansia speculathrix",
+        "Portiodora speculatrix",
+        "Zhaoanthus speculatrix",
+        "Iris cavaleriei",
+        "Iris grijsii",
+        "Iris speculatrix var. alba",
+        "Limniris grijsii",
+        "Portiodora speculatrix f. alba"
+      ],
+      "native_range": "China",
+      "habit": "Rhizomatous herbaceous perennial with creeping rhizomes",
+      "natural_habitat": "Forest understory, moist grassland, forest margins and open groves",
+      "leaf_shape": "Linear, slightly curved, with sheathing base",
+      "leaf_length_m": [
+        0.15,
+        0.3
+      ],
+      "leaf_width_m": [
+        0.006,
+        0.012
+      ],
+      "leaf_color": "Glossy dark green",
+      "flower_color": "Violet or light blue with yellow crest and dark purple markings on outer tepals",
+      "flower_shape": "Spreading spoon-shaped outer tepals; erect narrow inner tepals",
+      "flower_diameter_m_approx": [
+        0.056,
+        0.06
+      ],
+      "flowering_season": "May (Hong Kong Herbarium and Flora of China)",
+      "fruit_type": "Ellipsoid capsule with long beak",
+      "fruiting_season": "July–August (Hong Kong Herbarium and Flora of China)"
     }
   ]
 }
