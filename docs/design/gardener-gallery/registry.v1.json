@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "description": "Initial editorial staging registry, separate from game runtime. Stable IDs provisional until Codex reconciles any existing data. All records pending owner review, portrait rights and factual editorial review. Empty IDs/unknown dates are intentional; resolve plant IDs against actual catalog. Never render as approved automatically.",
+  "records": [
+    {
+      "id": "heritage-david-austin",
+      "name": "David C. H. Austin OBE",
+      "birth_year": 1926,
+      "birth_year_qualifier": "exact_year",
+      "death_year": 2018,
+      "regions": "England",
+      "roles": [
+        "plant breeder",
+        "nurseryman"
+      ],
+      "plaque": "Brought the character of old-fashioned roses into modern rose breeding.",
+      "biography": "Raised in Shropshire, Austin pursued rose breeding as a young adult. He introduced Constance Spry in 1961 and later developed repeat-flowering English roses, combining qualities he admired in older roses with traits of modern varieties. His nursery and rose garden helped popularize this style.",
+      "related_plant_names": [
+        "roses",
+        "Constance Spry",
+        "Graham Thomas"
+      ],
+      "related_plant_ids": [],
+      "related_projects": [
+        "David Austin Roses, Albrighton"
+      ],
+      "sources": [
+        {
+          "url": "https://www.davidaustinroses.com/pages/david-c-h-austin",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "A rose-filled nursery, accurately sourced reference likeness required.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    },
+    {
+      "id": "heritage-karen-liebreich",
+      "name": "Dr Karen Liebreich MBE",
+      "birth_year": null,
+      "birth_year_qualifier": "unknown",
+      "death_year": null,
+      "regions": "England",
+      "roles": [
+        "community gardener",
+        "author",
+        "urban greening"
+      ],
+      "plaque": "Works with neighbors to bring beauty and biodiversity to neglected public spaces.",
+      "biography": "Liebreich established the Chiswick House Kitchen Garden project and co-founded Abundance London, a community organization that plants and improves urban spaces. Awarded an MBE in 2013 for horticulture and education, she also writes about gardening and community projects. In a Gardeners’ World feature she describes creating little pockets of beauty in overlooked city corners.",
+      "related_plant_names": [],
+      "related_plant_ids": [],
+      "related_projects": [
+        "Abundance London",
+        "Chiswick House Kitchen Garden"
+      ],
+      "sources": [
+        {
+          "url": "https://abundancelondon.com/about-abundance-london/",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://karenliebreich.com/biography/",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://youtu.be/rVQ0_tbkxpU?t=2778",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Urban planting corner with wildflowers; seek subject approval before publication.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    },
+    {
+      "id": "heritage-janaki-ammal",
+      "name": "E. K. Janaki Ammal",
+      "birth_year": 1897,
+      "birth_year_qualifier": "exact_year",
+      "death_year": 1984,
+      "regions": "India; United Kingdom",
+      "roles": [
+        "botanist",
+        "cytogeneticist",
+        "plant breeding scientist"
+      ],
+      "plaque": "Studied plant chromosomes and helped improve understanding of crop breeding.",
+      "biography": "Ammal worked with sugarcane cultivars and hybridization at Coimbatore, and studied chromosome numbers in cultivated plants at the John Innes Horticultural Institute. She co-authored the Chromosome Atlas of Cultivated Plants with C. D. Darlington. Rose breeders Girija and Viru Viraraghavan later named a rose in her honor.",
+      "related_plant_names": [
+        "sugarcane",
+        "aubergine",
+        "rose ‘E.K. Janaki Ammal’"
+      ],
+      "related_plant_ids": [],
+      "related_projects": [
+        "Sugarcane Breeding Institute",
+        "John Innes Horticultural Institute"
+      ],
+      "sources": [
+        {
+          "url": "https://jic.ac.uk/blog/rose-named-after-janaki-ammal/",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.rhs.org.uk/education-learning/libraries-at-rhs/articles/janaki-ammal",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://malabarjournal.org/malabar/dr-e-k-janaki-ammal/",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Microscope and living plant material, no fabricated laboratory insignia; archival likeness needed.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    },
+    {
+      "id": "heritage-george-washington-carver",
+      "name": "George Washington Carver",
+      "birth_year": 1864,
+      "birth_year_qualifier": "circa",
+      "death_year": 1943,
+      "regions": "United States",
+      "roles": [
+        "agricultural scientist",
+        "educator",
+        "mycologist"
+      ],
+      "plaque": "Helped farmers diversify crops and improve the productivity of depleted soil.",
+      "biography": "Carver led agricultural research and teaching at Tuskegee Institute from 1896. His experiment station publications offered practical advice on soil improvement, crop diversification, household uses of produce and rural education, notably supporting Black farmers in the southern United States. His research interests also extended to fungal plant diseases and fungal taxonomy. His birth year is uncertain, usually given as approximately 1864.",
+      "related_plant_names": [
+        "peanuts",
+        "sweet potatoes",
+        "cowpeas"
+      ],
+      "related_plant_ids": [],
+      "related_projects": [
+        "Tuskegee Institute",
+        "USDA National Agricultural Library"
+      ],
+      "sources": [
+        {
+          "url": "https://archivesspace.nal.usda.gov/agents/people/288",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.nal.usda.gov/exhibits/ipd/carver/about",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.nal.usda.gov/collections/special-collections/george-washington-carver-correspondence-collection",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "concept_preview_pending_review",
+        "kind": "generated_artistic_interpretation",
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Agricultural lab, peanut plant; original AI-generated preview, not archival or verified exact likeness.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    },
+    {
+      "id": "heritage-ynes-mexia",
+      "name": "Ynés Mexía",
+      "birth_year": 1870,
+      "birth_year_qualifier": "exact_year",
+      "death_year": 1938,
+      "regions": "United States; Mexico; Central and South America; Alaska",
+      "roles": [
+        "botanical collector",
+        "field researcher"
+      ],
+      "plaque": "Documented plant diversity through extensive botanical expeditions.",
+      "biography": "Mexía developed her interest in botany while attending the University of California as a special student. From 1925 she undertook collecting expeditions in the Americas and Alaska, often working as an independent researcher. Smithsonian archives report more than 150,000 specimens and over 500 species collected; avoid equating all collected species with newly described taxa.",
+      "related_plant_names": [],
+      "related_plant_ids": [],
+      "related_projects": [
+        "Smithsonian botanical collections",
+        "University of California"
+      ],
+      "sources": [
+        {
+          "url": "https://siarchives.si.edu/collections/auth_per_fbr_eacp470",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Field notebook, plant press and specimen sheets; verify an archival likeness.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    },
+    {
+      "id": "heritage-wangari-maathai",
+      "name": "Wangari Maathai",
+      "birth_year": 1940,
+      "birth_year_qualifier": "exact_year",
+      "death_year": 2011,
+      "regions": "Kenya",
+      "roles": [
+        "environmentalist",
+        "community organizer",
+        "scientist"
+      ],
+      "plaque": "Founded a grassroots movement that connected tree planting with environmental protection and community livelihoods.",
+      "biography": "Maathai trained in biological sciences and founded the Green Belt Movement in 1977. The movement involved women and communities in planting trees and restoring landscapes while advocating for sustainable livelihoods. In 2004 she received the Nobel Peace Prize for contributions to sustainable development, democracy and peace.",
+      "related_plant_names": [
+        "trees (species not yet researched)"
+      ],
+      "related_plant_ids": [],
+      "related_projects": [
+        "Green Belt Movement",
+        "University of Nairobi"
+      ],
+      "sources": [
+        {
+          "url": "https://www.un.org/en/messengers-peace/wangari-maathai",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.nobelpeaceprize.org/laureates/2004",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Tree nursery with seedlings and soil; verify likeness and usage rights.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    },
+    {
+      "id": "heritage-monty-jones",
+      "name": "Dr Monty Patrick Jones",
+      "birth_year": null,
+      "birth_year_qualifier": "unknown",
+      "death_year": 2024,
+      "regions": "Sierra Leone; West Africa",
+      "roles": [
+        "rice breeder",
+        "agricultural scientist"
+      ],
+      "plaque": "Led a team developing New Rice for Africa varieties.",
+      "biography": "At the Africa Rice Center, Jones led work on NERICA rice, combining traits of African and Asian rice through breeding. The research sought to improve crop performance under African growing conditions. Jones shared the 2004 World Food Prize with Yuan Longping for their independent rice-breeding contributions; the wider NERICA research team should also be credited.",
+      "related_plant_names": [
+        "rice",
+        "NERICA varieties"
+      ],
+      "related_plant_ids": [],
+      "related_projects": [
+        "AfricaRice"
+      ],
+      "sources": [
+        {
+          "url": "https://www.africarice.org/post/passing-of-the-founding-father-of-new-rice-for-africa-nerica-dr-monty-patrick-jones",
+          "accessed": "2026-12-18"
+        },
+        {
+          "url": "https://www.worldfoodprize.org/blog/people/jones-and-yuan/",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Rice research plots and panicles; verify portrait reference.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    },
+    {
+      "id": "heritage-ron-finley",
+      "name": "Ron Finley",
+      "birth_year": null,
+      "birth_year_qualifier": "unknown",
+      "death_year": null,
+      "regions": "United States",
+      "roles": [
+        "community gardener",
+        "food access advocate"
+      ],
+      "plaque": "Turned neglected street-side spaces into food-growing gardens and advocates for community gardening.",
+      "biography": "In 2010 Finley planted vegetables in neglected street-side planting strips in South Central Los Angeles. His organizing with fellow activists challenged restrictions on growing food in those spaces. The Ron Finley Project promotes gardening and community empowerment through access to fresh produce and growing knowledge.",
+      "related_plant_names": [
+        "vegetables"
+      ],
+      "related_plant_ids": [],
+      "related_projects": [
+        "The Ron Finley Project"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ronfinley.com/about",
+          "accessed": "2026-12-18"
+        }
+      ],
+      "research_status": "initial_source_review",
+      "editorial_status": "pending_owner_review",
+      "portrait": {
+        "status": "reference_research_pending",
+        "kind": null,
+        "asset_path": null,
+        "reference_sources": [],
+        "art_direction": "Urban food garden; seek subject approval before publication.",
+        "rights_status": "pending_review",
+        "publish": false
+      },
+      "publish": false
+    }
+  ]
+}
