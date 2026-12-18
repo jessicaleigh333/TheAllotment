@@ -10339,6 +10339,238 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7854602205",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7854602205",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Whole-tree and macro petal tangent conditioning comparisons; distinguish unresolved bounds from observed defects; preserve prior UV and normal checkpoints.",
+        "pending": [
+          "canonical registry match",
+          "actual Godot mesh and certificate identity",
+          "calibrated numerical thresholds",
+          "texture bake and chart parity",
+          "render and owner review"
+        ],
+        "checkpoint_key": "art:7854602205:prunus_x_yedoensis_akebono:continuous-tangent-conditioning-v1",
+        "art_spec_comment_id": "7855012261",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7855012261",
+        "candidate_spec": {
+          "key": "art:7854602205:prunus_x_yedoensis_akebono:continuous-tangent-conditioning-v1",
+          "engine_comment_id": 7854602205,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7854602205",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "continuous-tangent-conditioning-v1",
+          "canonical_id": null,
+          "registry_status": "Unverified; do not create or alter scientific record; Daybreak and Amerika aliases for reconciliation only",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7854496768,
+            7853395539,
+            7853747719,
+            7851816644
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar: approximately 8 m height and spread, deciduous, soft pink single flowers; some references report semi-double or double."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "Cultivar: broad rounded spreading tree, 30–50 ft mature height in NPS description; pale pink single blooms fading white, 2–5 per cluster."
+            },
+            {
+              "url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Prunus+yedoensis",
+              "scope": "Flora of North America hybrid-level description: broadly elliptic to obovate white/pink petals 13–15 mm, before leaf emergence; not cultivar-specific micromorphology."
+            }
+          ],
+          "documented_parameters": {
+            "cultivar_bloom_cluster": [
+              2,
+              5
+            ],
+            "cultivar_bloom_color": "pale pink fading white",
+            "hybrid_petal_length_mm": [
+              13,
+              15
+            ],
+            "cultivar_petal_width_mm": null,
+            "petal_microstructure": null
+          },
+          "modeled_parameters": {
+            "tree_height_m": 8,
+            "tree_spread_m": 8,
+            "petals_per_fixture": 5,
+            "petal_length_m": 0.014,
+            "petal_width_m": 0.011,
+            "cup_m": 0.001,
+            "opening_pose": 0.5,
+            "opening_pose_repeat": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "lod_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "alpha_samples": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "alpha_meaning": "Geometry LOD blend only, not growth time; fixed pose per trial.",
+            "chart_policy": "Fixed UV, matched fine topology, independent chart/face boundaries; test ordinary, mirrored and lower face separately.",
+            "policy_thresholds": {
+              "triple_error_m4": null,
+              "norm_relative_pad": null,
+              "min_normal_m2": null,
+              "min_derivative_m": null,
+              "min_cosine": null
+            },
+            "policy_note": "Calibrate strictly positive error allowances and minima for actual engine precision and units; null blocks approval. No formal floating point guarantee. LOD 5 offline only."
+          },
+          "existing_evidence": {
+            "engine_reported": "200 synthetic near-orthogonal control sets, 65 alpha samples, four inequalities per set = 52,000 JS double precision comparisons, no violations reported. Not rerun by art worker. No rejection-branch execution or actual petal verification.",
+            "godot_compiled": false,
+            "actual_mesh_validated": false,
+            "rendered": false,
+            "performance_tested": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "sRGB PNG beauty; separate linear float diagnostic if supported, otherwise labeled PNG heatmap plus raw sidecar.",
+            "whole_camera": {
+              "projection": "orthographic",
+              "span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 15,
+              "target": "full flowering tree, crown and trunk visible"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "span_m": 0.024,
+              "target": "same petal with attachment visible",
+              "views": [
+                "normal to upper face",
+                "grazing 70 degrees from normal",
+                "lower face"
+              ],
+              "locked_exposure": true
+            },
+            "lighting": {
+              "key": "large diffuse 5500 K upper left",
+              "fill": "2:1 key/fill",
+              "background": "neutral gray",
+              "grazing": "small oblique neutral key for separate normal-map inspection",
+              "diagnostic": "unlit, no DOF, no motion blur"
+            },
+            "shots": [
+              {
+                "filename": "prunus_x_yedoensis_akebono_7854602205_whole_r1.png",
+                "view": "full flowering tree beauty context"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7854602205_macro_alpha000_upper_r1.png",
+                "view": "same petal endpoint"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7854602205_macro_alpha050_upper_r1.png",
+                "view": "middle morph upper beauty"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7854602205_macro_alpha100_upper_r1.png",
+                "view": "other endpoint"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7854602205_macro_alpha050_grazing_r1.png",
+                "view": "grazing texture and highlight inspection"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7854602205_macro_alpha050_lower_r1.png",
+                "view": "lower face with independent chart"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7854602205_macro_conditioning_bound_r1.png",
+                "view": "per-vertex lower-bound ratios; distinct unresolved mask"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7854602205_macro_mirrored_chart_r1.png",
+                "view": "mirrored UV chart normal-map orientation with arrows, no false biological colors"
+              }
+            ],
+            "additional_output_pattern": "prunus_x_yedoensis_akebono_7854602205_lod{from}-{to}_pose{pose}_alpha{alpha}_{view}_r1.png"
+          },
+          "validation": {
+            "gates": [
+              "For each vertex/chart retain q quadratic Bernstein and U,V linear controls, expected sign, pose, UV and topology hashes; bind certificate to identical inputs and chart or recompute immediately. Reject mismatched provenance.",
+              "Record raw sign lower bound, error allowance, inflated Q,A,B and lower bounds L/(A B), L/(Q B), L/(Q A), L/(Q A B) for normal magnitude, projected U magnitude, V magnitude and signed cosine respectively; compare all to calibrated engineering minima.",
+              "Diagnostic mask: certified conditioning green, unresolved amber, invalid input gray; never label unresolved as observed collapse. Separate actual observed geometry failure annotations from certificate failures.",
+              "Fixtures: ordinary/mirrored flat patch; near-parallel V with sign pass and cosine fail; tiny projected U with derivative fail; insufficient error allowance; NaN; mismatched certificate; actual petal pairs at fixed pose. Sample direct intermediate frame values and log per-dimension slack separately. Sampling cannot certify the interval.",
+              "Inspect identical UV/material/lighting at locked camera across alpha, grazing highlights, seam parity and reverse face. Verify MikkTSpace/normal-map bake compatibility separately. No automatic approval."
+            ],
+            "limits": [
+              "Global bounds may be too conservative; inconclusive cases require review or tighter subdivision, not automatic rejection.",
+              "Floating point padding is not a rigorous error proof; validate at real mesh scales. A positive sign alone cannot guarantee stable frame magnitude.",
+              "No collision, silhouette, seam, texture, or runtime appearance guarantee. Mixed-unit slack cannot be treated as a physical error metric."
+            ]
+          },
+          "texture_geometry_gaps": [
+            "True petal thickness, vein layout, surface relief, scattering, roughness, color calibration and measured cultivar microstructure unknown.",
+            "Actual q/U/V controls, mesh and UV chart identity, lower-face parity, normal map bake and renderer results unavailable."
+          ],
+          "provenance": {
+            "asset_origin": "Original procedural candidate; factual links only, no imported photographs",
+            "record_required": [
+              "source URL and access date",
+              "engine revision, organ/vertex/chart IDs, control and certificate hashes",
+              "material and texture hashes/licenses",
+              "camera scale, crop, zoom, native resolution, renderer settings",
+              "per-shot validation and owner decision"
+            ],
+            "zoom": "Native 1:1 inspection; no claim of measured microscopic fidelity or detail from upscaling.",
+            "community": "Private submission intake only; owner approval required; no auto-publication; preserve scientific data separately."
+          },
+          "review": {
+            "botanical": "source checked; cultivar microstructure pending",
+            "engine": "candidate only",
+            "art": "pending",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
