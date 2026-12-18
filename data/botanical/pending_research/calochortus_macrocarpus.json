@@ -1,0 +1,380 @@
+{
+  "scientific_name": "Calochortus macrocarpus",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "candidate_fields": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus macrocarpus Douglas",
+      "source_url": "https://powo.science.kew.org/taxon/532431-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "common_name",
+      "value": "Sagebrush mariposa lily",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "alternate_common_names",
+      "value": [
+        "Green-banded star-tulip"
+      ],
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/532431-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Mariposa macrocarpa (Douglas) Hoover"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/532431-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "infraspecific_taxa",
+      "value": [
+        "Calochortus macrocarpus var. macrocarpus",
+        "Calochortus macrocarpus var. maculosus"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/532431-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "variety_synonym",
+      "value": "Calochortus douglasianus Schult. f.",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus+var.+macrocarpus",
+      "verification": "source_verified",
+      "scope": "var. macrocarpus only"
+    },
+    {
+      "field": "variety_synonym",
+      "value": "Calochortus maculosus A. Nelson & J. F. Macbr.",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus+var.+maculosus",
+      "verification": "source_verified",
+      "scope": "var. maculosus only"
+    },
+    {
+      "field": "habit",
+      "value": "Bulbous perennial herb",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_range",
+      "value": "Western Canada and western United States",
+      "source_url": "https://powo.science.kew.org/taxon/532431-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_stem_height",
+      "value": [
+        20,
+        50
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "wild_stem_height",
+      "value": [
+        20,
+        70
+      ],
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified",
+      "unit": "cm",
+      "scope": "Pacific Northwest description"
+    },
+    {
+      "field": "stem_form",
+      "value": "Upright and robust",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "branching",
+      "value": "Generally unbranched",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Basal and alternate on stem",
+      "source_url": "https://fieldguide.mt.gov/%5C/speciesDetail.aspx?elcode=PMLIL0D0U0",
+      "verification": "source_verified",
+      "scope": "Montana plants, var. macrocarpus"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear, progressively smaller upward; margins roll inward and tips curl",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": [
+        5,
+        10
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "basal_leaf_width",
+      "value": [
+        1,
+        2
+      ],
+      "source_url": "https://fieldguide.mt.gov/%5C/speciesDetail.aspx?elcode=PMLIL0D0U0",
+      "verification": "source_verified",
+      "unit": "mm",
+      "scope": "Montana plants, var. macrocarpus"
+    },
+    {
+      "field": "leaf_persistence",
+      "value": "Basal foliage withers",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_count",
+      "value": [
+        1,
+        3
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified",
+      "unit": "flowers per inflorescence"
+    },
+    {
+      "field": "flower_count",
+      "value": [
+        1,
+        4
+      ],
+      "source_url": "https://fieldguide.mt.gov/%5C/speciesDetail.aspx?elcode=PMLIL0D0U0",
+      "verification": "source_verified",
+      "unit": "flowers per inflorescence",
+      "scope": "Montana plants, var. macrocarpus"
+    },
+    {
+      "field": "flower_color",
+      "value": "Lavender to white",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_color",
+      "value": "Purple",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus+var.+macrocarpus",
+      "verification": "source_verified",
+      "scope": "var. macrocarpus"
+    },
+    {
+      "field": "flower_color",
+      "value": "White or almost white",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus+var.+maculosus",
+      "verification": "source_verified",
+      "scope": "var. maculosus"
+    },
+    {
+      "field": "flower_form",
+      "value": "Upward-facing open bell",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_count",
+      "value": 3,
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified",
+      "unit": "petals"
+    },
+    {
+      "field": "sepal_count",
+      "value": 3,
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified",
+      "unit": "sepals"
+    },
+    {
+      "field": "petal_length",
+      "value": [
+        4,
+        6
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "petal_shape",
+      "value": "Obovate with tapered point",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_markings",
+      "value": "Green stripe along outer median surface",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_hairs",
+      "value": "Hairy beyond nectar gland",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified"
+    },
+    {
+      "field": "nectar_gland",
+      "value": "Triangular, slightly recessed and densely hairy",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified"
+    },
+    {
+      "field": "sepal_length",
+      "value": [
+        4,
+        5
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "flowering_season",
+      "value": [
+        "May",
+        "June",
+        "July"
+      ],
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified",
+      "scope": "Pacific Northwest"
+    },
+    {
+      "field": "flowering_season",
+      "value": [
+        "July",
+        "August"
+      ],
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+      "verification": "source_verified",
+      "scope": "Wildflower Center listing"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Pointed three-angled capsule",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_length",
+      "value": [
+        4,
+        5
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "fruit_orientation",
+      "value": "Erect",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_shape",
+      "value": "Flattened and inflated",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101479",
+      "verification": "source_verified"
+    },
+    {
+      "field": "pollinators",
+      "value": [
+        "Bees",
+        "Beetles"
+      ],
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "natural_habitat",
+      "value": "Dry grasslands, sagebrush, hillsides and open forest",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+macrocarpus",
+      "verification": "source_verified"
+    },
+    {
+      "field": "soil",
+      "value": "Dry, often volcanic soil",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+      "verification": "source_verified"
+    },
+    {
+      "field": "light",
+      "value": "Partial shade",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+      "verification": "source_verified",
+      "scope": "Cultivation listing"
+    },
+    {
+      "field": "water_use",
+      "value": "Low",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+      "verification": "source_verified"
+    },
+    {
+      "field": "soil_moisture",
+      "value": "Dry",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+      "verification": "source_verified"
+    },
+    {
+      "field": "dormancy_water",
+      "value": "Keep bulbs dry from midsummer until late autumn",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+      "verification": "source_verified",
+      "scope": "Cultivation guidance, genus-level statement on species page"
+    },
+    {
+      "field": "seed_sowing_season",
+      "value": "Late autumn",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+      "verification": "source_verified"
+    },
+    {
+      "field": "stratification_duration",
+      "value": [
+        5,
+        6
+      ],
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+      "verification": "source_verified",
+      "unit": "weeks",
+      "scope": "Reported to improve germination"
+    },
+    {
+      "field": "time_to_bulb_maturity",
+      "value": [
+        3,
+        5
+      ],
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cama5",
+      "verification": "source_verified",
+      "unit": "years",
+      "scope": "Propagation guidance; not verified time to flowering"
+    }
+  ]
+}
