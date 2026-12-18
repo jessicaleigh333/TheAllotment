@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 205,
+  "record_count": 206,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -43408,6 +43408,181 @@
       "seed_note": "Flat, pale yellow, translucent",
       "size_note": "Wild stems 20–60 cm; Theodore Payne Foundation lists garden size 2 ft high by 1 ft wide (not a mature range).",
       "dormancy": "Summer dormant"
+    },
+    {
+      "id": "species-calochortus-clavatus",
+      "scientific_name": "Calochortus clavatus",
+      "name": "Clubhair mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532389-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+        "https://www.wildflower.org/plants/result.php?id_plant=CACL"
+      ],
+      "evidence_note": "Species-level wild traits only; cultivation details for var. clavatus are retained in pending research, not generalized. No modeled values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532389-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and native distribution."
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532389-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and native distribution."
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532389-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and native distribution."
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532389-1",
+          "source_name": "Royal Botanic Gardens Kew POWO",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Accepted taxonomy and native distribution."
+        },
+        "/habit": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CACL",
+          "source_name": "Lady Bird Johnson Wildflower Center, University of Texas at Austin",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Regional species profile; bulbous habit also supported by Kew."
+        },
+        "/name": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CACL",
+          "source_name": "Lady Bird Johnson Wildflower Center, University of Texas at Austin",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Regional species profile; bulbous habit also supported by Kew."
+        },
+        "/flowering_season": {
+          "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CACL",
+          "source_name": "Lady Bird Johnson Wildflower Center, University of Texas at Austin",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Regional species profile; bulbous habit also supported by Kew."
+        },
+        "/branching_pattern": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; lengths converted to metres where applicable, not runtime calibration."
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; lengths converted to metres where applicable, not runtime calibration."
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; lengths converted to metres where applicable, not runtime calibration."
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; lengths converted to metres where applicable, not runtime calibration."
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; lengths converted to metres where applicable, not runtime calibration."
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; lengths converted to metres where applicable, not runtime calibration."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; lengths converted to metres where applicable, not runtime calibration."
+        },
+        "/fruit_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; lengths converted to metres where applicable, not runtime calibration."
+        },
+        "/seed_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; lengths converted to metres where applicable, not runtime calibration."
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101461",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild morphology; lengths converted to metres where applicable, not runtime calibration."
+        }
+      },
+      "family": "Liliaceae",
+      "scientific_synonyms": [
+        "Mariposa clavata"
+      ],
+      "native_range": "California",
+      "habit": "Bulbous perennial herb",
+      "branching_pattern": "Stems may branch or remain unbranched; often zigzag",
+      "leaf_arrangement": "Basal foliage withers",
+      "leaf_shape": "Linear",
+      "leaf_length_m": [
+        0.1,
+        0.2
+      ],
+      "flower_color": "Lemon to golden yellow",
+      "flower_shape": "Upright open cup",
+      "flowering_season": "May–June (regional report)",
+      "fruit_type": "Upright narrow angled capsule tapering to a point",
+      "fruit_length_m": [
+        0.06,
+        0.09
+      ],
+      "seed_note": "Flattened, pale yellow, translucent",
+      "size_note": "Wild stems 30–100 cm; not a mature cultivated size."
     }
   ]
 }
