@@ -9141,6 +9141,260 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7847578796",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7847578796",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Prepare whole-tree and fixed-opening-pose macro geomorph frames, locked coarse/fine endpoint references, reverse/interrupted transitions and seam/root clearance diagnostics; no asset approval until verified.",
+        "pending": [
+          "One shared indexed vertex does not ensure duplicated seam vertices agree.",
+          "Linear interpolation of endpoints can collapse or invert triangles or introduce interpenetration between samples; endpoint success does not prove continuous clearance.",
+          "Position-only candidate does not provide normals, tangents, materials, bounds, or complete mesh; compare silhouette, shading, texture filtering and root orientation separately.",
+          "No timing/performance or whole-tree certification; no per-frame CPU mesh rebuild recommendation."
+        ],
+        "checkpoint_key": "art:7847578796:prunus_x_yedoensis_akebono:nested-petal-lod-geomorph-v1",
+        "art_spec_comment_id": "7847866392",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7847866392",
+        "candidate_spec": {
+          "key": "art:7847578796:prunus_x_yedoensis_akebono:nested-petal-lod-geomorph-v1",
+          "engine_comment_id": 7847578796,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7847578796",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "nested-petal-lod-geomorph-v1",
+          "canonical_id": null,
+          "registry_status": "Not verified; no mutation; Daybreak/Amerika reconciliation aliases only",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7842531475,
+            7844256139,
+            7845997803,
+            7846255213
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar: spreading deciduous tree about 8 m tall and wide; single soft-pink flowers described, alternate double/semi-double descriptions acknowledged."
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "Cultivar pink buds; open mature flowers nearly white with residual pink."
+            },
+            {
+              "url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Prunus+yedoensis",
+              "scope": "Species-level broad elliptic/obovate pink or white petals 13–15 mm long; bloom before leaf emergence; hairs documented on other organs, not petal hair dimensions."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "Cultivar representative single blossoms, clusters of 2–5, spreading habit."
+            }
+          ],
+          "documented_parameters": {
+            "species_petal_length_mm": [
+              13,
+              15
+            ],
+            "cultivar_flower_form": "Single representative; not universal",
+            "cultivar_microstructure": null
+          },
+          "modeled_parameters": {
+            "tree_height_m": 8,
+            "tree_spread_m": 8,
+            "petals_per_fixture": 5,
+            "petal_length_m": 0.014,
+            "petal_width_m": 0.011,
+            "cup_m": 0.001,
+            "notch_fraction": 0.08,
+            "levels": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "triangles_per_petal": [
+              10,
+              40,
+              160,
+              640,
+              2560,
+              10240
+            ],
+            "lod_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "fixed_opening_poses": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "geomorph_alpha": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "alpha_meaning": "Detail transition only, distinct from biological opening phase; no new growth timing.",
+            "uv_eps": 0.000001,
+            "provisional_join_eps_m": 5e-7,
+            "detail_policy": "Level 5 offline macro; runtime budget unverified."
+          },
+          "existing_evidence": {
+            "engine_reported": "Independent JS simplex z=x*y fixture levels 1–5: 20460 corner/phase checks, 3312 repeated-vertex correspondence checks, maximum XY error 0. Not rerun by art worker; no GDScript or actual mesh verification.",
+            "godot_compiled": false,
+            "actual_mesh_audited": false,
+            "rendered": false,
+            "performance_tested": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "sRGB PNG; optional linear EXR diagnostics; no borrowed image pixels",
+            "whole_camera": {
+              "projection": "orthographic",
+              "horizontal_span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 12,
+              "target": "whole spring tree, crown/trunk margins"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "horizontal_span_m": 0.032,
+              "views": [
+                "front",
+                "65-degree grazing"
+              ],
+              "target": "same petal and blossom; lock pose, projection, camera, exposure and clipping across alpha and LOD"
+            },
+            "lighting": {
+              "key": "large diffuse neutral 5500 K above left",
+              "fill": "neutral 2:1 key/fill",
+              "background": "gray",
+              "diagnostic": "unlit UV checker and stable root IDs; beauty separate; no DOF or motion blur"
+            },
+            "shots": [
+              {
+                "filename": "akebono_7847578796_whole_bloom_r1.png",
+                "view": "whole spring tree beauty"
+              },
+              {
+                "filename": "akebono_7847578796_macro_lod03_reference_r1.png",
+                "view": "actual coarse pose .5 before switch"
+              },
+              {
+                "filename": "akebono_7847578796_macro_lod03-04_alpha000_r1.png",
+                "view": "fine topology coarse-shaped endpoint pose .5"
+              },
+              {
+                "filename": "akebono_7847578796_macro_lod03-04_alpha025_r1.png",
+                "view": "same fixed pose blend .25"
+              },
+              {
+                "filename": "akebono_7847578796_macro_lod03-04_alpha050_r1.png",
+                "view": "same pose blend .5"
+              },
+              {
+                "filename": "akebono_7847578796_macro_lod03-04_alpha075_r1.png",
+                "view": "same pose blend .75"
+              },
+              {
+                "filename": "akebono_7847578796_macro_lod03-04_alpha100_r1.png",
+                "view": "fine endpoint"
+              },
+              {
+                "filename": "akebono_7847578796_macro_lod04_reference_r1.png",
+                "view": "actual fine pose .5 after transition"
+              },
+              {
+                "filename": "akebono_7847578796_macro_lod03-04_seam_grazing_r1.png",
+                "view": "grazing seam diagnostic, worst witness and scale"
+              }
+            ],
+            "additional_output_pattern": "akebono_7847578796_macro_lod{low:02}-{high:02}_pose{percent:03}_alpha{percent:03}_{view}_r1.png; paired JSON receipts, sequence frames for both directions"
+          },
+          "validation": {
+            "inputs": "Actual immutable post-bend meshes in same meter coordinate frame, identical organ/outline/pose, verified ordered midpoint revision and face order, fine UV and indices fixed; reject nonfinite, out-of-bounds and unreferenced vertices. No shader displacement.",
+            "endpoint_checks": "At alpha 0 compare actual coarse raster and matched surface; at alpha 1 compare actual fine snapshot; check every fine corner and repeated shared vertex, not merely UV. Require stable material-space root IDs evaluating actual interpolated triangles, refresh contact clearance receipts.",
+            "temporal_checks": "Refine by swapping to fine topology at alpha 0, then blend to 1; reverse for coarsening, swap back only at 0. Interruptions preserve current alpha or defer; capture consecutive frames including both switch boundaries, test camera motion separately. Freeze opening pose for diagnostic; live pose changes remain unvalidated.",
+            "pixel_budget": {
+              "macro_m_per_pixel": 0.0000078125,
+              "proposed_switch_jump_px": 0.5,
+              "proposed_switch_jump_m": 0.00000390625,
+              "gate": "Endpoint switch residual plus validated numerical margin must be within budget; total smooth morph displacement need not be <0.5 px, but successive-frame displacement must be assessed at measured frame cadence; no claimed pass without actual projection and margin."
+            },
+            "fixtures": [
+              "all six levels, direct vs staged",
+              "flat nested baseline and analytic cup",
+              "coarse/fine endpoint comparison",
+              "UV/index corruption and nonfinite rejection",
+              "duplicate seam vertex position and normal continuity",
+              "reverse/interrupted blend",
+              "stable root IDs, root contact and clearance at sampled and intermediate blends",
+              "triangle orientation, area collapse, self/neighbor collision and clipping at intermediate alpha"
+            ],
+            "limitations": [
+              "One shared indexed vertex does not ensure duplicated seam vertices agree.",
+              "Linear interpolation of endpoints can collapse or invert triangles or introduce interpenetration between samples; endpoint success does not prove continuous clearance.",
+              "Position-only candidate does not provide normals, tangents, materials, bounds, or complete mesh; compare silhouette, shading, texture filtering and root orientation separately.",
+              "No timing/performance or whole-tree certification; no per-frame CPU mesh rebuild recommendation."
+            ],
+            "texture_geometry_gaps": [
+              "Cultivar-specific thickness, vein patterns, translucency and microscopic dimensions unavailable; no invented botanical values.",
+              "No verified maps, real mesh, true bud unfolding/collision, dynamic normals/tangents, seam treatment or validated runtime LOD.",
+              "Do not depict hairs on petals as documented from hairs on pedicels/hypanthium/sepals."
+            ]
+          },
+          "provenance": {
+            "asset_origin": "Proposed original procedural art; cited references factual only, no source photo imports",
+            "record_required": [
+              "source URL/scope/date",
+              "generator/topology revision and organ/root IDs",
+              "coarse/fine input mesh digests and endpoint digests",
+              "texture/material digest, pose, alpha, camera, scale, frame cadence, zoom crop",
+              "audit receipts and reviewer approval"
+            ],
+            "community": "Private contribution intake, owner approval required, no auto-publication. Keep proposed edits separate from scientific records."
+          },
+          "review": {
+            "botanical": "source checked, cultivar microstructure unresolved",
+            "art": "pending",
+            "engine": "candidate only",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
