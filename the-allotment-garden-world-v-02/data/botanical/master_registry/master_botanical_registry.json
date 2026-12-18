@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1063,
-  "unique_id_count": 1045,
+  "source_record_rows": 1064,
+  "unique_id_count": 1046,
   "records": [
     {
       "plant_id": "apple",
@@ -46172,6 +46172,55 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only; qualitative cultivation guidance is not a simulation coefficient. Regional variation and seed-to-flower estimate retained in pending research."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-howellii",
+      "name": "Howell's mariposa lily",
+      "scientific_name": "Calochortus howellii",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/42602-2",
+        "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42850",
+        "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+        "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+        "https://oregonflora.org/pages/content/calhow2.pdf"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. Oregon threatened species. Branching, hair placement and fruit length discrepancies preserved in pending research; no modeled values."
       }
     }
   ]

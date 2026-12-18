@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 212,
+  "record_count": 213,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -44707,6 +44707,163 @@
       "natural_habitat": "Dry meadows, sagebrush and woodland",
       "size_note": "Wild stem height 24–55 cm (FNA); regional height 8–10 inches (Arizona Extension).",
       "seed_shape": "Flattened, swollen"
+    },
+    {
+      "id": "species-calochortus-howellii",
+      "scientific_name": "Calochortus howellii",
+      "name": "Howell's mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/42602-2",
+        "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42850",
+        "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+        "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+        "https://oregonflora.org/pages/content/calhow2.pdf"
+      ],
+      "evidence_note": "Research only. Wild dimensions and habitat are not cultivation targets. Source conflicts retained in pending research. No modeled values.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/42602-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/name": {
+          "source_url": "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42850",
+          "source_name": "ITIS",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/42602-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/42602-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/life_cycle": {
+          "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+          "source_name": "Oregon Department of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/habit": {
+          "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+          "source_name": "Oregon Department of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/branching_pattern": {
+          "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "OregonFlora reports often branched: https://oregonflora.org/pages/content/calhow2.pdf"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Single leaf count corroborated by https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf"
+        },
+        "/leaf_shape": {
+          "source_url": "https://oregonflora.org/pages/content/calhow2.pdf",
+          "source_name": "OregonFlora",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_color": {
+          "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+          "source_name": "Oregon Department of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_shape": {
+          "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flowering_season": {
+          "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+          "source_name": "Oregon Department of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "FNA gives late spring to midsummer: https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471"
+        },
+        "/fruit_type": {
+          "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/fruit_length_m": {
+          "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Approximate; ODA agrees, OregonFlora prints 2 mm; conflict preserved in pending research."
+        },
+        "/natural_habitat": {
+          "source_url": "https://www.oregon.gov/oda/Documents/Publications/PlantConservation/CalochortusHowelliiProfile.pdf",
+          "source_name": "Oregon Department of Agriculture",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/size_note": {
+          "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Converted from dm; not cultivated height"
+        },
+        "/seed_shape": {
+          "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101471",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        }
+      },
+      "family": "Liliaceae",
+      "native_range": "Southwestern Oregon",
+      "life_cycle": "Perennial",
+      "habit": "Upright bulb-forming perennial",
+      "branching_pattern": "Slender upright stems; branching frequency differs between sources",
+      "leaf_arrangement": "One basal leaf, retained through flowering",
+      "leaf_shape": "Narrowly lanceolate, tapering",
+      "flower_color": "White to cream; green basal spot with dark purple hairs",
+      "flower_shape": "Wide upward-facing cup or open bell",
+      "flowering_season": "Mid-June, potentially continuing into August in favorable years",
+      "fruit_type": "Upright ellipsoid capsule with three wings and pointed ends",
+      "fruit_length_m": 0.02,
+      "natural_habitat": "Rocky serpentine slopes with sparse vegetation; wet at spring emergence, drying rapidly as season progresses",
+      "size_note": "Wild flowering stem height 20–40 cm; not mature cultivated height.",
+      "seed_shape": "Irregular"
     }
   ]
 }
