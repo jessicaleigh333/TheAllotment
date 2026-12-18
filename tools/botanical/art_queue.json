@@ -8225,6 +8225,252 @@
           },
           "limits": "No engine code, rendering, tests, Blender, paid APIs, purchases, scientific record changes or merges."
         }
+      },
+      {
+        "comment_id": "7841068046",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7841068046",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Prepare native whole-tree and macro masters, five fixed-camera curvature phases and topology/normal diagnostic. Keep bend and hinge separate until combined review; no clock or canonical job changes.",
+        "pending": [
+          "Cultivar-specific opening sequence, curvature, timing, thickness, pigment and actual enclosed bud geometry unknown; do not infer biological growth from bending a full-size petal.",
+          "Potential combined bend/hinge overclosure and collisions; local positive Jacobian does not ensure triangle quality at finite resolution or contact between organs.",
+          "Actual UVs, tangents, normals, textures, attached microgeometry, wind deformation, LOD transitions and performance unverified."
+        ],
+        "checkpoint_key": "art:7841068046:prunus_x_yedoensis_akebono:cylindrical-petal-unfolding-v1",
+        "art_spec_comment_id": "7841564383",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7841564383",
+        "candidate_spec": {
+          "key": "art:7841068046:prunus_x_yedoensis_akebono:cylindrical-petal-unfolding-v1",
+          "engine_comment_id": 7841068046,
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7841068046",
+          "revision": "cylindrical-petal-unfolding-v1",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "canonical_id": null,
+          "registry_status": "Unverified; reconcile Daybreak/Amerika aliases before assignment; no scientific record edits.",
+          "status": "proposed_unrendered_pending_owner_asset_review",
+          "dependencies": [
+            7803767092,
+            7839717098,
+            7840124639
+          ],
+          "source_checked": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "Cultivar spreading approximately 8 m high and wide; soft pink flowers, single and alternate double/semi-double reports; reference images of buds and opening."
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "Cultivar pink buds and mature white with residual pink."
+            },
+            {
+              "url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242341757",
+              "scope": "Species-level floral dimensions, morphology, pubescence; not cultivar curvature measurements."
+            },
+            {
+              "url": "https://ask.ifas.ufl.edu/publication/ST524",
+              "scope": "Cultivar flowers before foliage; age-related horizontal branch habit; prominent bark lenticels."
+            }
+          ],
+          "documented": {
+            "cultivar": "Spreading mature deciduous tree, soft pink flowers maturing to white with pink trace; single and semi-double/double reports coexist; bloom before foliage.",
+            "species": {
+              "petal_length_mm": [
+                13,
+                15
+              ],
+              "petal_shape": "Broadly elliptic to obovate",
+              "cluster_count": [
+                2,
+                6
+              ],
+              "pedicel_mm": [
+                15,
+                25
+              ],
+              "hypanthium_mm": [
+                7,
+                8
+              ],
+              "sepal_mm": [
+                4,
+                5
+              ],
+              "pubescence": "Pedicels and outer floral cup hairy; outer sepal hairy, inner sparsely hairy; ovary glabrous."
+            },
+            "cultivar_specific_curvature": null,
+            "opening_duration": null,
+            "petal_thickness": null,
+            "measured_pigment": null
+          },
+          "modeled": {
+            "tree_sample_m": [
+              8,
+              8
+            ],
+            "flower_variant": "Single five-petal illustrative specimen only",
+            "petal_length_m": 0.014,
+            "petal_width_m": 0.011,
+            "attachment_local_m": [
+              0,
+              -0.00742,
+              0
+            ],
+            "axes": "+Y length, X width, +Z front; per-petal orientation must be checked",
+            "opening_fractions": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "closed_bend_deg": 60,
+            "closed_hinge_offset_deg": 25,
+            "composition": "Bend rest geometry first, then optional rigid hinge; choose signs using inward direction per petal. 60/25 degrees are preview starting values; inspect collisions and do not sum blindly. Hold pigment constant in diagnostic sequence; separate color maturation from geometry.",
+            "curvature": "k=closed_bend_rad*(1-smoothstep(u))/length_m; bend centerline using circular arc; apply inverse transpose to normals; reject 1-k*z < 0.1 (engineering guard only).",
+            "phase_semantics": "0=illustrative curled late opening petal, not authentic enclosed bud; 1=original open geometry; not phenology or clock.",
+            "rest_mesh": "Use immutable cupped mesh with subdivided blade; retain stable petal IDs, verify indices/UVs, regenerate tangents and bounds; cache preview phase meshes.",
+            "fixture": {
+              "scope": "Analytic synthetic, unexecuted; independent of preview bend.",
+              "length_m": 0.014,
+              "closed_bend_deg": 90,
+              "hinge_m": [
+                0,
+                -0.00742,
+                0
+              ],
+              "tip_relative_closed_m": [
+                0,
+                0.008912676813,
+                0.008912676813
+              ],
+              "tip_normal_closed": [
+                0,
+                -1,
+                0
+              ],
+              "tolerance_m": 1e-7,
+              "expected": "Base section invariant; u=1 exact rest vertices and normals; u=.5 bend PI/4; negative angle mirrors centerline Z. Reject z=.010 at full 90-degree bend, invalid normals/arrays/progress/domain. Compare analytic normals to finite-difference mapped tangents."
+            }
+          },
+          "shots": [
+            {
+              "file": "akebono_7841068046_whole_tree_open_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "70mm equivalent 3/4 mature flowering crown, 10% margin; illustrative mixed opening phases",
+              "lighting": "5500K diffuse neutral key/fill, fixed exposure",
+              "zoom": "Native master, no exaggerated hair detail"
+            },
+            {
+              "file": "akebono_7841068046_unfold_macro_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 45 mm horizontal field, 3/4 flower at u=.5, calibrated 5 mm scale bar",
+              "lighting": "5500K diffuse key plus grazing fill, fixed exposure, no bloom",
+              "zoom": "Native macro, no artificial enlargement or upscale"
+            },
+            {
+              "file": "akebono_7841068046_unfold_phase_0_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 45 mm field side/oblique view, fixed flower center and scale, u=0; identical camera across phases",
+              "lighting": "Identical 5500K key/fill; fixed pigment and exposure",
+              "zoom": "Native phase master, not measured growth"
+            },
+            {
+              "file": "akebono_7841068046_unfold_phase_1_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 45 mm field side/oblique view, fixed flower center and scale, u=0.25; identical camera across phases",
+              "lighting": "Identical 5500K key/fill; fixed pigment and exposure",
+              "zoom": "Native phase master, not measured growth"
+            },
+            {
+              "file": "akebono_7841068046_unfold_phase_2_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 45 mm field side/oblique view, fixed flower center and scale, u=0.5; identical camera across phases",
+              "lighting": "Identical 5500K key/fill; fixed pigment and exposure",
+              "zoom": "Native phase master, not measured growth"
+            },
+            {
+              "file": "akebono_7841068046_unfold_phase_3_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 45 mm field side/oblique view, fixed flower center and scale, u=0.75; identical camera across phases",
+              "lighting": "Identical 5500K key/fill; fixed pigment and exposure",
+              "zoom": "Native phase master, not measured growth"
+            },
+            {
+              "file": "akebono_7841068046_unfold_phase_4_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 45 mm field side/oblique view, fixed flower center and scale, u=1; identical camera across phases",
+              "lighting": "Identical 5500K key/fill; fixed pigment and exposure",
+              "zoom": "Native phase master, not measured growth"
+            },
+            {
+              "file": "akebono_7841068046_normal_topology_debug_r1.png",
+              "pixels": [
+                4096,
+                4096
+              ],
+              "camera": "Orthographic 20 mm field, isolated petal with wireframe, attachment, rest/curled overlays and normal arrows; u=0,.5,1",
+              "lighting": "Neutral diffuse; cyan rest, amber bent, magenta suspect triangles; diagnostic only",
+              "zoom": "Expected diagnostic, not evidence of pass"
+            }
+          ],
+          "validation": {
+            "existing_tested_features": [],
+            "handoff_evidence": "Comment proposes analytic cylindrical deformation and normal transform; no compilation, renderer test or integration verified.",
+            "required": [
+              "Verify fixture expectations, nonzero cup depth oblique normals against finite differences, both bend signs, zero/tiny curvature, nonmonotonic phase order and unchanged rest arrays.",
+              "Check fixed base section y=0, exact rest at u=1, longitudinal domain and finite positive Jacobian; inspect triangle quality, flipped faces, seams and self-intersections. Positive Jacobian alone does not certify a discretized mesh or clearance between petals.",
+              "Compare bend-only, hinge-only and combined previews; inspect orientation per petal and dense intermediate sweep for collisions with neighboring petals, sepals, stamens and pistil; five frames are not a continuous clearance certificate.",
+              "Recompute tangents and bounds; inspect UV stretching, translucency and normal-map response under grazing light; attached microgeometry must follow actual deformation, not merely rigid hinge. Recheck contact and clearance at relevant phases.",
+              "Record actual mesh, phase, camera, texture and render hashes; no approval from synthetic fixture or unverified asset. No change to simulation clock or scientific data."
+            ]
+          },
+          "gaps": [
+            "Cultivar-specific opening sequence, curvature, timing, thickness, pigment and actual enclosed bud geometry unknown; do not infer biological growth from bending a full-size petal.",
+            "Potential combined bend/hinge overclosure and collisions; local positive Jacobian does not ensure triangle quality at finite resolution or contact between organs.",
+            "Actual UVs, tangents, normals, textures, attached microgeometry, wind deformation, LOD transitions and performance unverified."
+          ],
+          "provenance": {
+            "asset_origin": "Planned original procedural artwork",
+            "source_photos": "Reference only; verify author/license before reuse",
+            "engine_commit": null,
+            "godot_build": null,
+            "mesh_hash": null,
+            "texture_hash": null,
+            "phase_manifest_hash": null,
+            "render_hash": null,
+            "zoom_policy": "Preserve native 4096 masters, physical scale, source URLs, camera/light settings, phase and stable IDs, exact revisions and hashes; no demonstrated zoom claim."
+          },
+          "review": {
+            "owner": "pending",
+            "community": "Private contribution intake; owner approval before scientific or art publication; no auto-publication.",
+            "publish": false
+          },
+          "limits": "No new engine code, local software, actual render, tests, paid API, purchases, scientific record changes or merge."
+        }
       }
     ]
   },
