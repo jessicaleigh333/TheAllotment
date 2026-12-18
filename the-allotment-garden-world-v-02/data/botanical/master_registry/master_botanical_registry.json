@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1053,
-  "unique_id_count": 1035,
+  "source_record_rows": 1054,
+  "unique_id_count": 1036,
   "records": [
     {
       "plant_id": "apple",
@@ -45690,6 +45690,55 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only. Wild flowering stalk and leaf measurements are descriptive observations, not cultivated mature dimensions or runtime coefficients. Regional bloom timing retained. Garden light, soil and water targets unverified; no modeled values."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-aureus",
+      "name": "Golden mariposa lily",
+      "scientific_name": "Calochortus aureus",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/532377-1",
+        "https://itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=42836&source=to_print",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101458",
+        "https://www.worldfloraonline.org/taxon/wfo-0000762664",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=452090"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. FNA wild observations (indexed text, also indexed by World Flora Online); not cultivated mature dimensions or runtime calibration. Kew lists Colorado while FNA and GRIN omit it. Garden light, soil and water remain unverified. No modeled values."
       }
     }
   ]
