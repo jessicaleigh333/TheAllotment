@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1050,
-  "unique_id_count": 1032,
+  "source_record_rows": 1051,
+  "unique_id_count": 1033,
   "records": [
     {
       "plant_id": "apple",
@@ -45546,6 +45546,53 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only. Kew accepts Iris formosana separately; Flora of China questions distinction from Iris japonica, not treated here as a synonym. Alternative stem and leaf measurements and conservation assessments remain in pending research. No runtime calibration or approval."
+      }
+    },
+    {
+      "plant_id": "species-iris-nantouensis",
+      "name": "Nantou iris",
+      "scientific_name": "Iris nantouensis",
+      "family": "Iridaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://tai2.ntu.edu.tw/species/618%20007%2007%200",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77107980-1",
+        "https://tbd.tbn.org.tw/botanic-taxon/5597"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. English display name is a descriptive translation of the documented Chinese name 南投鳶尾. Leaf and peduncle dimensions do not establish mature height. Species-specific cultivation and flowering-season evidence unavailable. Taiwan red-list category Data Deficient (2017); no runtime calibration or approval."
       }
     }
   ]
