@@ -10815,6 +10815,237 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7856846147",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7856846147",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Whole-tree and macro exact indexed mesh reconstruction and cached tangent control residual diagnostics; retain raw export provenance.",
+        "pending": [
+          "canonical registry match",
+          "paired actual endpoint mesh and cached controls",
+          "calibrated UV and residual/conditioning thresholds",
+          "normal-map/seam parity",
+          "render and owner review"
+        ],
+        "checkpoint_key": "7856846147|Prunus × yedoensis 'Akebono'|r1",
+        "art_spec_comment_id": "7857310412",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7857310412",
+        "candidate_spec": {
+          "checkpoint_key": "7856846147|Prunus × yedoensis 'Akebono'|r1",
+          "engine_comment_id": 7856846147,
+          "engine_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7856846147",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "r1",
+          "canonical_plant_id": null,
+          "checked_on": "2026-12-18",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar",
+              "documented": "Deciduous spreading tree about 8 m high and wide; simple alternate oval double-serrate leaves 6–10 × 4–6.5 cm; soft pink flowers described as single with conflicting double/semi-double reports."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "cultivar",
+              "documented": "Broad rounded crown; pale pink single flowers fade toward white; clusters of 2–5; reported mature height 30–50 ft, not a universal limit."
+            },
+            {
+              "url": "https://plants.ces.ncsu.edu/plants/prunus-x-yedoensis-akebono/",
+              "scope": "cultivar",
+              "documented": "Rounded young crown becomes spreading with age; pink flowers fade white; glossy dark green serrated leaves."
+            }
+          ],
+          "documented_parameters": {
+            "flower_color": "pale pink fading white",
+            "cluster_flower_count": [
+              2,
+              5
+            ],
+            "leaf_length_cm": [
+              6,
+              10
+            ],
+            "leaf_width_cm": [
+              4,
+              6.5
+            ],
+            "flower_form": "single as primary reference; conflicting semi-double accounts retained",
+            "cultivar_petal_width_mm": null,
+            "petal_microstructure": null
+          },
+          "modeled_parameters": {
+            "height_m": 8,
+            "spread_m": 8,
+            "petals_per_fixture": 5,
+            "petal_length_m": 0.014,
+            "petal_width_m": 0.011,
+            "cup_m": 0.001,
+            "notch_fraction": 0.08,
+            "cluster_fixture_count": 3,
+            "pose_samples": [
+              0,
+              0.5,
+              1
+            ],
+            "lod_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "alpha_samples": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "alpha_meaning": "LOD blend only; fixed growth pose, no new clock",
+            "uv_minimum_determinant": null,
+            "conditioning_minima": null,
+            "policy": "No production thresholds assumed. Use documented fixture values only for synthetic reproduction; calibrated values required for actual acceptance."
+          },
+          "existing_evidence": {
+            "upstream_report": "264 exact vertex comparisons (2 charts × 33 phases × 4 vertices), 2 analytic flat-patch checks, 5 expected rejections on synthetic Python fixture; direct static method shares derivative formula; not independently rerun.",
+            "godot_execution_verified": false,
+            "actual_mesh_verified": false,
+            "rendered": false,
+            "performance_verified": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "sRGB PNG beauty, separate unlit diagnostic PNG and lossless exact-rational JSON sidecar",
+            "whole_camera": {
+              "projection": "orthographic",
+              "span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 15,
+              "target": "full flowering crown and trunk"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "span_m": 0.024,
+              "views": [
+                "upper face normal",
+                "70 degrees from face normal",
+                "lower face"
+              ],
+              "target": "same indexed petal and attachment",
+              "lock_camera_and_exposure": true
+            },
+            "lighting": {
+              "beauty": "neutral 5500 K diffuse upper-left key; 2:1 key/fill; gray backdrop",
+              "diagnostic": "unlit, no DOF or motion blur; same pose, crop and scale"
+            },
+            "shots": [
+              {
+                "filename": "prunus_x_yedoensis_akebono_7856846147_whole_r1.png",
+                "view": "full tree beauty"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7856846147_macro_alpha000_upper_r1.png",
+                "view": "matched fine topology at coarse-shaped endpoint"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7856846147_macro_alpha050_upper_r1.png",
+                "view": "mid morph beauty"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7856846147_macro_alpha100_upper_r1.png",
+                "view": "fine endpoint beauty"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7856846147_macro_alpha050_grazing_r1.png",
+                "view": "specular seams and normal-map orientation"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7856846147_macro_alpha050_lower_r1.png",
+                "view": "independent underside chart"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7856846147_macro_control_residual_r1.png",
+                "view": "engine-minus-reference diagnostic; include scale and units per field"
+              },
+              {
+                "filename": "prunus_x_yedoensis_akebono_7856846147_macro_mirrored_uv_r1.png",
+                "view": "chart parity and seam split diagnostic"
+              }
+            ],
+            "variant_pattern": "prunus_x_yedoensis_akebono_7856846147_lod{from}-{to}_pose{pose}_alpha{alpha}_{view}_r1.png",
+            "sidecar_pattern": "prunus_x_yedoensis_akebono_7856846147_lod{from}-{to}_pose{pose}_chart{chart}_controls_r1.json"
+          },
+          "validation": {
+            "gates": [
+              "Capture matching fine topology endpoint positions in meters (same vertex order), fixed UV, clockwise indices, chart IDs, growth pose and generator revision. Hash exact raw exports and record numeric serialization format. Verify all indices, used vertices, nondegenerate UV and chart handedness separately; split seam/underside charts even when signs agree.",
+              "For each vertex record exact reference q0,q1,q2 and U0,U1,V0,V1 plus sign in rational numerator/denominator strings from the exported endpoint data; q is quadratic Bernstein, U,V linear. Clockwise normals use reversed cross order and expected sign is negative UV determinant sign. Record uniform incident-face derivative weighting, not MikkTSpace.",
+              "Compare exported engine cached controls to reference in identical basis, vertex/chart order, units and weighting. Record componentwise residual, per-vector norm, maxima and offending vertex IDs separately for q (m²) and U,V (m per unit UV). Report sign mismatch separately; no mixed-unit aggregate. Do not certify if actual export or threshold missing.",
+              "Feed reference controls into #7855799931 with calibrated positive minima; record exact serialized controls, complete leaf coverage if available, unresolved intervals and statuses. Reconstructed controls alone are not certification. Keep engine control error distinct from downstream shader/rounding and independent visual review.",
+              "Run proposed offline ordinary and mirrored flat fixtures, invalid indices, unused vertex, mixed chart, degenerate UV, reversed winding, same-sign wrongly welded seam and intentionally perturbed cached control. Compare static recomputation at 33 phases and actual mesh at fixed pose if available. Mark missing cases not run.",
+              "Inspect native 1:1 zoom at locked pose/lighting, silhouette, highlights, lower face, normal-map parity and same-sign seams; use diagnostic labels for missing/invalid/unresolved, never imply measured residual or success if data unavailable."
+            ],
+            "limits": [
+              "Exact reference starts from exported finite numeric values, not ideal pre-export positions. Shared derivative formula does not prove engine parity. Mixed chart rejection does not find all seam welding errors.",
+              "Upstream limits 65536 vertices and 30720 indices (=10240 triangles) per job; do not concatenate five high-detail petals into one job. Rational complexity not bounded by count; trusted offline only. Actual engine and art performance unknown.",
+              "No physical thickness, collision, MikkTSpace bake compatibility or visual correctness proved by coefficient match. No production threshold or auto approval."
+            ]
+          },
+          "texture_geometry_gaps": [
+            "Actual paired endpoint meshes, engine cached controls, exact source precision, calibrated error tolerances and normal-map assets unavailable.",
+            "Cultivar-specific petal thickness, width, vein relief, microscopic structure, roughness, translucency and semi-double variant frequency not verified."
+          ],
+          "provenance": {
+            "asset_origin": "original procedural proposal; sources used for facts, no imported photos",
+            "required": [
+              "source URL/date/scope",
+              "generator/oracle revision and pose/organ/chart/vertex IDs",
+              "raw endpoint/UV/index/control hashes and serialization precision",
+              "texture/material hashes and licenses",
+              "camera scale/crop/zoom/renderer settings",
+              "residual and conditioning sidecars plus reviewer and owner decision"
+            ],
+            "zoom": "native pixels, no invented microscope details or upscaling claims",
+            "community": "private submissions for owner review; no automatic publication; preserve scientific records separately"
+          },
+          "review": {
+            "botanical": "documented morphology checked; modeled petal dimensions provisional",
+            "engine": "upstream synthetic evidence only",
+            "art": "pending",
+            "owner": "pending",
+            "publication": "blocked"
+          },
+          "key": "7856846147|Prunus × yedoensis 'Akebono'|r1",
+          "engine_comment_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7856846147",
+          "canonical_id": null,
+          "registry_status": "unverified",
+          "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+          "dependencies": [
+            7856846147,
+            7855799931
+          ],
+          "source_checked": "2026-12-18"
+        }
       }
     ]
   },
