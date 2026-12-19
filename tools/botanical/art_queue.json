@@ -12442,6 +12442,237 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7862780027",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7862780027",
+        "date": "2026-12-19",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Whole tree, native-pixel paired macro views and shared midpoint indexed topology diagnostics; independent seam and vertex-link review.",
+        "pending": [
+          "canonical registry match",
+          "actual target-build captures and calibrated tolerances",
+          "seam/vertex-link and renderer validation",
+          "actual renders and owner approval"
+        ],
+        "checkpoint_key": "7862780027|Prunus × yedoensis 'Akebono'|r1",
+        "art_spec_comment_id": "7863077547",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7863077547",
+        "candidate_spec": {
+          "checkpoint_key": "7862780027|Prunus × yedoensis 'Akebono'|r1",
+          "engine_comment_id": 7862780027,
+          "engine_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7862780027",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "r1",
+          "canonical_plant_id": null,
+          "checked_on": "2026-12-19",
+          "status": "proposed_unrendered_pending_owner_review",
+          "dependencies": [
+            7862280646,
+            7861995682,
+            7861521332,
+            7861232245
+          ],
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar",
+              "documented": "Spreading deciduous tree about 8 m high and wide; alternate simple oval foliage, 6–10 by 4–6.5 cm, doubly serrate; soft pink single flowers, with double/semi-double reports."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "cultivar",
+              "documented": "Rounded broad crown, mature height 30–50 ft, single pale pink blossoms fading white in clusters of 2–5."
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "cultivar",
+              "documented": "Spreading branches; semi-double pink flowers reported; preserve disagreement."
+            },
+            {
+              "url": "https://ask.ifas.ufl.edu/publication/ST524",
+              "scope": "cultivar",
+              "documented": "Conspicuous bark lenticels; young upright branching becomes horizontal with age; early spring flowers before foliage."
+            }
+          ],
+          "documented_parameters": {
+            "habit": "rounded spreading deciduous",
+            "leaf_length_cm": [
+              6,
+              10
+            ],
+            "leaf_width_cm": [
+              4,
+              6.5
+            ],
+            "cluster_count": [
+              2,
+              5
+            ],
+            "flower_color": "pale pink fading white",
+            "bloom_before_leaves": true,
+            "flower_form": "single and semi-double reports retained",
+            "petal_dimensions_mm": null,
+            "microstructure": null
+          },
+          "modeled_parameters": {
+            "height_m": 8,
+            "spread_m": 8,
+            "petals_per_single_flower": 5,
+            "petal_length_mm": 14,
+            "petal_width_mm": 11,
+            "cup_depth_mm": 1,
+            "cluster_count": 3,
+            "poses": [
+              "half",
+              "open"
+            ],
+            "shared_levels": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "left_alpha": [
+              0.95,
+              1
+            ],
+            "right_alpha": [
+              0,
+              0.05
+            ],
+            "alpha_meaning": "LOD blend at fixed biological pose",
+            "contract": "petal-qUV-bernstein-clockwise-meters-uniform-face-v1",
+            "position_tol_m": null,
+            "uv_tol": null,
+            "native_precision": null
+          },
+          "existing_evidence": {
+            "upstream_report": "Handoff post-save reports draft PR #94 commit 6a07c4bba11230864436b9c132f6e154b10986a2, blob a8721629f7b2ff96fe8e6ea445271412e599b443, isolated Python 3.13.5 fixture exit 0 with 3 positive assertions and 1 expected rejection; copied helper definitions, not full repository suite. Old join accepts coincident split midpoint; new audit rejects synthetic case. Not independently rerun or commit-verified by art worker.",
+            "godot": "Upstream reports unavailable; actual geometry and renderer not tested.",
+            "rendered": false,
+            "tests_by_art_worker": false,
+            "actual_asset_verified": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "lossless sRGB PNG beauty; lossless unlit diagnostic; raw binary and JSON evidence separate",
+            "whole_camera": {
+              "projection": "orthographic",
+              "span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 15,
+              "target": "whole flowering crown and trunk"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "cluster_span_m": 0.07,
+              "petal_span_m": 0.024,
+              "edge_detail_span_m": 0.006,
+              "views": [
+                "upper normal",
+                "underside",
+                "grazing 70 degrees from normal"
+              ],
+              "scale_bar_mm": 5,
+              "edge_detail_scale_bar_mm": 1,
+              "depth_of_field": false,
+              "lock_camera_exposure": true
+            },
+            "lighting": {
+              "beauty": "5500 K diffuse upper-left key; 2:1 key/fill; soft rim, neutral gray background",
+              "diagnostic": "unlit indexed wire overlay with chart IDs, fixed crop; no blur; separate beauty output"
+            },
+            "shots": [
+              {
+                "filename": "akebono_7862780027_r1_whole_bloom.png",
+                "view": "entire flowering tree"
+              },
+              {
+                "filename": "akebono_7862780027_r1_macro_cluster.png",
+                "view": "three blossoms and bud with attachments"
+              },
+              {
+                "filename": "akebono_7862780027_r1_macro_join1_left_upper.png",
+                "view": "left finish alpha 1, upper surface"
+              },
+              {
+                "filename": "akebono_7862780027_r1_macro_join1_right_upper.png",
+                "view": "right start alpha 0, same crop"
+              },
+              {
+                "filename": "akebono_7862780027_r1_macro_join1_right_edge_indices.png",
+                "view": "6 mm crop of shared interior edge with actual endpoint/midpoint IDs and incidence; no invented IDs"
+              },
+              {
+                "filename": "akebono_7862780027_r1_macro_join1_right_boundary.png",
+                "view": "actual coarse boundary and subdivided fine boundary, chart labels"
+              },
+              {
+                "filename": "akebono_7862780027_r1_macro_join1_right_under.png",
+                "view": "underside with intentional seam labels"
+              },
+              {
+                "filename": "akebono_7862780027_r1_macro_join1_left_grazing.png",
+                "view": "left endpoint grazing highlight"
+              },
+              {
+                "filename": "akebono_7862780027_r1_macro_join1_right_grazing.png",
+                "view": "right endpoint grazing highlight, same camera"
+              },
+              {
+                "filename": "akebono_7862780027_r1_macro_topology_receipt.png",
+                "view": "actual audit counts/status, absent evidence marked not run; no fabricated error map"
+              }
+            ],
+            "variant_pattern": "akebono_7862780027_r1_{pose}_join{level}_{organ}_{chart}_{left|right}_a{095|100|000|005}_{view}.png",
+            "receipt_pattern": "akebono_7862780027_r1_{pose}_join{level}_{organ}_{chart}_{left_manifest|right_manifest|join_receipt|topology_receipt|seam_review|visual_review}.json",
+            "sidecar_pattern": "akebono_7862780027_r1_{pose}_lod{from}-{to}_{organ}_{chart}_{start|finish|uv|indices}.bin"
+          },
+          "validation": {
+            "gates": [
+              "Freeze both transitions at same generator seed, pose, transforms, chart, units, exporter revision and material; retain independently captured start/finish/UV/index bytes, exact JSON and hashes. Reconcile sidecars and build_reference with independent expectations; run audit_join before audit_topology; calibrated rational position and UV tolerances must be separately supplied; null blocks approval.",
+              "For each shared level 1–4, verify ordered canonical child faces (a,ab,ca),(ab,b,bc),(ca,bc,c),(ab,bc,ca). Require bijection from coarse vertex and undirected coarse indexed edge to fine index; one distinct midpoint per edge; preserve inherited identities, reject split coincident midpoint or merged distinct edges; check all vertex coverage, no duplicate faces, opposed interior edge direction and incidence ≤2. Exact boundary set must be the two child edges of each coarse boundary edge. Retain receipt status join_geometry_uv_edge_topology_only and actual coarse/fine edge, midpoint and boundary counts. Expected Vfine=Vcoarse+Ecoarse, Ffine=4Fcoarse, Bfine=2Bcoarse only for this canonical indexed subdivision.",
+              "Keep chart seams intentionally split at coarse level; no welding by proximity. Explicitly review seam correspondence across charts, ownership and continuity of positions, normals, tangents and UV/material behavior. Check vertex-link connectivity separately: edge incidence can pass bow-tie vertices with disconnected incident fans. Also review nondegenerate faces, self-intersections and seam closure where intended. None of these are certified by the upstream receipt.",
+              "Future target fixture review: positive shared edge and legal separate seam, negative coincident split midpoint, merged unrelated edge, duplicate face, same direction interior edge, orphan vertex, and disconnected fan. Preserve each result or not-run; disconnected fan is an independent review gate, not claimed rejection by upstream checker.",
+              "Render fixed pose, identical camera, light, material and exposure across left 0.95/1 and right 0/0.05, both directions and views; compare real silhouette, seam, base attachment, highlight and texture mip continuity at native pixels. Label only real measured topology IDs and edge counts; diagnostic colors are not morphology. LOD5 offline only."
+            ],
+            "limits": [
+              "Prior per-capture limits: 32 MiB JSON, 65536 vertices, 30720 indices (10240 triangles). Partition per organ only with explicit chart and seam identity, preserving canonical parent-child ordering; splitting a connected chart can hide a shared edge, so require independent partition-boundary correspondence or block approval.",
+              "Upstream synthetic two-parent test cannot establish actual petal topology, cross-chart seam correspondence, vertex-link manifoldness, geometric self-intersections, native GPU packing, normals/tangents, art quality or runtime performance.",
+              "Do not use exact synthetic zero tolerances as production calibration. No production geometry, textures or numerical thresholds verified."
+            ]
+          },
+          "texture_geometry_gaps": [
+            "Production midpoint/key sharing, cross-chart seam pairing, vertex-link checks and GPU-side evidence absent.",
+            "Cultivar petal thickness, microrelief, vein geometry, roughness and translucency unmeasured; procedural approximations labeled, no invented microscopy."
+          ],
+          "provenance": {
+            "asset_origin": "original procedural proposal; no imported photos",
+            "required": [
+              "source URLs/date/scope",
+              "generator seed/build/revision and frozen snapshot IDs",
+              "ordered keys, chart and seam IDs, units/precision, raw hashes and exact manifests",
+              "sidecar, join and topology receipts, independent vertex-link/seam and renderer reviews",
+              "material/texture hashes and licenses",
+              "camera/crop/zoom/native resolution/settings",
+              "reviewer and owner decision"
+            ],
+            "zoom": "native pixels only; no upscaling as evidence",
+            "community": "Private community contributions delivered to owner for review required, delivery not implemented or verified; no automatic publication; scientific records separate and unchanged."
+          },
+          "review": {
+            "botanical": "source checked; conflicting forms retained; dimensions provisional",
+            "engine": "upstream isolated synthetic pass reported; production mesh and Godot pending",
+            "art": "pending",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
