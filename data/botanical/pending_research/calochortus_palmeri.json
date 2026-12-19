@@ -1,0 +1,413 @@
+{
+  "scientific_name": "Calochortus palmeri",
+  "common_name": "Palmer's mariposa lily",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match_status": "unmatched_at_intake",
+  "observations": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus palmeri",
+      "source_url": "https://powo.science.kew.org/taxon/532450-1",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "authority",
+      "value": "S.Watson",
+      "source_url": "https://powo.science.kew.org/taxon/532450-1",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "common_name",
+      "value": "Palmer's mariposa lily",
+      "source_url": "https://www.calflora.org/app/taxon?crn=1297",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "alternate_common_name",
+      "value": "Strangling mariposa",
+      "source_url": "https://www.calflora.org/app/taxon?crn=1297",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/532450-1",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Mariposa palmeri (S.Watson) Hoover"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/532450-1",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "accepted_varieties",
+      "value": [
+        "Calochortus palmeri var. palmeri",
+        "Calochortus palmeri var. munzii Ownbey"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/532450-1",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "variety_synonyms",
+      "value": [
+        "Calochortus invenustus var. montanus (Purdy) Parish",
+        "Calochortus montanus (Purdy) Davidson",
+        "Calochortus palmeri var. paludicola (Davidson) Jeps. & Ames",
+        "Calochortus paludicola Davidson",
+        "Calochortus splendens var. montanus Purdy"
+      ],
+      "scope": "var. palmeri",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77172386-1",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "variety_synonyms",
+      "value": [
+        "Calochortus palmeri subsp. sanjacintoensis Hochstätter"
+      ],
+      "scope": "var. munzii",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42644-2",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "habit",
+      "value": "Bulbous geophyte",
+      "source_url": "https://powo.science.kew.org/taxon/532450-1",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "life_cycle",
+      "value": "Perennial",
+      "source_url": "https://www.calflora.org/app/taxon?crn=1297",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "native_range",
+      "value": "California",
+      "source_url": "https://powo.science.kew.org/taxon/532450-1",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "wild_stem_height",
+      "value": {
+        "min": 30,
+        "max": 60
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "branching",
+      "value": "Usually branched; straight stems",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "bulb_coat",
+      "value": "Membranous tunic",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Basal foliage withers by bloom",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Narrow linear blade tapering gradually",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": {
+        "min": 10,
+        "max": 20
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "flower_count",
+      "value": {
+        "min": 1,
+        "max": 4
+      },
+      "unit": "flowers per inflorescence",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "inflorescence",
+      "value": "Monochasial cyme",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "bract_length",
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "flower_color",
+      "value": [
+        "White",
+        "Lavender"
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "flower_form",
+      "value": "Upward-facing, broad open bell",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "petal_length",
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "petal_shape",
+      "value": "Obovate with narrowed base, rounded upper portion and pointed tip",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "petal_markings",
+      "value": "Occasional brown mark beyond nectar gland; commonly yellow hairs near gland",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "sepal_length",
+      "value": 3,
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "fruit_type",
+      "value": "Upright narrow capsule with angular cross-section",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "fruit_length",
+      "value": 5,
+      "unit": "cm",
+      "scope": "Approximate",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "chromosome_count",
+      "value": 14,
+      "unit": "2n",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "bulblet_production",
+      "value": true,
+      "scope": "var. palmeri; stem base",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "bulblet_production",
+      "value": false,
+      "scope": "var. munzii; stem",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "bract_arrangement",
+      "value": "Alternate",
+      "scope": "var. palmeri",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "bract_arrangement",
+      "value": "Opposite",
+      "scope": "var. munzii",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "natural_habitat",
+      "value": "Moist meadows, seeps, streamside areas, conifer woodland and chaparral",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.135629/Calochortus_palmeri",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "native_elevation",
+      "value": {
+        "min": 195,
+        "max": 2530
+      },
+      "unit": "m",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.135629/Calochortus_palmeri",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "natural_moisture",
+      "value": "Seasonally moist in spring",
+      "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.135629/Calochortus_palmeri",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "flowering_months",
+      "value": {
+        "start": 4,
+        "end": 7
+      },
+      "unit": "month number",
+      "scope": "var. palmeri",
+      "source_url": "https://rareplants.cnps.org/Plants/Details/1597",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "conservation_rank",
+      "value": "California Rare Plant Rank 1B.2",
+      "scope": "var. palmeri",
+      "source_url": "https://rareplants.cnps.org/Plants/Details/1597",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "natural_soil",
+      "value": [
+        "Fine granitic loam",
+        "Sandy clay"
+      ],
+      "scope": "var. munzii only",
+      "source_url": "https://rctlma.org/multiple-species-habitat-conservation-plan-mshcp-volume-1-section-6-mshcp-implementation-n",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "flowering_months",
+      "value": {
+        "start": 5,
+        "end": 7
+      },
+      "unit": "month number",
+      "scope": "var. munzii",
+      "source_url": "https://rctlma.org/multiple-species-habitat-conservation-plan-mshcp-volume-1-section-6-mshcp-implementation-n",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "light",
+      "value": "Sun",
+      "scope": "Cultivation guidance",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_palmeri",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "soil",
+      "value": "Well drained",
+      "scope": "Cultivation guidance",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_palmeri",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "water",
+      "value": "Dry in summer; stop watering at foliage browning",
+      "scope": "Cultivation guidance",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_palmeri",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "dormancy",
+      "value": "Summer",
+      "scope": "Cultivation guidance",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_palmeri",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "flowering_season",
+      "value": "Spring",
+      "scope": "Cultivation guidance",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_palmeri",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "cultivated_height",
+      "value": 60.96,
+      "unit": "cm",
+      "scope": "Source gives 2 feet; exact unit conversion",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_palmeri",
+      "verification": "verified_source",
+      "modeled": false
+    }
+  ],
+  "notes": [
+    "Variety-specific observations and synonyms are not species-level equivalences. Wild spring moisture is not an irrigation schedule. Cultivation guidance is from a nonprofit native plant garden; no seed morphology or mature spread verified."
+  ]
+}
