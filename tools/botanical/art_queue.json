@@ -11979,6 +11979,244 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7861232245",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7861232245",
+        "date": "2026-12-19",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Whole-tree and native-pixel macro shots with independent raw sidecar reconciliation; preserve original snapshot provenance and separate renderer receipts.",
+        "pending": [
+          "canonical registry match",
+          "target Godot fixture execution",
+          "actual raw capture and renderer validation",
+          "actual renders and owner approval"
+        ],
+        "checkpoint_key": "7861232245|Prunus × yedoensis 'Akebono'|r1",
+        "art_spec_comment_id": "7861521332",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7861521332",
+        "candidate_spec": {
+          "checkpoint_key": "7861232245|Prunus × yedoensis 'Akebono'|r1",
+          "engine_comment_id": 7861232245,
+          "engine_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7861232245",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "r1",
+          "canonical_plant_id": null,
+          "checked_on": "2026-12-19",
+          "status": "proposed_unrendered_pending_owner_review",
+          "dependencies": [
+            7860460498,
+            7860791582,
+            7859756457,
+            7858974611,
+            7857972189
+          ],
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar",
+              "documented": "Deciduous spreading tree about 8 m tall and wide; oval alternate simple leaves with double serration, 6–10 by 4–6.5 cm; soft pink flowers; reports of double/semi-double forms also noted."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "cultivar",
+              "documented": "Wide spreading rounded crown, mature height 30–50 ft, single pale pink flowers fading white in groups of 2–5."
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "cultivar",
+              "documented": "Pink buds, expanded white flowers retaining pink."
+            },
+            {
+              "url": "https://ask.ifas.ufl.edu/publication/ST524",
+              "scope": "cultivar",
+              "documented": "Flowers before leaves, increasingly horizontal branching with age, prominent bark lenticels."
+            }
+          ],
+          "documented_parameters": {
+            "habit": "rounded spreading deciduous",
+            "leaf_length_cm": [
+              6,
+              10
+            ],
+            "leaf_width_cm": [
+              4,
+              6.5
+            ],
+            "cluster_count": [
+              2,
+              5
+            ],
+            "flower_color": "pale pink fading white",
+            "height_reports": "OSU ~8 m; NPS 30–50 ft; preserve disagreement",
+            "flower_form": "single fixture; double and semi-double reports retained",
+            "cultivar_petal_dimensions": null,
+            "microstructure": null
+          },
+          "modeled_parameters": {
+            "height_m": 8,
+            "spread_m": 8,
+            "petal_count": 5,
+            "petal_length_mm": 14,
+            "petal_width_mm": 11,
+            "cup_depth_mm": 1,
+            "cluster_count": 3,
+            "poses": [
+              "half",
+              "open"
+            ],
+            "lod_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "alpha": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "alpha_meaning": "LOD interpolation at fixed biological pose, not bloom animation",
+            "contract": "petal-qUV-bernstein-clockwise-meters-uniform-face-v1",
+            "native_precision": null,
+            "uv_determinant_policy": null,
+            "residual_tolerances": null,
+            "conditioning_minima": null
+          },
+          "existing_evidence": {
+            "upstream_report": "Dec 19 post-save update reports Python 3.13.5 fixture exit 0: 4 positive assertions and 16 expected rejections; source blob 9537f1080cb4453f5b5c6fb45f745275c60872d8, commit 5de3350c7f6c19040834693b4dbac2278d3ee435. Upstream also reports committed Godot raw_indices and sentinel at 40c03b39d57095c80b25f5cfc89e468fcca27853. Not independently executed or commit-verified by this worker.",
+            "godot": "Upstream says Godot unavailable; assertion and end-to-end capture not run.",
+            "actual_mesh_verified": false,
+            "renderer_verified": false,
+            "rendered": false,
+            "tests_by_art_worker": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "sRGB PNG beauty; unlit lossless diagnostics; separate raw binary and JSON receipts",
+            "whole_camera": {
+              "projection": "orthographic",
+              "span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 15,
+              "target": "full crown and trunk in bloom"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "cluster_span_m": 0.07,
+              "petal_span_m": 0.024,
+              "views": [
+                "upper normal",
+                "underside",
+                "grazing 70 degrees from normal"
+              ],
+              "scale_bar_mm": 5,
+              "lock_camera_exposure": true,
+              "depth_of_field": false
+            },
+            "lighting": {
+              "beauty": "5500 K diffuse upper-left key, 2:1 key/fill, neutral gray background, soft rim",
+              "diagnostic": "unlit, fixed crop and scale; no blur"
+            },
+            "shots": [
+              {
+                "filename": "akebono_7861232245_r1_whole_bloom.png",
+                "view": "whole flowering tree"
+              },
+              {
+                "filename": "akebono_7861232245_r1_macro_cluster.png",
+                "view": "three blossoms and bud, attachments"
+              },
+              {
+                "filename": "akebono_7861232245_r1_macro_alpha000_upper.png",
+                "view": "coarse-shaped fine topology"
+              },
+              {
+                "filename": "akebono_7861232245_r1_macro_alpha050_upper.png",
+                "view": "mid-blend"
+              },
+              {
+                "filename": "akebono_7861232245_r1_macro_alpha100_upper.png",
+                "view": "fine endpoint"
+              },
+              {
+                "filename": "akebono_7861232245_r1_macro_alpha050_under.png",
+                "view": "underside"
+              },
+              {
+                "filename": "akebono_7861232245_r1_macro_alpha050_grazing.png",
+                "view": "highlight and silhouette continuity"
+              },
+              {
+                "filename": "akebono_7861232245_r1_macro_sidecar_audit.png",
+                "view": "receipt panel for actual byte reconciliation, not a fabricated spatial heatmap; mark absent evidence not run"
+              }
+            ],
+            "variant_pattern": "akebono_7861232245_r1_{pose}_lod{from}-{to}_{organ}_{alpha}_{view}.png",
+            "sidecar_pattern": "akebono_7861232245_r1_{pose}_lod{from}-{to}_{organ}_{start|finish|uv|indices}.bin",
+            "receipt_pattern": "akebono_7861232245_r1_{pose}_lod{from}-{to}_{organ}_{geometry|sidecar_receipt|manifest|reference|engine|residual_receipt}.json"
+          },
+          "validation": {
+            "gates": [
+              "Freeze actual arrays, ordered stable organ/chart/vertex keys and indices together; archive source build, capture stage, coordinate basis, units, pose, adjacent LOD pair, exporter revision and snapshot ID. Require target-build index endian sentinel 0100000000010000feffffff for [1,256,-2]; save actual raw_indices from frozen array, not JSON reconstruction.",
+              "Reconcile untouched UTF-8 geometry JSON against independently retained raw start, finish, UV and signed little-endian int32 index sidecars; n*3*w, n*3*w, n*2*w and index_count*4 bytes respectively. Check every bit including signed zero, subnormals and non-exact fractions; reject length mismatch, nonfinite, swapped endpoints, duplicate JSON fields and reordered indices. Preserve exact bytes and receipt hashes. Upstream status sidecars_match_only is byte agreement, never artistic or scientific approval.",
+              "A matching pair of independently untrusted files can still share a wrong snapshot or chart mapping. Independently verify expected pose, adjacent LOD, exporter revision, ordered key uniqueness, same chart per triangle, UV conditioning and units using unchanged blob in build_reference. No regenerated sidecars as evidence. Check joint provenance across capture and renderer separately; hash integrity is not authenticity.",
+              "Retain upstream synthetic pass record separately from target-build tests. Re-run in target environment as a future gate, not claimed complete here. Verify actual geometry and independently computed engine controls via prior pairing/residual contracts with separate calibrated q/U/V limits; no threshold invented. Mixed native precision or unknown endian requires separate versioned contract. LOD5 offline only.",
+              "Inspect native 1:1 pixel views at matching pose/camera/light for forward and reverse blends, both sides, seams, attached base, silhouettes and grazing highlights. Only show measured diagnostics; no fabricated per-pixel residuals. Missing receipts, uncalibrated tolerances, inconsistent snapshot or missing review blocks publication."
+            ],
+            "limits": [
+              "Upstream reconcile limits: geometry JSON <=32 MiB, <=65536 vertices, <=30720 indices (10240 triangles); split per organ with preserved chart/seam identity and separate manifests. Offline trusted input only.",
+              "reconcile validates array lengths, bits, finite numbers and index bounds; does not authenticate origin, test uniqueness of keys, validate pose/LOD, prove UV suitability, native memory or GPU equivalence. The synthetic tests do not certify a real flower asset.",
+              "No actual target-build Godot execution or GPU receipts; no performance or art acceptance claim."
+            ]
+          },
+          "texture_geometry_gaps": [
+            "Actual frozen capture and independent GPU packing receipts absent; stable keys and topology pairing on production mesh unverified.",
+            "Petal thickness, width distribution, microrelief, vein maps, roughness and translucency unmeasured. Procedural approximations must be labeled; no fabricated microscopy."
+          ],
+          "provenance": {
+            "asset_origin": "original procedural proposal; no imported photos",
+            "required": [
+              "source URL/date/scope",
+              "raw buffers, untouched JSON, hashes and snapshot provenance",
+              "generator/exporter/renderer revisions, stable keys, coordinate units and precision",
+              "texture/material licenses and hashes",
+              "camera/crop/zoom/native resolution/settings",
+              "sidecar, pairing, residual and conditioning receipts; reviewer and owner approval"
+            ],
+            "zoom": "native pixels only; no upscaling as evidence",
+            "community": "private community contribution delivery to owner for review required; not implemented or verified; no automatic publication; scientific records remain separate and unchanged"
+          },
+          "review": {
+            "botanical": "source checked; dimensions provisional",
+            "engine": "upstream Python synthetic pass reported; Godot and actual asset pending",
+            "art": "pending",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
