@@ -47,6 +47,12 @@ static func capture(start: PackedVector3Array, finish: PackedVector3Array,
 		if i < 0 or i >= n:
 			return {"error": "index range"}
 	# Call synchronously on an immutable snapshot; no yield or worker mutation.
+	# Independent signed int32 LE serialization check, not a JSON-repacked archive.
+	if PackedInt32Array([1, 256, -2]).to_byte_array().hex_encode() != "0100000000010000feffffff":
+		return {"error": "unknown index serialization layout"}
+	var raw_indices := indices.to_byte_array()
+	if raw_indices.size() != indices.size() * 4:
+		return {"error": "unexpected index byte count"}
 	var a := start.to_byte_array()
 	var b := finish.to_byte_array()
 	var c := uv.to_byte_array()
@@ -64,7 +70,7 @@ static func capture(start: PackedVector3Array, finish: PackedVector3Array,
 	if blob.size() > 32 * 1024 * 1024:
 		return {"error": "blob size"}
 	# Persist these separate raw arrays alongside the exact JSON bytes.
-	return {"geometry_blob": blob, "raw_start": a, "raw_finish": b, "raw_uv": c,
+	return {"geometry_blob": blob, "raw_start": a, "raw_finish": b, "raw_uv": c, "raw_indices": raw_indices,
 		"scalar_bytes": width, "engine_version": Engine.get_version_info()}
 
 static func fixture() -> void:
@@ -83,6 +89,7 @@ static func fixture() -> void:
 	assert(out.raw_start == p.to_byte_array())
 	assert(out.raw_finish == q.to_byte_array())
 	assert(out.raw_uv == uv.to_byte_array())
+	assert(out.raw_indices.hex_encode() == "000000000100000002000000")
 	assert(capture(p,q,uv,ix,keys,"half",0,1,"export-v1").geometry_blob == out.geometry_blob)
 	assert(capture(p,q,uv,PackedInt32Array([0,1,3]),keys,"half",0,1,"export-v1").has("error"))
 	assert(capture(p,q,uv,ix,keys,"half",0,2,"export-v1").has("error"))
