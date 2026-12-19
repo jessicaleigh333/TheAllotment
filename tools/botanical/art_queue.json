@@ -12907,6 +12907,250 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7864339727",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7864339727",
+        "date": "2026-12-19",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Whole tree and native-pixel macro views; independent per-chart edge-connected component counts and component identity review.",
+        "pending": [
+          "canonical registry match",
+          "actual target-build captures and independent chart manifest",
+          "wrapper, component identity, seam and renderer validation",
+          "actual renders and owner approval"
+        ],
+        "checkpoint_key": "7864339727|Prunus × yedoensis 'Akebono'|r1",
+        "art_spec_comment_id": "7864508903",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7864508903",
+        "candidate_spec": {
+          "checkpoint_key": "7864339727|Prunus × yedoensis 'Akebono'|r1",
+          "engine_comment_id": 7864339727,
+          "engine_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7864339727",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "r1",
+          "canonical_plant_id": null,
+          "checked_on": "2026-12-19",
+          "status": "proposed_unrendered_pending_owner_review",
+          "dependencies": [
+            7863734314,
+            7863500290,
+            7863077547,
+            7862280646,
+            7861521332
+          ],
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar",
+              "documented": "Deciduous tree around 8 m tall and wide; alternate oval simple foliage, 6–10 by 4–6.5 cm, doubly toothed; soft pink flowers, single with alternate double/semi-double reports."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "cultivar",
+              "documented": "Rounded spreading crown, 30–50 ft at maturity; single pale pink blossoms fading white, in groups of 2–5."
+            },
+            {
+              "url": "https://www.bbg.org/collections/cherry_stages",
+              "scope": "cultivar",
+              "documented": "Light pink semi-double flowers precede dark green leaves."
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "cultivar",
+              "documented": "Spreading branches; semi-double pink flowers reported; retain alternate forms."
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "cultivar",
+              "documented": "Pink buds open to white blossoms with residual pink."
+            }
+          ],
+          "documented_parameters": {
+            "habit": "spreading deciduous",
+            "leaf_length_cm": [
+              6,
+              10
+            ],
+            "leaf_width_cm": [
+              4,
+              6.5
+            ],
+            "cluster_count": [
+              2,
+              5
+            ],
+            "flower_color": "pale pink fading white",
+            "bloom_before_leaves": true,
+            "flower_form": "single and semi-double reports retained",
+            "petal_dimensions_mm": null,
+            "microstructure": null
+          },
+          "modeled_parameters": {
+            "height_m": 8,
+            "spread_m": 8,
+            "petals_per_single_flower": 5,
+            "petal_length_mm": 14,
+            "petal_width_mm": 11,
+            "cup_depth_mm": 1,
+            "cluster_count": 3,
+            "poses": [
+              "half",
+              "open"
+            ],
+            "shared_levels": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "left_alpha": [
+              0.95,
+              1
+            ],
+            "right_alpha": [
+              0,
+              0.05
+            ],
+            "alpha_meaning": "LOD blend at fixed biological pose",
+            "chart_design_example": {
+              "upper": 1,
+              "underside": 1
+            },
+            "chart_design_note": "Example only; independent approved design manifest must supply actual organ-scoped chart identities and expected component counts before inspecting captured mesh. No canonical chart IDs asserted.",
+            "position_tol_m": null,
+            "uv_tol": null,
+            "native_precision": null
+          },
+          "existing_evidence": {
+            "upstream_report": "Handoff reports draft PR #94 commit 79731bf81ba5d71b46f5dba41cee6d77e6a6156d, matching source blob 175a8dbcc8a30524a2fc8746ce387c2d81d6fdea and Python 3.13.5 standalone fixture pass: 3 positive assertions and 11 expected rejections. Not independently rerun or commit-verified by art worker.",
+            "scope": "Indexed face components within declared split charts only; no wrapper, actual capture, full suite or Godot run reported.",
+            "rendered": false,
+            "tests_by_art_worker": false,
+            "actual_asset_verified": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "Lossless sRGB PNG beauty; separate unlit diagnostic PNG and exact binary/JSON evidence",
+            "whole_camera": {
+              "projection": "orthographic",
+              "span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 15,
+              "target": "whole flowering crown and trunk"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "cluster_span_m": 0.07,
+              "petal_span_m": 0.024,
+              "seam_span_m": 0.006,
+              "views": [
+                "upper normal",
+                "underside",
+                "grazing 70 degrees from normal"
+              ],
+              "scale_bar_mm": 5,
+              "seam_scale_bar_mm": 1,
+              "depth_of_field": false,
+              "lock_camera_exposure": true
+            },
+            "lighting": {
+              "beauty": "5500 K diffuse upper-left key, 2:1 key/fill, soft rim, neutral gray background",
+              "diagnostic": "unlit indexed face-component IDs using fixed palette; use actual archived mesh, mark unavailable if absent; not botanical coloration"
+            },
+            "shots": [
+              {
+                "filename": "akebono_7864339727_r1_whole_bloom.png",
+                "view": "entire flowering tree"
+              },
+              {
+                "filename": "akebono_7864339727_r1_macro_cluster.png",
+                "view": "three blossoms and bud with attachments"
+              },
+              {
+                "filename": "akebono_7864339727_r1_macro_join1_left_upper.png",
+                "view": "left endpoint alpha 1"
+              },
+              {
+                "filename": "akebono_7864339727_r1_macro_join1_right_upper.png",
+                "view": "right endpoint alpha 0, identical crop"
+              },
+              {
+                "filename": "akebono_7864339727_r1_macro_chart_upper_components.png",
+                "view": "upper chart face adjacency and component membership"
+              },
+              {
+                "filename": "akebono_7864339727_r1_macro_chart_under_components.png",
+                "view": "underside chart face adjacency and component membership"
+              },
+              {
+                "filename": "akebono_7864339727_r1_macro_chart_seam_pair.png",
+                "view": "6 mm rim/base seam crop, paired stable chart identities and actual boundary correspondence"
+              },
+              {
+                "filename": "akebono_7864339727_r1_macro_chart_component_identity.png",
+                "view": "component membership with independent anchor/region references; no invented coordinates"
+              },
+              {
+                "filename": "akebono_7864339727_r1_macro_join1_left_grazing.png",
+                "view": "left endpoint grazing light"
+              },
+              {
+                "filename": "akebono_7864339727_r1_macro_join1_right_grazing.png",
+                "view": "right endpoint same grazing light"
+              },
+              {
+                "filename": "akebono_7864339727_r1_macro_chart_receipt.png",
+                "view": "actual per-chart sorted face counts and pass/fail or not run"
+              }
+            ],
+            "variant_pattern": "akebono_7864339727_r1_{pose}_join{level}_{organ}_{chart}_{left|right}_a{095|100|000|005}_{view}.png",
+            "receipt_pattern": "akebono_7864339727_r1_{pose}_join{level}_{organ}_{side}_{design_manifest|capture_manifest|sidecar|join|topology|vertex_link|chart_components|component_identity|seam|visual}.json",
+            "sidecar_pattern": "akebono_7864339727_r1_{pose}_lod{from}-{to}_{organ}_{chart}_{start|finish|uv|indices}.bin"
+          },
+          "validation": {
+            "gates": [
+              "Before capture, independently approve expected per-organ chart identities, component counts and intended component anchors/regions; freeze seed, pose, transforms, units, exporter/build, material and manifest revision; archive exact native buffers, stable keys, ordered indices, hashes and source provenance. Do not infer expected counts from the observed mesh.",
+              "Encode organ/chart pair unambiguously (e.g. JSON array serialized to a string); require exactly one stable chart ID per face, all three vertices agree with independently verified chart assignment. No new schema implied. Run prior raw sidecar, join, canonical topology and vertex-link checks before component audit on both endpoints of each join at frozen pose.",
+              "Require full face and vertex coverage, expected charts only, distinct indices across intentionally split charts, no duplicate/degenerate index triples or edges incident to >2 faces. Build edge-connected components, not vertex-contact or proximity-connected ones; retain actual indexed_chart_component_counts_only receipt and sorted component face counts. A legal separate chart or independently approved multi-component chart is not a defect.",
+              "Counts alone cannot establish identity or shape: two wrong islands can match the expected component count and face-count multiset. Independently compare stable component anchors, intended chart region/coverage, canonical parent-child face lineage and seam counterpart mappings. Proposed review, not a feature of the candidate. Never weld intentional seam or partition boundaries by proximity. If partitioned, independently reconcile cross-partition edges before claiming full chart connectivity.",
+              "For visual review inspect locked camera/light/material across left alpha .95/1 and right 0/.05, in both directions, upper/under/grazing, native pixels. Check gaps, overlap, winding, silhouette, highlights, base attachment, normal/tangent and texture continuity separately. LOD5 offline only; diagnostic overlays from actual archived face membership only, not aggregate counts.",
+              "Future target tests: joined two-face chart, legal distinct charts, approved two-component chart; negative missing/unexpected chart, split inside single chart, vertex-only contact, orphan vertices, shared indices across split charts, invalid faces; additionally test swapped component labels with unchanged counts using independent identity review. Record not-run where applicable. No production tolerances inferred from synthetic fixtures."
+            ],
+            "limits": [
+              "Trusted bounded offline data; inherit previous capture limits 32 MiB JSON, 65536 vertices, 30720 indices (10240 triangles) where applicable; do not split a connected chart without preserving/reconciling partition boundaries.",
+              "Upstream counts do not prove component identity, chart-label correctness, winding, vertex-link manifoldness, geometric intersections, zero-area geometry, cross-chart seam correspondence, normals/tangents, texture continuity, actual GPU data or performance.",
+              "No actual geometry, texture, native precision or production acceptance thresholds verified; no approval until calibrated thresholds, actual receipts and owner review exist."
+            ]
+          },
+          "texture_geometry_gaps": [
+            "Production chart/face assignment, independent design manifest, component anchor identities and seam counterparts not verified.",
+            "Cultivar petal thickness, dimensions, vein relief, roughness and translucency unmeasured; label procedural approximations; no invented microscopy."
+          ],
+          "provenance": {
+            "asset_origin": "original procedural proposal; no imported photos",
+            "required": [
+              "source URLs, date and scope",
+              "generator seed/build/revision, frozen snapshots, exact buffers/indices and hashes",
+              "independent design manifest, organ/chart keys, component anchors, seam mapping and audit receipts",
+              "camera/crop/zoom/native resolution, texture/material hashes and licenses",
+              "reviewer and owner decision"
+            ],
+            "zoom": "native pixels only; no upscaling as evidence",
+            "community": "Private contributions delivered to owner for approval required; delivery not implemented or verified; no auto-publication; scientific records separate and unchanged."
+          },
+          "review": {
+            "botanical": "source checked; alternate forms retained; modeled dimensions provisional",
+            "engine": "upstream standalone synthetic pass reported; wrapper, real mesh and Godot pending",
+            "art": "pending",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
