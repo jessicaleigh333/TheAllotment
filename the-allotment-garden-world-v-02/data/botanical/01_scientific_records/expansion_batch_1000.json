@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 226,
+  "record_count": 227,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -47122,6 +47122,170 @@
       "fruit_type": "Upright, slender capsule with angular cross-section, approximately 5 cm long",
       "natural_habitat": "Seasonally moist sites including meadows, seeps, stream margins, conifer woodland and chaparral; 195–2530 m",
       "size_note": "Wild flowering stems 30–60 cm; mature cultivated spread unverified"
+    },
+    {
+      "id": "species-calochortus-raichei",
+      "scientific_name": "Calochortus raichei",
+      "name": "Cedars fairy-lantern",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A314326-2",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+        "https://rareplants.cnps.org/plants/51",
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.143740/Calochortus_raichei"
+      ],
+      "evidence_note": "Research only; wild measurements not cultivated dimensions. No modeled coefficients. Source-specific elevation ranges and detailed observations retained in pending research.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A314326-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/name": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A314326-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A314326-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/life_cycle": {
+          "source_url": "https://rareplants.cnps.org/plants/51",
+          "source_name": "California Native Plant Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A314326-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "Wild leaf length converted from decimetres."
+        },
+        "/branching": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flowering_season": {
+          "source_url": "https://rareplants.cnps.org/plants/51",
+          "source_name": "California Native Plant Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "Wild California populations."
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/natural_habitat": {
+          "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.143740/Calochortus_raichei",
+          "source_name": "NatureServe Explorer",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "Wild stem length converted from decimetres."
+        },
+        "/seed_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/seed_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        }
+      },
+      "family": "Liliaceae",
+      "native_range": "California",
+      "life_cycle": "Perennial",
+      "habit": "Bulbous geophyte",
+      "leaf_arrangement": "Basal foliage",
+      "leaf_shape": "Linear, tapering and channelled; conspicuous waxy bloom",
+      "leaf_length_m": [
+        0.3,
+        0.4
+      ],
+      "branching": "Typically unbranched above base; waxy bloom on stem",
+      "flower_color": "Pale yellow petals; gray-mauve to pale green sepals",
+      "flower_shape": "Drooping, oblong lantern with near-closed tip; petals 2–4.5 cm, obovate, hairy toward tip; 1–2 flowers per inflorescence",
+      "flowering_season": "May–August",
+      "fruit_type": "Drooping, oblong ridged capsule without wings; 2–4 cm long",
+      "natural_habitat": "Exposed serpentine substrate in open woodland, closed-cone conifer forest and chaparral",
+      "size_note": "Wild stems 10–100 cm; cultivated mature spread not verified",
+      "seed_shape": "Irregular",
+      "seed_color": "Dark brown"
     }
   ]
 }

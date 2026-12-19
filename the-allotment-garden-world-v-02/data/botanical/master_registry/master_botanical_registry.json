@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1077,
-  "unique_id_count": 1059,
+  "source_record_rows": 1078,
+  "unique_id_count": 1060,
   "records": [
     {
       "plant_id": "apple",
@@ -46856,6 +46856,54 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only; wild dimensions not cultivated size. Variety-level traits and synonyms retained in pending research, not treated as whole-species traits. Cultivation guidance from Theodore Payne Foundation retained in pending research. No modeled coefficients."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-raichei",
+      "name": "Cedars fairy-lantern",
+      "scientific_name": "Calochortus raichei",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A314326-2",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+        "https://rareplants.cnps.org/plants/51",
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.143740/Calochortus_raichei"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only; wild dimensions not cultivated size. Source-specific elevation ranges and detailed seed, flower and habitat observations retained in pending research. No modeled coefficients."
       }
     }
   ]
