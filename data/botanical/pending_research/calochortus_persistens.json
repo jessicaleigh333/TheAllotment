@@ -1,0 +1,286 @@
+{
+  "scientific_name": "Calochortus persistens",
+  "authority": "Ownbey",
+  "status": "pending_registry_match",
+  "researched_on": "2026-12-18",
+  "observations": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus persistens Ownbey",
+      "sources": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42649-2",
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+persistens"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "common_name",
+      "value": "Siskiyou mariposa lily",
+      "sources": [
+        "https://www.fws.gov/species/siskiyou-mariposa-lily-calochortus-persistens",
+        "https://www.wildflower.org/plants/result.php?id_plant=cape"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "sources": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42649-2",
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+persistens"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "habit",
+      "value": "Bulb-forming perennial herb",
+      "sources": [
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+persistens",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42649-2"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_stem_height",
+      "value": 10,
+      "unit": "cm",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified",
+      "qualifier": "approximate wild botanical measurement"
+    },
+    {
+      "field": "branching",
+      "value": "Unbranched",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Persistent basal foliage",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_length",
+      "value": 20,
+      "unit": "cm",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified",
+      "qualifier": "approximate wild botanical measurement"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Flat lance-shaped blade narrowing toward base",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_complexity",
+      "value": "Simple",
+      "sources": [
+        "https://www.wildflower.org/plants/result.php?id_plant=cape"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "inflorescence",
+      "value": "Nearly umbel-like cluster",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "flowers_per_inflorescence",
+      "value": 2,
+      "unit": "count",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_orientation",
+      "value": "Upright",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_form",
+      "value": "Open bell-shaped",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_color",
+      "value": "Pink to pale purple",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489",
+        "https://www.wildflower.org/plants/result.php?id_plant=cape"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_shape",
+      "value": "Obovate",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_length",
+      "value": {
+        "min": 35,
+        "max": 40
+      },
+      "unit": "mm",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_hairs",
+      "value": "Inner petal hairs restricted to region beyond nectary; yellow hair fringe on margin",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "flowering_months",
+      "value": [
+        6,
+        7
+      ],
+      "unit": "month",
+      "sources": [
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+persistens"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "flowering_months_alternate",
+      "value": [
+        5,
+        6,
+        7
+      ],
+      "unit": "month",
+      "sources": [
+        "https://www.wildflower.org/plants/result.php?id_plant=cape"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Downward-hanging winged ellipsoid capsule with pointed tip",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_length",
+      "value": 1,
+      "unit": "cm",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified",
+      "qualifier": "approximate wild botanical measurement"
+    },
+    {
+      "field": "seed_shape",
+      "value": "Irregular",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "chromosome_count",
+      "value": 20,
+      "unit": "2n",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "natural_soil",
+      "value": "Acidic, rocky",
+      "sources": [
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+persistens"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "natural_habitat",
+      "value": "Open rocky areas and montane conifer woodland",
+      "sources": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101489",
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+persistens"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_elevation",
+      "value": {
+        "min": 1000,
+        "max": 1860
+      },
+      "unit": "m",
+      "sources": [
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+persistens"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_range",
+      "value": [
+        "California",
+        "Oregon"
+      ],
+      "sources": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42649-2"
+      ],
+      "verification": "source_verified"
+    },
+    {
+      "field": "conservation_rank_california",
+      "value": "1B.2",
+      "sources": [
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+persistens"
+      ],
+      "verification": "source_verified"
+    }
+  ],
+  "taxonomy": {
+    "accepted_name_source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42649-2",
+    "synonyms_listed_in_sources": [],
+    "synonym_sources": [
+      "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42649-2",
+      "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+persistens",
+      "https://www.wildflower.org/plants/result.php?id_plant=cape"
+    ]
+  },
+  "notes": [
+    "No modeled values. Wild measurements are not cultivation guarantees. Cultivated spread, light, water and soil requirements not established. Habitat is not cultivation guidance. Conservation rank is California-specific. FNA range is narrower than Kew; retain Kew range. No registry ID assigned."
+  ]
+}
