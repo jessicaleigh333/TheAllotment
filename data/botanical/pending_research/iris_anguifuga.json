@@ -1,0 +1,319 @@
+{
+  "Iris anguifuga": {
+    "research_date": "2026-12-16",
+    "registry_status": "partially_integrated_review_only",
+    "verification": "institutional_taxonomy_and_floras",
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris anguifuga",
+        "source_url": "https://powo.science.kew.org/taxon/438352-1",
+        "verification": "source_supported"
+      },
+      "authority": {
+        "value": "Y.T.Zhao & X.J.Xue",
+        "source_url": "https://powo.science.kew.org/taxon/438352-1",
+        "verification": "source_supported"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/438352-1",
+        "verification": "source_supported"
+      },
+      "publication_date": {
+        "value": "1980-02-18",
+        "source_url": "https://www.ipni.org/n/438352-1",
+        "verification": "source_supported"
+      },
+      "ipni_id": {
+        "value": "438352-1",
+        "source_url": "https://www.ipni.org/n/438352-1",
+        "verification": "source_supported"
+      },
+      "common_name": {
+        "value": "single-bract iris",
+        "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428965",
+        "verification": "source_supported"
+      },
+      "chinese_name": {
+        "value": "单苞鸢尾",
+        "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428965",
+        "verification": "source_supported"
+      },
+      "synonyms": {
+        "value": [
+          "Chamaeiris anguifuga",
+          "Ophioiris anguifuga"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/438352-1",
+        "verification": "source_supported"
+      },
+      "habit": {
+        "value": "rhizomatous geophyte",
+        "source_url": "https://powo.science.kew.org/taxon/438352-1",
+        "verification": "source_supported"
+      },
+      "life_cycle": {
+        "value": "perennial",
+        "source_url": "https://www.iplant.cn/z/frps/15530",
+        "verification": "source_supported"
+      },
+      "native_range": {
+        "value": "South-central and southeastern China",
+        "source_url": "https://powo.science.kew.org/taxon/438352-1",
+        "verification": "source_supported"
+      },
+      "biome": {
+        "value": "subtropical",
+        "source_url": "https://powo.science.kew.org/taxon/438352-1",
+        "verification": "source_supported"
+      },
+      "rhizome_shape": {
+        "value": "stout with swollen tip",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "leaf_shape": {
+        "value": "linear",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "leaf_length": {
+        "value": [
+          20,
+          30
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "leaf_width": {
+        "value": [
+          5,
+          7
+        ],
+        "unit": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "leaf_vein_count": {
+        "value": [
+          3,
+          6
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "leaf_base": {
+        "value": "sheathing with residual fibers",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "seasonal_foliage": {
+        "value": "winter-green; dies back in summer",
+        "source_url": "https://www.iplant.cn/z/frps/15530",
+        "verification": "source_supported"
+      },
+      "flowering_stem_height": {
+        "value": [
+          30,
+          50
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "stem_leaf_count": {
+        "value": [
+          3,
+          5
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "stem_leaf_shape": {
+        "value": "narrowly lanceolate",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "stem_leaf_length": {
+        "value": [
+          8,
+          12
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "stem_leaf_width_approx": {
+        "value": 5,
+        "unit": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "spathe_count": {
+        "value": 1,
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "flowers_per_spathe": {
+        "value": 1,
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "flower_color": {
+        "value": "violet",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "flower_diameter_approx": {
+        "value": 10,
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "pedicel_length_approx": {
+        "value": 2.5,
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "perianth_tube_length_approx": {
+        "value": 3,
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "outer_tepal_shape": {
+        "value": "oblanceolate or pandurate",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "outer_tepal_length": {
+        "value": [
+          5,
+          5.5
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "outer_tepal_width_approx": {
+        "value": 8,
+        "unit": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "outer_tepal_markings": {
+        "value": "brown streaks or spots",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "inner_tepal_shape": {
+        "value": "oblanceolate",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "inner_tepal_length": {
+        "value": [
+          4.5,
+          5
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "inner_tepal_width_approx": {
+        "value": 3,
+        "unit": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "inner_tepal_markings": {
+        "value": "blue-brown streaks",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "anther_color": {
+        "value": "bright yellow",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "flowering_months": {
+        "value": [
+          3,
+          4
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "fruiting_months": {
+        "value": [
+          5,
+          6,
+          7
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "fruit_shape": {
+        "value": "spindle-shaped capsule, three angles, long beak",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "fruit_length": {
+        "value": [
+          5.5,
+          7
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "fruit_diameter": {
+        "value": [
+          1.5,
+          2
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "fruit_surface": {
+        "value": "yellow-brown hairs",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "seed_shape": {
+        "value": "spherical",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "seed_diameter": {
+        "value": [
+          4,
+          5
+        ],
+        "unit": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "habitat": {
+        "value": "grassy hillsides",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      },
+      "chromosome_number_2n": {
+        "value": 22,
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028152",
+        "verification": "source_supported"
+      }
+    },
+    "modeled_fields": [],
+    "notes": [
+      "Flowering stem height is not mature foliage height or spread. Habitat is not a verified garden light/water/soil prescription.",
+      "Flora of China reports 3–5 stem leaves; Chinese flora reports 4–5. Retained broader published range."
+    ],
+    "plant_id": "species-iris-anguifuga",
+    "integration_note": "Core profile and registry added; detailed candidate fields retained here for subsequent schema mapping and review."
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "Iris tenuissima": {
+    "research_date": "2026-12-16",
+    "registry_status": "unmatched_pending_registry_review",
+    "verification": "source_checked",
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris tenuissima Dykes",
+        "sources": [
+          "https://powo.science.kew.org/taxon/130156-2"
+        ],
+        "verification": "source_supported"
+      },
+      "common_name": {
+        "value": "Long-tube iris",
+        "sources": [
+          "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=20430"
+        ],
+        "verification": "source_supported"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "sources": [
+          "https://powo.science.kew.org/taxon/130156-2"
+        ],
+        "verification": "source_supported"
+      },
+      "synonyms": {
+        "value": [
+          "Limniris tenuissima",
+          "Iris citrina",
+          "Iris humboldtiana",
+          "Iris tenuissima subsp. purdyiformis",
+          "Iris tenuissima var. purdyiformis",
+          "Limniris purdyiformis",
+          "Iris tenuissima subsp. tenuissima"
+        ],
+        "sources": [
+          "https://powo.science.kew.org/taxon/130156-2",
+          "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=43231"
+        ],
+        "verification": "source_supported"
+      },
+      "native_range": {
+        "value": "Northern California, USA",
+        "sources": [
+          "https://powo.science.kew.org/taxon/130156-2"
+        ],
+        "verification": "source_supported"
+      },
+      "habit": {
+        "value": "Rhizomatous geophyte forming dense clumps",
+        "sources": [
+          "https://powo.science.kew.org/taxon/130156-2",
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_branching": {
+        "value": "Frequent",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_diameter": {
+        "value": [
+          5,
+          7
+        ],
+        "unit": "mm",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "root_type": {
+        "value": "Fibrous",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "flowering_stem_height": {
+        "value": [
+          20,
+          30
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "stem_branch_count": {
+        "value": 0,
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "basal_leaf_length": {
+        "value": [
+          30,
+          35
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "basal_leaf_width": {
+        "value": 5,
+        "unit": "mm",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_shape": {
+        "value": "Linear, pointed, with fine ribs",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_arrangement": {
+        "value": "Basal foliage plus overlapping stem leaves",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "stem_leaf_count": {
+        "value": [
+          1,
+          3
+        ],
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_color": {
+        "value": "Slightly waxy blue-green, sometimes reddish near base",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "flowers_per_inflorescence_unit": {
+        "value": [
+          1,
+          2
+        ],
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_color": {
+        "value": "Cream with lavender to brown veins",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_form": {
+        "value": "Slender spreading segments, often wavy-edged, above an elongated tube",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "floral_tube_length": {
+        "value": [
+          3,
+          5.8
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "floral_tube_shape": {
+        "value": "Narrow below, widening abruptly toward the flower",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "sepal_length": {
+        "value": [
+          4,
+          6.5
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "sepal_width": {
+        "value": [
+          1.1,
+          1.8
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "sepal_orientation": {
+        "value": "Horizontal",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "petal_length": {
+        "value": [
+          4.5,
+          6.5
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "petal_width": {
+        "value": [
+          0.6,
+          1.4
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "petal_orientation": {
+        "value": "Spreading rather than upright",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "flowering_months": {
+        "value": [
+          6,
+          7
+        ],
+        "unit": "month_number",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "fruit_type": {
+        "value": "Elongated capsule with rounded cross-section and beaked tip",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "fruit_length": {
+        "value": [
+          3,
+          4
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_color": {
+        "value": "Gray-brown",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_shape": {
+        "value": "Pear-shaped to oval",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_length": {
+        "value": 3,
+        "unit": "mm",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_surface": {
+        "value": "Wrinkled",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "habitat_light": {
+        "value": "Sunny woodland",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "habitat_moisture": {
+        "value": "Dry woodland",
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "chromosome_count": {
+        "value": 40,
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      },
+      "documented_hybridization_partners": {
+        "value": [
+          "Iris chrysophylla",
+          "Iris douglasiana",
+          "Iris hartwegii",
+          "Iris macrosiphon",
+          "Iris purdyi",
+          "Iris tenax"
+        ],
+        "sources": [
+          "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101719"
+        ],
+        "verification": "source_supported"
+      }
+    },
+    "notes": [
+      "Flowering stem height is not total mature height. Habitat light and moisture are observations, not irrigation targets. Mature spread, species-specific soil and cultivation targets omitted. Kew synonym treatment includes former infraspecific names; ITIS adds the autonym. No modeled values."
+    ]
+  }
+}

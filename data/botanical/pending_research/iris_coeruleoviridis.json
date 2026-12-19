@@ -1,0 +1,317 @@
+{
+  "Iris coeruleoviridis": {
+    "research_date": "2026-12-16",
+    "registry_status": "pending_match",
+    "verification": "primary_species_description_and_IPNI",
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris coeruleoviridis",
+        "source_url": "https://ipni.org/n/77380913-1",
+        "verification": "source_supported"
+      },
+      "authority": {
+        "value": "T.Y.Zuo, H.T.Li & Z.Z.Zhang",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://ipni.org/n/77380913-1",
+        "verification": "source_supported"
+      },
+      "publication_date": {
+        "value": "2026-06-02",
+        "source_url": "https://ipni.org/n/77380913-1",
+        "verification": "source_supported"
+      },
+      "ipni_id": {
+        "value": "77380913-1",
+        "source_url": "https://ipni.org/n/77380913-1",
+        "verification": "source_supported"
+      },
+      "life_cycle": {
+        "value": "perennial",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "habit": {
+        "value": "rhizomatous herb",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "rhizome_shape": {
+        "value": "thick, unevenly nodular",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "leaf_shape": {
+        "value": "linear",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "leaf_length": {
+        "value": [
+          45,
+          65
+        ],
+        "unit": "cm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "leaf_width": {
+        "value": [
+          7,
+          10
+        ],
+        "unit": "mm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "leaf_width_exceptional_max": {
+        "value": 12,
+        "unit": "mm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "leaf_vein_count": {
+        "value": [
+          3,
+          6
+        ],
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "flowering_stem_height": {
+        "value": [
+          40,
+          55
+        ],
+        "unit": "cm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "basal_stem_leaf_count": {
+        "value": [
+          2,
+          3
+        ],
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "mid_stem_bractlike_leaf_count": {
+        "value": 1,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "floral_bract_count": {
+        "value": 2,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "floral_bract_length": {
+        "value": [
+          6,
+          9.5
+        ],
+        "unit": "cm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "flowers_per_inflorescence": {
+        "value": 1,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "flower_diameter": {
+        "value": [
+          6,
+          6.5
+        ],
+        "unit": "cm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "flower_fragrance": {
+        "value": "faint",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "pedicel_length": {
+        "value": [
+          2,
+          3
+        ],
+        "unit": "cm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "perianth_tube_length": {
+        "value": 0.5,
+        "unit": "cm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "outer_tepal_orientation": {
+        "value": "spreading",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "outer_tepal_length": {
+        "value": 3.5,
+        "unit": "cm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "outer_tepal_width": {
+        "value": [
+          7,
+          10
+        ],
+        "unit": "mm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "outer_tepal_color": {
+        "value": "blue-purple tip; yellow-green basal claw",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "inner_tepal_orientation": {
+        "value": "upright",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "inner_tepal_length": {
+        "value": [
+          2.8,
+          3.1
+        ],
+        "unit": "cm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "inner_tepal_width": {
+        "value": [
+          5,
+          7
+        ],
+        "unit": "mm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "inner_tepal_color": {
+        "value": "blue-purple upper region; brown spotted lower region",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "anther_color": {
+        "value": "bright yellow",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "style_color": {
+        "value": "green with blue tint toward tip",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "flowering_months": {
+        "value": [
+          6,
+          7
+        ],
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "fruiting_months": {
+        "value": [
+          8,
+          9
+        ],
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "fruit_shape": {
+        "value": "three-angled spindle-shaped capsule with elongated beak",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "fruit_length": {
+        "value": [
+          6.5,
+          8
+        ],
+        "unit": "cm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "fruit_width": {
+        "value": 1.5,
+        "unit": "cm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "fruit_beak_length": {
+        "value": 2.7,
+        "unit": "cm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "seed_shape": {
+        "value": "nearly spherical",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "seed_diameter": {
+        "value": [
+          4,
+          5
+        ],
+        "unit": "mm",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "seed_surface": {
+        "value": "wrinkled",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "seed_appendages": {
+        "value": false,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "known_range": {
+        "value": "Caolianling, western Qinling Mountains, Shaanxi, China",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "habitat": {
+        "value": "woodland understory and forest edges",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "type_elevation": {
+        "value": 1566,
+        "unit": "m",
+        "source_url": "https://ipni.org/n/77380913-1",
+        "verification": "source_supported"
+      },
+      "dormancy": {
+        "value": "winter",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      },
+      "preliminary_conservation_assessment": {
+        "value": "Data Deficient (authors' assessment, not official IUCN listing)",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "source_supported"
+      }
+    },
+    "modeled_fields": [],
+    "notes": [
+      "Stem height is not whole-plant mature height. Natural habitat is not a tested cultivation light requirement.",
+      "Synonym absence not established; IPNI confirms nomenclatural publication, not accepted taxonomy.",
+      "Approximate dimensions reported as such in primary source: perianth tube, outer tepal length, capsule width and beak length."
+    ]
+  }
+}

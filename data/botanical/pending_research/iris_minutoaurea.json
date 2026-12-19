@@ -1,0 +1,309 @@
+{
+  "Iris minutoaurea": {
+    "research_date": "2026-12-16",
+    "registry_status": "integrated_review_only",
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris minutoaurea Makino",
+        "source_url": "https://powo.science.kew.org/taxon/438877-1",
+        "verification": "verified_source_description"
+      },
+      "common_name": {
+        "value": "small yellow-flower iris",
+        "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428694",
+        "verification": "verified_source_description"
+      },
+      "chinese_name": {
+        "value": "小黄花鸢尾",
+        "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428694",
+        "verification": "verified_source_description"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/438877-1",
+        "verification": "verified_source_description"
+      },
+      "synonyms": {
+        "value": [
+          "Iris minuta Franch. & Sav. (illegitimate later homonym)",
+          "Iris savatieri Nakai (illegitimate superfluous name)",
+          "Limniris minutoaurea (Makino) Rodion.",
+          "Zhaoanthus minutoaureus (Makino) M.B.Crespo, Mart.-Azorín & Mavrodiev"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/438877-1",
+        "verification": "verified_source_description"
+      },
+      "habit": {
+        "value": "rhizomatous geophyte",
+        "source_url": "https://powo.science.kew.org/taxon/438877-1",
+        "verification": "verified_source_description"
+      },
+      "native_range": {
+        "value": "Northeastern China (Liaoning), Korea, Japan",
+        "source_url": "https://powo.science.kew.org/taxon/438877-1",
+        "verification": "verified_source_description"
+      },
+      "biome": {
+        "value": "temperate",
+        "source_url": "https://powo.science.kew.org/taxon/438877-1",
+        "verification": "verified_source_description"
+      },
+      "rhizome": {
+        "value": "elongated, thin, yellow-brown",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "roots": {
+        "value": "thin, densely interwoven and highly branched",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "leaf_shape": {
+        "value": "very narrow linear blades with tapering tips",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "leaf_length": {
+        "value": [
+          5,
+          16
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "leaf_width": {
+        "value": [
+          2,
+          7
+        ],
+        "unit": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "leaf_vein_count": {
+        "value": [
+          3,
+          5
+        ],
+        "unit": "count",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "leaf_midrib": {
+        "value": false,
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "flowering_stem_height": {
+        "value": [
+          7,
+          10
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "flowering_stem_form": {
+        "value": "slender",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "spathe_count": {
+        "value": 2,
+        "unit": "count",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "spathe_shape": {
+        "value": "lanceolate",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "spathe_length": {
+        "value": [
+          4,
+          5
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "spathe_width": {
+        "value": [
+          5,
+          10
+        ],
+        "unit": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "flowers_per_spathe_group": {
+        "value": 1,
+        "unit": "count",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "flower_color": {
+        "value": "yellow",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "flower_diameter": {
+        "value": [
+          2.5,
+          3
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "pedicel_length": {
+        "value": [
+          1.5,
+          2.5
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "perianth_tube_length": {
+        "value": [
+          1.5,
+          2
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "outer_perianth_shape": {
+        "value": "obovate, spreading",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "outer_perianth_length": {
+        "value": 2.2,
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "outer_perianth_width": {
+        "value": 8,
+        "unit": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "inner_perianth_shape": {
+        "value": "upright, oblong blade",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "inner_perianth_length": {
+        "value": 1.5,
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "inner_perianth_width": {
+        "value": [
+          3,
+          4
+        ],
+        "unit": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "inner_perianth_claw_color": {
+        "value": "brown",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "stamen_length": {
+        "value": 1,
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "anther_color": {
+        "value": "yellow-brown",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "fruit_shape": {
+        "value": "spherical capsule",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "flowering_months": {
+        "value": [
+          5
+        ],
+        "unit": "month",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "fruiting_months": {
+        "value": [
+          6,
+          7
+        ],
+        "unit": "month",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "habitat": {
+        "value": "woodland boundaries and grassy slopes",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "chromosome_count": {
+        "value": 22,
+        "unit": "2n",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028192",
+        "verification": "verified_source_description"
+      },
+      "flowering_stem_branching": {
+        "value": "unbranched",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/",
+        "verification": "verified_source_description"
+      },
+      "flowers_per_stem": {
+        "value": 1,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/",
+        "verification": "verified_source_description",
+        "unit": "count"
+      },
+      "seed_color": {
+        "value": "brown",
+        "source_url": "https://www.nibr.go.kr/aiibook/access/ecatalogt.jsp?Dir=1316&callmode=admin&catimage=&eclang=ko&start=98&um=s",
+        "verification": "verified_source_description"
+      },
+      "korean_name": {
+        "value": "금붓꽃",
+        "source_url": "https://www.nibr.go.kr/aiibook/access/ecatalogt.jsp?Dir=1316&callmode=admin&catimage=&eclang=ko&start=98&um=s",
+        "verification": "verified_source_description"
+      },
+      "korean_flowering_months": {
+        "value": [
+          4,
+          5
+        ],
+        "source_url": "https://www.nibr.go.kr/aiibook/access/ecatalogt.jsp?Dir=1316&callmode=admin&catimage=&eclang=ko&start=98&um=s",
+        "verification": "verified_source_description",
+        "unit": "month"
+      },
+      "outer_tepal_basal_marking": {
+        "value": "brown",
+        "source_url": "https://www.nibr.go.kr/aiibook/access/ecatalogt.jsp?Dir=1316&callmode=admin&catimage=&eclang=ko&start=98&um=s",
+        "verification": "verified_source_description"
+      }
+    },
+    "modeled_fields": [],
+    "notes": [
+      "Approximate dimensions in the flora are descriptive, not modeled. Flowering stem height is not mature overall height. Phenology reflects documented native range; cultivation needs not established.",
+      "Iris minuta without authorship is ambiguous; distinguish the earlier homonym.",
+      "Kew treats I. odaesanensis separately, despite an alternative 2014 checklist treatment; the 2022 primary study supports distinct morphology and chromosome counts (22 vs 28). Sources: https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438923-1 and https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/"
+    ],
+    "plant_id": "species-iris-minutoaurea"
+  }
+}

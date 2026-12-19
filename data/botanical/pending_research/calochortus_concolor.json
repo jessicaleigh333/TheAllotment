@@ -1,0 +1,207 @@
+{
+  "scientific_name": "Calochortus concolor",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "candidate_fields": {
+    "scientific_name": {
+      "value": "Calochortus concolor",
+      "source_url": "https://powo.science.kew.org/taxon/42576-2",
+      "verification": "source_supported"
+    },
+    "authority": {
+      "value": "(Baker) Purdy & L.H.Bailey",
+      "source_url": "https://powo.science.kew.org/taxon/42576-2",
+      "verification": "source_supported"
+    },
+    "common_name": {
+      "value": "Goldenbowl mariposa lily",
+      "source_url": "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42843",
+      "verification": "source_supported"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/42576-2",
+      "verification": "source_supported"
+    },
+    "synonyms": {
+      "value": [
+        "Calochortus luteus var. concolor"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/42576-2",
+      "verification": "source_supported"
+    },
+    "habit": {
+      "value": "Bulbous perennial geophyte",
+      "source_url": "https://powo.science.kew.org/taxon/42576-2",
+      "verification": "source_supported"
+    },
+    "native_range": {
+      "value": "Southern California to northern Baja California, Mexico",
+      "source_url": "https://powo.science.kew.org/taxon/42576-2",
+      "verification": "source_supported"
+    },
+    "wild_stem_height": {
+      "value": {
+        "min": 30,
+        "max": 60
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported",
+      "unit": "cm",
+      "context": "Wild stem length, not cultivated mature dimensions; converted from dm"
+    },
+    "branching": {
+      "value": "Typically stout, with few branches; stems straight rather than twisted",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 10,
+        "max": 20
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported",
+      "unit": "cm",
+      "context": "Converted from dm"
+    },
+    "leaf_shape": {
+      "value": "Linear",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "leaf_position": {
+      "value": "Basal foliage withers",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "leaf_surface": {
+      "value": "Glaucous",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "inflorescence_form": {
+      "value": "Approximately umbel-shaped",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "flowers_per_inflorescence": {
+      "value": {
+        "min": 1,
+        "max": 4
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported",
+      "unit": "count"
+    },
+    "flower_orientation": {
+      "value": "Upright",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "flower_form": {
+      "value": "Open bell",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "petal_color": {
+      "value": "Yellow",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "petal_shape": {
+      "value": "Wedge-shaped to obovate",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "petal_length": {
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "sepal_marking": {
+      "value": "Often dark red near base",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "nectary": {
+      "value": "Small sunken rounded gland with fringed rim and slender simple hairs",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "flowering_season": {
+      "value": "Late spring to midsummer",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported",
+      "unit": "season",
+      "context": "Native range"
+    },
+    "fruit_type": {
+      "value": "Upright narrow angled capsule with pointed tip",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 5,
+        "max": 8
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported",
+      "unit": "cm"
+    },
+    "seed_shape": {
+      "value": "Flat",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "native_habitat": {
+      "value": "Dry slopes in chaparral and pine woodland",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported"
+    },
+    "native_soil": {
+      "value": "Often decomposed granite",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported",
+      "context": "Habitat observation, not cultivation prescription"
+    },
+    "native_elevation": {
+      "value": {
+        "min": 700,
+        "max": 2500
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported",
+      "unit": "m"
+    },
+    "anther_length": {
+      "value": {
+        "min": 8,
+        "max": 10
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101463",
+      "verification": "source_supported",
+      "unit": "mm"
+    }
+  },
+  "modeled_values": {},
+  "notes": [
+    "Mature cultivated height and spread, light, irrigation and soil pH not verified; omitted.",
+    "Kew and ITIS differ in author citation; Kew accepted authority retained. Flora of North America was read from indexed text."
+  ]
+}

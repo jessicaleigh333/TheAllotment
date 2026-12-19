@@ -1,0 +1,289 @@
+{
+  "scientific_name": "Calochortus excavatus",
+  "research_date": "2026-12-18",
+  "status": "pending_registry_match",
+  "integration_status": "unmatched",
+  "candidate_fields": {
+    "scientific_name": {
+      "value": "Calochortus excavatus",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/42590-2",
+      "verification": "source_documented",
+      "context": "accepted"
+    },
+    "authority": {
+      "value": "Greene",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/42590-2",
+      "verification": "source_documented",
+      "context": "taxonomy"
+    },
+    "synonyms": {
+      "value": [
+        "Calochortus campestris"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/42590-2",
+      "verification": "source_documented",
+      "context": "heterotypic synonym"
+    },
+    "common_name": {
+      "value": "Inyo County star-tulip",
+      "unit": null,
+      "source_url": "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42847",
+      "verification": "source_documented",
+      "context": "US government"
+    },
+    "alternate_common_name": {
+      "value": "Inyo mariposa lily",
+      "unit": null,
+      "source_url": "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42847",
+      "verification": "source_documented",
+      "context": "US government"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/42590-2",
+      "verification": "source_documented",
+      "context": "taxonomy"
+    },
+    "habit": {
+      "value": "bulbous perennial",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/42590-2",
+      "verification": "source_documented",
+      "context": "geophyte"
+    },
+    "native_range": {
+      "value": "Eastern California, Inyo and Mono counties",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "wild_stem_height": {
+      "value": {
+        "min": 10,
+        "max": 30
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text; converted from dm, not garden height"
+    },
+    "branching": {
+      "value": "Slender single-axis stems without branches",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "leaf_arrangement": {
+      "value": "Basal foliage",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "leaf_shape": {
+      "value": "Linear",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 10,
+        "max": 20
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text; converted from dm"
+    },
+    "leaf_senescence": {
+      "value": "Basal leaf generally persists during flowering",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "flower_count": {
+      "value": {
+        "min": 1,
+        "max": 4
+      },
+      "unit": "flowers per inflorescence",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "inflorescence": {
+      "value": "Approximately umbel-shaped",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "flower_orientation": {
+      "value": "Upright",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "flower_form": {
+      "value": "Open bell",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "flower_color": {
+      "value": "Lavender petals with a central green stripe on the outer surface; spots variable",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "petal_length": {
+      "value": {
+        "min": 3,
+        "max": 4
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "petal_shape": {
+      "value": "Broadly wedge-shaped to inverse egg-shaped",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "nectar_gland": {
+      "value": "Sunken circular gland with a fringed rim and short hairs branching at their tips",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "anther_color": {
+      "value": "Reddish brown",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "anther_length": {
+      "value": {
+        "min": 7,
+        "max": 10
+      },
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "fruit_type": {
+      "value": "Upright brown narrow capsule with three angles",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "seed_shape": {
+      "value": "Flattened",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "seed_color": {
+      "value": "Pale beige, translucent",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "flowering_period_fna": {
+      "value": "Spring",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101467",
+      "verification": "source_documented",
+      "context": "wild; FNA indexed text"
+    },
+    "flowering_period_california": {
+      "value": "April–July",
+      "unit": null,
+      "source_url": "https://rareplants.cnps.org/documents/CalochortusExcavatus_20110126_StsRevChg.pdf",
+      "verification": "source_documented",
+      "context": "2010 CNPS/CNDDB review, finalized 2011"
+    },
+    "native_soil": {
+      "value": "Alkaline soils",
+      "unit": null,
+      "source_url": "https://rareplants.cnps.org/documents/CalochortusExcavatus_20110126_StsRevChg.pdf",
+      "verification": "source_documented",
+      "context": "natural habitat, not garden pH target"
+    },
+    "native_moisture": {
+      "value": "Mesic meadows and seeps",
+      "unit": null,
+      "source_url": "https://rareplants.cnps.org/documents/CalochortusExcavatus_20110126_StsRevChg.pdf",
+      "verification": "source_documented",
+      "context": "natural habitat, not irrigation prescription"
+    },
+    "native_elevation": {
+      "value": {
+        "min": 1150,
+        "max": 2000
+      },
+      "unit": "m",
+      "source_url": "https://rareplants.cnps.org/documents/CalochortusExcavatus_20110126_StsRevChg.pdf",
+      "verification": "source_documented",
+      "context": "regional review"
+    },
+    "conservation_rank": {
+      "value": "California Rare Plant Rank 1B.1 retained January 26, 2011",
+      "unit": null,
+      "source_url": "https://rareplants.cnps.org/documents/CalochortusExcavatus_20110126_StsRevChg.pdf",
+      "verification": "source_documented",
+      "context": "dated regional decision, not global status"
+    },
+    "habitat_threat": {
+      "value": "Groundwater withdrawal",
+      "unit": null,
+      "source_url": "https://rareplants.cnps.org/documents/CalochortusExcavatus_20110126_StsRevChg.pdf",
+      "verification": "source_documented",
+      "context": "documented conservation threat"
+    }
+  },
+  "notes": [
+    "No modeled values. Cultivated mature height/spread, light and irrigation targets omitted. FNA direct page did not load; indexed treatment and World Flora Online mirror agree. CNPS PDF text accessible; screenshots failed. No collection-site details included."
+  ]
+}

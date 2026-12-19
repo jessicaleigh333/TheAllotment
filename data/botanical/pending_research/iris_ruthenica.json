@@ -1,0 +1,275 @@
+{
+  "scientific_name": "Iris ruthenica",
+  "research_date": "2026-12-15",
+  "registry_status": "unmatched",
+  "verification_status": "source_checked",
+  "modeled_values": false,
+  "fields": [
+    {
+      "field": "common_name",
+      "value": "Russian iris",
+      "unit": null,
+      "source": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1363496/full"
+    },
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/439055-1"
+    },
+    {
+      "field": "authority",
+      "value": "Ker Gawl.",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/439055-1"
+    },
+    {
+      "field": "publication_year",
+      "value": 1808,
+      "unit": "year",
+      "source": "https://powo.science.kew.org/taxon/439055-1"
+    },
+    {
+      "field": "accepted",
+      "value": true,
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/439055-1"
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Joniris ruthenica",
+        "Limniris ruthenica",
+        "Xiphion ruthenicum"
+      ],
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/439055-1"
+    },
+    {
+      "field": "native_range",
+      "value": "Central Romania; Siberia through Korea and eastern Himalaya",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/439055-1"
+    },
+    {
+      "field": "biome",
+      "value": "Temperate",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/439055-1"
+    },
+    {
+      "field": "life_cycle",
+      "value": "Perennial",
+      "unit": null,
+      "source": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1363496/full"
+    },
+    {
+      "field": "habit",
+      "value": "Clonal herb",
+      "unit": null,
+      "source": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1363496/full"
+    },
+    {
+      "field": "rhizome_habit",
+      "value": "Creeping and branched",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "rhizome_diameter",
+      "value": [
+        3,
+        5
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "roots",
+      "value": "Fibrous",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "leaf_color",
+      "value": [
+        "Green",
+        "Gray-green"
+      ],
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "leaf_length",
+      "value": [
+        7,
+        25
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "leaf_width",
+      "value": [
+        1,
+        3
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "leaf_vein_count",
+      "value": [
+        3,
+        5
+      ],
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "stem_height",
+      "value": [
+        2,
+        20
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "stem_leaf_count",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "flowers_per_spathe",
+      "value": 1,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "flower_color",
+      "value": "Violet",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        3,
+        5.5
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "perianth_tube_length",
+      "value": [
+        0.5,
+        1.5
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "outer_tepal_pattern",
+      "value": "White and dark purple mottling",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "inner_tepal_orientation",
+      "value": "Upright",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Capsule",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "capsule_length",
+      "value": [
+        1.2,
+        1.5
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "seed_shape",
+      "value": [
+        "Round",
+        "Pear-shaped"
+      ],
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "seed_aril_color",
+      "value": "Milky white",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "flowering_months_china",
+      "value": [
+        5,
+        6
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "fruiting_months_china",
+      "value": [
+        7,
+        8
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "chromosome_count",
+      "value": 84,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "habitat",
+      "value": [
+        "Pine woodland",
+        "Grassland",
+        "Sunny sandy sites"
+      ],
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "elevation_china",
+      "value": [
+        1800,
+        3600
+      ],
+      "unit": "m",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028204"
+    },
+    {
+      "field": "pollination",
+      "value": "Insect visitation documented",
+      "unit": null,
+      "source": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1363496/full"
+    }
+  ]
+}

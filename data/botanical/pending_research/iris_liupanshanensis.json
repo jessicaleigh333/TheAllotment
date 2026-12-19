@@ -1,0 +1,256 @@
+{
+  "Iris liupanshanensis": {
+    "research_date": "2026-12-16",
+    "registry_status": "new_identity_added_on_review_branch",
+    "integration_status": "research_profile_and_registry_added_owner_review_pending",
+    "source_publication_date": "2026-06-02",
+    "sources": {
+      "primary": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+      "publication": "https://phytokeys.pensoft.net/article/184036/",
+      "taxonomic_treatment": "https://zenodo.org/records/20512822"
+    },
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris liupanshanensis",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "taxonomic_authority": {
+        "value": "H.T.Li, Z.Z.Zhang & T.Y.Zuo",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "ipni_lsid": {
+        "value": "urn:lsid:ipni.org:names:77380911-1",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "life_cycle": {
+        "value": "perennial",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "habit": {
+        "value": "tuft-forming herb",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "plant_height_cm": {
+        "value": [
+          25,
+          40
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description",
+        "scope_note": "Published table plant height; detailed description identifies 25–40 cm as flowering stem height; not a whole-plant mature maximum."
+      },
+      "leaf_width_mm": {
+        "value": [
+          10,
+          12
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "leaf_texture": {
+        "value": "firm",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "leaf_veins": {
+        "value": "longitudinal veins inconspicuous",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "persistent_leaf_bases": {
+        "value": true,
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "leaf_sheath": {
+        "value": "rigid, dark brown, underground",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "root_branching": {
+        "value": "unbranched",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "root_orientation": {
+        "value": "descending",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "stem_position": {
+        "value": "above ground",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "bract_shape": {
+        "value": "broad lance shape",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "bract_length_cm": {
+        "value": [
+          10,
+          13
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "bract_width_cm": {
+        "value": [
+          0.9,
+          1.5
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "flower_diameter_cm": {
+        "value": [
+          8,
+          9
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "flowering_months": {
+        "value": [
+          6
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "fruiting_months": {
+        "value": [
+          7,
+          8
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "fruit_type": {
+        "value": "capsule",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "fruit_shape": {
+        "value": "elongated ovoid with rounded base and tapering apex",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "fruit_length_cm": {
+        "value": [
+          5,
+          7
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "fruit_width_cm": {
+        "value": 2,
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description",
+        "approximate": true
+      },
+      "fruit_beak_length_cm": {
+        "value": [
+          2,
+          3
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "seed_size_mm": {
+        "value": [
+          4,
+          5
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "seed_shape": {
+        "value": "irregularly spherical",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "seed_coat": {
+        "value": "wrinkled",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "native_range": {
+        "value": "Liupan Mountains, eastern Gansu and southern Ningxia, China",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "habitat": {
+        "value": "open or partly open mountain grassland",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "type_locality_elevation_m": {
+        "value": 2085,
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "preliminary_conservation_status": {
+        "value": "Data Deficient (authors' preliminary assessment, not formal IUCN listing)",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250613/",
+        "verification": "primary_taxonomic_description"
+      },
+      "leaf_shape": {
+        "value": "linear",
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      },
+      "leaf_color": {
+        "value": "gray-green",
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      },
+      "leaf_length_cm": {
+        "value": [
+          55,
+          75
+        ],
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      },
+      "flower_color": {
+        "value": "Deep pink with a cream to light-yellow patch on the outer segments",
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      },
+      "flower_form": {
+        "value": "Outer segments spread and bend downward, inner segments upright",
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      },
+      "flowers_per_stem": {
+        "value": 2,
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      },
+      "floral_tube_length_cm": {
+        "value": [
+          0.5,
+          0.7
+        ],
+        "source": "https://zenodo.org/records/20512822",
+        "verification": "primary_taxonomic_description"
+      }
+    },
+    "synonym_check": "Original 2026 description establishes new species; no synonym found in consulted sources. Name, IPNI identifier and proposed ID absent from main and review registries at read time.",
+    "modeled_fields": [],
+    "notes": "Height is published plant height, not a verified cultivated mature maximum. Habitat openness is not a quantified light prescription. No cultivation requirements inferred.",
+    "plant_id": "species-iris-liupanshanensis"
+  }
+}

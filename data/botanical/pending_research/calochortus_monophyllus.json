@@ -1,0 +1,357 @@
+{
+  "scientific_name": "Calochortus monophyllus",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "candidate_fields": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus monophyllus (Lindl.) Lem.",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "common_name",
+      "value": "Yellow star-tulip",
+      "source_url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42860",
+      "verification": "source_verified"
+    },
+    {
+      "field": "alternate_common_name",
+      "value": "Yellow cat's ear",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Cyclobothra monophylla Lindl.",
+        "Calochortus benthamii Baker",
+        "Calochortus benthamii var. wallacei Purdy & L.H.Bailey",
+        "Calochortus maculatus Eastw.",
+        "Calochortus nitidus Torr.",
+        "Calochortus nitidus var. cornutus Alph.Wood",
+        "Calochortus pulchellus var. parviflorus Regel",
+        "Cyclobothra elegans var. lutea Benth.",
+        "Cyclobothra nitida Torr."
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1",
+      "verification": "source_verified",
+      "scope": "C. nitidus Torr. and Cyclobothra nitida Torr. are illegitimate later homonyms; author-aware matching required"
+    },
+    {
+      "field": "habit",
+      "value": "Bulb-forming geophyte",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_range",
+      "value": "Northern and north-central California",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_range",
+      "value": "California and southern Oregon",
+      "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=480921",
+      "verification": "source_verified",
+      "scope": "GRIN differs from Kew"
+    },
+    {
+      "field": "biome",
+      "value": "Temperate",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "stem_height",
+      "value": {
+        "min": 8,
+        "max": 20
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified",
+      "unit": "cm",
+      "scope": "Wild flowering stems; converted from dm"
+    },
+    {
+      "field": "stem_form",
+      "value": "Thin, sometimes flexuous",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "branching",
+      "value": "Stems may branch or remain unbranched",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "One persistent basal leaf; zero to three stem leaves",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Basal blade flat and linear; stem blades linear to lanceolate",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": {
+        "min": 10,
+        "max": 30
+      },
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "stem_leaf_length_upper_bound",
+      "value": 7,
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "flower_count",
+      "value": {
+        "min": 1,
+        "max": 6
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified",
+      "unit": "flowers per inflorescence"
+    },
+    {
+      "field": "flower_orientation",
+      "value": "Generally upright when open",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_form",
+      "value": "Open bell-shaped perianth",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_color",
+      "value": "Deep yellow",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_markings",
+      "value": "Often a reddish-brown mark just above petal base",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_shape",
+      "value": "Narrow obovate",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_length",
+      "value": {
+        "min": 12,
+        "max": 20
+      },
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified",
+      "unit": "mm"
+    },
+    {
+      "field": "petal_surface",
+      "value": "Inner surface densely covered with branching hairs",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_margin",
+      "value": "Sparse marginal hairs",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "nectary_shape",
+      "value": "Crescent-shaped",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "nectary_hairs",
+      "value": "Branched hairs",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "sepal_length",
+      "value": {
+        "min": 16,
+        "max": 20
+      },
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified",
+      "unit": "mm"
+    },
+    {
+      "field": "sepal_color",
+      "value": "Greenish yellow",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "sepal_shape",
+      "value": "Oblong-lanceolate with pointed tip",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "sepal_surface",
+      "value": "Hairless",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "filament_length_upper_bound",
+      "value": 5,
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified",
+      "unit": "mm"
+    },
+    {
+      "field": "anther_length_upper_bound",
+      "value": 4,
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified",
+      "unit": "mm"
+    },
+    {
+      "field": "anther_color",
+      "value": "Yellow",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flowering_season",
+      "value": "Spring",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flowering_months",
+      "value": [
+        4,
+        5
+      ],
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified",
+      "unit": "calendar month",
+      "scope": "Oregon flora"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Winged, oblong capsule",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_orientation",
+      "value": "Hanging downward",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_length",
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "seed_shape",
+      "value": "Irregular",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_color",
+      "value": "Dark brown",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "natural_habitat",
+      "value": "Wooded slopes",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "natural_soil",
+      "value": "Clay loam",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified"
+    },
+    {
+      "field": "natural_soil",
+      "value": "Mineral soils, occasionally serpentine",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "natural_habitat",
+      "value": "Conifer forests",
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_elevation",
+      "value": {
+        "min": 400,
+        "max": 1200
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified",
+      "unit": "m"
+    },
+    {
+      "field": "native_elevation",
+      "value": {
+        "min": 500,
+        "max": 1800
+      },
+      "source_url": "https://oregonflora.org/taxa/index.php?taxon=3516",
+      "verification": "source_verified",
+      "unit": "m",
+      "scope": "Oregon flora"
+    },
+    {
+      "field": "chromosome_count",
+      "value": 20,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101482",
+      "verification": "source_verified",
+      "unit": "2n"
+    }
+  ],
+  "notes": [
+    "Wild stem height is not cultivated mature height. Natural soils and woodland habitat are not cultivation prescriptions.",
+    "Do not conflate Calochortus nitidus Torr. with the distinct earlier homonym Calochortus nitidus Douglas ex Lindl.",
+    "Native range differs between Kew and USDA GRIN; retain both accounts."
+  ]
+}

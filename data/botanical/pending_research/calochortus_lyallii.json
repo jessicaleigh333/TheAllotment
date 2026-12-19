@@ -1,0 +1,343 @@
+{
+  "scientific_name": "Calochortus lyallii",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "candidate_fields": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus lyallii Baker",
+      "source_url": "https://powo.science.kew.org/taxon/532429-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "common_name",
+      "value": "Lyall's mariposa lily",
+      "source_url": "https://a100.gov.bc.ca/pub/eswp/speciesSummary.do?id=20029",
+      "verification": "source_verified"
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/532429-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Calochortus ciliatus"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/532429-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "habit",
+      "value": "Bulbous perennial herb",
+      "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_range",
+      "value": "Southern British Columbia to Washington",
+      "source_url": "https://powo.science.kew.org/taxon/532429-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_stem_height",
+      "value": [
+        10,
+        50
+      ],
+      "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "stem_form",
+      "value": "Typically upright and smooth",
+      "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+      "verification": "source_verified"
+    },
+    {
+      "field": "branching",
+      "value": "Usually unbranched; occasionally a branch arises from a stem-leaf axil",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101478",
+      "verification": "source_verified"
+    },
+    {
+      "field": "bulb_form",
+      "value": "Deep-seated ovoid bulb with papery scales",
+      "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "One basal leaf and one bract-like leaf near the middle of the stem",
+      "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Flat, linear, tapering at both ends",
+      "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+      "verification": "source_verified"
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": [
+        10,
+        30
+      ],
+      "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "basal_leaf_width",
+      "value": [
+        2,
+        20
+      ],
+      "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+      "verification": "source_verified",
+      "unit": "mm"
+    },
+    {
+      "field": "leaf_persistence",
+      "value": "Basal leaf persistent",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101478",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_color",
+      "value": "Gray-green",
+      "source_url": "https://a100.gov.bc.ca/pub/eswp/speciesSummary.do?id=20029",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_count",
+      "value": [
+        1,
+        9
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101478",
+      "verification": "source_verified",
+      "unit": "flowers per inflorescence"
+    },
+    {
+      "field": "flower_count",
+      "value": [
+        1,
+        12
+      ],
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+      "verification": "source_verified",
+      "unit": "flowers per flowering stalk",
+      "scope": "Canadian management plan"
+    },
+    {
+      "field": "flower_color",
+      "value": "White or purple-tinged",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101478",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_form",
+      "value": "Open bell, facing upward or outward",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101478",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        3,
+        5
+      ],
+      "source_url": "https://a100.gov.bc.ca/pub/eswp/speciesSummary.do?id=20029",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "petal_count",
+      "value": 3,
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+      "verification": "source_verified",
+      "unit": "petals"
+    },
+    {
+      "field": "sepal_count",
+      "value": 3,
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+      "verification": "source_verified",
+      "unit": "sepals"
+    },
+    {
+      "field": "petal_length",
+      "value": [
+        2,
+        2.5
+      ],
+      "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "petal_length",
+      "value": [
+        2,
+        3.5
+      ],
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+      "verification": "source_verified",
+      "unit": "cm",
+      "scope": "Canadian management plan"
+    },
+    {
+      "field": "petal_shape",
+      "value": "Ovate to lanceolate with a short narrowed base",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101478",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_markings",
+      "value": "Red-purple crescent above nectar gland",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101478",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_hairs",
+      "value": "Long marginal hairs and scattered interior hairs near the base",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101478",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flowering_season",
+      "value": "May to July",
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+lyallii",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Upright ellipsoid capsule with three wings",
+      "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_length",
+      "value": [
+        1.5,
+        2
+      ],
+      "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "seed_shape",
+      "value": "Irregular",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101478",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_color",
+      "value": "Straw-colored",
+      "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+lyallii",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_dispersal",
+      "value": "Gravity",
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_elevation",
+      "value": [
+        300,
+        1500
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101478",
+      "verification": "source_verified",
+      "unit": "m"
+    },
+    {
+      "field": "wild_habitat",
+      "value": "Dry slopes and open conifer woodland",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101478",
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_soil",
+      "value": "Coarse sandy loam with good drainage at documented BC sites",
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+      "verification": "source_verified"
+    },
+    {
+      "field": "wild_light",
+      "value": "Open grassland with little shading at Canadian sites",
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+      "verification": "source_verified"
+    },
+    {
+      "field": "cultivation_light",
+      "value": "Partial shade or shade (database growing-condition listing)",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CALY",
+      "verification": "source_verified"
+    },
+    {
+      "field": "cultivation_soil_moisture",
+      "value": "Dry (database growing-condition listing)",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CALY",
+      "verification": "source_verified"
+    },
+    {
+      "field": "pollinators",
+      "value": [
+        "bees",
+        "beetles"
+      ],
+      "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+lyallii",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seedling_emergence",
+      "value": "April in Canadian populations",
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seedling_green_period",
+      "value": 3,
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+      "verification": "source_verified",
+      "unit": "weeks",
+      "scope": "Approximate observed period before bulb dormancy"
+    },
+    {
+      "field": "seed_set",
+      "value": "July to August in Canadian populations",
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+      "verification": "source_verified"
+    },
+    {
+      "field": "dormancy_duration_max_observed",
+      "value": 4,
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+      "verification": "source_verified",
+      "unit": "years",
+      "scope": "Observed in Canadian populations; not a universal maximum"
+    },
+    {
+      "field": "life_cycle",
+      "value": "Flowering adults can return to a vegetative or underground dormant state in subsequent years",
+      "source_url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/management-plans/lyall-mariposa-lily-2018.html",
+      "verification": "source_verified"
+    }
+  ],
+  "notes": [
+    "Wild height is not a cultivated mature-size estimate. Mature spread and quantitative irrigation unknown.",
+    "Wild light observations and Wildflower Center growing-condition listing differ; do not resolve by guessing.",
+    "Flower and petal measurements reflect source-specific ranges."
+  ]
+}

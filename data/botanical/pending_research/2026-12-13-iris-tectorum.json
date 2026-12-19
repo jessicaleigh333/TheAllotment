@@ -1,0 +1,437 @@
+{
+  "scientific_name": "Iris tectorum",
+  "date": "2026-12-13",
+  "status": "archived_unmatched_pending_review",
+  "canonical_id": null,
+  "modeled_values": {},
+  "notes": [
+    "Garden dimensions and wild flowering stem measurements are distinct.",
+    "Hardiness recommendations differ by source; retain both rather than averaging.",
+    "Units encoded in field names; no quantitative irrigation requirement inferred."
+  ],
+  "fields": {
+    "rhizome_habit": {
+      "value": "thick creeping",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "root_form": {
+      "value": "slender",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "leaf_arrangement": {
+      "value": "mainly basal fans",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "leaf_color": {
+      "value": "yellow-green",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "leaf_shape": {
+      "value": "broad sword-shaped",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "leaf_curvature": {
+      "value": "curved",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "leaf_length_cm": {
+      "value": [
+        15,
+        50
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "leaf_width_cm": {
+      "value": [
+        1.5,
+        3.5
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "stem_height_cm": {
+      "value": [
+        20,
+        40
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "stem_branch_count": {
+      "value": [
+        1,
+        2
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "stem_leaf_count": {
+      "value": [
+        1,
+        2
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "spathe_count": {
+      "value": [
+        2,
+        3
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "spathe_length_cm": {
+      "value": [
+        3.5,
+        7.5
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "spathe_width_cm": {
+      "value": [
+        2,
+        2.5
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "flowers_per_spathe": {
+      "value": [
+        1,
+        2
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "wild_flower_color": {
+      "value": "bluish violet",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "wild_flower_diameter_approx_cm": {
+      "value": 10,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "pedicel_max_cm": {
+      "value": 1,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "perianth_tube_max_cm": {
+      "value": 3,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "outer_tepal_length_cm": {
+      "value": [
+        5,
+        7
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "outer_tepal_width_approx_cm": {
+      "value": 4,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "outer_tepal_shape": {
+      "value": "broadly ovate",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "crest_color": {
+      "value": "white",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "crest_form": {
+      "value": "irregularly toothed",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "inner_tepal_length_cm": {
+      "value": [
+        4.5,
+        5
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "inner_tepal_width_approx_cm": {
+      "value": 3,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "inner_tepal_shape": {
+      "value": "elliptic",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "inner_tepal_orientation": {
+      "value": "horizontal at flowering",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "stamen_length_approx_cm": {
+      "value": 2.5,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "anther_color": {
+      "value": "bright yellow",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "ovary_length_cm": {
+      "value": [
+        1.8,
+        2
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "style_branch_length_approx_cm": {
+      "value": 3.5,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "fruit_type": {
+      "value": "capsule",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "fruit_shape": {
+      "value": [
+        "ellipsoid",
+        "obovoid"
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "fruit_length_cm": {
+      "value": [
+        4.5,
+        6
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "fruit_width_cm": {
+      "value": [
+        2,
+        2.5
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "seed_color": {
+      "value": "black-brown",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "seed_shape": {
+      "value": "pear-shaped",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "seed_aril": {
+      "value": "very small",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "flowering_months_china": {
+      "value": [
+        4,
+        5
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "fruiting_months_china": {
+      "value": [
+        6,
+        7,
+        8
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "habitat_elevation_m": {
+      "value": [
+        500,
+        3500
+      ],
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028218",
+      "verification": "source_supported"
+    },
+    "common_names": {
+      "value": [
+        "roof iris",
+        "Japanese roof iris",
+        "wall iris"
+      ],
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "life_cycle": {
+      "value": "perennial",
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "garden_height_cm": {
+      "value": [
+        30.48,
+        45.72
+      ],
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "garden_spread_cm": {
+      "value": [
+        30.48,
+        45.72
+      ],
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "growth_habit": {
+      "value": [
+        "clumping",
+        "erect"
+      ],
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "growth_rate": {
+      "value": "medium",
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "light": {
+      "value": [
+        "full sun",
+        "partial shade"
+      ],
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "soil_organic_matter": {
+      "value": "high",
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "soil_ph_upper_exclusive": {
+      "value": 6,
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "soil_drainage": {
+      "value": "good",
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "drought_tolerant": {
+      "value": true,
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "planting_depth_cm": {
+      "value": [
+        2.54,
+        5.08
+      ],
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "plant_spacing_cm": {
+      "value": [
+        25.4,
+        40.64
+      ],
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "propagation": {
+      "value": "division",
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "hardiness_nc": {
+      "value": [
+        "4a",
+        "9b"
+      ],
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "leaf_margin": {
+      "value": "entire",
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "leaf_hairs": {
+      "value": false,
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "flower_beard": {
+      "value": false,
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tectorum/common-name/roof-iris/",
+      "verification": "source_supported"
+    },
+    "taxonomic_author": {
+      "value": "Maxim.",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439168-1",
+      "verification": "source_supported"
+    },
+    "taxonomic_status": {
+      "value": "accepted",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439168-1",
+      "verification": "source_supported"
+    },
+    "native_range": {
+      "value": "China",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439168-1",
+      "verification": "source_supported"
+    },
+    "life_form": {
+      "value": "rhizomatous geophyte",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439168-1",
+      "verification": "source_supported"
+    },
+    "foliage_persistence": {
+      "value": "deciduous to semi-evergreen",
+      "source_url": "https://jcra.ncsu.edu/horticulture/our-plants/results-by-name-serial-number.php?serial=112555",
+      "verification": "source_supported"
+    },
+    "stem_type": {
+      "value": "herbaceous",
+      "source_url": "https://jcra.ncsu.edu/horticulture/our-plants/results-by-name-serial-number.php?serial=112555",
+      "verification": "source_supported"
+    },
+    "hardiness_uf": {
+      "value": [
+        6,
+        10
+      ],
+      "source_url": "https://ask.ifas.ufl.edu/publication/FP287",
+      "verification": "source_supported"
+    }
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "Calochortus plummerae": {
+    "researched_on": "2026-12-19",
+    "integration_status": "pending_registry_match",
+    "modeled_values": [],
+    "observations": [
+      {
+        "field": "scientific_name",
+        "value": "Calochortus plummerae Greene",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/42650-2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "common_name",
+        "value": "Plummer's mariposa lily",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPL2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "synonyms",
+        "value": [
+          "Cyclobothra plummerae (Greene) Hoover"
+        ],
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/42650-2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "family",
+        "value": "Liliaceae",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/42650-2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "habit",
+        "value": "upright bulb-bearing perennial herb",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/42650-2",
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "wild_stem_height",
+        "value": {
+          "min": 30,
+          "max": 60
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "regional_wild_height",
+        "value": {
+          "min": 30,
+          "max": 100
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified",
+        "scope": "Santa Monica flora treatment"
+      },
+      {
+        "field": "branching",
+        "value": "one stem at base, generally branches higher up",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "leaf_arrangement",
+        "value": "one basal leaf plus alternate two-ranked stem leaves",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "leaf_shape",
+        "value": "linear to lanceolate",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "basal_leaf_length",
+        "value": {
+          "min": 20,
+          "max": 40
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "basal_leaf_phenology",
+        "value": "dries before flowering",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "stem_leaf_length",
+        "value": {
+          "min": 100,
+          "max": 400
+        },
+        "unit": "mm",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "leaf_venation",
+        "value": "parallel",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_color",
+        "value": "pale pink through rose",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_form",
+        "value": "upright broad bell",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_count",
+        "value": {
+          "min": 2,
+          "max": 6
+        },
+        "unit": "flowers per inflorescence",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "petal_count",
+        "value": 3,
+        "unit": "count",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "petal_length",
+        "value": {
+          "min": 3,
+          "max": 4
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_diameter",
+        "value": {
+          "min": 45,
+          "max": 70
+        },
+        "unit": "mm",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified",
+        "scope": "regional observations"
+      },
+      {
+        "field": "petal_texture",
+        "value": "toothed outer edge; broad central zone of conspicuous yellow hairs",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "nectary_form",
+        "value": "round and shallowly sunken, rimmed by orange hairs",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flowering_season",
+        "value": "May–July",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPL2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "regional_flowering_season",
+        "value": "late April to early August",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "fruit_form",
+        "value": "upright narrow angular capsule",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "fruit_length",
+        "value": {
+          "min": 4,
+          "max": 8
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "fruit_color",
+        "value": "straw when mature",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "seed_color",
+        "value": "light tan",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490",
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "seed_shape",
+        "value": "flattened ellipse with recessed faces",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "seed_length",
+        "value": {
+          "min": 4,
+          "max": 6
+        },
+        "unit": "mm",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "seed_width",
+        "value": {
+          "min": 2,
+          "max": 3.5
+        },
+        "unit": "mm",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "seed_surface",
+        "value": "fine raised mesh, occasionally low parallel ridges",
+        "source_urls": [
+          "https://www.smmflowers.org/mobile/ANF-descriptions/Calochortus_plummerae_UCLA_SantaMonicas.pdf"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "light",
+        "value": "sun or partial shade",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPL2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "water_use",
+        "value": "medium (qualitative)",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPL2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "soil_moisture",
+        "value": "dry",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPL2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "summer_dormancy_water",
+        "value": "keep dry in summer",
+        "source_urls": [
+          "https://theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_plummerae"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "soil_drainage",
+        "value": "well-drained",
+        "source_urls": [
+          "https://theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_plummerae"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "natural_habitat",
+        "value": [
+          "dry rocky slopes",
+          "chaparral",
+          "pine woodland"
+        ],
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "native_range",
+        "value": "southwestern California",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/42650-2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "native_elevation",
+        "value": {
+          "min": 100,
+          "max": 1700
+        },
+        "unit": "m",
+        "source_urls": [
+          "https://rareplants.cnps.org/plants/1599"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "chromosome_count",
+        "value": 18,
+        "unit": "2n",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101490"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "conservation_rank",
+        "value": "California Rare Plant Rank 4.2",
+        "source_urls": [
+          "https://rareplants.cnps.org/plants/1599"
+        ],
+        "verification": "source_verified"
+      }
+    ],
+    "notes": [
+      "Wild height and regional observations are separate from cultivated dimensions; mature spread is not established.",
+      "Qualitative water use is not an irrigation volume; summer dormancy is separately documented.",
+      "Theodore Payne's older conservation rank is not adopted; CNPS current rank used."
+    ]
+  }
+}

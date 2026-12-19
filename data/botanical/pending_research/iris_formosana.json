@@ -1,0 +1,308 @@
+{
+  "Iris formosana": {
+    "scientific_name": "Iris formosana",
+    "research_date": "2026-12-17",
+    "status": "pending_registry_match",
+    "verification": "source-backed; indexed-only fields explicitly marked",
+    "modeled_values": [],
+    "fields": {
+      "scientific_name": {
+        "value": "Iris formosana Ohwi",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438610-1",
+        "verification": "verified_source"
+      },
+      "synonyms": {
+        "value": [
+          "Evansia formosana (Ohwi) M.B.Crespo, Mart.-Azorín & Mavrodiev"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438610-1",
+        "verification": "verified_source"
+      },
+      "common_name": {
+        "value": "Taiwan iris",
+        "source_url": "https://www.future.url.tw/plant/view/206",
+        "verification": "verified_source"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438610-1",
+        "verification": "verified_source"
+      },
+      "habit": {
+        "value": "Herbaceous rhizomatous perennial",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source"
+      },
+      "native_range": {
+        "value": "Northeastern Taiwan",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438610-1",
+        "verification": "verified_source"
+      },
+      "rhizome": {
+        "value": "Creeping, thickened",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source"
+      },
+      "stem_length": {
+        "value": [
+          20,
+          25
+        ],
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source",
+        "context": "Flora of Taiwan; not mature plant height"
+      },
+      "stem_branching": {
+        "value": "Unbranched or branching at base",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source"
+      },
+      "leaf_shape": {
+        "value": "Swordlike, pointed, smooth margins, sheathing base",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source"
+      },
+      "leaf_arrangement": {
+        "value": "Alternate in two ranks, tufted",
+        "source_url": "https://www.future.url.tw/plant/view/206",
+        "verification": "verified_source"
+      },
+      "leaf_length": {
+        "value": [
+          25,
+          45
+        ],
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source",
+        "context": "Flora of Taiwan"
+      },
+      "leaf_width": {
+        "value": [
+          2,
+          3
+        ],
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source",
+        "context": "Flora of Taiwan"
+      },
+      "leaf_length_upper_observation": {
+        "value": 120,
+        "unit": "cm",
+        "source_url": "https://fushan.tfri.gov.tw/tw/FushanplantsContent.aspx?id=664&spid=115",
+        "verification": "indexed_source",
+        "context": "Fushan Botanical Garden; different from flora range"
+      },
+      "leaf_width_upper_observation": {
+        "value": 4.5,
+        "unit": "cm",
+        "source_url": "https://fushan.tfri.gov.tw/tw/FushanplantsContent.aspx?id=664&spid=115",
+        "verification": "indexed_source",
+        "context": "Fushan Botanical Garden"
+      },
+      "leaf_surface": {
+        "value": "Glossy green above; slightly waxy pale underside; hairless",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source"
+      },
+      "flower_color": {
+        "value": "White with blue and yellow markings",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source"
+      },
+      "flower_diameter": {
+        "value": [
+          6,
+          7
+        ],
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source",
+        "context": "Flora of Taiwan"
+      },
+      "flower_form": {
+        "value": "Six perianth segments in two whorls; broad outer segments and narrower inner segments; toothed margins",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source"
+      },
+      "outer_tepal_length": {
+        "value": [
+          4,
+          5
+        ],
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source"
+      },
+      "outer_tepal_width": {
+        "value": 2.5,
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source",
+        "context": "Approximate"
+      },
+      "inner_tepal_length": {
+        "value": [
+          2.5,
+          3
+        ],
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source"
+      },
+      "inner_tepal_width": {
+        "value": 1.5,
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source",
+        "context": "Approximate"
+      },
+      "perianth_tube_length": {
+        "value": 1,
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source",
+        "context": "Approximate"
+      },
+      "inflorescence": {
+        "value": "Bracted panicle",
+        "source_url": "https://www.future.url.tw/plant/view/206",
+        "verification": "verified_source"
+      },
+      "flowering_months": {
+        "value": [
+          3,
+          4,
+          5
+        ],
+        "unit": "month",
+        "source_url": "https://www.future.url.tw/plant/view/206",
+        "verification": "verified_source",
+        "context": "Taiwan"
+      },
+      "fruit_type": {
+        "value": "Oblong-ovoid capsule with six ridges",
+        "source_url": "https://www.future.url.tw/plant/view/206",
+        "verification": "verified_source"
+      },
+      "fruit_length": {
+        "value": [
+          3,
+          4
+        ],
+        "unit": "cm",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source"
+      },
+      "fruiting_months": {
+        "value": [
+          6,
+          7,
+          8
+        ],
+        "unit": "month",
+        "source_url": "https://www.future.url.tw/plant/view/206",
+        "verification": "verified_source",
+        "context": "Taiwan"
+      },
+      "seed_shape": {
+        "value": "Pear-shaped",
+        "source_url": "https://www.future.url.tw/plant/view/206",
+        "verification": "verified_source"
+      },
+      "seed_color": {
+        "value": "Dark brown",
+        "source_url": "https://www.future.url.tw/plant/view/206",
+        "verification": "verified_source"
+      },
+      "light": {
+        "value": [
+          "full sun",
+          "partial sun"
+        ],
+        "source_url": "https://www.future.url.tw/plant/view/206",
+        "verification": "verified_source"
+      },
+      "humidity": {
+        "value": "High atmospheric humidity favors growth; hot dry lowlands unsuitable",
+        "source_url": "https://www.future.url.tw/plant/view/206",
+        "verification": "verified_source"
+      },
+      "habitat": {
+        "value": "Road verges and forest edges",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source"
+      },
+      "habitat_elevation": {
+        "value": [
+          500,
+          1000
+        ],
+        "unit": "m",
+        "source_url": "https://tai2.ntu.edu.tw/species/618%20007%2002%200",
+        "verification": "verified_source"
+      },
+      "propagation": {
+        "value": [
+          "seed",
+          "division"
+        ],
+        "source_url": "https://www.future.url.tw/plant/view/206",
+        "verification": "verified_source"
+      },
+      "flowering_stem_length_alternative": {
+        "value": [
+          30,
+          40
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028169",
+        "verification": "indexed_source_taxonomic_caution",
+        "context": "Flora of China; taxonomic distinction from I. japonica questioned"
+      },
+      "flowering_stem_branch_count_alternative": {
+        "value": [
+          4,
+          5
+        ],
+        "unit": "branches",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028169",
+        "verification": "indexed_source_taxonomic_caution",
+        "context": "Flora of China; taxonomic distinction questioned"
+      },
+      "flower_diameter_alternative": {
+        "value": [
+          7,
+          8
+        ],
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028169",
+        "verification": "indexed_source_taxonomic_caution",
+        "context": "Flora of China; taxonomic distinction questioned"
+      },
+      "conservation_local": {
+        "value": "Least Concern (Taiwan 2017 vascular plant Red List)",
+        "source_url": "https://tbd.tbn.org.tw/botanic-taxon/1384",
+        "verification": "verified_source"
+      },
+      "conservation_prediction": {
+        "value": "Predicted threatened; not a formal Red List assessment",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438610-1/general-information",
+        "verification": "verified_source"
+      },
+      "taxonomic_caution": {
+        "value": "Two Flora of China authors question distinction from Iris japonica; Kew accepts I. formosana separately",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028169",
+        "verification": "indexed_source_taxonomic_caution",
+        "context": "Do not treat I. japonica as synonym without additional evidence"
+      }
+    },
+    "notes": [
+      "Mature whole-plant height, spread, soil properties, and quantitative watering omitted pending reliable evidence. Atmospheric humidity is not soil moisture.",
+      "Conflicting measurements retained as source-specific observations, not simulation targets.",
+      "Conservation sources differ in scope and method; review before publication."
+    ]
+  }
+}

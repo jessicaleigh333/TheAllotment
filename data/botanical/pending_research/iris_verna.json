@@ -1,0 +1,505 @@
+{
+  "Iris verna": {
+    "research_date": "2026-12-16",
+    "registry_status": "unmatched_pending_registry_review",
+    "verification": "source_checked",
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris verna L.",
+        "sources": [
+          "https://powo.science.kew.org/taxon/439232-1"
+        ],
+        "verification": "source_supported"
+      },
+      "common_name": {
+        "value": "Dwarf violet iris",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721",
+          "https://plants.ces.ncsu.edu/plants/iris-verna/",
+          "https://tnyards.utk.edu/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "alternate_common_names": {
+        "value": [
+          "Dwarf iris",
+          "Vernal iris"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-verna/",
+          "https://tnyards.utk.edu/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "sources": [
+          "https://powo.science.kew.org/taxon/439232-1"
+        ],
+        "verification": "source_supported"
+      },
+      "synonyms": {
+        "value": [
+          "Gattenhofia verna",
+          "Iris vernalis",
+          "Neubeckia verna"
+        ],
+        "sources": [
+          "https://powo.science.kew.org/taxon/439232-1"
+        ],
+        "verification": "source_supported"
+      },
+      "accepted_varieties": {
+        "value": [
+          "Iris verna var. verna",
+          "Iris verna var. smalliana"
+        ],
+        "sources": [
+          "https://powo.science.kew.org/taxon/439232-1"
+        ],
+        "verification": "source_supported"
+      },
+      "native_range": {
+        "value": "Eastern United States",
+        "sources": [
+          "https://powo.science.kew.org/taxon/439232-1"
+        ],
+        "verification": "source_supported"
+      },
+      "habit": {
+        "value": "Rhizomatous herbaceous perennial; clumping and spreading",
+        "sources": [
+          "https://powo.science.kew.org/taxon/439232-1",
+          "https://plants.ces.ncsu.edu/plants/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "garden_height_tennessee": {
+        "value": [
+          4,
+          6
+        ],
+        "unit": "in",
+        "sources": [
+          "https://tnyards.utk.edu/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "garden_height_georgia": {
+        "value": [
+          6,
+          10
+        ],
+        "unit": "in",
+        "sources": [
+          "https://fieldreport.caes.uga.edu/publications/B987-3/native-plants-for-georgia-part-iii-wildflowers/"
+        ],
+        "verification": "source_supported"
+      },
+      "stem_length": {
+        "value": [
+          5,
+          15
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "stem_branching": {
+        "value": "unbranched",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_cord_length": {
+        "value": [
+          1,
+          15
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_cord_diameter": {
+        "value": [
+          2,
+          4
+        ],
+        "unit": "mm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_enlarged_diameter": {
+        "value": [
+          6,
+          8
+        ],
+        "unit": "mm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "rhizome_placement": {
+        "value": "deeply buried",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_arrangement": {
+        "value": "Basal blades plus overlapping sheathing stem leaves",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_shape": {
+        "value": "Basal blades sword-shaped; stem leaves obovate",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "basal_leaf_length": {
+        "value": [
+          3,
+          15
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "basal_leaf_length_later_max": {
+        "value": 35,
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "basal_leaf_width": {
+        "value": [
+          3,
+          13
+        ],
+        "unit": "mm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "stem_leaf_count": {
+        "value": [
+          5,
+          9
+        ],
+        "unit": "count",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "stem_leaf_length": {
+        "value": [
+          1.3,
+          5
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "leaf_color": {
+        "value": "Light green; basal blades glaucous",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "flowers_per_inflorescence": {
+        "value": [
+          1,
+          2
+        ],
+        "unit": "count",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_color": {
+        "value": [
+          "blue",
+          "violet",
+          "rarely white"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-verna/",
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "flower_form": {
+        "value": "Spreading crestless falls, yellow-orange signal band, upright inner petals curving inward",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "fragrance": {
+        "value": "Strong",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-verna/",
+          "https://tnyards.utk.edu/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "floral_tube_length": {
+        "value": [
+          2.5,
+          6.5
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "sepal_length": {
+        "value": [
+          2,
+          6
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "sepal_width": {
+        "value": [
+          0.8,
+          2
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "petal_length": {
+        "value": [
+          2,
+          7
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "petal_width": {
+        "value": [
+          1,
+          2
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "flowering_season": {
+        "value": "Early spring, before leaf growth",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-verna/",
+          "https://tnyards.utk.edu/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "flowering_months_ohio": {
+        "value": [
+          4
+        ],
+        "unit": "month",
+        "sources": [
+          "https://ohiodnr.gov/discover-and-learn/plants-trees/flowering-plants/baltic-rush"
+        ],
+        "verification": "source_supported"
+      },
+      "fruiting_months_ohio": {
+        "value": [
+          5,
+          6
+        ],
+        "unit": "month",
+        "sources": [
+          "https://ohiodnr.gov/discover-and-learn/plants-trees/flowering-plants/baltic-rush"
+        ],
+        "verification": "source_supported"
+      },
+      "fruit_type": {
+        "value": "Three-angled beaked capsule",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "capsule_length": {
+        "value": [
+          1,
+          3.2
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "capsule_width": {
+        "value": [
+          0.8,
+          1.5
+        ],
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_size": {
+        "value": [
+          2.8,
+          3.2
+        ],
+        "unit": "mm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_color": {
+        "value": "Dark brown",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_surface": {
+        "value": "Ribbed and shiny, with small fleshy basal aril",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101721"
+        ],
+        "verification": "source_supported"
+      },
+      "light": {
+        "value": "Spring sun followed by partial to full summer shade; afternoon protection recommended",
+        "sources": [
+          "https://tnyards.utk.edu/iris-verna/",
+          "https://plants.ces.ncsu.edu/plants/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "direct_sun_hours_nc": {
+        "value": [
+          2,
+          6
+        ],
+        "unit": "h/day",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "water": {
+        "value": "Moist to occasionally dry; medium to moderately dry in Tennessee guidance",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-verna/",
+          "https://tnyards.utk.edu/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "soil_drainage": {
+        "value": "Well drained",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-verna/",
+          "https://ohiodnr.gov/discover-and-learn/plants-trees/flowering-plants/baltic-rush"
+        ],
+        "verification": "source_supported"
+      },
+      "soil_texture": {
+        "value": [
+          "clay",
+          "loam"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "soil_texture_tennessee": {
+        "value": "Sandy or gravelly loose soil",
+        "sources": [
+          "https://tnyards.utk.edu/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "soil_ph_nc": {
+        "value": "Acidic, below 6",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "soil_ph_tennessee": {
+        "value": "Moderately acidic to neutral",
+        "sources": [
+          "https://tnyards.utk.edu/iris-verna/"
+        ],
+        "verification": "source_supported"
+      },
+      "habitat": {
+        "value": "Open to partly shaded woodland; dry pine forests and oak ridgetops",
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-verna/",
+          "https://tnyards.utk.edu/iris-verna/",
+          "https://ohiodnr.gov/discover-and-learn/plants-trees/flowering-plants/baltic-rush"
+        ],
+        "verification": "source_supported"
+      },
+      "propagation": {
+        "value": [
+          "seed",
+          "division"
+        ],
+        "sources": [
+          "https://plants.ces.ncsu.edu/plants/iris-verna/",
+          "https://fieldreport.caes.uga.edu/publications/B987-3/native-plants-for-georgia-part-iii-wildflowers/"
+        ],
+        "verification": "source_supported"
+      },
+      "seed_germination_possible_delay": {
+        "value": 2,
+        "unit": "years",
+        "sources": [
+          "https://fieldreport.caes.uga.edu/publications/B987-3/native-plants-for-georgia-part-iii-wildflowers/"
+        ],
+        "verification": "source_supported"
+      }
+    },
+    "notes": [
+      "Garden height reports differ by region; neither is a measured universal mature height. Mature spread and irrigation rates unknown. Tennessee and Georgia guidance differ on soil organic matter; not collapsed into one target. Rhizome classification follows Kew and FNA rather than extension bulb tag. No modeled values."
+    ]
+  }
+}

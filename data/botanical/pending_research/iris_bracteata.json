@@ -1,0 +1,276 @@
+{
+  "Iris bracteata": {
+    "researched_on": "2026-12-17",
+    "status": "pending_registry_match",
+    "fields": {
+      "scientific_name": {
+        "value": "Iris bracteata",
+        "source_url": "https://powo.science.kew.org/taxon/438433-1",
+        "verification": "source_verified"
+      },
+      "authority": {
+        "value": "S.Watson",
+        "source_url": "https://powo.science.kew.org/taxon/438433-1",
+        "verification": "source_verified"
+      },
+      "common_name": {
+        "value": "Siskiyou iris",
+        "source_url": "https://plants.sc.egov.usda.gov/plant-profile/irbr",
+        "verification": "source_verified"
+      },
+      "synonyms": {
+        "value": [
+          "Iris tenax subsp. bracteata",
+          "Limniris bracteata"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/438433-1",
+        "verification": "source_verified"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/438433-1",
+        "verification": "source_verified"
+      },
+      "habit": {
+        "value": "rhizomatous geophyte",
+        "source_url": "https://powo.science.kew.org/taxon/438433-1",
+        "verification": "source_verified"
+      },
+      "duration": {
+        "value": "perennial",
+        "source_url": "https://plants.sc.egov.usda.gov/plant-profile/irbr",
+        "verification": "source_verified"
+      },
+      "native_range": {
+        "value": "southern Oregon to northern California",
+        "source_url": "https://powo.science.kew.org/taxon/438433-1",
+        "verification": "source_verified"
+      },
+      "reported_max_plant_height": {
+        "value": 60,
+        "units": "cm",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified",
+        "context": "Flora of Oregon; not spread or stalk height"
+      },
+      "alternative_reported_height_max": {
+        "value": 1,
+        "units": "ft",
+        "source_url": "https://www.wildflower.org/plants/result.php?id_plant=IRBR",
+        "verification": "source_verified",
+        "context": "Wildflower Center; approximate"
+      },
+      "flowering_stem_height": {
+        "value": [
+          15,
+          30
+        ],
+        "units": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified"
+      },
+      "stem_branching": {
+        "value": "unbranched",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified"
+      },
+      "rhizome_diameter": {
+        "value": [
+          6,
+          9
+        ],
+        "units": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified"
+      },
+      "root_type": {
+        "value": "fibrous",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified"
+      },
+      "basal_leaf_length": {
+        "value": [
+          40,
+          60
+        ],
+        "units": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified"
+      },
+      "basal_leaf_width": {
+        "value": [
+          8,
+          10
+        ],
+        "units": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified"
+      },
+      "basal_leaf_width_regional": {
+        "value": [
+          6,
+          10
+        ],
+        "units": "mm",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified"
+      },
+      "leaf_form": {
+        "value": "rigid, ribbed, narrow blades",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified"
+      },
+      "leaf_arrangement": {
+        "value": "basal fans; overlapping stem leaves clasp the stem",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified"
+      },
+      "foliage_persistence": {
+        "value": "evergreen",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified"
+      },
+      "leaf_color": {
+        "value": "glossy green on one fan side, pale yellow-green on the other; base often pink or red",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified"
+      },
+      "stem_leaf_count": {
+        "value": [
+          3,
+          6
+        ],
+        "units": "count",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified"
+      },
+      "flowers_per_inflorescence": {
+        "value": [
+          1,
+          2
+        ],
+        "units": "count",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified"
+      },
+      "flower_color": {
+        "value": "cream to buff yellow, deeper yellow signal, purple or brown veins",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified"
+      },
+      "flower_form": {
+        "value": "obovate-lanceolate sepals, narrow oblanceolate petals",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified"
+      },
+      "floral_tube_length": {
+        "value": [
+          8,
+          9
+        ],
+        "units": "mm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified"
+      },
+      "flowering_months": {
+        "value": [
+          5,
+          6
+        ],
+        "units": "month",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified",
+        "context": "Flora of North America"
+      },
+      "flowering_months_regional": {
+        "value": [
+          4,
+          6
+        ],
+        "units": "month",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified",
+        "context": "Flora of Oregon"
+      },
+      "fruit_type": {
+        "value": "capsule",
+        "source_url": "https://www.wildflower.org/plants/result.php?id_plant=IRBR",
+        "verification": "source_verified"
+      },
+      "capsule_length": {
+        "value": [
+          2,
+          2.5
+        ],
+        "units": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified"
+      },
+      "capsule_width": {
+        "value": [
+          1,
+          1.5
+        ],
+        "units": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified"
+      },
+      "seed_color": {
+        "value": "dark brown",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified"
+      },
+      "seed_form": {
+        "value": "irregular and wrinkled",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified"
+      },
+      "natural_light": {
+        "value": "shaded forest understory",
+        "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.131405/Iris_bracteata",
+        "verification": "source_verified",
+        "context": "Habitat observation, not calibrated growing target"
+      },
+      "natural_habitat": {
+        "value": "ponderosa pine woodland",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified"
+      },
+      "elevation": {
+        "value": [
+          200,
+          600
+        ],
+        "units": "m",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified",
+        "context": "Flora of Oregon regional observation"
+      },
+      "chromosome_count": {
+        "value": 40,
+        "units": "count",
+        "source_url": "https://oregonflora.org/taxa/index.php?taxon=5736",
+        "verification": "source_verified",
+        "context": "2n"
+      },
+      "documented_hybridization_partners": {
+        "value": [
+          "Iris chrysophylla",
+          "Iris douglasiana",
+          "Iris innominata",
+          "Iris munzii",
+          "Iris purdyi",
+          "Iris tenax"
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101695",
+        "verification": "source_verified",
+        "context": "Flora of North America reports hybridization; not a guaranteed cross success rate"
+      }
+    },
+    "modeled_values": {},
+    "notes": [
+      "Source-specific heights and bloom seasons retained separately.",
+      "Mature spread, irrigation and soil targets omitted for lack of species-specific evidence."
+    ]
+  }
+}

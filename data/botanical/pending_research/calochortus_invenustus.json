@@ -1,0 +1,223 @@
+{
+  "scientific_name": "Calochortus invenustus",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "fields": {
+    "scientific_name": {
+      "value": "Calochortus invenustus Greene",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42604-2",
+      "verification": "source_verified"
+    },
+    "common_name": {
+      "value": "Plain mariposa lily",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cain3",
+      "verification": "source_verified"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42604-2",
+      "verification": "source_verified"
+    },
+    "taxonomic_status": {
+      "value": "Accepted",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42604-2",
+      "verification": "source_verified"
+    },
+    "synonyms_reported": {
+      "value": [
+        "Calochortus nuttallii var. australis Munz"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42604-2",
+      "verification": "source_verified"
+    },
+    "habit": {
+      "value": "Bulb-forming perennial herb",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42604-2",
+      "verification": "source_verified",
+      "context": "Perennial herb corroborated by https://www.wildflower.org/plants/result.php?id_plant=cain3"
+    },
+    "native_range": {
+      "value": [
+        "California",
+        "Nevada"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42604-2",
+      "verification": "source_verified"
+    },
+    "wild_stem_height": {
+      "value": {
+        "min": 20,
+        "max": 50
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified",
+      "units": "cm",
+      "context": "Converted from dm; not cultivated dimensions."
+    },
+    "branching": {
+      "value": "Thin stems generally neither branched nor twisted",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "leaf_arrangement": {
+      "value": "Basal foliage, withering seasonally",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "leaf_shape": {
+      "value": "Linear",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cain3",
+      "verification": "source_verified"
+    },
+    "leaf_complexity": {
+      "value": "Simple",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cain3",
+      "verification": "source_verified"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 10,
+        "max": 20
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified",
+      "units": "cm",
+      "context": "Converted from dm"
+    },
+    "inflorescence_form": {
+      "value": "Umbel-like cluster",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "flowers_per_inflorescence": {
+      "value": {
+        "min": 1,
+        "max": 5
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified",
+      "units": "count"
+    },
+    "flower_orientation": {
+      "value": "Upright",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "flower_form": {
+      "value": "Open bell",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "flower_color": {
+      "value": [
+        "White",
+        "Muted lavender",
+        "Purple"
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "petal_markings": {
+      "value": "Central green stripe on inner face; sometimes a purple mark near gland",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "petal_shape": {
+      "value": "Wedge-shaped to inversely egg-shaped",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "petal_length": {
+      "value": {
+        "min": 2,
+        "max": 4
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "petal_hairs": {
+      "value": "Sparse short hairs near gland",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "nectar_gland": {
+      "value": "Small, rounded, shallowly recessed, with fringed rim and dense short branching hairs",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "flowering_months": {
+      "value": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cain3",
+      "verification": "source_verified",
+      "units": "month",
+      "context": "Regional observation; FNA describes late spring to late summer."
+    },
+    "fruit_type": {
+      "value": "Capsule",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=cain3",
+      "verification": "source_verified"
+    },
+    "fruit_form": {
+      "value": "Upright, narrow, angled, pointed at tip",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 5,
+        "max": 7
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "seed_shape": {
+      "value": "Flat",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "natural_soil": {
+      "value": "Usually granite-derived soil",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified",
+      "context": "Habitat only; not cultivation prescription"
+    },
+    "natural_moisture": {
+      "value": "Dry soil",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified",
+      "context": "Habitat only; no irrigation target"
+    },
+    "natural_habitat": {
+      "value": "Montane conifer forest",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified"
+    },
+    "native_elevation": {
+      "value": {
+        "min": 1500,
+        "max": 3000
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101473",
+      "verification": "source_verified",
+      "units": "m"
+    }
+  }
+}

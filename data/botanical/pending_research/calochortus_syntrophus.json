@@ -1,0 +1,476 @@
+{
+  "scientific_name": "Calochortus syntrophus",
+  "research_date": "2026-12-19",
+  "status": "pending_registry_match",
+  "verification": "source_verified",
+  "observations": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus syntrophus Callahan",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/314340-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "taxonomic_rank",
+      "value": "species",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/314340-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/314340-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "common_names",
+      "value": [
+        "Callahan's mariposa-lily"
+      ],
+      "source_urls": [
+        "https://rareplants.cnps.org//Plants/Details/1842"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "synonyms",
+      "value": [],
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "habit",
+      "value": "Upright bulb-forming herbaceous perennial, clustered",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/314340-2",
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "wild_stem_height",
+      "value": {
+        "min": 40,
+        "max": 60
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "stem_surface",
+      "value": "Somewhat wax-coated",
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Usually two basal leaves; stem leaves nearly opposite and smaller toward tip",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear, basal leaves keeled and channelled",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21",
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": {
+        "min": 20,
+        "max": 30,
+        "upper_bound_open": true
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "basal_leaf_width",
+      "value": {
+        "min": 8,
+        "max": 10
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "cauline_leaf_length",
+      "value": 15,
+      "units": "cm",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "cauline_leaf_width",
+      "value": 5,
+      "units": "mm",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "leaf_persistence",
+      "value": "Basal foliage usually remains green through bloom",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21",
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "inflorescence_form",
+      "value": "One-sided cyme with an approximately umbrella-like cluster",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flowers_per_inflorescence",
+      "value": {
+        "min": 1,
+        "max": 5
+      },
+      "units": "flowers",
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flower_orientation",
+      "value": "Upright",
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flower_form",
+      "value": "Open bell with three broad petals",
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1",
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=6"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_colors",
+      "value": [
+        "White with yellow base",
+        "Entirely yellow in some populations"
+      ],
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_markings",
+      "value": "Reddish brown patch near midpoint, bordering yellow basal half",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_shape",
+      "value": "Reverse egg-shaped to wedge-like, fringed margin",
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_length",
+      "value": {
+        "min": 30,
+        "max": 50
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "nectary",
+      "value": "Elliptical to crescent outline, at petal surface, dense orange hairs",
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "nectary_hair_length",
+      "value": {
+        "max": 1
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=22"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "surrounding_hair_length",
+      "value": {
+        "max": 5
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=22"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "sepal_length",
+      "value": {
+        "min": 20,
+        "max": 40
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flowering_season",
+      "value": [
+        "May",
+        "June"
+      ],
+      "source_urls": [
+        "https://rareplants.cnps.org//Plants/Details/1842"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "fruit_type",
+      "value": "Upright narrow angular capsule",
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "fruit_length",
+      "value": {
+        "min": 6,
+        "max": 7
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "fruit_maturation",
+      "value": "July",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=22"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_dimensions",
+      "value": {
+        "length": 6,
+        "width": 4,
+        "thickness": 1
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=25"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_surface",
+      "value": "Small rounded bumps; purple stripe across attachment region",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=22"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_count_per_capsule",
+      "value": 73,
+      "units": "seeds",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=25"
+      ],
+      "verification": "verified",
+      "modeled": false,
+      "note": "Mean in original comparative study; selected capsules of matched size."
+    },
+    {
+      "field": "propagation",
+      "value": "Bulb division and axillary bulblets documented",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21",
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=25"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "bulb_width",
+      "value": {
+        "max": 16
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "native_soil_pH",
+      "value": {
+        "min": 6,
+        "max": 6.5
+      },
+      "units": "pH",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=26"
+      ],
+      "verification": "verified",
+      "modeled": false,
+      "note": "Original study site only; not cultivation requirement."
+    },
+    {
+      "field": "native_soil",
+      "value": "Stony surface, clay-rich subsoil and slow permeability at original study site",
+      "source_urls": [
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=25",
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=26"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "native_moisture",
+      "value": "Grassland moist in spring; also woodland and forest openings",
+      "source_urls": [
+        "https://rareplants.cnps.org//Plants/Details/1842",
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=6"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "native_habitat",
+      "value": [
+        "Woodland",
+        "Foothill and valley grassland",
+        "Forest openings"
+      ],
+      "source_urls": [
+        "https://rareplants.cnps.org//Plants/Details/1842",
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=6"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "native_elevation",
+      "value": {
+        "min": 525,
+        "max": 1145
+      },
+      "units": "m",
+      "source_urls": [
+        "https://rareplants.cnps.org//Plants/Details/1842"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "conservation_rank",
+      "value": "California Rare Plant Rank 1B.1",
+      "source_urls": [
+        "https://rareplants.cnps.org//Plants/Details/1842"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "native_range",
+      "value": "Northern California",
+      "source_urls": [
+        "https://rareplants.cnps.org//Plants/Details/1842"
+      ],
+      "verification": "verified",
+      "modeled": false
+    }
+  ],
+  "notes": [
+    "Species-specific branching frequency, cultivated mature spread, light exposure and irrigation remain unverified. Habitat observations are not care prescriptions.",
+    "Primary paper text was accessible, but its page image could not be retrieved; seed dimensions corroborated within the paper's description and comparative table. Jepson description page image verified.",
+    "No collection recommendations for this rare plant."
+  ]
+}

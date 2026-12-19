@@ -1,0 +1,385 @@
+{
+  "scientific_name": "Iris tridentata",
+  "research_date": "2026-12-17",
+  "status": "pending_registry_match",
+  "verification": "source_verified",
+  "modeled_values": [],
+  "fields": {
+    "scientific_name": {
+      "value": "Iris tridentata Pursh",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439203-1",
+      "verification": "source_verified"
+    },
+    "common_name": {
+      "value": "Savannah iris",
+      "unit": null,
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+      "verification": "source_verified"
+    },
+    "synonyms": {
+      "value": [
+        "Limniris tridentata",
+        "Xyridion tridentatum",
+        "Iris falconeriana",
+        "Iris tripetala (Walter)"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439203-1",
+      "verification": "source_verified"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439203-1",
+      "verification": "source_verified"
+    },
+    "habit": {
+      "value": "Rhizomatous geophyte; colony-forming perennial",
+      "unit": null,
+      "source_url": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439203-1",
+        "https://plants.ces.ncsu.edu/plants/iris-tridentata/"
+      ],
+      "verification": "source_verified"
+    },
+    "native_range": {
+      "value": [
+        "Alabama",
+        "Florida",
+        "Georgia",
+        "Louisiana",
+        "North Carolina",
+        "South Carolina",
+        "Tennessee"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439203-1",
+      "verification": "source_verified"
+    },
+    "garden_height": {
+      "value": {
+        "min": 12,
+        "max": 20
+      },
+      "unit": "in",
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+      "verification": "source_verified",
+      "context": "Extension dimensions; separate from flowering stem"
+    },
+    "garden_spread": {
+      "value": {
+        "min": 12,
+        "max": 36
+      },
+      "unit": "in",
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+      "verification": "source_verified"
+    },
+    "stem_height": {
+      "value": {
+        "min": 30,
+        "max": 70
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified",
+      "context": "Converted from 3–7 dm"
+    },
+    "stem_branch_count": {
+      "value": {
+        "typical": 0,
+        "rare": 1
+      },
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "rhizome_branching": {
+      "value": "Extensive; branches can arise at nodes on narrow portions; roots arise beneath nodes",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "rhizome_length_max": {
+      "value": 12,
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "rhizome_narrow_diameter": {
+      "value": {
+        "min": 5,
+        "max": 7
+      },
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "rhizome_enlarged_diameter": {
+      "value": {
+        "min": 15,
+        "max": 20
+      },
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 30,
+        "max": 50
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "basal_leaf_width": {
+      "value": {
+        "min": 1.5,
+        "max": 2.3
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "leaf_shape": {
+      "value": "Linear, swordlike, pointed",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "leaf_arrangement": {
+      "value": "Upright basal rosette; 2–3 spreading stem leaves",
+      "unit": null,
+      "source_url": [
+        "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_margin": {
+      "value": "Smooth, sometimes reddish brown",
+      "unit": null,
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+      "verification": "source_verified"
+    },
+    "leaf_color": {
+      "value": "Green, sometimes with reddish margins; glaucous surface",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "stem_leaf_count": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "stem_leaf_width": {
+      "value": {
+        "min": 5,
+        "max": 7
+      },
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "flowers_per_inflorescence_unit": {
+      "value": 1,
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "flower_color": {
+      "value": "Blue-violet, darker veins and pale yellow-white signal",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "flower_form": {
+      "value": "Large spreading and drooping sepals; very small petals partly concealed",
+      "unit": null,
+      "source_url": [
+        "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720"
+      ],
+      "verification": "source_verified"
+    },
+    "flower_fragrance": {
+      "value": true,
+      "unit": null,
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+      "verification": "source_verified"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 7,
+        "max": 8
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "sepal_width": {
+      "value": {
+        "min": 3,
+        "max": 4
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "petal_length": {
+      "value": 1.5,
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "petal_width": {
+      "value": {
+        "min": 0.3,
+        "max": 0.5
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "floral_tube_length": {
+      "value": {
+        "min": 2,
+        "max": 2.5
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "flowering_months": {
+      "value": {
+        "typical": [
+          5,
+          6
+        ],
+        "exceptional_late": 10
+      },
+      "unit": "month",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified",
+      "context": "Regional phenology, not universal"
+    },
+    "fruit_type": {
+      "value": "Rounded to elongated, bluntly three-sided capsule with beaked tip",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "capsule_length": {
+      "value": {
+        "min": 2.5,
+        "max": 4
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "capsule_width": {
+      "value": 2,
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "fruit_months": {
+      "value": [
+        8,
+        9,
+        10
+      ],
+      "unit": "month",
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+      "verification": "source_verified"
+    },
+    "seed_length": {
+      "value": {
+        "min": 6,
+        "max": 8
+      },
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "seed_shape": {
+      "value": "Flattened semicircular",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "seed_color": {
+      "value": "Dark reddish brown",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "seed_coat": {
+      "value": "Thick",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "seed_arrangement": {
+      "value": "One row in each locule",
+      "unit": null,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    },
+    "light": {
+      "value": "Partial sun to light shade preferred; full sun listed as tolerated",
+      "unit": null,
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+      "verification": "source_verified"
+    },
+    "water": {
+      "value": "Moist to wet preferred; prolonged dry conditions suppress bloom",
+      "unit": null,
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+      "verification": "source_verified"
+    },
+    "soil": {
+      "value": "Sandy soil; natural wetland habitat",
+      "unit": null,
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+      "verification": "source_verified"
+    },
+    "natural_habitat": {
+      "value": "Shaded coastal plain swamps and wetlands",
+      "unit": null,
+      "source_url": [
+        "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720"
+      ],
+      "verification": "source_verified"
+    },
+    "usda_hardiness": {
+      "value": {
+        "min": "7a",
+        "max": "10b"
+      },
+      "unit": "USDA zone",
+      "source_url": "https://plants.ces.ncsu.edu/plants/iris-tridentata/",
+      "verification": "source_verified"
+    },
+    "chromosome_number": {
+      "value": 40,
+      "unit": "2n",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101720",
+      "verification": "source_verified"
+    }
+  },
+  "notes": [
+    "Taxonomy follows Kew and FNA rhizomatous habit rather than extension bulb label.",
+    "Extension garden height differs from botanical stem height; retain separately.",
+    "FNA search index returned full species description; direct page open failed."
+  ]
+}

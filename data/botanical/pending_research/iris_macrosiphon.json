@@ -1,0 +1,230 @@
+{
+  "Iris macrosiphon": {
+    "researched_on": "2026-12-17",
+    "status": "pending_registry_match",
+    "fields": {
+      "scientific_name": {
+        "value": "Iris macrosiphon",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+        "verification": "source_verified"
+      },
+      "authority": {
+        "value": "Torr.",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+        "verification": "source_verified"
+      },
+      "common_name": {
+        "value": "bowltube iris",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "synonyms": {
+        "value": [
+          "Limniris macrosiphon",
+          "Iris amabilis",
+          "Iris californica",
+          "Iris macrosiphon var. elata"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+        "verification": "source_verified",
+        "context": "Iris californica not validly published"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+        "verification": "source_verified"
+      },
+      "habit": {
+        "value": "rhizomatous geophyte",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+        "verification": "source_verified"
+      },
+      "native_range": {
+        "value": "California",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438835-1",
+        "verification": "source_verified"
+      },
+      "rhizome_branching": {
+        "value": "many-branched",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "rhizome_diameter": {
+        "value": [
+          6,
+          8
+        ],
+        "units": "mm",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "flowering_stem_max": {
+        "value": 25,
+        "units": "cm",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "flowering_stem_observed": {
+        "value": [
+          1,
+          12
+        ],
+        "units": "cm",
+        "source_url": "https://www.ncbi.nlm.nih.gov/bioproject/777183",
+        "verification": "source_verified",
+        "context": "California Conservation Genomics Project description"
+      },
+      "stem_branching": {
+        "value": "unbranched",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "basal_leaf_length": {
+        "value": [
+          30,
+          40
+        ],
+        "units": "cm",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "basal_leaf_width": {
+        "value": [
+          4,
+          6
+        ],
+        "units": "mm",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "leaf_shape": {
+        "value": "narrow linear, acute tip",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "leaf_arrangement": {
+        "value": "basal leaves exceed stem; one or two stem leaves",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "foliage_persistence": {
+        "value": "deciduous",
+        "source_url": "https://www.ncbi.nlm.nih.gov/bioproject/777183",
+        "verification": "source_verified"
+      },
+      "flower_color": {
+        "value": [
+          "indigo",
+          "purple",
+          "lavender",
+          "white",
+          "cream",
+          "yellow"
+        ],
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "flowers_per_inflorescence": {
+        "value": [
+          1,
+          2
+        ],
+        "units": "count",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "flower_diameter_approx": {
+        "value": 5,
+        "units": "cm",
+        "source_url": "https://www.ncbi.nlm.nih.gov/bioproject/777183",
+        "verification": "source_verified"
+      },
+      "floral_tube_length": {
+        "value": [
+          3.5,
+          7
+        ],
+        "units": "cm",
+        "source_url": "https://www.ncbi.nlm.nih.gov/bioproject/777183",
+        "verification": "source_verified"
+      },
+      "flower_structure": {
+        "value": "three sepals, three petals, three petaloid style branches",
+        "source_url": "https://www.ncbi.nlm.nih.gov/bioproject/777183",
+        "verification": "source_verified"
+      },
+      "flowering_months": {
+        "value": [
+          4,
+          6
+        ],
+        "units": "month",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "fruit_form": {
+        "value": "oblong to ovoid capsule, slightly three-angled",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "capsule_length": {
+        "value": [
+          2.5,
+          3
+        ],
+        "units": "cm",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "seed_color": {
+        "value": "dark brown",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "seed_form": {
+        "value": "angular, fine wrinkles",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "natural_light": {
+        "value": "sunny hillsides",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified",
+        "context": "habitat, not cultivation target"
+      },
+      "natural_habitat": {
+        "value": "meadows and roadside slopes",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified"
+      },
+      "chromosome_count": {
+        "value": 40,
+        "units": "count",
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified",
+        "context": "2n"
+      },
+      "documented_hybridization_partners": {
+        "value": [
+          "Iris chrysophylla",
+          "Iris douglasiana",
+          "Iris fernaldii",
+          "Iris hartwegii",
+          "Iris innominata",
+          "Iris munzii",
+          "Iris purdyi",
+          "Iris tenax",
+          "Iris tenuissima"
+        ],
+        "source_url": "https://biorepo.neonscience.org/portal/taxa/index.php?clid=8713&taxauthid=1&tid=43127",
+        "verification": "source_verified",
+        "context": "FNA as reproduced by NEON; not cross success rates"
+      }
+    },
+    "modeled_values": {},
+    "notes": [
+      "FNA morphology via NEON biorepository; genomic project provides alternate stalk dimensions.",
+      "Mature spread and calibrated cultivation targets unknown."
+    ]
+  }
+}

@@ -1,0 +1,878 @@
+{
+  "date": "2026-12-13",
+  "status": "pending_review_not_integrated",
+  "verification": "transcribed prior assistant research; source claims not independently rechecked",
+  "policy": "Match canonical IDs and fill only empty fields after source verification; no modeled values.",
+  "records": [
+    {
+      "scientific_name": "Iris virginica",
+      "fields": {
+        "common_name": {
+          "value": "Southern blue flag iris",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "family": {
+          "value": "Iridaceae",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "life_cycle": {
+          "value": "herbaceous perennial",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "growth_rate": {
+          "value": "moderate",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "mature_garden_height_cm": {
+          "value": [
+            30.48,
+            76.2
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "mature_spread_cm": {
+          "value": [
+            30.48,
+            91.44
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "leaf_hairs_present": {
+          "value": false,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "flower_colors": {
+          "value": [
+            "light blue",
+            "violet"
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "flower_diameter_cm": {
+          "value": [
+            2.54,
+            7.62
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "outer_tepal_count": {
+          "value": 3,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "inner_tepal_count": {
+          "value": 3,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "flower_marking_colors": {
+          "value": [
+            "white",
+            "yellow"
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "bloom_duration_days": {
+          "value": [
+            14,
+            21
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "preferred_light": {
+          "value": "full sun",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "soil_moisture": {
+          "value": "consistently moist to saturated",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "standing_water_depth_max_cm": {
+          "value": 15.24,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "soil_types": {
+          "value": [
+            "organic-rich",
+            "sandy"
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "usda_hardiness": {
+          "value": [
+            "5a",
+            "9b"
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-virginica/"
+        },
+        "underground_structure": {
+          "value": "rhizome",
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "natural_height_max_cm": {
+          "value": 100,
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "leaf_length_max_cm": {
+          "value": 100,
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "leaf_width_max_cm": {
+          "value": 3,
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "leaf_shape": {
+          "value": "linear",
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "leaf_arrangement": {
+          "value": "basal fan",
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "leaf_type": {
+          "value": "simple",
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "leaf_margin": {
+          "value": "entire",
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "leaf_apex": {
+          "value": "acute",
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "leaf_color": {
+          "value": "pale blue-green",
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "leaf_curvature": {
+          "value": "slightly arching",
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "flowering_months_nc": {
+          "value": [
+            4,
+            5
+          ],
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "fruit_type": {
+          "value": "elongated capsule",
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "fruit_length_cm": {
+          "value": [
+            5,
+            8
+          ],
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "fruiting_months": {
+          "value": [
+            7,
+            8,
+            9
+          ],
+          "source": "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+        },
+        "pollinator_groups": {
+          "value": [
+            "bees",
+            "butterflies"
+          ],
+          "source": "https://tnyards.utk.edu/iris-virginica/"
+        },
+        "growth_habit": {
+          "value": [
+            "clumping",
+            "colonial"
+          ],
+          "source": [
+            "https://plants.ces.ncsu.edu/plants/iris-virginica/",
+            "https://harvest.cals.ncsu.edu/plantguidedb/index.cfm?ViewPlantID=10638"
+          ]
+        },
+        "propagation_methods": {
+          "value": [
+            "rhizome division",
+            "seed"
+          ],
+          "source": [
+            "https://plants.ces.ncsu.edu/plants/iris-virginica/",
+            "https://tnyards.utk.edu/iris-virginica/"
+          ]
+        }
+      }
+    },
+    {
+      "scientific_name": "Iris versicolor",
+      "fields": {
+        "common_names": {
+          "value": [
+            "Northern blue flag",
+            "Harlequin blueflag"
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "leaf_shape": {
+          "value": "ensiform",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "leaf_arrangement": {
+          "value": "basal fan",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "leaf_color": {
+          "value": "blue-green",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "leaf_length_max_cm": {
+          "value": 60.96,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "leaf_width_approx_cm": {
+          "value": 2.54,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "leaf_margin": {
+          "value": "entire",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "leaf_hairs_present": {
+          "value": false,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "leaf_orientation": {
+          "value": [
+            "upright",
+            "arching"
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "flowering_stalk_height_max_cm": {
+          "value": 76.2,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "flower_colors": {
+          "value": [
+            "blue",
+            "violet",
+            "lavender"
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "flower_diameter_approx_cm": {
+          "value": 10.16,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "outer_tepal_count": {
+          "value": 3,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "inner_tepal_count": {
+          "value": 3,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "fruit_type": {
+          "value": "capsule",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-versicolor/"
+        },
+        "family": {
+          "value": "Iridaceae",
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281141"
+        },
+        "life_cycle": {
+          "value": "herbaceous perennial",
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281141"
+        },
+        "growth_habit": {
+          "value": "clumping",
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281141"
+        },
+        "underground_structure": {
+          "value": "rhizome",
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281141"
+        },
+        "mature_height_cm": {
+          "value": [
+            60.96,
+            76.2
+          ],
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281141"
+        },
+        "mature_spread_cm": {
+          "value": [
+            60.96,
+            76.2
+          ],
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281141"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6
+          ],
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281141"
+        },
+        "preferred_light": {
+          "value": [
+            "full sun",
+            "partial shade"
+          ],
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281141"
+        },
+        "soil_moisture": {
+          "value": "medium to wet",
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281141"
+        },
+        "standing_water_depth_max_cm": {
+          "value": 10.16,
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281141"
+        },
+        "usda_hardiness": {
+          "value": [
+            3,
+            9
+          ],
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281141"
+        },
+        "root_type": {
+          "value": "fibrous",
+          "source": "https://extension.psu.edu/rain-garden-plants-blue-flag-iris"
+        },
+        "flowers_per_stalk": {
+          "value": [
+            3,
+            5
+          ],
+          "source": "https://extension.psu.edu/rain-garden-plants-blue-flag-iris"
+        },
+        "preferred_soil_ph_upper_exclusive": {
+          "value": 6.8,
+          "source": "https://extension.psu.edu/rain-garden-plants-blue-flag-iris"
+        },
+        "salt_tolerance": {
+          "value": "moderate",
+          "source": "https://extension.psu.edu/rain-garden-plants-blue-flag-iris"
+        },
+        "wildlife_attraction": {
+          "value": [
+            "hummingbirds"
+          ],
+          "source": "https://extension.psu.edu/rain-garden-plants-blue-flag-iris"
+        },
+        "foliage_persistence": {
+          "value": "deciduous",
+          "source": "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/2676/Finding_Alternatives_to_Invasive_Ornamental_Plants_in_NY.pdf#page=74"
+        },
+        "growth_rate": {
+          "value": "medium",
+          "source": "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/2676/Finding_Alternatives_to_Invasive_Ornamental_Plants_in_NY.pdf#page=74"
+        },
+        "flower_beard_present": {
+          "value": false,
+          "source": "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/2676/Finding_Alternatives_to_Invasive_Ornamental_Plants_in_NY.pdf#page=74"
+        },
+        "flower_signal_color": {
+          "value": "yellow",
+          "source": "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/2676/Finding_Alternatives_to_Invasive_Ornamental_Plants_in_NY.pdf#page=74"
+        }
+      }
+    },
+    {
+      "scientific_name": "Iris pseudacorus",
+      "fields": {
+        "rhizome_diameter_cm": {
+          "value": [
+            2,
+            3
+          ],
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "rhizome_branching": {
+          "value": "extensive",
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "root_length_cm": {
+          "value": [
+            10,
+            30
+          ],
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "underground_structure": {
+          "value": "rhizome",
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "leaf_length_cm": {
+          "value": [
+            40,
+            100
+          ],
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "leaf_width_cm": {
+          "value": [
+            2,
+            3
+          ],
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "leaf_color": {
+          "value": "green with blue-gray tint",
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "flower_diameter_cm": {
+          "value": [
+            7,
+            9
+          ],
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "flowers_per_stem": {
+          "value": [
+            4,
+            12
+          ],
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "sepal_length_cm": {
+          "value": [
+            5,
+            7.5
+          ],
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "petal_length_cm": {
+          "value": [
+            2,
+            3
+          ],
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "seeds_per_capsule_max": {
+          "value": 120,
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "seed_length_mm": {
+          "value": [
+            6,
+            7
+          ],
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "seed_shape": {
+          "value": "flattened D-shaped",
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "seed_flotation_max_months": {
+          "value": 2,
+          "source": "https://nas.er.usgs.gov/queries/FactSheet.aspx?lang=en&speciesID=1115"
+        },
+        "common_names": {
+          "value": [
+            "Yellow flag",
+            "Yellow flag iris"
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-pseudacorus/"
+        },
+        "family": {
+          "value": "Iridaceae",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-pseudacorus/"
+        },
+        "growth_rate": {
+          "value": "rapid",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-pseudacorus/"
+        },
+        "leaf_margin": {
+          "value": "entire",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-pseudacorus/"
+        },
+        "leaf_hairs_present": {
+          "value": false,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-pseudacorus/"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5,
+            6
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-pseudacorus/"
+        },
+        "standing_water_depth_max_cm": {
+          "value": 25.4,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-pseudacorus/"
+        },
+        "invasive_status_nc": {
+          "value": true,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-pseudacorus/"
+        },
+        "life_cycle": {
+          "value": "perennial",
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281137"
+        },
+        "mature_height_cm": {
+          "value": [
+            91.44,
+            152.4
+          ],
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281137"
+        },
+        "mature_spread_cm": {
+          "value": [
+            60.96,
+            76.2
+          ],
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281137"
+        },
+        "preferred_light": {
+          "value": [
+            "full sun",
+            "partial shade"
+          ],
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281137"
+        },
+        "usda_hardiness": {
+          "value": [
+            5,
+            9
+          ],
+          "source": "https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281137"
+        },
+        "growth_habit": {
+          "value": "clumping emergent aquatic herb",
+          "source": "https://plant-directory.ifas.ufl.edu/plant-directory/iris-pseudacorus/"
+        },
+        "leaf_shape": {
+          "value": "ensiform",
+          "source": "https://plant-directory.ifas.ufl.edu/plant-directory/iris-pseudacorus/"
+        },
+        "leaf_arrangement": {
+          "value": "basal fan",
+          "source": "https://plant-directory.ifas.ufl.edu/plant-directory/iris-pseudacorus/"
+        },
+        "leaf_midrib": {
+          "value": "raised",
+          "source": "https://plant-directory.ifas.ufl.edu/plant-directory/iris-pseudacorus/"
+        },
+        "leaf_orientation": {
+          "value": "erect with arching tips",
+          "source": "https://plant-directory.ifas.ufl.edu/plant-directory/iris-pseudacorus/"
+        },
+        "flower_color": {
+          "value": "yellow",
+          "source": "https://plant-directory.ifas.ufl.edu/plant-directory/iris-pseudacorus/"
+        },
+        "flower_vein_colors": {
+          "value": [
+            "brown",
+            "purple"
+          ],
+          "source": "https://plant-directory.ifas.ufl.edu/plant-directory/iris-pseudacorus/"
+        },
+        "sepal_count": {
+          "value": 3,
+          "source": "https://plant-directory.ifas.ufl.edu/plant-directory/iris-pseudacorus/"
+        },
+        "petal_count": {
+          "value": 3,
+          "source": "https://plant-directory.ifas.ufl.edu/plant-directory/iris-pseudacorus/"
+        },
+        "fruit_type": {
+          "value": "capsule",
+          "source": "https://plant-directory.ifas.ufl.edu/plant-directory/iris-pseudacorus/"
+        },
+        "fruit_length_cm": {
+          "value": [
+            4,
+            8
+          ],
+          "source": "https://plant-directory.ifas.ufl.edu/plant-directory/iris-pseudacorus/"
+        },
+        "exceptional_colony_width_m": {
+          "value": 6.096,
+          "source": "https://www.oregon.gov/oda/Documents/Publications/Weeds/YellowFlagIrisProfile.pdf#page=1"
+        }
+      }
+    },
+    {
+      "scientific_name": "Iris sibirica",
+      "fields": {
+        "taxonomic_author": {
+          "value": "L.",
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "underground_structure": {
+          "value": "rhizome",
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "stem_height_cm": {
+          "value": [
+            50,
+            120
+          ],
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "stem_structure": {
+          "value": "hollow",
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "stem_branching": {
+          "value": "frequent",
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "stem_cross_section": {
+          "value": "somewhat compressed",
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "basal_leaf_length_cm": {
+          "value": [
+            25,
+            80
+          ],
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "basal_leaf_width_mm": {
+          "value": [
+            4,
+            10
+          ],
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "leaf_color": {
+          "value": "green",
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "flowers_per_plant": {
+          "value": {
+            "min": 1,
+            "typical_max": 3,
+            "rare_max": 5
+          },
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "natural_flower_colors": {
+          "value": [
+            "blue",
+            "violet-blue",
+            "rarely white"
+          ],
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "flower_diameter_cm": {
+          "value": [
+            5,
+            7
+          ],
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "pedicel_length_max_cm": {
+          "value": 10,
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "spathe_length_cm": {
+          "value": [
+            2.5,
+            5
+          ],
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "spathe_color_at_flowering": {
+          "value": "brown",
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "perianth_tube_length_mm": {
+          "value": [
+            4,
+            7
+          ],
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "sepal_length_cm": {
+          "value": [
+            3,
+            7
+          ],
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "petal_length_cm": {
+          "value": [
+            2.5,
+            6
+          ],
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "petal_width_cm": {
+          "value": [
+            1.2,
+            2
+          ],
+          "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A439087-1/general-information"
+        },
+        "common_names": {
+          "value": [
+            "Siberian iris",
+            "Siberian flag"
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-sibirica/common-name/siberian-iris/"
+        },
+        "family": {
+          "value": "Iridaceae",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-sibirica/common-name/siberian-iris/"
+        },
+        "life_cycle": {
+          "value": "herbaceous perennial",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-sibirica/common-name/siberian-iris/"
+        },
+        "foliage_persistence": {
+          "value": "deciduous",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-sibirica/common-name/siberian-iris/"
+        },
+        "cultivated_spread_cm": {
+          "value": [
+            76.2,
+            91.44
+          ],
+          "source": "https://plants.ces.ncsu.edu/plants/iris-sibirica/common-name/siberian-iris/"
+        },
+        "leaf_shape": {
+          "value": "linear",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-sibirica/common-name/siberian-iris/"
+        },
+        "leaf_arrangement": {
+          "value": "alternate, predominantly basal",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-sibirica/common-name/siberian-iris/"
+        },
+        "leaf_margin": {
+          "value": "entire",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-sibirica/common-name/siberian-iris/"
+        },
+        "leaf_hairs_present": {
+          "value": false,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-sibirica/common-name/siberian-iris/"
+        },
+        "fruit_type": {
+          "value": "capsule",
+          "source": "https://plants.ces.ncsu.edu/plants/iris-sibirica/common-name/siberian-iris/"
+        },
+        "established_drought_tolerance": {
+          "value": true,
+          "source": "https://plants.ces.ncsu.edu/plants/iris-sibirica/common-name/siberian-iris/"
+        },
+        "growth_habit": {
+          "value": "vase-shaped clumps",
+          "source": "https://hgic.clemson.edu/factsheet/rain-garden-plants-iris-sibirica/"
+        },
+        "root_type": {
+          "value": "fibrous",
+          "source": "https://hgic.clemson.edu/factsheet/rain-garden-plants-iris-sibirica/"
+        },
+        "flower_beard_present": {
+          "value": false,
+          "source": "https://hgic.clemson.edu/factsheet/rain-garden-plants-iris-sibirica/"
+        },
+        "preferred_soil_ph": {
+          "value": [
+            5.5,
+            6.5
+          ],
+          "source": "https://hgic.clemson.edu/factsheet/rain-garden-plants-iris-sibirica/"
+        },
+        "growth_rate_dry_soil": {
+          "value": "slow",
+          "source": "https://hgic.clemson.edu/factsheet/rain-garden-plants-iris-sibirica/"
+        },
+        "growth_rate_adequate_moisture": {
+          "value": "moderate",
+          "source": "https://hgic.clemson.edu/factsheet/rain-garden-plants-iris-sibirica/"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6
+          ],
+          "source": "https://extension.illinois.edu/flowers/siberian-iris"
+        },
+        "preferred_light": {
+          "value": [
+            "full sun",
+            "partial shade"
+          ],
+          "source": "https://extension.illinois.edu/flowers/siberian-iris"
+        },
+        "soil_moisture": {
+          "value": "moist, tolerates wet sites",
+          "source": "https://extension.illinois.edu/flowers/siberian-iris"
+        },
+        "usda_hardiness": {
+          "value": [
+            3,
+            9
+          ],
+          "source": "https://extension.illinois.edu/flowers/siberian-iris"
+        }
+      }
+    }
+  ],
+  "missing_prior_batches": [
+    {
+      "scientific_name": "Iris laevigata",
+      "reported_field_count": 16,
+      "status": "full prior payload not recovered; recover or research again"
+    },
+    {
+      "scientific_name": "Iris hexagona",
+      "reported_field_count": 24,
+      "status": "full prior payload not recovered; recover or research again"
+    },
+    {
+      "scientific_name": "Iris spuria",
+      "reported_field_count": 26,
+      "status": "full prior payload not recovered; recover or research again"
+    },
+    {
+      "scientific_name": "Iris graminea",
+      "reported_field_count": 25,
+      "status": "full prior payload not recovered; recover or research again"
+    },
+    {
+      "scientific_name": "Iris unguicularis",
+      "reported_field_count": 30,
+      "status": "full prior payload not recovered; recover or research again"
+    },
+    {
+      "scientific_name": "Iris tridentata",
+      "reported_field_count": 32,
+      "status": "full prior payload not recovered; recover or research again"
+    },
+    {
+      "scientific_name": "Iris prismatica",
+      "reported_field_count": 32,
+      "status": "full prior payload not recovered; recover or research again"
+    },
+    {
+      "scientific_name": "Iris setosa",
+      "reported_field_count": 25,
+      "status": "full prior payload not recovered; recover or research again"
+    },
+    {
+      "scientific_name": "Iris hookeri",
+      "reported_field_count": 34,
+      "status": "full prior payload not recovered; recover or research again"
+    },
+    {
+      "scientific_name": "Iris tenuis",
+      "reported_field_count": 36,
+      "status": "full prior payload not recovered; recover or research again"
+    },
+    {
+      "scientific_name": "Iris tenuissima",
+      "reported_field_count": 35,
+      "status": "full prior payload not recovered; recover or research again"
+    },
+    {
+      "scientific_name": "Iris verna",
+      "reported_field_count": 40,
+      "status": "full prior payload not recovered; recover or research again"
+    }
+  ]
+}

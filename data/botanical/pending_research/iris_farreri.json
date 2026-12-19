@@ -1,0 +1,266 @@
+{
+  "scientific_name": "Iris farreri",
+  "research_date": "2026-12-16",
+  "registry_status": "unmatched",
+  "modeled_values": false,
+  "fields": [
+    {
+      "field": "common_name_zh",
+      "value": "多斑鸢尾",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438584-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "taxonomic_author",
+      "value": "Dykes",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438584-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "publication_year",
+      "value": 1915,
+      "unit": "year",
+      "source": "https://powo.science.kew.org/taxon/438584-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "taxonomic_status",
+      "value": "accepted",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438584-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "native_range",
+      "value": "China",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438584-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "growth_habit",
+      "value": "Rhizomatous geophyte",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438584-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "biome",
+      "value": "Subalpine or subarctic",
+      "unit": null,
+      "source": "https://powo.science.kew.org/taxon/438584-1",
+      "verification": "source_checked"
+    },
+    {
+      "field": "clumping_habit",
+      "value": "Dense tufts",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "rhizome_structure",
+      "value": "Woody, irregularly swollen",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Narrow sword-shaped to linear",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_color",
+      "value": "Gray-green",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_length",
+      "value": [
+        17,
+        70
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_width",
+      "value": [
+        2,
+        8
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "leaf_midrib_present",
+      "value": false,
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_stem_height",
+      "value": [
+        10,
+        40
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "stem_leaf_count",
+      "value": [
+        1,
+        2
+      ],
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "spathe_count",
+      "value": 3,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowers_per_spathe_group",
+      "value": 2,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_color",
+      "value": "Whitish and violet",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_form",
+      "value": "Flattened, both whorls spreading",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        7.5,
+        9
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "perianth_tube_length_approx",
+      "value": 3,
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "flowering_months_china",
+      "value": [
+        6,
+        7,
+        8
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "fruiting_months_china",
+      "value": [
+        7,
+        8,
+        9
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_shape",
+      "value": "Cylindrical with beaked tip",
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_length",
+      "value": [
+        3.5,
+        7
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "capsule_width_approx",
+      "value": 1.6,
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "natural_habitat",
+      "value": [
+        "Open spruce woodland",
+        "Meadows",
+        "Sunny banks",
+        "Moist river margins"
+      ],
+      "unit": null,
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    },
+    {
+      "field": "natural_elevation",
+      "value": [
+        2500,
+        3700
+      ],
+      "unit": "m",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=240001317",
+      "verification": "source_checked"
+    }
+  ],
+  "scientific_synonyms": {
+    "source": "https://powo.science.kew.org/taxon/438584-1",
+    "values": [
+      "Cryptobasis farreri",
+      "Iris maximowiczii",
+      "Iris polysticta",
+      "Iris songarica var. gracilis"
+    ]
+  },
+  "review_flags": [
+    "Do not equate flowering stem height with mature plant height.",
+    "Habitat is not a cultivation prescription.",
+    "Distinguish from Iris songarica by spreading rather than ascending outer perianth segments."
+  ]
+}

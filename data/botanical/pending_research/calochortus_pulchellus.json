@@ -1,0 +1,382 @@
+{
+  "Calochortus pulchellus": {
+    "researched_on": "2026-12-19",
+    "integration_status": "pending_registry_match",
+    "modeled_values": [],
+    "observations": [
+      {
+        "field": "scientific_name",
+        "value": "Calochortus pulchellus (Benth.) Alph.Wood",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/30196688-2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "common_name",
+        "value": "Mount Diablo fairy-lantern",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPU2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "synonyms",
+        "value": [
+          "Cyclobothra pulchella Benth."
+        ],
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/30196688-2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "additional_reported_synonym",
+        "value": "Calochortus rhodothecus Clokey",
+        "source_urls": [
+          "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42867",
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPU2",
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42657-2"
+        ],
+        "verification": "conflicting_taxonomic_sources",
+        "scope": "ITIS and Wildflower Center report this synonym, but Kew assigns the same name to Calochortus nuttallii; do not automatically match."
+      },
+      {
+        "field": "family",
+        "value": "Liliaceae",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/30196688-2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "habit",
+        "value": "bulb-forming perennial herb",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/30196688-2",
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPU2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "wild_stem_height",
+        "value": {
+          "min": 10,
+          "max": 30
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "branching",
+        "value": "generally branches above the stem base",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "leaf_arrangement",
+        "value": "basal leaf retained during flowering",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "leaf_shape",
+        "value": "flat, lance-shaped, narrowing toward base",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "basal_leaf_length",
+        "value": {
+          "min": 10,
+          "max": 40
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "leaf_color",
+        "value": "green, without waxy bloom",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "leaf_complexity",
+        "value": "simple",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPU2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_color",
+        "value": "soft yellow",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491",
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPU2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_form",
+        "value": "pendulous, rounded lantern with closed upper end of perianth",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_count",
+        "value": {
+          "min": 1,
+          "max": 5
+        },
+        "unit": "flowers per inflorescence",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "sepal_color",
+        "value": "yellow-green",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "sepal_length",
+        "value": {
+          "min": 2,
+          "max": 3
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "sepal_shape",
+        "value": "ovate to lanceolate with pointed tip",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "petal_length",
+        "value": {
+          "min": 3,
+          "max": 5
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "petal_shape",
+        "value": "lance-shaped with blunt tip",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "petal_texture",
+        "value": "short stout marginal hairs, inner face mostly smooth",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "nectary_form",
+        "value": "strongly recessed with fine long hairs on distal edge",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flowering_season",
+        "value": "April–June",
+        "source_urls": [
+          "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+pulchellus"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "alternate_flowering_season",
+        "value": "May–July",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPU2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "fruit_form",
+        "value": "pendulous, winged, elongated elliptical capsule",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "fruit_length",
+        "value": {
+          "min": 2,
+          "max": 4
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "seed_color",
+        "value": "dark brown",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "seed_shape",
+        "value": "irregular",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "light",
+        "value": "sun to partial shade",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPU2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "water_use",
+        "value": "medium (qualitative)",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPU2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "soil_moisture",
+        "value": "dry",
+        "source_urls": [
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPU2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "natural_substrate",
+        "value": "frequently serpentine",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "natural_habitat",
+        "value": [
+          "chaparral",
+          "woodland including riparian areas",
+          "foothill grassland"
+        ],
+        "source_urls": [
+          "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+pulchellus"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "native_elevation",
+        "value": {
+          "min": 30,
+          "max": 840
+        },
+        "unit": "m",
+        "source_urls": [
+          "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+pulchellus"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "regional_elevation",
+        "value": {
+          "min": 200,
+          "max": 800
+        },
+        "unit": "m",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "native_range",
+        "value": "California, concentrated around Mount Diablo",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/30196688-2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "chromosome_count",
+        "value": 20,
+        "unit": "2n",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101491"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "conservation_rank",
+        "value": "California Rare Plant Rank 1B.2",
+        "source_urls": [
+          "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+pulchellus"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "conservation_threat",
+        "value": "horticultural collection is among documented threats",
+        "source_urls": [
+          "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+pulchellus"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "excluded_infraspecific_name",
+        "value": "Calochortus pulchellus var. parviflorus Regel",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1"
+        ],
+        "verification": "source_verified",
+        "scope": "Kew treats this as Calochortus monophyllus; not a duplicate of the species Calochortus pulchellus."
+      }
+    ]
+  }
+}

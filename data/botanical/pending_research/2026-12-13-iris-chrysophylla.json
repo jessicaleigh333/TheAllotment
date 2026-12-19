@@ -1,0 +1,407 @@
+{
+  "scientific_name": "Iris chrysophylla",
+  "date": "2026-12-13",
+  "integration_status": "archived_unmatched",
+  "canonical_id": null,
+  "modeled_values": {},
+  "fields": {
+    "rhizome_habit": {
+      "value": "compact",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "rhizome_color": {
+      "value": "dark brown",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "rhizome_diameter": {
+      "value": [
+        5,
+        6
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "root_type": {
+      "value": "fibrous",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "root_abundance": {
+      "value": "few",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "stem_branching": {
+      "value": "unbranched",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "stem_structure": {
+      "value": "solid",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "stem_height": {
+      "value": [
+        2.5,
+        20
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "basal_leaf_length": {
+      "value": [
+        25,
+        50
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "basal_leaf_width": {
+      "value": [
+        3,
+        5
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "basal_leaf_shape": {
+      "value": "linear",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "leaf_tip": {
+      "value": "acute",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "leaf_color": {
+      "value": "light green",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "leaf_base_color": {
+      "value": [
+        "pink",
+        "red"
+      ],
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "leaf_surface": {
+      "value": "slightly glaucous",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "stem_leaf_count": {
+      "value": [
+        1,
+        3
+      ],
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "stem_leaf_arrangement": {
+      "value": "overlapping",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "stem_leaf_form": {
+      "value": "inflated bract-like",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "typical_flowers_per_inflorescence": {
+      "value": 2,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "spathe_length": {
+      "value": [
+        5,
+        10
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "spathe_width": {
+      "value": [
+        3,
+        7
+      ],
+      "unit": "mm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "flower_color": {
+      "value": [
+        "cream",
+        "pale yellow"
+      ],
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "flower_vein_color": {
+      "value": [
+        "yellow",
+        "lavender"
+      ],
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "floral_tube_length": {
+      "value": [
+        4.5,
+        12
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "sepal_shape": {
+      "value": "oblanceolate",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "sepal_length": {
+      "value": [
+        4.6,
+        7
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "sepal_width": {
+      "value": [
+        1,
+        2
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "petal_shape": {
+      "value": "lanceolate",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "petal_length": {
+      "value": [
+        3,
+        5.5
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "petal_width": {
+      "value": [
+        0.6,
+        1.2
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "petal_tip": {
+      "value": "notched",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "ovary_length": {
+      "value": [
+        1,
+        1.8
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "style_length": {
+      "value": [
+        2,
+        3
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "style_crest_length": {
+      "value": [
+        1.5,
+        2
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "pedicel_length_when_present": {
+      "value": [
+        0.5,
+        1
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "fruit_type": {
+      "value": "capsule",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "fruit_shape": {
+      "value": "oblong, pointed beak",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "fruit_length": {
+      "value": [
+        2,
+        3
+      ],
+      "unit": "cm",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "seed_color": {
+      "value": "buff",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "seed_shape": {
+      "value": "slightly flattened",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "chromosome_count": {
+      "value": 40,
+      "unit": "count",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "flowering_months": {
+      "value": [
+        4,
+        5,
+        6
+      ],
+      "unit": "month",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "habitat": {
+      "value": "open conifer woodland",
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "documented_hybrid_partners": {
+      "value": [
+        "Iris bracteata",
+        "Iris douglasiana",
+        "Iris innominata",
+        "Iris macrosiphon",
+        "Iris purdyi",
+        "Iris tenax",
+        "Iris tenuissima"
+      ],
+      "source": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101697",
+      "verification": "source_supported"
+    },
+    "taxonomic_author": {
+      "value": "Howell",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130037-2",
+      "verification": "source_supported"
+    },
+    "publication_year": {
+      "value": 1902,
+      "unit": "year",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130037-2",
+      "verification": "source_supported"
+    },
+    "taxonomic_status": {
+      "value": "accepted",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130037-2",
+      "verification": "source_supported"
+    },
+    "growth_form": {
+      "value": "rhizomatous geophyte",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130037-2",
+      "verification": "source_supported"
+    },
+    "native_range": {
+      "value": "southern Oregon to northern California",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130037-2",
+      "verification": "source_supported"
+    },
+    "biome": {
+      "value": "temperate",
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130037-2",
+      "verification": "source_supported"
+    },
+    "synonyms": {
+      "value": [
+        "Iris tenax subsp. chrysophylla",
+        "Limniris chrysophylla"
+      ],
+      "source": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A130037-2",
+      "verification": "source_supported"
+    },
+    "common_name": {
+      "value": "yellow-leaf iris",
+      "source": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=20276",
+      "verification": "source_supported"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "source": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=20276",
+      "verification": "source_supported"
+    },
+    "subgenus": {
+      "value": "Limniris",
+      "source": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=20276",
+      "verification": "source_supported"
+    },
+    "tribe": {
+      "value": "Irideae",
+      "source": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=20276",
+      "verification": "source_supported"
+    },
+    "regional_plant_height": {
+      "value": [
+        5,
+        30
+      ],
+      "unit": "cm",
+      "source": "https://www.pnwherbaria.org/florapnw/treatmentpdfs/Iris_FloraPNW_Revised.pdf#page=1",
+      "verification": "source_supported"
+    },
+    "regional_floral_tube_length": {
+      "value": [
+        4,
+        9
+      ],
+      "unit": "cm",
+      "source": "https://www.pnwherbaria.org/florapnw/treatmentpdfs/Iris_FloraPNW_Revised.pdf#page=1",
+      "verification": "source_supported"
+    },
+    "regional_habitat_trees": {
+      "value": [
+        "ponderosa pine",
+        "Douglas fir"
+      ],
+      "source": "https://www.pnwherbaria.org/florapnw/treatmentpdfs/Iris_FloraPNW_Revised.pdf#page=1",
+      "verification": "source_supported"
+    }
+  },
+  "notes": "Both registry and expansion file searched for scientific and common name; no match. Regional measurements retained separately. No horticultural spread, water or soil values established."
+}

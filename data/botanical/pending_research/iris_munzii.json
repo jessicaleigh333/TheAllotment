@@ -1,0 +1,243 @@
+{
+  "scientific_name": "Iris munzii",
+  "research_date": "2026-12-17",
+  "integration_status": "pending_registry_match",
+  "fields": {
+    "scientific_name": {
+      "value": "Iris munzii R.C.Foster",
+      "source_url": "https://powo.science.kew.org/taxon/130111-2",
+      "verification": "verified_source"
+    },
+    "common_name": {
+      "value": "Munz's iris",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "source_url": "https://powo.science.kew.org/taxon/130111-2",
+      "verification": "verified_source"
+    },
+    "synonyms": {
+      "value": [
+        "Limniris munzii (R.C.Foster) Rodion."
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/130111-2",
+      "verification": "verified_source"
+    },
+    "habit": {
+      "value": "rhizomatous geophyte",
+      "source_url": "https://powo.science.kew.org/taxon/130111-2",
+      "verification": "verified_source"
+    },
+    "native_range": {
+      "value": "Central California",
+      "source_url": "https://powo.science.kew.org/taxon/130111-2",
+      "verification": "verified_source"
+    },
+    "habitat_locality": {
+      "value": "Tulare County, California",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "flowering_stem_height": {
+      "value": {
+        "min": 60,
+        "max": 70
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source",
+      "note": "Converted from 6–7 dm; not total mature height."
+    },
+    "stem_branching": {
+      "value": "unbranched",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "rhizome_branching": {
+      "value": "freely branching; large clumps",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "rhizome_diameter": {
+      "value": {
+        "min": 10,
+        "max": 12
+      },
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "root_type": {
+      "value": "fibrous",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 60,
+        "max": 70
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "basal_leaf_width": {
+      "value": {
+        "min": 15,
+        "max": 20
+      },
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "leaf_arrangement": {
+      "value": "persistent basal leaves; 1–2 spreading stem leaves",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "leaf_color": {
+      "value": "gray-green with waxy bloom; green at base",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "stem_leaf_count": {
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "flowers_per_inflorescence": {
+      "value": {
+        "min": 3,
+        "max": 4
+      },
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source",
+      "note": "Typically 3, occasionally 4."
+    },
+    "flower_color": {
+      "value": "pale powder blue to violet, often darker veins",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "flower_form": {
+      "value": "often ruffled perianth with funnel-shaped floral tube; broad sepals and oblong to spoon-shaped petals",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "floral_tube_length": {
+      "value": {
+        "min": 7,
+        "max": 10
+      },
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 6.2,
+        "max": 9
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "sepal_width": {
+      "value": {
+        "min": 1.8,
+        "max": 3.7
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "petal_length": {
+      "value": {
+        "min": 5,
+        "max": 9.5
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "petal_width": {
+      "value": {
+        "min": 1.2,
+        "max": 2.1
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "flowering_months": {
+      "value": [
+        4,
+        5
+      ],
+      "unit": "month_of_year",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "fruit_form": {
+      "value": "elongated capsule, round in section, abruptly tapered ends",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "fruit_length_max": {
+      "value": 5,
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "seed_color": {
+      "value": "brown",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "seed_shape": {
+      "value": "D-shaped or irregular, deeply wrinkled",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source"
+    },
+    "light_habitat": {
+      "value": "partial shade",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_habitat"
+    },
+    "water_habitat": {
+      "value": "stream banks and damp slopes",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_habitat",
+      "note": "Not an irrigation target."
+    },
+    "chromosome_count": {
+      "value": 40,
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source",
+      "note": "Somatic count 2n."
+    },
+    "documented_horticultural_hybrid_partners": {
+      "value": [
+        "Iris bracteata",
+        "Iris douglasiana",
+        "Iris hartwegii",
+        "Iris innominata",
+        "Iris macrosiphon"
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101711",
+      "verification": "verified_source",
+      "note": "Cultivated crosses; flora reports no known natural hybrids."
+    }
+  },
+  "notes": [
+    "No modeled values. Total mature height, mature spread, leaf shape, soil and cultivation targets omitted because not established in selected sources. Habitat observations are not cultivation prescriptions."
+  ]
+}

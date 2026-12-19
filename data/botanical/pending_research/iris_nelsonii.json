@@ -1,0 +1,283 @@
+{
+  "scientific_name": "Iris × nelsonii",
+  "scientific_name_key": "iris_nelsonii",
+  "research_date": "2026-12-17",
+  "status": "pending_integration",
+  "registry_match_status": "unmatched",
+  "modeled_values": {},
+  "candidate_fields": {
+    "scientific_name": {
+      "value": "Iris × nelsonii Randolph",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130112-2"
+      ],
+      "verification": "source_verified"
+    },
+    "alternative_scientific_name": {
+      "value": "Iris nelsonii Randolph",
+      "units": null,
+      "source_urls": [
+        "https://www.ipni.org/n/130112-2"
+      ],
+      "verification": "source_verified"
+    },
+    "synonyms": {
+      "value": [
+        "Iris × vinicolor var. nelsonii",
+        "Limniris × nelsonii",
+        "Phaeiris × nelsonii"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130112-2"
+      ],
+      "verification": "source_verified"
+    },
+    "common_names": {
+      "value": [
+        "Abbeville red iris",
+        "Nelson's iris"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130112-2"
+      ],
+      "verification": "source_verified"
+    },
+    "taxonomic_status": {
+      "value": "Accepted hybrid in Kew; treated as a stabilized homoploid hybrid species in genetic research",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130112-2",
+        "https://pubmed.ncbi.nlm.nih.gov/30139150/"
+      ],
+      "verification": "source_verified"
+    },
+    "hybrid_progenitors": {
+      "value": [
+        "Iris brevicaulis",
+        "Iris fulva",
+        "Iris hexagona"
+      ],
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130112-2",
+        "https://pubmed.ncbi.nlm.nih.gov/30139150/"
+      ],
+      "verification": "source_verified"
+    },
+    "habit": {
+      "value": "Upright perennial herb; rhizomatous geophyte",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130112-2",
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    },
+    "vegetative_spread": {
+      "value": "Clonal expansion by rhizomes",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    },
+    "flowering_stem_height": {
+      "value": {
+        "min": 70,
+        "max": 110
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified",
+      "context": "Wild botanical description, not mature garden height"
+    },
+    "stem_orientation": {
+      "value": "Erect",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_length": {
+      "value": {
+        "min": 80,
+        "max": 90
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_width": {
+      "value": {
+        "min": 1,
+        "max": 3
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_shape": {
+      "value": "Narrow elongated blade with pointed tip",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_color": {
+      "value": "Green, developing a waxy glaucous appearance",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    },
+    "leaf_orientation": {
+      "value": "Upright to drooping",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    },
+    "flower_color": {
+      "value": "Predominantly vivid red; yellow rare",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+        "https://warcapps.usgs.gov/PlantID/Species/Details/1883"
+      ],
+      "verification": "source_verified"
+    },
+    "flower_form": {
+      "value": "Large pendant flowers",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    },
+    "flowering_months": {
+      "value": [
+        4,
+        5
+      ],
+      "units": "month number",
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified",
+      "context": "Louisiana"
+    },
+    "fruit_type": {
+      "value": "Capsule narrowed at both tips",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    },
+    "native_range": {
+      "value": "Louisiana, southeastern United States",
+      "units": null,
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/130112-2"
+      ],
+      "verification": "source_verified"
+    },
+    "natural_light": {
+      "value": "Shaded swamp understory",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+        "https://www.nature.com/articles/hdy201262"
+      ],
+      "verification": "source_verified"
+    },
+    "natural_moisture": {
+      "value": "Freshwater wetland habitat",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+        "https://warcapps.usgs.gov/PlantID/Species/Details/1883"
+      ],
+      "verification": "source_verified"
+    },
+    "habitat": {
+      "value": "Cypress-tupelo swamp, wooded waterway margins, freshwater marsh",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+        "https://warcapps.usgs.gov/PlantID/Species/Details/1883"
+      ],
+      "verification": "source_verified"
+    },
+    "wetland_classifications": {
+      "value": [
+        {
+          "value": "FACW",
+          "source_url": "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+        },
+        {
+          "value": "OBL",
+          "source_url": "https://warcapps.usgs.gov/PlantID/Species/Details/1883"
+        }
+      ],
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1",
+        "https://warcapps.usgs.gov/PlantID/Species/Details/1883"
+      ],
+      "verification": "source_verified",
+      "context": "Conflicting source classifications; do not collapse into a single rating"
+    },
+    "primary_flower_visitors": {
+      "value": "Ruby-throated hummingbirds",
+      "units": null,
+      "source_urls": [
+        "https://www.nature.com/articles/hdy201262"
+      ],
+      "verification": "source_verified"
+    },
+    "conservation_threats": {
+      "value": "Habitat conversion, altered hydrology, loss of riparian forest and collection from wild",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    },
+    "conservation_guidance": {
+      "value": "Avoid wild collection; conserve swamp habitat",
+      "units": null,
+      "source_urls": [
+        "https://sustainability.louisiana.edu/sites/sustainability/files/abbeville_red_nelsons_iris_fact_sheet.pdf#page=1"
+      ],
+      "verification": "source_verified"
+    }
+  },
+  "notes": [
+    "Kew uses the multiplication sign for the accepted hybrid name; search both spellings and synonym genera before assigning an ID.",
+    "No numerical cultivation or simulation coefficients inferred.",
+    "Agency fact sheet text retrieved; screenshot request redirected to university home page, so visual verification unavailable.",
+    "Research only; no shop or gameplay authorization."
+  ]
+}

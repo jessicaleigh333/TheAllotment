@@ -1,0 +1,298 @@
+{
+  "scientific_name": "Calochortus leichtlinii",
+  "research_date": "2026-12-18",
+  "status": "pending_integration",
+  "registry_match": "unmatched",
+  "fields": {
+    "scientific_name": {
+      "value": "Calochortus leichtlinii",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+      "verification": "verified_source"
+    },
+    "authority": {
+      "value": "Hook.f.",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+      "verification": "verified_source"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+      "verification": "verified_source"
+    },
+    "common_names": {
+      "value": [
+        "Leichtlin's mariposa lily",
+        "smokey mariposa"
+      ],
+      "source_url": "https://itis.gov/servlet/SingleRpt/SingleRpt%3Bjsessionid%3D4101EF7AAD342DA010DC5D7D828493AA?search_topic=TSN&search_value=42854",
+      "verification": "verified_source"
+    },
+    "synonyms": {
+      "value": [
+        "Calochortus nuttallii var. leichtlinii",
+        "Mariposa leichtlinii",
+        "Calochortus nuttallii var. subalpinus"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+      "verification": "verified_source"
+    },
+    "habit": {
+      "value": "Bulbous perennial geophyte",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+      "verification": "verified_source"
+    },
+    "native_range": {
+      "value": [
+        "California",
+        "Nevada",
+        "Oregon"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532422-1",
+      "verification": "verified_source"
+    },
+    "wild_stem_height": {
+      "value": {
+        "min": 20,
+        "max": 60
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "branching": {
+      "value": "Unbranched",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "bulb_coat": {
+      "value": "Thin membranous tunic",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "leaf_arrangement": {
+      "value": "Basal leaf documented",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "leaf_shape": {
+      "value": "Linear",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 10,
+        "max": 15
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "leaf_phenology": {
+      "value": "Basal leaf withers",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "inflorescence": {
+      "value": "Approximately umbel-shaped",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "flowers_per_inflorescence": {
+      "value": {
+        "min": 1,
+        "max": 5
+      },
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "bract_arrangement": {
+      "value": "Paired",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "flower_orientation": {
+      "value": "Upright",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "flower_form": {
+      "value": "Open bell",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "flower_color": {
+      "value": "White through smoky blue; pink tint possible",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "petal_marking": {
+      "value": "Dark red or black spot beyond nectar gland",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "petal_shape": {
+      "value": "Wedge-shaped to reverse-egg-shaped, rounded tip",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "petal_length": {
+      "value": {
+        "min": 1,
+        "max": 4
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "petal_hairs": {
+      "value": "Sparse short hairs near nectar gland",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "nectar_gland": {
+      "value": "Shallow oval depression with densely packed short hairs",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "sepal_shape": {
+      "value": "Lance-shaped to ovate",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "filament_length": {
+      "value": 5,
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "anther_length": {
+      "value": {
+        "min": 5,
+        "max": 7
+      },
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "flowering_season": {
+      "value": "Late spring through late summer",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "fruit_type": {
+      "value": "Capsule",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "fruit_shape": {
+      "value": "Upright, narrow and tapering",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 3,
+        "max": 6
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "seed_color": {
+      "value": "Pale beige",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "seed_shape": {
+      "value": "Flattened with inflated profile",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "habitat": {
+      "value": "Gravelly openings, montane conifer woodland and open chaparral",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "native_elevation": {
+      "value": {
+        "min": 1300,
+        "max": 4000
+      },
+      "unit": "m",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101475",
+      "verification": "verified_source"
+    },
+    "mature_cultivated_height": {
+      "value": {
+        "max": 2
+      },
+      "unit": "ft",
+      "source_url": "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24",
+      "verification": "verified_source",
+      "scope": "UC ANR regional cultivation guidance"
+    },
+    "light": {
+      "value": "Full sun",
+      "source_url": "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24",
+      "verification": "verified_source",
+      "scope": "UC ANR regional cultivation guidance"
+    },
+    "soil": {
+      "value": "Sandy, freely draining",
+      "source_url": "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24",
+      "verification": "verified_source",
+      "scope": "UC ANR regional cultivation guidance"
+    },
+    "water": {
+      "value": "Stop irrigation after foliage dies; restart in autumn",
+      "source_url": "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24",
+      "verification": "verified_source",
+      "scope": "UC ANR regional cultivation guidance"
+    },
+    "natural_moisture_seasonality": {
+      "value": "Moist winters and dry summers",
+      "source_url": "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24",
+      "verification": "verified_source",
+      "scope": "UC ANR regional cultivation guidance"
+    },
+    "bulb_planting_depth": {
+      "value": {
+        "min": 3,
+        "max": 4
+      },
+      "unit": "in",
+      "source_url": "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24",
+      "verification": "verified_source",
+      "scope": "UC ANR regional cultivation guidance"
+    },
+    "bulb_spacing": {
+      "value": 6,
+      "unit": "in",
+      "source_url": "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24",
+      "verification": "verified_source",
+      "scope": "UC ANR regional cultivation guidance"
+    },
+    "planting_season": {
+      "value": "Autumn",
+      "source_url": "https://ucanr.edu/sites/default/files/2015-06/215789.pdf#page=24",
+      "verification": "verified_source",
+      "scope": "UC ANR regional cultivation guidance"
+    }
+  },
+  "notes": [
+    "Wild stem height is not mature spread. Planting spacing is not spread.",
+    "UC ANR guide also gives generalized flower colors and a narrower flowering season; prefer species-specific FNA morphology.",
+    "No modeled values. Quantitative irrigation, mature spread and pH omitted."
+  ]
+}

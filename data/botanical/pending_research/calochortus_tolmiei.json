@@ -1,0 +1,364 @@
+{
+  "Calochortus tolmiei": {
+    "scientific_name": "Calochortus tolmiei",
+    "research_date": "2026-12-19",
+    "integration_status": "pending_registry_match",
+    "observations": [
+      {
+        "field": "scientific_name",
+        "value": "Calochortus tolmiei Hook. & Arn.",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532475-1"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "common_names",
+        "value": [
+          "Tolmie's mariposa lily",
+          "cat's-ears",
+          "Tolmie star-tulip"
+        ],
+        "sources": [
+          "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.157251/Calochortus_tolmiei"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "common_name_usda",
+        "value": "Tolmie star-tulip",
+        "sources": [
+          "https://plants.sc.egov.usda.gov/classification/28307"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "family",
+        "value": "Liliaceae",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532475-1"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "habit",
+        "value": "bulbous perennial",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532475-1",
+          "https://www.bentonswcd.org/mariposa-tulip-calochortus-tolmiei"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "wild_stem_height",
+        "value": {
+          "min": 10,
+          "max": 40
+        },
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "mature_height_regional",
+        "value": {
+          "min": 4,
+          "max": 14
+        },
+        "unit": "in",
+        "sources": [
+          "https://www.bentonswcd.org/mariposa-tulip-calochortus-tolmiei"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "branching",
+        "value": "generally branched, slender stems",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "leaf_arrangement",
+        "value": "persistent basal leaf; reduced stem leaves resembling bracts",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "basal_leaf_length",
+        "value": {
+          "min": 10,
+          "max": 40
+        },
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "leaf_shape",
+        "value": "flat lanceolate blade narrowing toward base",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "inflorescence",
+        "value": "roughly umbel-like, one to several blooms",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_orientation",
+        "value": "upright or outward-facing",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_form",
+        "value": "open bell",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_color",
+        "value": [
+          "white",
+          "pinkish",
+          "purplish"
+        ],
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "petal_shape",
+        "value": "obovate",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "petal_length",
+        "value": {
+          "min": 12,
+          "max": 25
+        },
+        "unit": "mm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "petal_surface",
+        "value": "dense hairs on inner face; fringed edges",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "nectar_gland",
+        "value": "fringed membrane on basal side; short hairs on distal side",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "sepal_length",
+        "value": {
+          "min": 10,
+          "max": 15
+        },
+        "unit": "mm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flowering_season",
+        "value": "mid-spring to mid-summer",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flowering_months_regional",
+        "value": {
+          "start": 3,
+          "end": 7
+        },
+        "unit": "month",
+        "sources": [
+          "https://www.bentonswcd.org/mariposa-tulip-calochortus-tolmiei"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "fruit_form",
+        "value": "pendent elliptic capsule with three wings",
+        "sources": [
+          "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+tolmiei"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "fruit_length",
+        "value": {
+          "min": 2,
+          "max": 3
+        },
+        "unit": "cm",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "seed_shape",
+        "value": "irregular",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "seed_color",
+        "value": "deep purple, aging to dark brown",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "light_regional",
+        "value": [
+          "full sun",
+          "partial shade",
+          "shade"
+        ],
+        "sources": [
+          "https://www.bentonswcd.org/mariposa-tulip-calochortus-tolmiei"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "soil",
+        "value": "sandy preferred; good drainage",
+        "sources": [
+          "https://www.bentonswcd.org/mariposa-tulip-calochortus-tolmiei"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "native_soil_moisture",
+        "value": "often dry and shallow",
+        "sources": [
+          "https://www.bentonswcd.org/mariposa-tulip-calochortus-tolmiei"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "native_habitat",
+        "value": [
+          "open grassy slopes",
+          "woodlands"
+        ],
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "native_elevation",
+        "value": {
+          "min": 0,
+          "max": 2000
+        },
+        "unit": "m",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "chromosome_count",
+        "value": 20,
+        "unit": "2n",
+        "sources": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "synonyms",
+        "value": [
+          "Calochortus elegans Baker (illegitimate later homonym; not Pursh)",
+          "Calochortus elegans var. lobbii Baker",
+          "Calochortus galei Peck",
+          "Calochortus glaucus Regel",
+          "Calochortus maweanus var. major Purdy",
+          "Calochortus maweanus var. roseus Purdy",
+          "Calochortus purdyi Mast."
+        ],
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532475-1"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "additional_name_candidates",
+        "value": [
+          "Calochortus caeruleus var. maweanus",
+          "Calochortus purdyi Eastw."
+        ],
+        "sources": [
+          "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+tolmiei"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "regional_distribution_note",
+        "value": "Kew lists Washington as extinct; Burke checklist regards historical Seattle specimens as cultivated in origin; do not automatically treat Washington as extant native range.",
+        "sources": [
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532475-1",
+          "https://burkeherbarium.org/pnwflora/checklist.php?ID=130199&Taxon=Calochortus+tolmiei"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "taxonomic_conflict",
+        "value": "ITIS assigns C. coeruleus var. maweanus to C. tolmiei, while Kew assigns that variety and C. maweanus (species rank) to C. coeruleus. Do not automatically match either ambiguous name without authority and rank; C. elegans Pursh is not the illegitimate C. elegans Baker.",
+        "sources": [
+          "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=532820",
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A1120397-2",
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532475-1"
+        ],
+        "verification": "source_verified_conflict"
+      }
+    ],
+    "modeled_values": [],
+    "notes": [
+      "Mature spread, irrigation schedule and seed dimensions not verified; omitted. Regional height and flowering season are separate from flora-wide ranges. Homonym C. elegans Baker must not match C. elegans Pursh. Additional name candidates require taxonomic verification."
+    ]
+  }
+}

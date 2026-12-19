@@ -1,0 +1,204 @@
+{
+  "scientific_name": "Calochortus catalinae",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "candidate_fields": {
+    "scientific_name": {
+      "value": "Calochortus catalinae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532385-1",
+      "verification": "source_supported"
+    },
+    "authority": {
+      "value": "S.Watson",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532385-1",
+      "verification": "source_supported"
+    },
+    "common_name": {
+      "value": "Catalina mariposa lily",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532385-1",
+      "verification": "source_supported"
+    },
+    "synonyms": {
+      "value": [
+        "Mariposa catalinae",
+        "Calochortus lyonii"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532385-1",
+      "verification": "source_supported"
+    },
+    "habit": {
+      "value": "Perennial bulb-forming geophyte",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532385-1",
+      "verification": "source_supported"
+    },
+    "native_range": {
+      "value": "Southwestern California",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532385-1",
+      "verification": "source_supported"
+    },
+    "wild_stem_height": {
+      "value": {
+        "min": 20,
+        "max": 60
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported",
+      "context": "Wild flowering stems, not a mature garden target"
+    },
+    "branching": {
+      "value": "Typically branched near upper end",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 10,
+        "max": 30
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "leaf_shape": {
+      "value": "Linear",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "leaf_position": {
+      "value": "Basal foliage senesces by flowering",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "flower_orientation": {
+      "value": "Upright",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "flower_form": {
+      "value": "Open broad bell",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "petal_color": {
+      "value": "White with lilac tint and dark purple basal mark",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "petal_shape": {
+      "value": "Usually obovate, slightly cupped",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "petal_length": {
+      "value": {
+        "min": 2,
+        "max": 5
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "nectary": {
+      "value": "Oblong, densely covered in branched hairs",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "flowering_season": {
+      "value": "Spring to early summer",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported",
+      "context": "Wild"
+    },
+    "fruit_type": {
+      "value": "Upright narrow oblong capsule, rounded cross-section",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 2,
+        "max": 5
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "seed_appearance": {
+      "value": "Flattened, pale yellow and translucent",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "habitat": {
+      "value": "Open grassy slopes and gaps in shrubland",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "wild_soil": {
+      "value": "Heavy soil",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101460",
+      "verification": "source_supported"
+    },
+    "garden_height": {
+      "value": 2,
+      "unit": "ft",
+      "source_url": "https://store.theodorepayne.org/collections/parkways/products/calochortus-catalinae",
+      "verification": "source_supported",
+      "context": "Cultivator listed size"
+    },
+    "garden_spread": {
+      "value": 1,
+      "unit": "ft",
+      "source_url": "https://store.theodorepayne.org/collections/parkways/products/calochortus-catalinae",
+      "verification": "source_supported",
+      "context": "Cultivator listed size"
+    },
+    "garden_light": {
+      "value": "Sun on coast; sun or partial sun inland",
+      "source_url": "https://store.theodorepayne.org/collections/parkways/products/calochortus-catalinae",
+      "verification": "source_supported"
+    },
+    "garden_water": {
+      "value": "Low; dry during summer dormancy",
+      "source_url": "https://store.theodorepayne.org/collections/parkways/products/calochortus-catalinae",
+      "verification": "source_supported"
+    },
+    "garden_soil": {
+      "value": "Clay, slow draining",
+      "source_url": "https://store.theodorepayne.org/collections/parkways/products/calochortus-catalinae",
+      "verification": "source_supported"
+    },
+    "alternative_soil_guidance": {
+      "value": "Well-draining",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_catalinae",
+      "verification": "source_supported",
+      "context": "Same foundation's general profile; do not resolve discrepancy into a universal drainage requirement"
+    },
+    "dormancy": {
+      "value": "Summer",
+      "source_url": "https://store.theodorepayne.org/collections/parkways/products/calochortus-catalinae",
+      "verification": "source_supported"
+    },
+    "garden_bloom_months": {
+      "value": [
+        3,
+        4,
+        5
+      ],
+      "unit": "calendar month",
+      "source_url": "https://store.theodorepayne.org/collections/parkways/products/calochortus-catalinae",
+      "verification": "source_supported"
+    }
+  },
+  "modeled_values": {},
+  "notes": [
+    "Garden dimensions are horticultural observations rather than wild measurements.",
+    "No quantitative irrigation target or soil pH inferred."
+  ]
+}

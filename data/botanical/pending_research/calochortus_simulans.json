@@ -1,0 +1,427 @@
+{
+  "scientific_name": "Calochortus simulans",
+  "research_date": "2026-12-19",
+  "status": "pending_registry_match",
+  "verification": "source_verified",
+  "observations": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus simulans (Hoover) Munz",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/42661-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "taxonomic_rank",
+      "value": "species",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/42661-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Mariposa simulans Hoover"
+      ],
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/42661-2",
+        "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=513260"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/42661-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "common_names",
+      "value": [
+        "San Luis Obispo mariposa-lily",
+        "La Panza mariposa-lily"
+      ],
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493",
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+simulans"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "habit",
+      "value": "Perennial herb growing from a bulb",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/42661-2",
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+simulans"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "bulb_coat",
+      "value": "Membranous",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "wild_stem_height",
+      "value": {
+        "min": 10,
+        "max": 60
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "branching",
+      "value": "Stems commonly branched",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Basal leaf, senescing by flowering",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": {
+        "min": 10,
+        "max": 20
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "inflorescence_form",
+      "value": "Umbel-like",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flowers_per_inflorescence",
+      "value": {
+        "min": 1,
+        "max": 3
+      },
+      "units": "flowers",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "bract_length",
+      "value": {
+        "min": 2,
+        "max": 8
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flower_orientation",
+      "value": "Upward-facing",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flower_form",
+      "value": "Open bell",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_colors",
+      "value": [
+        "White",
+        "Yellowish",
+        "Often pink on outer surface"
+      ],
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_markings",
+      "value": "Deep red patch at nectary; often a second smaller spot above",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_shape",
+      "value": "Obovate to wedge-shaped",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_length",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_hairs",
+      "value": "Sparse hairs near base",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "nectary",
+      "value": "Roughly square, above petal base, not sunken, short-haired",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "sepal_length",
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "sepal_shape",
+      "value": "Lanceolate with recurved tip",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "fruit_type",
+      "value": "Erect narrow angular capsule",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "fruit_length",
+      "value": {
+        "min": 5,
+        "max": 6
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_color",
+      "value": "Light beige",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_shape",
+      "value": "Flattened",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_length",
+      "value": {
+        "min": 5,
+        "max": 6
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "chromosome_count_2n",
+      "value": 14,
+      "units": "chromosomes",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flowering_season",
+      "value": "Late spring to midsummer",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flowering_months_regional",
+      "value": [
+        4,
+        5,
+        6
+      ],
+      "units": "calendar month",
+      "source_urls": [
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+simulans"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "natural_soil",
+      "value": "Sandy, often derived from granite",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "natural_habitat",
+      "value": [
+        "Chaparral",
+        "Woodland",
+        "Lower montane conifer forest",
+        "Valley and foothill grassland"
+      ],
+      "source_urls": [
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+simulans"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "native_range",
+      "value": "California",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/42661-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "elevation_fna",
+      "value": {
+        "min": 0,
+        "max": 1100
+      },
+      "units": "m",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101493"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "elevation_cnps",
+      "value": {
+        "min": 325,
+        "max": 1150
+      },
+      "units": "m",
+      "source_urls": [
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+simulans"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "california_rare_plant_rank",
+      "value": "1B.3",
+      "source_urls": [
+        "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+simulans"
+      ],
+      "verification": "verified",
+      "modeled": false
+    }
+  ],
+  "notes": [
+    "Wild stem height is not a cultivated mature size. Cultivated spread, light and irrigation not verified; omitted.",
+    "Regional phenology and elevation ranges retained separately.",
+    "Do not confuse with Calochortus obispoensis. Prior checkpoint Calochortus recurvifolius corresponds to an infraspecific taxon, Calochortus clavatus var. recurvifolius, per Kew; skipped as a new species."
+  ]
+}

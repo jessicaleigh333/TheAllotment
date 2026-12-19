@@ -1,0 +1,192 @@
+{
+  "Iris koreana": {
+    "research_date": "2026-12-16",
+    "registry_status": "integrated_review_only",
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris koreana Nakai",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1",
+        "verification": "verified_source_description"
+      },
+      "common_name": {
+        "value": "Dwarf woodland Korean iris",
+        "source_url": "https://www.forest.go.kr/kna/webzine/2015/vol_61/download/English_Names_for_Korean_Native_Plants.pdf#page=94",
+        "verification": "verified_source_description"
+      },
+      "korean_name": {
+        "value": "노랑붓꽃",
+        "source_url": "https://www.forest.go.kr/kna/webzine/2015/vol_61/download/English_Names_for_Korean_Native_Plants.pdf#page=94",
+        "verification": "verified_source_description"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1",
+        "verification": "verified_source_description"
+      },
+      "synonyms": {
+        "value": [
+          "Limniris koreana (Nakai) Rodion.",
+          "Zhaoanthus koreanus (Nakai) M.B.Crespo, Mart.-Azorín & Mavrodiev"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1",
+        "verification": "verified_source_description"
+      },
+      "habit": {
+        "value": "rhizomatous geophyte",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1",
+        "verification": "verified_source_description"
+      },
+      "life_cycle": {
+        "value": "perennial herb",
+        "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+        "verification": "verified_source_description"
+      },
+      "native_range": {
+        "value": "Central and southern Korea",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1",
+        "verification": "verified_source_description"
+      },
+      "biome": {
+        "value": "temperate",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1",
+        "verification": "verified_source_description"
+      },
+      "reported_plant_height": {
+        "value": {
+          "min": 10,
+          "max": 20
+        },
+        "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+        "verification": "verified_source_description",
+        "units": "cm"
+      },
+      "leaf_length": {
+        "value": {
+          "min": 15,
+          "max": 40
+        },
+        "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+        "verification": "verified_source_description",
+        "units": "cm"
+      },
+      "leaf_shape": {
+        "value": "broadly linear",
+        "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+        "verification": "verified_source_description"
+      },
+      "flowering_stem_height": {
+        "value": {
+          "min": 5,
+          "max": 10
+        },
+        "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+        "verification": "verified_source_description",
+        "units": "cm"
+      },
+      "flowering_stem_branching": {
+        "value": "usually two branches",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/",
+        "verification": "verified_source_description"
+      },
+      "flowers_per_stem": {
+        "value": 2,
+        "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+        "verification": "verified_source_description",
+        "units": "count"
+      },
+      "flower_color": {
+        "value": "yellow",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/",
+        "verification": "verified_source_description"
+      },
+      "flowering_months": {
+        "value": [
+          4
+        ],
+        "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+        "verification": "verified_source_description",
+        "units": "month number"
+      },
+      "flower_form": {
+        "value": "three inner and three outer tepals",
+        "source_url": "https://www.nie.re.kr/nie/cmmn/file/fileDown.do?atchFileId=ec03fefe36c04bb8b94c5f7d8e85914a&fileSn=1#page=82",
+        "verification": "verified_source_description"
+      },
+      "fruit_type": {
+        "value": "capsule",
+        "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+        "verification": "verified_source_description"
+      },
+      "fruit_shape": {
+        "value": "nearly spherical with short beak",
+        "source_url": "https://www.nie.re.kr/nie/cmmn/file/fileDown.do?atchFileId=ec03fefe36c04bb8b94c5f7d8e85914a&fileSn=1#page=82",
+        "verification": "verified_source_description"
+      },
+      "habitat": {
+        "value": "lower slopes, woodland margins and valley surroundings",
+        "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+        "verification": "verified_source_description"
+      },
+      "soil_moisture_habitat": {
+        "value": "somewhat moist soil",
+        "source_url": "https://archive.nationalredlist.org/files/2016/04/5.-Red-Data-Book-of-Endangered-Vascular-Plants-in-Korea-Korean.pdf#page=175",
+        "verification": "verified_source_description"
+      },
+      "observed_canopy_openness_mean": {
+        "value": 11.9,
+        "source_url": "https://db.koreascholar.com/Article/Detail/316075",
+        "verification": "verified_source_description",
+        "units": "%"
+      },
+      "observed_canopy_openness_range": {
+        "value": {
+          "min": 7.7,
+          "max": 17.5
+        },
+        "source_url": "https://db.koreascholar.com/Article/Detail/316075",
+        "verification": "verified_source_description",
+        "units": "%"
+      },
+      "observed_transmitted_light_mean": {
+        "value": 6.3,
+        "source_url": "https://db.koreascholar.com/Article/Detail/316075",
+        "verification": "verified_source_description",
+        "units": "mol m^-2 day^-1"
+      },
+      "observed_transmitted_light_range": {
+        "value": {
+          "min": 3.6,
+          "max": 10.1
+        },
+        "source_url": "https://db.koreascholar.com/Article/Detail/316075",
+        "verification": "verified_source_description",
+        "units": "mol m^-2 day^-1"
+      },
+      "conservation_status_iucn_reported_by_kew": {
+        "value": "EN (Endangered)",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438767-1/general-information",
+        "verification": "verified_source_description"
+      },
+      "chromosome_number_2n": {
+        "value": 50,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/",
+        "verification": "verified_source_description",
+        "units": "count"
+      },
+      "genome_size_1C": {
+        "value": 7.35,
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9504294/",
+        "verification": "verified_source_description",
+        "units": "pg"
+      }
+    },
+    "modeled_fields": [],
+    "notes": [
+      "Height is reported plant height, not an independently verified ultimate mature height; foliage length is separate.",
+      "Light measurements are field observations from a 2015 survey, published 2016, not prescribed growing targets.",
+      "Soil moisture is habitat description, not irrigation schedule. Mature spread, seed dimensions, soil pH and cultivation water requirements omitted.",
+      "Kew recognizes two homotypic synonyms; proposed hybrid ancestry is not synonymy. Regional older Red Data Book VU classification is distinct from global IUCN EN reported by Kew."
+    ],
+    "permanent_id": "species-iris-koreana"
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "Iris confusa": {
+    "scientific_name": "Iris confusa",
+    "research_date": "2026-12-17",
+    "status": "pending_registry_matching",
+    "fields": {
+      "scientific_name": {
+        "value": "Iris confusa",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438505-1",
+        "verification": "verified_source"
+      },
+      "authorship": {
+        "value": "Sealy",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438505-1",
+        "verification": "verified_source"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438505-1",
+        "verification": "verified_source"
+      },
+      "synonyms": {
+        "value": [
+          "Evansia confusa"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438505-1",
+        "verification": "verified_source"
+      },
+      "misapplied_name": {
+        "value": "Iris wattii auct. non Baker (historical partial misapplication, not a synonym)",
+        "source_url": "https://iflora.cn/search_result.aspx?p=F97036454D68E3B40D58651C5887F494",
+        "verification": "verified_source"
+      },
+      "common_names": {
+        "value": [
+          "bamboo iris"
+        ],
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source"
+      },
+      "alternate_common_names": {
+        "value": [
+          "flat bamboo-orchid",
+          "bian zhu lan"
+        ],
+        "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=428663",
+        "verification": "verified_source"
+      },
+      "native_range": {
+        "value": "Southern China",
+        "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438505-1",
+        "verification": "verified_source"
+      },
+      "habit": {
+        "value": "Spreading evergreen rhizomatous perennial with clumps of upright cane-like shoots",
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source"
+      },
+      "garden_height": {
+        "value": {
+          "min": 1,
+          "max": 1.5
+        },
+        "unit": "m",
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source"
+      },
+      "garden_spread": {
+        "value": {
+          "min": 1,
+          "max": 1.5
+        },
+        "unit": "m",
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source"
+      },
+      "time_to_maturity": {
+        "value": {
+          "min": 2,
+          "max": 5
+        },
+        "unit": "years",
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source",
+        "context": "UK cultivation"
+      },
+      "wild_stem_height": {
+        "value": {
+          "min": 80,
+          "max": 120
+        },
+        "unit": "cm",
+        "source_url": "https://www.kmu.edu.cn/info/1213/9812.htm",
+        "verification": "verified_source"
+      },
+      "rhizome_diameter": {
+        "value": {
+          "min": 4,
+          "max": 7
+        },
+        "unit": "mm",
+        "source_url": "https://www.kmu.edu.cn/info/1213/9812.htm",
+        "verification": "verified_source"
+      },
+      "rhizome_habit": {
+        "value": "Horizontally creeping",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "stem_form": {
+        "value": "Flattened upright stems with persistent leaf sheath scars",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "leaf_shape": {
+        "value": "Broadly sword-shaped",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "leaf_arrangement": {
+        "value": "Terminal fans of at least ten leaves",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "leaf_length": {
+        "value": {
+          "min": 28,
+          "max": 80
+        },
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "leaf_width": {
+        "value": {
+          "min": 3,
+          "max": 6
+        },
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "leaf_color": {
+        "value": "Yellow-green, glossy on one face and somewhat glaucous on the other",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "stem_branch_count": {
+        "value": {
+          "min": 5,
+          "max": 8
+        },
+        "unit": "branches",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description",
+        "context": "Flowering stem near tip"
+      },
+      "flowers_per_spathe": {
+        "value": {
+          "min": 3,
+          "max": 5
+        },
+        "unit": "flowers",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "flower_colors": {
+        "value": [
+          "white",
+          "pale blue"
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "flower_form": {
+        "value": "Spreading outer tepals with undulating edges and yellow markings near crest; broad lance-shaped inner tepals",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "flower_diameter": {
+        "value": {
+          "min": 4,
+          "max": 5.5
+        },
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description",
+        "context": "Wild flora description"
+      },
+      "garden_flower_diameter_max": {
+        "value": 10,
+        "unit": "cm",
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source",
+        "context": "Horticultural profile; differs from wild range"
+      },
+      "flowering_months": {
+        "value": [
+          4
+        ],
+        "unit": "calendar month",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description",
+        "context": "Native range"
+      },
+      "garden_flowering_season": {
+        "value": "Late spring to early summer",
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source"
+      },
+      "fruit_type": {
+        "value": "Ellipsoid capsule with six ribs and netlike veins",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "fruit_length": {
+        "value": {
+          "min": 2.5,
+          "max": 3.5
+        },
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "fruit_width": {
+        "value": {
+          "min": 1,
+          "max": 1.4
+        },
+        "unit": "cm",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "fruiting_months": {
+        "value": [
+          5,
+          6,
+          7
+        ],
+        "unit": "calendar month",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description",
+        "context": "Native range"
+      },
+      "seed_color": {
+        "value": "Dark brown",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "seed_length": {
+        "value": {
+          "min": 3,
+          "max": 4
+        },
+        "unit": "mm",
+        "source_url": "https://www.kmu.edu.cn/info/1213/9812.htm",
+        "verification": "verified_source"
+      },
+      "seed_width": {
+        "value": 2.5,
+        "unit": "mm",
+        "source_url": "https://www.kmu.edu.cn/info/1213/9812.htm",
+        "verification": "verified_source",
+        "context": "Approximate"
+      },
+      "light": {
+        "value": "Full sun or partial shade",
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source"
+      },
+      "water": {
+        "value": "Moist soil with good drainage",
+        "source_url": "https://www.kmu.edu.cn/info/1213/9812.htm",
+        "verification": "verified_source"
+      },
+      "soil_texture": {
+        "value": [
+          "loam",
+          "sand"
+        ],
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source"
+      },
+      "soil_pH_category": {
+        "value": [
+          "acid",
+          "neutral"
+        ],
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source"
+      },
+      "soil_fertility": {
+        "value": "Fertile",
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source"
+      },
+      "habitat": {
+        "value": [
+          "forest margins",
+          "open groves",
+          "grassy slopes",
+          "ditches"
+        ],
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "habitat_elevation": {
+        "value": {
+          "min": 1600,
+          "max": 2400
+        },
+        "unit": "m",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "propagation": {
+        "value": [
+          "seed",
+          "division"
+        ],
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source"
+      },
+      "hardiness_rhs": {
+        "value": "H4",
+        "source_url": "https://www.rhs.org.uk/plants/94158/iris-confusa/details",
+        "verification": "verified_source",
+        "context": "UK rating; not USDA zone"
+      },
+      "chromosome_count_2n": {
+        "value": 30,
+        "unit": "chromosomes",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028161",
+        "verification": "verified_indexed_botanical_description"
+      }
+    },
+    "modeled_values": {},
+    "notes": [
+      "Keep wild and cultivated dimensions and flowering season separate. Historical misapplication of Iris wattii is not evidence of synonymy. Quantitative irrigation and USDA zone omitted.",
+      "Flora of China indexed species text was accessible; direct page retrieval failed. Kunming University page independently confirms most morphology and phenology."
+    ]
+  }
+}

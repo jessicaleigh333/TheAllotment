@@ -1,0 +1,311 @@
+{
+  "scientific_name": "Iris hartwegii",
+  "research_date": "2026-12-15",
+  "registry_status": "unmatched",
+  "integration_status": "pending",
+  "verification_status": "source_checked",
+  "modeled_values": false,
+  "fields": [
+    {
+      "field": "common_names",
+      "value": [
+        "Sierra iris",
+        "Rainbow iris"
+      ],
+      "unit": null,
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=IRHA"
+    },
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438683-1"
+    },
+    {
+      "field": "author",
+      "value": "Baker",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438683-1"
+    },
+    {
+      "field": "publication_year",
+      "value": 1876,
+      "unit": "year",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438683-1"
+    },
+    {
+      "field": "accepted",
+      "value": true,
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438683-1"
+    },
+    {
+      "field": "native_range",
+      "value": "California",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438683-1"
+    },
+    {
+      "field": "growth_type",
+      "value": "Rhizomatous geophyte",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438683-1"
+    },
+    {
+      "field": "life_cycle",
+      "value": "Perennial",
+      "unit": null,
+      "source_url": "https://www.calflora.org/app/taxon?crn=4348"
+    },
+    {
+      "field": "rhizome_habit",
+      "value": "Creeping; loose colonies",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "rhizome_diameter",
+      "value": [
+        5,
+        9
+      ],
+      "unit": "mm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "roots",
+      "value": "Fibrous",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "stem_height",
+      "value": [
+        5,
+        30
+      ],
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "stem_branch_count",
+      "value": 0,
+      "unit": "count",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "stem_solid",
+      "value": true,
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "leaf_persistence",
+      "value": "Deciduous",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": [
+        20,
+        45
+      ],
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "basal_leaf_width_typical",
+      "value": [
+        2,
+        6
+      ],
+      "unit": "mm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "basal_leaf_width_max",
+      "value": 10,
+      "unit": "mm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "leaf_color",
+      "value": "Pale green",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "leaf_margin_thickened",
+      "value": false,
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Narrow",
+      "unit": null,
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=IRHA"
+    },
+    {
+      "field": "stem_leaf_orientation",
+      "value": "Spreading",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "flowers_per_inflorescence_typical",
+      "value": [
+        1,
+        2
+      ],
+      "unit": "count",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "flowers_per_inflorescence_max",
+      "value": 3,
+      "unit": "count",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "flower_colors",
+      "value": [
+        "Lavender",
+        "Cream",
+        "Yellow"
+      ],
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "floral_tube_shape",
+      "value": "Funnel",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "floral_tube_length_typical",
+      "value": [
+        5,
+        10
+      ],
+      "unit": "mm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "sepal_length",
+      "value": [
+        4,
+        7
+      ],
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "sepal_width",
+      "value": [
+        1.4,
+        2
+      ],
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "petal_length",
+      "value": [
+        3.5,
+        6
+      ],
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "petal_width",
+      "value": [
+        0.5,
+        1.1
+      ],
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "flowering_month",
+      "value": 6,
+      "unit": "month",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Three-angled capsule",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "capsule_length",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "seed_color",
+      "value": "Brown",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "seed_shape",
+      "value": "Irregular D shape",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "seed_surface",
+      "value": "Wrinkled",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "chromosome_count",
+      "value": 40,
+      "unit": "count",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "natural_light",
+      "value": [
+        "Sun",
+        "Partial shade"
+      ],
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "natural_habitat",
+      "value": "Slopes in yellow pine woodland",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101703"
+    },
+    {
+      "field": "wetland_affinity",
+      "value": "Usually upland; occasionally wetland",
+      "unit": null,
+      "source_url": "https://www.calflora.org/app/taxon?crn=4348"
+    },
+    {
+      "field": "usda_symbol",
+      "value": "IRHA",
+      "unit": null,
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=IRHA"
+    },
+    {
+      "field": "synonym",
+      "value": "Limniris hartwegii",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A438683-1"
+    }
+  ]
+}

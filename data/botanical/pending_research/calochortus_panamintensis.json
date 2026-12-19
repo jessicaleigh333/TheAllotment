@@ -1,0 +1,177 @@
+{
+  "scientific_name": "Calochortus panamintensis",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "research_date": "2026-12-18",
+  "modeled_values": {},
+  "fields": {
+    "scientific_name": {
+      "value": "Calochortus panamintensis (Ownbey) Reveal",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42647-2",
+      "verification": "verified_source"
+    },
+    "common_name": {
+      "value": "Panamint mariposa lily",
+      "source_url": "https://rareplants.cnps.org/Plants/Details/1598",
+      "verification": "verified_source"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42647-2",
+      "verification": "verified_source"
+    },
+    "synonyms": {
+      "value": [
+        "Calochortus nuttallii var. panamintensis Ownbey"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42647-2",
+      "verification": "verified_source"
+    },
+    "habit": {
+      "value": "Bulb-forming herbaceous perennial",
+      "source_url": "https://rareplants.cnps.org/Plants/Details/1598",
+      "verification": "verified_source"
+    },
+    "wild_stem_height": {
+      "value": {
+        "min": 40,
+        "max": 60
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "branching": {
+      "value": "Stem generally simple and straight",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "leaf_arrangement": {
+      "value": "Basal foliage senesces by flowering",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "leaf_shape": {
+      "value": "Linear",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 10,
+        "max": 20
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "flowers_per_inflorescence": {
+      "value": {
+        "min": 1,
+        "max": 4
+      },
+      "unit": "count",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "flower_color": {
+      "value": "White with lilac tint; green midline on outer petal face",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "flower_form": {
+      "value": "Upright, wide bell",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "petal_shape": {
+      "value": "Narrowly obovate",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "petal_length": {
+      "value": {
+        "min": 2,
+        "max": 4
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "petal_gland": {
+      "value": "Circular recessed nectary with fringed rim and reddish-purple border",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "flowering_months": {
+      "value": [
+        6,
+        7
+      ],
+      "unit": "month",
+      "source_url": "https://rareplants.cnps.org/Plants/Details/1598",
+      "verification": "verified_source"
+    },
+    "fruit_form": {
+      "value": "Upright tapered angular capsule",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "fruit_length": {
+      "value": 7,
+      "unit": "cm approximately",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "fruit_color": {
+      "value": "Tan or brown",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "seed_shape": {
+      "value": "Flat",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "seed_color": {
+      "value": "Pale yellow",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "natural_habitat": {
+      "value": "Rocky arid slopes in pinyon-juniper woodland",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "natural_elevation": {
+      "value": {
+        "min": 2040,
+        "max": 3200
+      },
+      "unit": "m",
+      "source_url": "https://rareplants.cnps.org/Plants/Details/1598",
+      "verification": "verified_source"
+    },
+    "native_range": {
+      "value": "California, Panamint Mountains",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42647-2",
+      "verification": "verified_source"
+    },
+    "chromosome_count": {
+      "value": 14,
+      "unit": "2n",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101488",
+      "verification": "verified_source"
+    },
+    "california_rare_plant_rank": {
+      "value": "4.2",
+      "source_url": "https://rareplants.cnps.org/Plants/Details/1598",
+      "verification": "verified_source"
+    }
+  },
+  "notes": [
+    "FNA distribution line includes Nevada but Kew restricts native range to California; retain discrepancy for review.",
+    "Habitat is not a cultivation prescription; cultivated spread, light, watering and soil requirements omitted.",
+    "Synonym denotes a variety formerly assigned to C. nuttallii, not the whole species."
+  ]
+}

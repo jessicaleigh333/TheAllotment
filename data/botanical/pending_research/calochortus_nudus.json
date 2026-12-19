@@ -1,0 +1,268 @@
+{
+  "scientific_name": "Calochortus nudus",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "candidate_fields": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus nudus S.Watson",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532446-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "common_name",
+      "value": "Naked mariposa lily",
+      "source_url": "https://calflora.org/app/taxon?crn=1295",
+      "verification": "source_verified"
+    },
+    {
+      "field": "alternate_common_name",
+      "value": "Shasta star-tulip",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532446-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Calochortus nudus var. shastensis (Purdy) Jeps.",
+        "Calochortus shastensis Purdy"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532446-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "habit",
+      "value": "Bulb-bearing perennial herb",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532446-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_range",
+      "value": "Southwestern Oregon and northern California",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532446-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "stem_height",
+      "value": {
+        "min": 10,
+        "max": 30
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified",
+      "unit": "cm",
+      "scope": "Wild stems; converted from dm"
+    },
+    {
+      "field": "branching",
+      "value": "Typically simple stem",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Persistent basal foliage",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Flat lance-shaped blade narrowing toward base",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": {
+        "min": 5,
+        "max": 20
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "leaf_surface",
+      "value": "Upper side hairless",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_count",
+      "value": "One or several",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_orientation",
+      "value": "Upright",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_form",
+      "value": "Open bell",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_color",
+      "value": "Light lavender",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_shape",
+      "value": "Broadly reverse-egg-shaped",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_length",
+      "value": {
+        "min": 14,
+        "max": 16
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified",
+      "unit": "mm"
+    },
+    {
+      "field": "petal_surface",
+      "value": "Nearly hairless inside; no marginal fringe",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "nectary_surface",
+      "value": "Shallow gland with broad fringed membrane toward base",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "sepal_shape",
+      "value": "Lance-shaped with tapering tip",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "sepal_length",
+      "value": {
+        "min": 10,
+        "max": 12
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified",
+      "unit": "mm"
+    },
+    {
+      "field": "petal_count",
+      "value": 3,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=105173",
+      "verification": "source_verified",
+      "unit": "petals",
+      "scope": "Genus-level morphology"
+    },
+    {
+      "field": "sepal_count",
+      "value": 3,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=105173",
+      "verification": "source_verified",
+      "unit": "sepals",
+      "scope": "Genus-level morphology"
+    },
+    {
+      "field": "flowering_season",
+      "value": "Late spring through midsummer",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Capsule",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_shape",
+      "value": "Three-winged",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_orientation",
+      "value": "Upright",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_length",
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "seed_color",
+      "value": "Light brown",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_shape",
+      "value": "Irregular",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "natural_habitat",
+      "value": "Wet meadow vegetation and lake or bog edges",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    },
+    {
+      "field": "natural_moisture",
+      "value": "Moist sites",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified",
+      "scope": "Wild habitat, not irrigation guidance"
+    },
+    {
+      "field": "natural_elevation",
+      "value": {
+        "min": 1200,
+        "max": 2500
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified",
+      "unit": "m"
+    },
+    {
+      "field": "chromosome_count",
+      "value": 20,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified",
+      "unit": "2n"
+    },
+    {
+      "field": "natural_hybridization",
+      "value": "Calochortus minimus",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101484",
+      "verification": "source_verified"
+    }
+  ],
+  "notes": [
+    "Cultivated mature spread, species-specific light, soil and irrigation not established; omitted. Calflora describes California endemism, unlike Kew and FNA which include Oregon; retain Kew range and flag discrepancy."
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "scientific_name": "Calochortus kennedyi",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "fields": {
+    "scientific_name": {
+      "value": "Calochortus kennedyi Porter",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532420-1",
+      "verification": "source_verified"
+    },
+    "common_name": {
+      "value": "Desert mariposa lily",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CAKE",
+      "verification": "source_verified"
+    },
+    "other_common_names": {
+      "value": [
+        "Desert mariposa",
+        "Red mariposa-lily",
+        "Flame mariposa"
+      ],
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CAKE",
+      "verification": "source_verified"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532420-1",
+      "verification": "source_verified"
+    },
+    "taxonomic_status": {
+      "value": "Accepted",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532420-1",
+      "verification": "source_verified"
+    },
+    "accepted_varieties": {
+      "value": [
+        "Calochortus kennedyi var. kennedyi",
+        "Calochortus kennedyi var. munzii"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532420-1",
+      "verification": "source_verified"
+    },
+    "synonyms_reported": {
+      "value": [
+        "Calochortus speciosus M.E.Jones"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77169589-1",
+      "verification": "source_verified",
+      "context": "Synonym of nominate variety, not a species-level synonym."
+    },
+    "additional_infraspecific_synonym": {
+      "value": "Calochortus kennedyi subsp. munzii (Jeps.) Hochstätter",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42606-2",
+      "verification": "source_verified",
+      "context": "Synonym of var. munzii."
+    },
+    "habit": {
+      "value": "Bulb-forming perennial herb",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CAKE",
+      "verification": "source_verified"
+    },
+    "native_range": {
+      "value": "Eastern California to southwestern Texas and northern Mexico",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532420-1",
+      "verification": "source_verified"
+    },
+    "wild_stem_height": {
+      "value": {
+        "min": 10,
+        "max": 20,
+        "occasional_max": 50
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified",
+      "units": "cm",
+      "context": "Converted from dm; typical and exceptional stem lengths, not cultivated dimensions."
+    },
+    "wild_stem_length_alternate": {
+      "value": {
+        "min": 8,
+        "max": 20
+      },
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CAKE",
+      "verification": "source_verified",
+      "units": "in"
+    },
+    "branching": {
+      "value": "Generally unbranched; may twist",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified"
+    },
+    "leaf_arrangement": {
+      "value": "Basal and alternate",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+      "verification": "source_verified"
+    },
+    "leaf_shape": {
+      "value": "Linear, tapering",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified"
+    },
+    "leaf_surface": {
+      "value": "Blue-green waxy coating; longitudinal channel",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified"
+    },
+    "leaf_margin": {
+      "value": "Smooth, curving upward",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+      "verification": "source_verified"
+    },
+    "leaf_hairs": {
+      "value": "Absent",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+      "verification": "source_verified"
+    },
+    "leaf_complexity": {
+      "value": "Simple",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+      "verification": "source_verified"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 10,
+        "max": 20
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified",
+      "units": "cm",
+      "context": "Basal foliage withers; converted from dm."
+    },
+    "inflorescence_form": {
+      "value": "Umbel-like cluster",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified"
+    },
+    "flowers_per_inflorescence": {
+      "value": {
+        "min": 1,
+        "max": 6
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified",
+      "units": "count"
+    },
+    "flower_orientation": {
+      "value": "Upright",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified"
+    },
+    "flower_form": {
+      "value": "Open bell or cup",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified"
+    },
+    "flower_color": {
+      "value": [
+        "Orange",
+        "Red",
+        "Yellow"
+      ],
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified",
+      "context": "Yellow characteristic of var. munzii."
+    },
+    "petal_count": {
+      "value": 3,
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+      "verification": "source_verified",
+      "units": "count"
+    },
+    "petal_markings": {
+      "value": "Often a dark brown-purple patch toward petal base",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified"
+    },
+    "petal_shape": {
+      "value": "Wedge-shaped to obovate",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified"
+    },
+    "petal_length": {
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "flower_diameter": {
+      "value": 5,
+      "source_url": "https://www.desertmuseum.org/books/nhsd_liliaceae.php?print=y",
+      "verification": "source_verified",
+      "units": "cm",
+      "context": "Approximate regional observation."
+    },
+    "nectar_gland": {
+      "value": "Rounded recess edged by a fringed rim; dense simple or split hairs",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "flowering_months": {
+      "value": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+      "verification": "source_verified",
+      "units": "month",
+      "context": "Regional Arizona bloom window."
+    },
+    "fruit_type": {
+      "value": "Capsule",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+      "verification": "source_verified"
+    },
+    "fruit_color": {
+      "value": "Brown",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+      "verification": "source_verified"
+    },
+    "fruit_form": {
+      "value": "Erect, narrow, angled, pointed, with longitudinal stripes",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 4,
+        "max": 6
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "seed_shape": {
+      "value": "Flattened",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101474",
+      "verification": "source_verified"
+    },
+    "natural_habitat": {
+      "value": "Open or shrubby flats and rocky desert slopes",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+      "verification": "source_verified"
+    },
+    "natural_soil": {
+      "value": "Heavy or rocky soil; heavy clay in Sonoran Desert populations",
+      "source_url": "https://www.desertmuseum.org/books/nhsd_liliaceae.php?print=y",
+      "verification": "source_verified",
+      "context": "Habitat observation, not cultivation prescription."
+    },
+    "natural_moisture": {
+      "value": "Dry soil; seasonal winter rainfall",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-kennedyi",
+      "verification": "source_verified",
+      "context": "Winter rainfall documented separately by https://www.desertmuseum.org/books/nhsd_liliaceae.php?print=y"
+    },
+    "dormancy": {
+      "value": "Bulbs may remain dormant across multiple dry years; flowering depends on rainfall",
+      "source_url": "https://www.desertmuseum.org/books/nhsd_liliaceae.php?print=y",
+      "verification": "source_verified",
+      "context": "Regional observation; no modeled probability or threshold."
+    },
+    "native_elevation": {
+      "value": {
+        "min": 600,
+        "max": 2000
+      },
+      "source_url": "https://www.desertmuseum.org/books/nhsd_liliaceae.php?print=y",
+      "verification": "source_verified",
+      "units": "m",
+      "context": "Regional range as reported."
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "scientific_name": "Calochortus flexuosus",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "fields": {
+    "scientific_name": {
+      "value": "Calochortus flexuosus S.Watson",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532405-1",
+      "verification": "source_verified"
+    },
+    "common_name": {
+      "value": "Winding mariposa lily",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified"
+    },
+    "other_common_names": {
+      "value": [
+        "straggling mariposa lily",
+        "weakstem mariposa lily"
+      ],
+      "source_url": "https://itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=42848&source=to_print",
+      "verification": "source_verified"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532405-1",
+      "verification": "source_verified"
+    },
+    "synonyms": {
+      "value": [],
+      "source_url": "https://itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=42848&source=to_print",
+      "verification": "source_verified",
+      "context": "ITIS lists none; not proof no historical names exist."
+    },
+    "habit": {
+      "value": "Perennial herb with trailing or twining stems",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified"
+    },
+    "storage_organ": {
+      "value": "Bulb uncommon in Flora of North America description; Kew classifies as bulbous geophyte",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified",
+      "context": "Conflicting descriptions; Kew source: https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532405-1"
+    },
+    "native_range": {
+      "value": "Southwestern United States and northwestern Mexico",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532405-1",
+      "verification": "source_verified"
+    },
+    "wild_stem_length": {
+      "value": {
+        "min": 10,
+        "max": 20
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified",
+      "units": "cm",
+      "context": "Length of winding stems, not vertical mature height"
+    },
+    "regional_height_max": {
+      "value": 12,
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified",
+      "units": "in",
+      "context": "Yavapai County field description; Wildflower Center reports about 8 inches: https://www.wildflower.org/plants/result.php?id_plant=CAFL"
+    },
+    "branching": {
+      "value": "May branch; curved, twisted or trailing stem",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified"
+    },
+    "leaf_arrangement": {
+      "value": "One or two leaves near base",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified"
+    },
+    "leaf_shape": {
+      "value": "Linear and tapering",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified"
+    },
+    "leaf_margin": {
+      "value": "Smooth",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified"
+    },
+    "leaf_surface": {
+      "value": "Hairless",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified"
+    },
+    "leaf_phenology": {
+      "value": "Basal leaves wither",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified"
+    },
+    "flower_count": {
+      "value": {
+        "min": 1,
+        "max": 4
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified",
+      "units": "count"
+    },
+    "flower_form": {
+      "value": "Upright open bell",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified"
+    },
+    "flower_color": {
+      "value": "White to lavender, yellow band and red basal spots",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified"
+    },
+    "petal_length": {
+      "value": {
+        "min": 3,
+        "max": 4
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "petal_shape": {
+      "value": "Broad toward tip, narrowing toward base; rounded tip",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified"
+    },
+    "petal_surface": {
+      "value": "Variable hair density and length near nectar gland",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "nectary": {
+      "value": "Crosswise crescent-shaped or broader gland with short dense hairs",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified"
+    },
+    "flowering_season": {
+      "value": {
+        "start_month": 4,
+        "end_month": 6
+      },
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified",
+      "units": "month",
+      "context": "Regional Arizona observation"
+    },
+    "alternate_flowering_season": {
+      "value": {
+        "start_month": 3,
+        "end_month": 5
+      },
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CAFL",
+      "verification": "source_verified",
+      "units": "month",
+      "context": "Wildflower Center listing"
+    },
+    "fruit_form": {
+      "value": "Upright stout angled capsule",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 3,
+        "max": 4
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "seed_appearance": {
+      "value": "Flat, pale beige",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified"
+    },
+    "habitat": {
+      "value": [
+        "rocky dry hillsides",
+        "desert mesas",
+        "creosote scrub",
+        "sagebrush scrub"
+      ],
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified"
+    },
+    "native_moisture": {
+      "value": "Dry habitat",
+      "source_url": "https://yavapaiplants.extension.arizona.edu/calochortus-flexuosus",
+      "verification": "source_verified",
+      "context": "Not a cultivation or irrigation recommendation"
+    },
+    "native_elevation": {
+      "value": {
+        "min": 500,
+        "max": 2000
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified",
+      "units": "m"
+    },
+    "chromosome_count": {
+      "value": 14,
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101468",
+      "verification": "source_verified",
+      "units": "count",
+      "context": "2n"
+    }
+  },
+  "notes": [
+    "Cultivated dimensions, light, irrigation and soil specifications not established. Height reports and organ descriptions are retained separately; no modeled values."
+  ]
+}

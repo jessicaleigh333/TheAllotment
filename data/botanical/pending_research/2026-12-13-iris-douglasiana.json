@@ -1,0 +1,319 @@
+{
+  "scientific_name": "Iris douglasiana",
+  "candidate_id": "species-iris-douglasiana",
+  "id_match_verified": false,
+  "integration_status": "archived_unmatched",
+  "accessed": "2026-12-13",
+  "modeled_values": {},
+  "notes": [
+    "Branching and foliage persistence differ among sources; retain separate observations.",
+    "Dimensions converted from imperial units; no irrigation coefficients inferred."
+  ],
+  "fields": {
+    "common_names": {
+      "value": [
+        "Douglas iris",
+        "Mountain iris",
+        "Western iris"
+      ],
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "taxonomic_author": {
+      "value": "Herb.",
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "usda_symbol": {
+      "value": "IRDO",
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "growth_habit": {
+      "value": "clumping",
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "rhizome_spread_rate": {
+      "value": "slow",
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "mature_clump_width_cm": {
+      "value": [
+        60.96,
+        121.92
+      ],
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "leaf_length_cm": {
+      "value": [
+        30.48,
+        60.96
+      ],
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "leaf_shape": {
+      "value": "sword-shaped",
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "leaf_color": {
+      "value": "dark green",
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "foliage_persistence": {
+      "value": "evergreen",
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "flower_stalk_height_cm": {
+      "value": [
+        30.48,
+        60.96
+      ],
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "flower_bracts": {
+      "value": "leafy",
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "flower_vein_color": {
+      "value": "lilac",
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "stem_branching_observation": {
+      "value": "branched",
+      "source": "https://www.wildflower.org/plants/result.php?id_plant=irdo",
+      "verification": "source_supported"
+    },
+    "garden_height_cm": {
+      "value": [
+        30.48,
+        76.2
+      ],
+      "source": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+      "verification": "source_supported"
+    },
+    "garden_width_cm": {
+      "value": [
+        60.96,
+        121.92
+      ],
+      "source": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+      "verification": "source_supported"
+    },
+    "flowers_per_stem": {
+      "value": [
+        1,
+        3
+      ],
+      "source": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+      "verification": "source_supported"
+    },
+    "flower_diameter_cm": {
+      "value": 6.35,
+      "source": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+      "verification": "source_supported"
+    },
+    "flower_colors": {
+      "value": [
+        "deep violet",
+        "ivory",
+        "blue",
+        "yellow",
+        "white"
+      ],
+      "source": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+      "verification": "source_supported"
+    },
+    "flowering_months_marin": {
+      "value": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+      "verification": "source_supported"
+    },
+    "leaf_underside": {
+      "value": "lighter green",
+      "source": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+      "verification": "source_supported"
+    },
+    "landscape_uses": {
+      "value": [
+        "pathways",
+        "groundcover",
+        "rock gardens"
+      ],
+      "source": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+      "verification": "source_supported"
+    },
+    "summer_irrigation_under_oaks": {
+      "value": "water first dry season; withhold in subsequent summers",
+      "source": "https://ucanr.edu/site/uc-marin-master-gardeners/article/rainbow-iris",
+      "verification": "source_supported"
+    },
+    "stem_orientation": {
+      "value": "erect",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "stem_branching_usda": {
+      "value": "unbranched",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "flowering_months_usda": {
+      "value": [
+        5,
+        6
+      ],
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "native_habitats": {
+      "value": [
+        "coastal prairie",
+        "mixed evergreen forest"
+      ],
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "typical_elevation_max_m": {
+      "value": 100,
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "soil_moisture": {
+      "value": "moist",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "soil_organic_matter": {
+      "value": "abundant",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "light_tolerance": {
+      "value": "shade; sun in mild climates",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "hot_inland_light": {
+      "value": "afternoon shade",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "hot_inland_water": {
+      "value": "ample",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "underground_structure": {
+      "value": "rhizome",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "division_seasons": {
+      "value": [
+        "fall",
+        "winter"
+      ],
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "clonal_growth_direction": {
+      "value": "outward from center",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "growth_start": {
+      "value": "cool autumn rains",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "peak_growth": {
+      "value": "spring to early summer",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "dormancy": {
+      "value": "after seed set during hot dry summer",
+      "source": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_irdo.pdf#page=2",
+      "verification": "source_supported"
+    },
+    "life_cycle": {
+      "value": "rhizomatous herbaceous perennial",
+      "source": "https://www.nrcs.usda.gov/plantmaterials/orpmcpu12768.pdf#page=46",
+      "verification": "source_supported"
+    },
+    "self_compatible": {
+      "value": true,
+      "source": "https://www.nrcs.usda.gov/plantmaterials/orpmcpu12768.pdf#page=46",
+      "verification": "source_supported"
+    },
+    "pollinators": {
+      "value": [
+        "long-tongued nectar-feeding bees",
+        "bumblebees"
+      ],
+      "source": "https://www.nrcs.usda.gov/plantmaterials/orpmcpu12768.pdf#page=46",
+      "verification": "source_supported"
+    },
+    "seed_production_difficulty": {
+      "value": "moderate",
+      "source": "https://www.nrcs.usda.gov/plantmaterials/orpmcpu12768.pdf#page=46",
+      "verification": "source_supported"
+    },
+    "seed_maturity_indicator": {
+      "value": "dry tan pods",
+      "source": "https://www.nrcs.usda.gov/plantmaterials/orpmcpu12768.pdf#page=46",
+      "verification": "source_supported"
+    },
+    "fruit_type": {
+      "value": "pod (capsule)",
+      "source": "https://www.nrcs.usda.gov/plantmaterials/orpmcpu12768.pdf#page=46",
+      "verification": "source_supported"
+    },
+    "seeds_per_pound": {
+      "value": 25000,
+      "source": "https://www.nrcs.usda.gov/plantmaterials/orpmcpu12768.pdf#page=46",
+      "verification": "source_supported"
+    },
+    "cold_stratification_days": {
+      "value": 90,
+      "source": "https://www.nrcs.usda.gov/plantmaterials/orpmcpu12768.pdf#page=46",
+      "verification": "source_supported"
+    },
+    "warm_stratification_days_some_populations": {
+      "value": 14,
+      "source": "https://www.nrcs.usda.gov/plantmaterials/orpmcpu12768.pdf#page=46",
+      "verification": "source_supported"
+    },
+    "seasonal_moisture_preference": {
+      "value": "moist spring, dry summer",
+      "source": "https://www.bentonswcd.org/files/77f3de57a/Gardening%2Bwith%2BNative%2BPlants%2BWest%2Bof%2Bthe%2BCascades.pdf#page=18",
+      "verification": "source_supported"
+    },
+    "foliage_persistence_oregon": {
+      "value": "semi-evergreen",
+      "source": "https://www.bentonswcd.org/files/77f3de57a/Gardening%2Bwith%2BNative%2BPlants%2BWest%2Bof%2Bthe%2BCascades.pdf#page=18",
+      "verification": "source_supported"
+    }
+  }
+}

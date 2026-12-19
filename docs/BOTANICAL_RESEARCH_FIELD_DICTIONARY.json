@@ -1,0 +1,1256 @@
+{
+  "version": "0.1",
+  "status": "research planning dictionary; not runtime schema",
+  "notes": [
+    "Map existing fields and aliases before introducing new storage; no migration or duplicate canonical values implied.",
+    "Null means unknown, not zero or not applicable. Use explicit applicability metadata for non-seed plants.",
+    "Each observation needs source URL, source type, access date, scope, method, units and uncertainty; conflicting observations may coexist.",
+    "Game model coefficients are stored separately and require calibration and approval.",
+    "No automatic changes to original 833 records."
+  ],
+  "field_count": 207,
+  "fields": [
+    {
+      "group": "identity",
+      "key": "accepted_name",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "synonyms",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "family",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "genus",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "species",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "cultivar",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "parent_taxa",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "taxonomic_author",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "taxonomic_status",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "native_range",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "introduced_range",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "invasive_regions",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "conservation_status",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "chromosome_count",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "identity",
+      "key": "ploidy",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "seed_mass_g",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "seeds_per_kg",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "seed_length_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "seed_width_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "dormancy_type",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "stratification_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "stratification_temperature_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "scarification_method",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "sowing_depth_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "germination_base_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "germination_optimum_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "germination_max_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "germination_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "germination_fraction",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "germination_light_requirement",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "germination_water_potential_mpa",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "germination_test_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "germination_test_temperature_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "emergence_type",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "germination",
+      "key": "seedbed_preference",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "root_type",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "effective_root_depth_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "maximum_root_depth_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "root_depth_by_age",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "root_spread_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "root_spread_by_age",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "root_growth_rate_m_day",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "root_density_by_depth",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "root_turnover_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "mycorrhizal_association",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "nitrogen_fixation",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "transplant_sensitivity",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "roots",
+      "key": "root_pruning_tolerance",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "water_model_id",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "kc_by_stage",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "depletion_fraction_p",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "water_requirement_mm_day",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "water_requirement_mm_week",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "annual_rainfall_mm",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "soil_moisture_optimum",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "soil_moisture_basis",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "drought_tolerance",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "drought_duration_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "waterlogging_tolerance_hours",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "flooding_depth_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "aquatic_water_depth_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "salinity_tolerance",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "irrigation_water_quality",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "establishment_water_need",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "water",
+      "key": "dormant_water_need",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "hardiness_zones",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "growth_base_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "growth_optimum_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "growth_max_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "frost_damage_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "lethal_cold_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "heat_damage_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "exposure_duration_hours",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "annual_mean_temperature_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "growing_season_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "frost_free_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "chilling_hours",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "chilling_temperature_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "chill_model",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "heat_units_by_stage",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "photoperiod_response",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "light_requirement",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "dli_mol_m2_day",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "shade_fraction",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "wind_tolerance",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "climate",
+      "key": "humidity_range",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "soil",
+      "key": "soil_texture",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "soil",
+      "key": "drainage",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "soil",
+      "key": "soil_ph_range",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "soil",
+      "key": "soil_ph_optimum",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "soil",
+      "key": "organic_matter_range",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "soil",
+      "key": "nutrient_requirements",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "soil",
+      "key": "nitrogen_uptake",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "soil",
+      "key": "phosphorus_uptake",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "soil",
+      "key": "potassium_uptake",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "soil",
+      "key": "nutrient_deficiency_signs",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "soil",
+      "key": "soil_compaction_tolerance",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "life_cycle",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "growth_habit",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "growth_rate",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "mature_height_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "mature_width_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "age_size_knots",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "lifespan_years",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "juvenile_period_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "first_flowering_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "first_harvest_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "bud_break_season",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "flowering_season",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "fruiting_season",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "leaf_drop_season",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "dormancy_season",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "dormancy_trigger",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "development",
+      "key": "dormancy_release_trigger",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "sexual_system",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "pollination_method",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "self_fertility",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "compatible_pollinizers",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "pollen_viability_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "flowering_overlap_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "flower_duration_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "fertilization_to_maturity_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "seed_production_age_years",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "seeds_per_fruit",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "seed_crop_interval_years",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "dispersal_method",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "dispersal_distance_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "hybridization_partners",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "reproduction",
+      "key": "inheritance_evidence",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "propagation",
+      "key": "propagation_methods",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "propagation",
+      "key": "cutting_type",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "propagation",
+      "key": "cutting_length_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "propagation",
+      "key": "cutting_rooting_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "propagation",
+      "key": "cutting_temperature_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "propagation",
+      "key": "division_season",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "propagation",
+      "key": "grafting_method",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "propagation",
+      "key": "rootstock_compatibility",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "propagation",
+      "key": "layering_method",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "propagation",
+      "key": "tissue_culture_protocol",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "propagation",
+      "key": "transplant_age_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "propagation",
+      "key": "transplant_season",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "harvested_part",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "maturity_indicators",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "harvest_window",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "yield_kg_plant",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "yield_kg_ha",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "yield_basis",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "harvest_frequency",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "harvest_method",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "storage_temperature_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "storage_humidity_fraction",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "shelf_life_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "freezing_suitability",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "drying_method",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "seed_storage_temperature_c",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "seed_storage_moisture_fraction",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "harvest_storage",
+      "key": "seed_viability_days",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "leaf_arrangement",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "leaf_shape",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "leaf_length_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "leaf_width_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "leaf_color",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "leaf_margin",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "leaf_texture",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "flower_color",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "flower_shape",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "flower_length_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "flower_width_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "petal_count",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "inflorescence",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "flowers_per_cluster",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "flower_scent",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "fruit_type",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "fruit_color",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "fruit_length_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "fruit_width_m",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "fruit_mass_kg",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "bark_texture",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "stem_color",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "branching_pattern",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "morphology",
+      "key": "seasonal_color",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "pollinator_taxa",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "host_insects",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "wildlife_food",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "wildlife_shelter",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "erosion_control",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "pest_taxa",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "disease_taxa",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "stress_symptoms",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "biological_controls",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "cultural_controls",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "toxic_parts",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "human_toxicity",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "dog_toxicity",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "cat_toxicity",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "livestock_toxicity",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "ecology_safety",
+      "key": "contact_hazard",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "culture_economy",
+      "key": "historical_uses",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "culture_economy",
+      "key": "domestication_history",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "culture_economy",
+      "key": "folklore",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "culture_economy",
+      "key": "attributed_practitioner_guidance",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "culture_economy",
+      "key": "ornamental_uses",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "culture_economy",
+      "key": "edible_parts",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "culture_economy",
+      "key": "market_price_observations",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "culture_economy",
+      "key": "seed_price_observations",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "culture_economy",
+      "key": "plant_price_observations",
+      "status": "proposed_mapping",
+      "default": null
+    },
+    {
+      "group": "culture_economy",
+      "key": "harvest_labor_context",
+      "status": "proposed_mapping",
+      "default": null
+    }
+  ]
+}

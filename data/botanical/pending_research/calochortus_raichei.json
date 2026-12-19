@@ -1,0 +1,371 @@
+{
+  "Calochortus raichei": {
+    "researched_on": "2026-12-19",
+    "integration_status": "pending_registry_match",
+    "modeled_values": [],
+    "observations": [
+      {
+        "field": "scientific_name",
+        "value": "Calochortus raichei Farwig & V.Girard",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A314326-2"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "common_name",
+        "value": "Cedars fairy-lantern",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "https://rareplants.cnps.org/plants/51"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "family",
+        "value": "Liliaceae",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A314326-2",
+          "https://rareplants.cnps.org/plants/51"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "synonyms",
+        "value": [],
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A314326-2",
+          "https://rareplants.cnps.org/plants/51",
+          "https://www.calflora.org/app/taxon?crn=1304"
+        ],
+        "verification": "source_verified",
+        "scope": "No alternate names listed in consulted sources; not a guarantee of exhaustive nomenclatural history."
+      },
+      {
+        "field": "habit",
+        "value": "perennial herb arising from a bulb",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A314326-2",
+          "https://rareplants.cnps.org/plants/51"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "wild_stem_height",
+        "value": {
+          "min": 10,
+          "max": 100
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified",
+        "scope": "Wild flowering stems, not cultivated mature dimensions."
+      },
+      {
+        "field": "branching",
+        "value": "Typically no branches above the base",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "stem_surface",
+        "value": "Pronounced waxy bloom",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "leaf_arrangement",
+        "value": "Basal foliage",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "leaf_shape",
+        "value": "Narrow linear blade tapering gradually, with a longitudinal channel",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "leaf_surface",
+        "value": "Pronounced waxy bloom",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "basal_leaf_length",
+        "value": {
+          "min": 30,
+          "max": 40
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_color",
+        "value": "Pale yellow petals",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_form",
+        "value": "Drooping elongated lantern with near-closed perianth tip",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flower_count",
+        "value": {
+          "min": 1,
+          "max": 2
+        },
+        "unit": "flowers per inflorescence",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "bract_arrangement",
+        "value": "Opposite pair",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "sepal_color",
+        "value": "Gray-mauve to light green",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "sepal_shape",
+        "value": "Broad lance-shaped with gradually pointed tip; pressed against petals",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "sepal_length",
+        "value": {
+          "min": 1,
+          "max": 2.5
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "petal_shape",
+        "value": "Obovate, with acute to tapering tip",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "petal_length",
+        "value": {
+          "min": 2,
+          "max": 4.5
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "petal_texture",
+        "value": "Moderate hairs on inner face beyond nectar gland and along petal edge toward tip",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "nectary",
+        "value": "Recessed gland with long slender hairs toward tip",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "filament_length",
+        "value": {
+          "min": 7,
+          "max": 9
+        },
+        "unit": "mm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "anther_length",
+        "value": 6,
+        "unit": "mm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flowering_season",
+        "value": "Summer",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "flowering_months",
+        "value": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "unit": "month numbers",
+        "source_urls": [
+          "https://rareplants.cnps.org/plants/51",
+          "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.143740/Calochortus_raichei"
+        ],
+        "verification": "source_verified",
+        "scope": "California wild populations."
+      },
+      {
+        "field": "fruit_type",
+        "value": "Pendulous oblong capsule, ridged but lacking wings, pointed at tip",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "fruit_length",
+        "value": {
+          "min": 2,
+          "max": 4
+        },
+        "unit": "cm",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "seed_color",
+        "value": "Dark brown",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "seed_shape",
+        "value": "Irregular",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "natural_soil",
+        "value": "Exposed serpentine substrate",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "https://rareplants.cnps.org/plants/51",
+          "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.143740/Calochortus_raichei"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "natural_light",
+        "value": "Exposed sites in open woodland",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.143740/Calochortus_raichei"
+        ],
+        "verification": "source_verified",
+        "scope": "Wild habitat description, not quantified cultivation light requirement."
+      },
+      {
+        "field": "natural_habitat",
+        "value": "Open woodland, closed-cone conifer forest and chaparral",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492",
+          "https://rareplants.cnps.org/plants/51",
+          "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.143740/Calochortus_raichei"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "native_elevation",
+        "value": {
+          "min": 200,
+          "max": 490
+        },
+        "unit": "m",
+        "source_urls": [
+          "https://rareplants.cnps.org/plants/51"
+        ],
+        "verification": "source_verified",
+        "scope": "CNPS inventory; FNA reports below 300 m; retain source-specific bounds."
+      },
+      {
+        "field": "native_elevation_upper_bound",
+        "value": 300,
+        "unit": "m",
+        "source_urls": [
+          "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101492"
+        ],
+        "verification": "source_verified",
+        "scope": "FNA reports less than 300 m, not inclusive."
+      },
+      {
+        "field": "conservation_rank",
+        "value": "California Rare Plant Rank 1B.2",
+        "source_urls": [
+          "https://rareplants.cnps.org/plants/51"
+        ],
+        "verification": "source_verified"
+      },
+      {
+        "field": "native_range",
+        "value": "California endemic",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A314326-2",
+          "https://rareplants.cnps.org/plants/51"
+        ],
+        "verification": "source_verified"
+      }
+    ]
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "Iris helanshanensis": {
+    "research_date": "2026-12-16",
+    "verification": "primary taxonomic description",
+    "registry_status": "unmatched",
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Iris helanshanensis",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "scientific_author": {
+        "value": "Z.Z.Zhang, T.Y.Zuo & H.T.Li",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "publication_date": {
+        "value": "2026-06-02",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "ipni_lsid": {
+        "value": "urn:lsid:ipni.org:names:77380912-1",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "life_cycle": {
+        "value": "perennial",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "habit": {
+        "value": "tufted herb",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "basal_cover": {
+        "value": "fibrous brown remnants of leaf sheaths",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "rhizome": {
+        "value": "woody and knobby",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "root_branching": {
+        "value": "unbranched",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "root_form": {
+        "value": "tough, approximately constant diameter",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "leaf_color": {
+        "value": "gray-green",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "leaf_shape": {
+        "value": "linear",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "leaf_length_cm": {
+        "value": [
+          18,
+          35
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "leaf_width_mm": {
+        "value": [
+          4,
+          6
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "leaf_longitudinal_vein_count": {
+        "value": [
+          3,
+          5
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "flowering_stem_height_cm": {
+        "value": [
+          15,
+          40
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "flowering_stem_surface": {
+        "value": "smooth",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "stem_leaf_count": {
+        "value": 1,
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "stem_leaf_position": {
+        "value": "near midpoint",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "bract_count": {
+        "value": 3,
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "bract_color": {
+        "value": "green",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "bract_length_cm": {
+        "value": [
+          6.4,
+          7
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "bract_width_cm": {
+        "value": [
+          0.5,
+          1
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "flowers_per_inflorescence": {
+        "value": 2,
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "flower_color": {
+        "value": "violet to purple",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "flower_diameter_cm": {
+        "value": [
+          7.5,
+          8
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "pedicel_length_cm": {
+        "value": [
+          2.3,
+          3
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "perianth_tube_length_mm": {
+        "value": 9,
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "sepal_form": {
+        "value": "spreading, fiddle-shaped, tip bends downward",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "sepal_length_cm": {
+        "value": [
+          4,
+          4.5
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "sepal_width_cm": {
+        "value": 1,
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "sepal_claw_pattern": {
+        "value": "white to light yellow ground with netted purple veins",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "petal_form": {
+        "value": "upright, oblanceolate",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "petal_length_cm": {
+        "value": [
+          4.2,
+          4.5
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "petal_width_cm": {
+        "value": 1,
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "anther_color": {
+        "value": "dark purple",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "fruit_type": {
+        "value": "capsule, three-angled ovoid, without beak",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "fruit_length_cm": {
+        "value": [
+          3.5,
+          4.5
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "fruit_exceptional_length_cm": {
+        "value": 5.5,
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "fruit_width_cm": {
+        "value": [
+          1.2,
+          2
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "fruit_surface": {
+        "value": "thin wall with conspicuous netlike veins",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "seed_color": {
+        "value": "brown",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "seed_shape": {
+        "value": "irregular polyhedron",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "seed_coat": {
+        "value": "wrinkled",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "seed_appendages": {
+        "value": "absent",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "flowering_months": {
+        "value": [
+          5,
+          6
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "fruiting_months": {
+        "value": [
+          7,
+          8,
+          9
+        ],
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "native_range": {
+        "value": "Helan and Luo mountains, China (Inner Mongolia and Ningxia)",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "habitat": {
+        "value": "open grassy slopes and forest margins",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "type_elevation_m": {
+        "value": 2395,
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      },
+      "conservation_preliminary": {
+        "value": "Vulnerable (authors' preliminary assessment, not official Red List listing)",
+        "source": "https://zenodo.org/records/20512824",
+        "verification": "primary_source"
+      }
+    },
+    "modeled_fields": [],
+    "notes": [
+      "Flowering stem height is not total mature height. Habitat is not a cultivation prescription. No synonyms identified in primary description; independent synonym check pending."
+    ]
+  }
+}

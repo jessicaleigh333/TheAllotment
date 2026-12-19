@@ -1,0 +1,283 @@
+{
+  "Iris tenax": {
+    "scientific_name": "Iris tenax",
+    "research_date": "2026-12-17",
+    "status": "pending_registry_matching",
+    "fields": {
+      "scientific_name": {
+        "value": "Iris tenax",
+        "source_url": "https://powo.science.kew.org/taxon/439169-1",
+        "verification": "verified_source"
+      },
+      "authorship": {
+        "value": "Douglas ex Lindl.",
+        "source_url": "https://powo.science.kew.org/taxon/439169-1",
+        "verification": "verified_source"
+      },
+      "common_names": {
+        "value": [
+          "Oregon iris",
+          "Oregon flag",
+          "tough-leaf iris"
+        ],
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "family": {
+        "value": "Iridaceae",
+        "source_url": "https://powo.science.kew.org/taxon/439169-1",
+        "verification": "verified_source"
+      },
+      "synonyms": {
+        "value": [
+          "Joniris tenax",
+          "Limniris tenax",
+          "Iris gormanii",
+          "Iris tenax var. gormanii",
+          "Iris tenax subsp. klamathensis",
+          "Limniris klamathensis"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/439169-1",
+        "verification": "verified_source"
+      },
+      "taxonomic_exclusion": {
+        "value": "Iris bracteata is separately accepted; Iris tenax subsp. bracteata belongs to that species",
+        "source_url": "https://powo.science.kew.org/taxon/438433-1",
+        "verification": "verified_source"
+      },
+      "habit": {
+        "value": "Herbaceous rhizomatous perennial forming compact clumps",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "native_range": {
+        "value": [
+          "California",
+          "Oregon",
+          "Washington"
+        ],
+        "source_url": "https://powo.science.kew.org/taxon/439169-1",
+        "verification": "verified_source"
+      },
+      "garden_height": {
+        "value": {
+          "min": 10,
+          "max": 14
+        },
+        "unit": "in",
+        "source_url": "https://extension.oregonstate.edu/sites/extd8/files/documents/1/native-herbaceous.pdf#page=11",
+        "verification": "verified_source"
+      },
+      "clump_diameter_upper_range": {
+        "value": {
+          "min": 30,
+          "max": 40
+        },
+        "unit": "cm",
+        "source_url": "https://andrewsforest.oregonstate.edu/sites/default/files/lter/pubs/pdf/pub4949.pdf#page=62",
+        "verification": "verified_source",
+        "context": "reported upper clump diameter, not a typical mature garden spread"
+      },
+      "flowering_stem_height_max": {
+        "value": 35,
+        "unit": "cm",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "rhizome_diameter": {
+        "value": {
+          "min": 3,
+          "max": 8
+        },
+        "unit": "mm",
+        "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101717",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "rhizome_branching": {
+        "value": "Highly branched, compact rather than creeping",
+        "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101717",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "stem_branching": {
+        "value": "Unbranched",
+        "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101717",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "leaf_shape": {
+        "value": "Narrow, linear, grasslike",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "leaf_arrangement": {
+        "value": "Primarily basal, flat fans; fewer smaller stem leaves",
+        "source_url": "https://budburst.org/plants/192",
+        "verification": "verified_source"
+      },
+      "leaf_length_max": {
+        "value": 40,
+        "unit": "cm",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "leaf_width": {
+        "value": {
+          "min": 2,
+          "max": 6
+        },
+        "unit": "mm",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "flower_count_per_inflorescence": {
+        "value": {
+          "min": 1,
+          "max": 2
+        },
+        "unit": "flowers",
+        "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101717",
+        "verification": "verified_indexed_botanical_description"
+      },
+      "flower_colors": {
+        "value": [
+          "lavender",
+          "blue",
+          "purple",
+          "occasionally white, yellow or pink"
+        ],
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "flower_form": {
+        "value": "Three spreading outer segments and three upright inner segments; short fused basal tube",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "sepal_length": {
+        "value": {
+          "min": 5.5,
+          "max": 6.5
+        },
+        "unit": "cm",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "petal_length": {
+        "value": {
+          "min": 3.5,
+          "max": 6
+        },
+        "unit": "cm",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "flower_tube_length": {
+        "value": {
+          "min": 6,
+          "max": 10
+        },
+        "unit": "mm",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "flowering_months": {
+        "value": [
+          4,
+          5,
+          6
+        ],
+        "unit": "calendar month",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source",
+        "context": "Washington flora"
+      },
+      "fruit_type": {
+        "value": "Beaked, ribbed oblong capsule with triangular cross-section",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "fruit_length": {
+        "value": {
+          "min": 3,
+          "max": 5
+        },
+        "unit": "cm",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "seed_color": {
+        "value": "Brown",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "seed_shape": {
+        "value": "D-shaped to irregular",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "seed_texture": {
+        "value": "Wrinkled",
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "seed_ripening_season": {
+        "value": "Autumn",
+        "source_url": "https://andrewsforest.oregonstate.edu/sites/default/files/lter/pubs/pdf/pub4949.pdf#page=62",
+        "verification": "verified_source"
+      },
+      "light": {
+        "value": "Sun to partial shade",
+        "source_url": "https://extension.oregonstate.edu/sites/extd8/files/documents/1/native-herbaceous.pdf#page=11",
+        "verification": "verified_source"
+      },
+      "water": {
+        "value": "Drought tolerant; dry summer soil required",
+        "source_url": "https://extension.oregonstate.edu/sites/extd8/files/documents/1/native-herbaceous.pdf#page=11",
+        "verification": "verified_source"
+      },
+      "soil_moisture": {
+        "value": "Tolerates dry soil",
+        "source_url": "https://www.bentonswcd.org/oregon-iris-iris-tenax",
+        "verification": "verified_source"
+      },
+      "habitat": {
+        "value": [
+          "meadow",
+          "prairie",
+          "open oak and conifer woodland"
+        ],
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "pollinators": {
+        "value": [
+          "bumblebees",
+          "other bees",
+          "flies",
+          "hummingbirds"
+        ],
+        "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+tenax",
+        "verification": "verified_source"
+      },
+      "propagation": {
+        "value": [
+          "seed",
+          "rhizome sprouts"
+        ],
+        "source_url": "https://andrewsforest.oregonstate.edu/sites/default/files/lter/pubs/pdf/pub4949.pdf#page=62",
+        "verification": "verified_source"
+      },
+      "first_flowering_often": {
+        "value": 2,
+        "unit": "years",
+        "source_url": "https://andrewsforest.oregonstate.edu/sites/default/files/lter/pubs/pdf/pub4949.pdf#page=62",
+        "verification": "verified_source",
+        "context": "not a guaranteed maturity time"
+      }
+    },
+    "modeled_values": {},
+    "notes": [
+      "Flora of North America indexed text available; direct retrieval failed. Oregon State Extension and Andrews Forest PDF pages visually verified.",
+      "Clump diameter is an upper observed range, not a garden spacing prescription. Soil texture, pH and quantitative irrigation omitted."
+    ]
+  }
+}

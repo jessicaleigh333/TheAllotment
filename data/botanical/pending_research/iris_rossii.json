@@ -1,0 +1,388 @@
+{
+  "scientific_name": "Iris rossii",
+  "research_date": "2026-12-15",
+  "registry_status": "unmatched",
+  "integration_status": "pending",
+  "modeled_values": false,
+  "fields": [
+    {
+      "field": "common_name",
+      "value": "long-tail iris",
+      "unit": null,
+      "source_url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=20388",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "family",
+      "value": "Iridaceae",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/439043-1",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "author",
+      "value": "Baker",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/439043-1",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "publication_year",
+      "value": 1877,
+      "unit": "year",
+      "source_url": "https://powo.science.kew.org/taxon/439043-1",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "taxonomic_status",
+      "value": "accepted",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/439043-1",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Zhaoanthus rossii",
+        "Iris iyoana",
+        "Iris rossii f. alba",
+        "Iris rossii var. alba",
+        "Iris rossii f. albiflora",
+        "Iris rossii f. latifolia",
+        "Iris rossii var. latifolia",
+        "Iris rossii f. purpurascens"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/439043-1",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "native_range",
+      "value": [
+        "Liaoning",
+        "Korea",
+        "southern and southwestern Japan"
+      ],
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/439043-1",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "biome",
+      "value": "temperate",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/439043-1",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "growth_type",
+      "value": "rhizomatous geophyte",
+      "unit": null,
+      "source_url": "https://powo.science.kew.org/taxon/439043-1",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "life_cycle",
+      "value": "perennial",
+      "unit": null,
+      "source_url": "https://www.bris.go.kr/portal/book/childIlustbkDetailPopup.do?ilustbkNo=87&menuId=114&pMenuId=67",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "rhizome_habit",
+      "value": "creeping",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "root_color",
+      "value": "reddish maroon",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "linear",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "leaf_length_at_flowering",
+      "value": [
+        4,
+        10
+      ],
+      "unit": "cm",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010168/pdf/#page=4",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "leaf_width_at_flowering",
+      "value": [
+        2,
+        5
+      ],
+      "unit": "mm",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010168/pdf/#page=4",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "leaf_vein_count",
+      "value": [
+        2,
+        4
+      ],
+      "unit": "count",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "leaf_tip",
+      "value": "long taper",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "basal_stem_leaf_count",
+      "value": [
+        2,
+        3
+      ],
+      "unit": "count",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "spathe_count",
+      "value": 2,
+      "unit": "count",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "spathe_length",
+      "value": [
+        4,
+        7
+      ],
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "spathe_width",
+      "value": [
+        5,
+        8
+      ],
+      "unit": "mm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "flower_count",
+      "value": 1,
+      "unit": "count",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "flower_color",
+      "value": "violet",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "flower_diameter",
+      "value": [
+        3.5,
+        4
+      ],
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "pedicel_length_approx",
+      "value": 1,
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "perianth_tube_length",
+      "value": [
+        5,
+        7
+      ],
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "outer_tepal_shape",
+      "value": "obovate",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "outer_tepal_orientation",
+      "value": "spreading",
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "outer_tepal_length_approx",
+      "value": 3,
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "outer_tepal_width",
+      "value": [
+        0.8,
+        1.2
+      ],
+      "unit": "cm",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "inner_tepal_length_approx",
+      "value": 2.5,
+      "unit": "cm",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010168/pdf/#page=4",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "inner_tepal_width_approx",
+      "value": 8,
+      "unit": "mm",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010168/pdf/#page=4",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "stamen_length_approx",
+      "value": 1.5,
+      "unit": "cm",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010168/pdf/#page=4",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "style_branch_length_approx",
+      "value": 2,
+      "unit": "cm",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010168/pdf/#page=4",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "ovary_length_approx",
+      "value": 1,
+      "unit": "cm",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010168/pdf/#page=4",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "fruit_type",
+      "value": "globose capsule",
+      "unit": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010168/pdf/#page=4",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "seed_shape",
+      "value": "irregularly globose",
+      "unit": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010168/pdf/#page=4",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "seed_appendage",
+      "value": "white horn-shaped",
+      "unit": null,
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13010168/pdf/#page=4",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "flowering_months_china",
+      "value": [
+        4,
+        5
+      ],
+      "unit": "month",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "fruiting_months_china",
+      "value": [
+        6,
+        7,
+        8
+      ],
+      "unit": "month",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "chromosome_count",
+      "value": 32,
+      "unit": "count",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "natural_habitat",
+      "value": [
+        "forest-edge meadows",
+        "sunny slopes"
+      ],
+      "unit": null,
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "reported_elevation_china_approx",
+      "value": 100,
+      "unit": "m",
+      "source_url": "https://www.efloras.org/florataxon.aspx?flora_id=3&taxon_id=200028203",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "reported_flowering_stem_height_korea",
+      "value": [
+        5,
+        15
+      ],
+      "unit": "cm",
+      "source_url": "https://www.bris.go.kr/portal/book/childIlustbkDetailPopup.do?ilustbkNo=87&menuId=114&pMenuId=67",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "reported_leaf_length_max_korea",
+      "value": 30,
+      "unit": "cm",
+      "source_url": "https://www.bris.go.kr/portal/book/childIlustbkDetailPopup.do?ilustbkNo=87&menuId=114&pMenuId=67",
+      "verification_status": "source_checked"
+    },
+    {
+      "field": "seed_dispersal",
+      "value": "capsule splits at maturity",
+      "unit": null,
+      "source_url": "https://www.bris.go.kr/portal/book/childIlustbkDetailPopup.do?ilustbkNo=87&menuId=114&pMenuId=67",
+      "verification_status": "source_checked"
+    }
+  ],
+  "notes": [
+    "Chinese flora describes scape as barely above ground; Korean government account reports 5–15 cm. Retain regional reports rather than universal mature height.",
+    "Mature spread, branching count, irrigation and soil not verified."
+  ]
+}

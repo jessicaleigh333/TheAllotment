@@ -1,0 +1,212 @@
+{
+  "Calochortus apiculatus": {
+    "research_date": "2026-12-17",
+    "registry_status": "unmatched",
+    "modeled_values": false,
+    "candidate_fields": {
+      "scientific_name": {
+        "value": "Calochortus apiculatus",
+        "source_url": "https://powo.science.kew.org/taxon/532376-1",
+        "verification": "source_supported"
+      },
+      "scientific_author": {
+        "value": "Baker",
+        "source_url": "https://powo.science.kew.org/taxon/532376-1",
+        "verification": "source_supported"
+      },
+      "common_name": {
+        "value": "Pointedtip mariposa lily",
+        "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CAAP",
+        "verification": "source_supported"
+      },
+      "other_common_names": {
+        "value": [
+          "Baker's mariposa lily",
+          "three-spot mariposa lily"
+        ],
+        "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "family": {
+        "value": "Liliaceae",
+        "source_url": "https://powo.science.kew.org/taxon/532376-1",
+        "verification": "source_supported"
+      },
+      "habit": {
+        "value": "Bulbous herbaceous perennial",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "native_range": {
+        "value": "Western Canada to northwestern USA",
+        "source_url": "https://powo.science.kew.org/taxon/532376-1",
+        "verification": "source_supported"
+      },
+      "biome": {
+        "value": "Temperate",
+        "source_url": "https://powo.science.kew.org/taxon/532376-1",
+        "verification": "source_supported"
+      },
+      "flowering_stem_height": {
+        "value": {
+          "min": 10,
+          "max": 30
+        },
+        "unit": "cm",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported",
+        "context": "Wild flowering stature; not cultivated mature size"
+      },
+      "branching": {
+        "value": "Usually unbranched upright stalk",
+        "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "bulb_shape": {
+        "value": "Ovoid with papery scales",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "leaf_arrangement": {
+        "value": "Single basal leaf; stem leaves absent in BC description",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "leaf_shape": {
+        "value": "Flat, linear to lanceolate, tapered ends",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "leaf_length": {
+        "value": {
+          "min": 10,
+          "max": 30
+        },
+        "unit": "cm",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "leaf_width": {
+        "value": {
+          "min": 5,
+          "max": 15
+        },
+        "unit": "mm",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "inflorescence": {
+        "value": "Terminal loose umbel",
+        "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "flowers_per_cluster": {
+        "value": {
+          "min": 1,
+          "max": 5
+        },
+        "unit": "count",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "flower_color": {
+        "value": "Creamy yellow-white, sometimes purple streaked",
+        "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "flower_form": {
+        "value": "Open bowl or bell",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101456",
+        "verification": "source_supported"
+      },
+      "petal_count": {
+        "value": 3,
+        "unit": "count",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "petal_length": {
+        "value": {
+          "min": 2,
+          "max": 2.5
+        },
+        "unit": "cm",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "petal_texture": {
+        "value": "Hairy inside, fringed edges",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "nectar_gland": {
+        "value": "Small, near-circular and dark",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "flowering_months": {
+        "value": [
+          6,
+          7
+        ],
+        "unit": "month",
+        "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+apiculatus",
+        "verification": "source_supported",
+        "context": "Washington regional flora; Wildflower Center extends to August"
+      },
+      "fruit_type": {
+        "value": "Nodding ellipsoidal three-winged capsule",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "fruit_length": {
+        "value": 2.5,
+        "unit": "cm",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported",
+        "context": "Approximate"
+      },
+      "seed_color": {
+        "value": "Straw-colored to light brown",
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported",
+        "additional_source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101456"
+      },
+      "seed_shape": {
+        "value": "Irregular",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101456",
+        "verification": "source_supported"
+      },
+      "habitat": {
+        "value": [
+          "Dry to moderately moist meadows",
+          "Grassy slopes",
+          "Open forest"
+        ],
+        "source_url": "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Calochortus+apiculatus",
+        "verification": "source_supported"
+      },
+      "native_elevation": {
+        "value": {
+          "min": 600,
+          "max": 2400
+        },
+        "unit": "m",
+        "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101456",
+        "verification": "source_supported"
+      },
+      "pollinators": {
+        "value": [
+          "Bees",
+          "Beetles"
+        ],
+        "source_url": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+apiculatus",
+        "verification": "source_supported"
+      }
+    },
+    "notes": [
+      "Wild dimensions not cultivated maturity targets. No verified garden spread, soil pH, light requirement or irrigation targets; habitat only.",
+      "Kew accepted species page lists no synonyms."
+    ]
+  }
+}

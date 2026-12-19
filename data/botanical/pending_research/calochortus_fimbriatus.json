@@ -1,0 +1,268 @@
+{
+  "scientific_name": "Calochortus fimbriatus",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "fields": {
+    "scientific_name": {
+      "value": "Calochortus fimbriatus H.P.McDonald",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A321885-2",
+      "verification": "source_verified"
+    },
+    "common_name": {
+      "value": "Late-flowered mariposa lily",
+      "source_url": "https://rareplants.cnps.org/plants/1601",
+      "verification": "source_verified"
+    },
+    "family": {
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A321885-2",
+      "verification": "source_verified"
+    },
+    "synonyms": {
+      "value": [
+        "Calochortus weedii var. purpurascens",
+        "Calochortus weedii var. vestus",
+        "Cyclobothra vesta"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A321885-2",
+      "verification": "source_verified"
+    },
+    "habit": {
+      "value": "Bulb-forming perennial herb",
+      "source_url": "https://rareplants.cnps.org/plants/1601",
+      "verification": "source_verified"
+    },
+    "native_range": {
+      "value": "West-central California",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A321885-2",
+      "verification": "source_verified"
+    },
+    "bulb_coat": {
+      "value": "Fibrous",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "wild_stem_height": {
+      "value": {
+        "min": 30,
+        "max": 90
+      },
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified",
+      "units": "cm",
+      "context": "Wild flowering stems; not a cultivated size estimate"
+    },
+    "branching": {
+      "value": "Typically branched; slender upright stems",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "stem_bulblets": {
+      "value": 0,
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified",
+      "units": "count"
+    },
+    "basal_leaf_length": {
+      "value": {
+        "min": 20,
+        "max": 40
+      },
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "leaf_arrangement": {
+      "value": "Basal foliage plus progressively smaller stem leaves",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "leaf_shape": {
+      "value": "Stem leaves roll inward",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "leaf_phenology": {
+      "value": "Basal foliage withers",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "flower_count": {
+      "value": {
+        "min": 1,
+        "max": 8
+      },
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified",
+      "units": "count"
+    },
+    "flower_orientation": {
+      "value": "Upright",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "flower_form": {
+      "value": "Broad bell",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "flower_color": {
+      "value": [
+        "pale cream",
+        "yellowish",
+        "purplish",
+        "deep reddish brown"
+      ],
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "petal_shape": {
+      "value": "Approximately square; shorter than sepals",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "petal_surface": {
+      "value": "Dark hairs; margin with two rows of hairs",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "sepal_length": {
+      "value": {
+        "min": 20,
+        "max": 30
+      },
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified",
+      "units": "mm"
+    },
+    "sepal_shape": {
+      "value": "Narrow lance shape tapering to a long point",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "nectary": {
+      "value": "Rounded depression surrounded by long pale hairs",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "filament_length": {
+      "value": {
+        "min": 12,
+        "max": 15
+      },
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified",
+      "units": "mm"
+    },
+    "fruit_length": {
+      "value": {
+        "min": 4,
+        "max": 5
+      },
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified",
+      "units": "cm"
+    },
+    "fruit_form": {
+      "value": "Upright narrow angular fruit with tapered tip",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "seed_appearance": {
+      "value": "Flattened brownish seeds visible in open fruit photograph",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified",
+      "context": "Visual observation from figure 2, not a measured seed description"
+    },
+    "flowering_season": {
+      "value": {
+        "start_month": 6,
+        "end_month": 8
+      },
+      "source_url": "https://rareplants.cnps.org/plants/1601",
+      "verification": "source_verified",
+      "units": "month",
+      "context": "California inventory; 2019 regional report gives July–August"
+    },
+    "habitat": {
+      "value": [
+        "chaparral",
+        "cismontane woodland",
+        "riparian woodland"
+      ],
+      "source_url": "https://rareplants.cnps.org/plants/1601",
+      "verification": "source_verified"
+    },
+    "native_soil": {
+      "value": "Sometimes serpentine",
+      "source_url": "https://rareplants.cnps.org/plants/1601",
+      "verification": "source_verified",
+      "context": "Habitat association, not cultivation recommendation"
+    },
+    "native_elevation": {
+      "value": {
+        "min": 275,
+        "max": 1905
+      },
+      "source_url": "https://rareplants.cnps.org/plants/1601",
+      "verification": "source_verified",
+      "units": "m",
+      "context": "Inventory range; regional garden fact sheet gives below 900 m"
+    },
+    "native_moisture": {
+      "value": "Dry open coastal woodland and chaparral",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified",
+      "context": "Regional habitat description, not irrigation prescription"
+    },
+    "conservation": {
+      "value": "California Rare Plant Rank 1B.3",
+      "source_url": "https://rareplants.cnps.org/plants/1601",
+      "verification": "source_verified"
+    },
+    "taxonomic_note": {
+      "value": "Regional report notes uncertain taxon boundaries; Kew accepts the species",
+      "source_url": "https://sbbotanicgarden.org/wp-content/uploads/2022/05/SBBotanicGarden_Botanical-Blackholes-Report_-2019.pdf#page=9",
+      "verification": "source_verified"
+    },
+    "cultivated_height": {
+      "value": 2,
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+      "verification": "source_verified",
+      "units": "ft",
+      "context": "Theodore Payne Foundation garden listing; no spread given"
+    },
+    "light": {
+      "value": "Partial shade",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+      "verification": "source_verified"
+    },
+    "soil": {
+      "value": "Free-draining soil",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+      "verification": "source_verified"
+    },
+    "water": {
+      "value": "Dry in summer; stop watering when foliage browns",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+      "verification": "source_verified",
+      "context": "Qualitative horticultural guidance"
+    },
+    "dormancy": {
+      "value": "Summer dormant",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+      "verification": "source_verified"
+    },
+    "cultivated_flowering_season": {
+      "value": "June–July",
+      "source_url": "https://www.theodorepayne.org/nativeplantdatabase/index.php?title=Calochortus_weedii_var._vestus",
+      "verification": "source_verified",
+      "context": "Regional cultivation; CNPS gives June–August"
+    }
+  },
+  "notes": [
+    "Cultivated height is a descriptive horticultural observation, not a modeled target. Spread and quantitative irrigation remain unknown. No modeled values."
+  ]
+}

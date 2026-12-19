@@ -1,0 +1,398 @@
+{
+  "scientific_name": "Iris missouriensis",
+  "status": "pending_review_unmatched",
+  "id_match_verified": false,
+  "accessed": "2026-12-13",
+  "modeled_values": {},
+  "fields": {
+    "common_name": {
+      "value": "Western blue flag",
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "life_cycle": {
+      "value": "perennial",
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "scapes_height_cm": {
+      "value": [
+        25,
+        60
+      ],
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "leaf_arrangement": {
+      "value": "basal",
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "leaf_shape": {
+      "value": "linear",
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "leaf_length_cm": {
+      "value": [
+        25,
+        45
+      ],
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "leaf_width_usually_under_cm": {
+      "value": 1,
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "flowers_per_scape": {
+      "value": [
+        1,
+        2
+      ],
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "spathe_length_cm": {
+      "value": [
+        5,
+        7.5
+      ],
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "sepal_count": {
+      "value": 3,
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "sepal_length_cm": {
+      "value": [
+        4,
+        6
+      ],
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "sepal_orientation": {
+      "value": "spreading or reflexed",
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "petal_count": {
+      "value": 3,
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "petal_orientation": {
+      "value": "upright",
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "stamen_count": {
+      "value": 3,
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "flowering_months_south_dakota": {
+      "value": [
+        6,
+        7
+      ],
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "fruit_length_cm": {
+      "value": [
+        5,
+        8
+      ],
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "seed_collection_months": {
+      "value": [
+        7,
+        8,
+        9
+      ],
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "cold_stratification_days": {
+      "value": [
+        60,
+        90
+      ],
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "light": {
+      "value": [
+        "full sun",
+        "partial shade"
+      ],
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "water": {
+      "value": "moist preferred; established plants tolerate drier conditions",
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "soil_reaction": {
+      "value": "slightly acidic to alkaline",
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "vegetative_propagation": {
+      "value": "rhizome division",
+      "source": "https://openprairie.sdstate.edu/nativeplant/97/",
+      "verification": "source_supported"
+    },
+    "rhizome_branching": {
+      "value": "free branching",
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "rhizome_diameter_cm": {
+      "value": [
+        2,
+        3
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "root_texture": {
+      "value": "fleshy",
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "stem_branch_count": {
+      "value": [
+        0,
+        2
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "stem_solid": {
+      "value": true,
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "flora_stem_height_cm": {
+      "value": [
+        25,
+        60
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "flora_basal_leaf_length_cm": {
+      "value": [
+        45,
+        60
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "flora_basal_leaf_width_cm": {
+      "value": [
+        0.3,
+        1.2
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "leaf_apex": {
+      "value": "acute",
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "leaf_surface": {
+      "value": "glaucous",
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "stem_leaf_count": {
+      "value": [
+        2,
+        3
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "flower_colors": {
+      "value": [
+        "blue",
+        "lavender",
+        "white"
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "sepal_vein_color": {
+      "value": "violet",
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "sepal_signal_color": {
+      "value": "yellow-white",
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "sepal_width_cm": {
+      "value": [
+        1.2,
+        3.2
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "petal_length_cm": {
+      "value": [
+        3.6,
+        7
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "petal_width_cm": {
+      "value": [
+        0.5,
+        1.2
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "ovary_position": {
+      "value": "inferior",
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "fruit_type": {
+      "value": "capsule",
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "fruit_ridge_count": {
+      "value": 6,
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "fruit_chamber_count": {
+      "value": 3,
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "flora_capsule_length_cm": {
+      "value": [
+        4,
+        5
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "flora_capsule_width_cm": {
+      "value": 1.5,
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "seed_length_mm": {
+      "value": [
+        4,
+        4.5
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "seed_shape": {
+      "value": [
+        "nearly spherical",
+        "pear-shaped"
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "seed_surface": {
+      "value": "wrinkled",
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "chromosome_count_2n": {
+      "value": 38,
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "pollinators": {
+      "value": [
+        "bumblebees",
+        "other bees",
+        "flies",
+        "hummingbirds"
+      ],
+      "source": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Iris+missouriensis",
+      "verification": "source_supported"
+    },
+    "common_name_alternative": {
+      "value": "Rocky Mountain iris",
+      "source": "https://extension.usu.edu/cache/files/Plant-Propagation-Workshop-Complete-Workbook-2016.pdf#page=28",
+      "verification": "source_supported"
+    },
+    "spread_max_cm": {
+      "value": 152.4,
+      "source": "https://extension.usu.edu/cache/files/Plant-Propagation-Workshop-Complete-Workbook-2016.pdf#page=28",
+      "verification": "source_supported"
+    },
+    "summer_drought_dormancy_possible": {
+      "value": true,
+      "source": "https://extension.usu.edu/cache/files/Plant-Propagation-Workshop-Complete-Workbook-2016.pdf#page=28",
+      "verification": "source_supported"
+    },
+    "moisture_until_bloom": {
+      "value": "moist",
+      "source": "https://extension.usu.edu/cache/files/Plant-Propagation-Workshop-Complete-Workbook-2016.pdf#page=28",
+      "verification": "source_supported"
+    },
+    "stratification_alternative_days": {
+      "value": [
+        90,
+        120
+      ],
+      "source": "https://extension.usu.edu/cache/files/Plant-Propagation-Workshop-Complete-Workbook-2016.pdf#page=28",
+      "verification": "source_supported"
+    },
+    "family": {
+      "value": "Iridaceae",
+      "source": "https://navigate.botanicgardens.org/weboi/oecgi2.exe/INET_ECM_DispPl?NAMENUM=6152",
+      "verification": "source_supported"
+    },
+    "growth_form": {
+      "value": "clumping",
+      "source": "https://navigate.botanicgardens.org/weboi/oecgi2.exe/INET_ECM_DispPl?NAMENUM=6152",
+      "verification": "source_supported"
+    },
+    "foliage_persistence": {
+      "value": "deciduous",
+      "source": "https://navigate.botanicgardens.org/weboi/oecgi2.exe/INET_ECM_DispPl?NAMENUM=6152",
+      "verification": "source_supported"
+    },
+    "hardiness_coldest_usda_zone": {
+      "value": 4,
+      "source": "https://navigate.botanicgardens.org/weboi/oecgi2.exe/INET_ECM_DispPl?NAMENUM=6152",
+      "verification": "source_supported"
+    },
+    "soil_drainage": {
+      "value": "good",
+      "source": "https://navigate.botanicgardens.org/weboi/oecgi2.exe/INET_ECM_DispPl?NAMENUM=6152",
+      "verification": "source_supported"
+    },
+    "native_range": {
+      "value": "western North America",
+      "source": "https://navigate.botanicgardens.org/weboi/oecgi2.exe/INET_ECM_DispPl?NAMENUM=6152",
+      "verification": "source_supported"
+    }
+  }
+}
