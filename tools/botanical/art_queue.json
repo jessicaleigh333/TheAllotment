@@ -11046,6 +11046,243 @@
           ],
           "source_checked": "2026-12-18"
         }
+      },
+      {
+        "comment_id": "7857972189",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7857972189",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Whole-tree and macro continuous cached tangent control residual diagnostics; distinguish global bounds and sampled witnesses.",
+        "pending": [
+          "canonical registry match",
+          "paired actual endpoint mesh and cached controls",
+          "calibrated separate q/U/V thresholds",
+          "per-vertex data and witness phases",
+          "normal-map/seam parity",
+          "render and owner review"
+        ],
+        "checkpoint_key": "7857972189|Prunus × yedoensis 'Akebono'|r1",
+        "art_spec_comment_id": "7858280667",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7858280667",
+        "candidate_spec": {
+          "checkpoint_key": "7857972189|Prunus × yedoensis 'Akebono'|r1",
+          "engine_comment_id": 7857972189,
+          "engine_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7857972189",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "r1",
+          "canonical_plant_id": null,
+          "checked_on": "2026-12-18",
+          "dependencies": [
+            7856846147,
+            7857310412,
+            7855799931,
+            7856096345
+          ],
+          "status": "proposed_unrendered_pending_owner_review",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar",
+              "documented": "Spreading deciduous tree around 8 m tall and wide; alternate simple oval leaves 6–10 by 4–6.5 cm with double serration; soft pink single flowers, with conflicting double/semi-double descriptions."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "cultivar",
+              "documented": "Rounded spreading crown; single pale pink flowers fading to white, clusters of 2–5."
+            },
+            {
+              "url": "https://www.usna.usda.gov/visit/beyond-the-tidal-basin/prunus-yedoensis-akebono",
+              "scope": "cultivar",
+              "documented": "Pink buds, white mature blossoms retaining a slight pink tint."
+            },
+            {
+              "url": "https://ask.ifas.ufl.edu/publication/ST524",
+              "scope": "cultivar",
+              "documented": "Prominent bark lenticels, more horizontal branches with age, early spring flowers before leaves."
+            }
+          ],
+          "documented_parameters": {
+            "habit": "rounded spreading deciduous tree",
+            "cluster_count": [
+              2,
+              5
+            ],
+            "leaf_length_cm": [
+              6,
+              10
+            ],
+            "leaf_width_cm": [
+              4,
+              6.5
+            ],
+            "flower_color": "pink buds, pale pink opening flowers fading to near-white",
+            "flower_form": "single reference fixture; conflicting semi-double descriptions preserved",
+            "bark": "prominent lenticels",
+            "petal_microstructure": null,
+            "cultivar_petal_dimensions": null
+          },
+          "modeled_parameters": {
+            "tree_height_m": 8,
+            "tree_spread_m": 8,
+            "petals_per_fixture": 5,
+            "petal_length_m": 0.014,
+            "petal_width_m": 0.011,
+            "cup_m": 0.001,
+            "notch_fraction": 0.08,
+            "cluster_fixture_count": 3,
+            "pose_samples": [
+              0,
+              0.5,
+              1
+            ],
+            "lod_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "alpha_samples": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "alpha_meaning": "LOD blend, not growth; hold pose fixed per run",
+            "uv_policy": "identical fixed UV charts and fine topology with distinct underside and mirror charts",
+            "residual_norm_limits": {
+              "q_m2": null,
+              "u_m_per_uv": null,
+              "v_m_per_uv": null
+            },
+            "threshold_policy": "Null production limits block acceptance; calibrate each field separately. Inputs are norm limits, outputs squared norms, q squared units m^4, U/V squared units m^2 per UV-unit squared."
+          },
+          "existing_evidence": {
+            "upstream_report": "6500 exact rational sampled upper-bound comparisons across 100 synthetic quadratic fixtures, seven assertions, four expected malformed-input rejections; not independently rerun.",
+            "godot_export_verified": false,
+            "rendered": false,
+            "actual_mesh_verified": false,
+            "performance_verified": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "sRGB PNG beauty; separate unlit diagnostic PNG and exact rational JSON sidecar",
+            "whole_camera": {
+              "projection": "orthographic",
+              "span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 15,
+              "background": "neutral gray"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "span_m": 0.05,
+              "detail_span_m": 0.016,
+              "elevation_deg": 70,
+              "underside_elevation_deg": -45,
+              "scale_bar_mm": 5,
+              "depth_of_field": false
+            },
+            "lighting": {
+              "beauty": "neutral 5500 K diffuse key 45 degrees, fill 1/3 key, soft rim",
+              "diagnostic": "unlit for geometry overlays; separate locked grazing light for shading comparison",
+              "exposure": "fixed within comparisons"
+            },
+            "shots": [
+              {
+                "filename": "akebono_7857972189_r1_whole_bloom.png",
+                "view": "whole flowering crown, bare branches"
+              },
+              {
+                "filename": "akebono_7857972189_r1_macro_cluster.png",
+                "view": "three flowers and pink bud; upper face"
+              },
+              {
+                "filename": "akebono_7857972189_r1_macro_petal_upper.png",
+                "view": "16 mm span, petal upper face under diffuse and grazing light"
+              },
+              {
+                "filename": "akebono_7857972189_r1_macro_petal_under.png",
+                "view": "same scale, underside"
+              },
+              {
+                "filename": "akebono_7857972189_r1_macro_q_residual.png",
+                "view": "q bound and sampled witness separately labeled"
+              },
+              {
+                "filename": "akebono_7857972189_r1_macro_u_residual.png",
+                "view": "U bound/witness, fixed chart"
+              },
+              {
+                "filename": "akebono_7857972189_r1_macro_v_residual.png",
+                "view": "V bound/witness, fixed chart"
+              },
+              {
+                "filename": "akebono_7857972189_r1_macro_sign_seams.png",
+                "view": "handedness mismatches and chart boundaries, not beauty"
+              }
+            ],
+            "sidecar": "akebono_7857972189_r1_residual.json",
+            "validation": [
+              "Pair reference and engine by stable vertex/organ/chart IDs and verify endpoint positions, fixed UV, indices, winding, pose, coordinate system, weighting, Bernstein basis, revisions and hashes; equal lengths alone insufficient. Missing data = pending.",
+              "Use exact_mesh_controls from #7856846147 and compare actual cached serialized controls. Retain q/U/V lower_sq and upper_sq, lower_vertex and upper_vertex, sign mismatch IDs, limits, status, and asset hashes. Recover sample phase for lower witness independently if required; current tool does not return it. No combined unitless heatmap.",
+              "Use separate diagnostic overlays per field; current engine result is aggregate maxima, not a per-vertex map. Show only actual returned witness vertex locations and global bounds, unless per-vertex evidence separately produced. Bounded upper <= squared limit; exceeds_at_sample when lower > squared limit; otherwise unresolved. Distinguish invalid/missing and observed visual defects; do not paint unavailable values.",
+              "Proposed regression set: identical arrays, sign-only mismatch, quadratic midpoint discrepancy, cancellation with loose upper bound, reordered equal-length arrays (provenance gate must reject), malformed nonfinite inputs. No new code or tests executed here.",
+              "Continue conditioning certificate on both control sets separately. Inspect locked lighting and native 1:1 zoom for normals, underside, silhouette, seam continuity and normal-map parity; reverse LOD transition. LOD5 offline only."
+            ],
+            "limits": [
+              "Continuous bound applies to represented control residuals, not evaluated floating-point shader error, normalized frame angle or surface geometry validity.",
+              "Upstream comparison accepts up to 65536 vertices; reconstruction upstream has 30720 index limit. Process individual petals without breaking chart provenance; arbitrary precision bit complexity remains unbounded by vertex count, trusted offline only.",
+              "A coarse bound above tolerance is unresolved unless sampled lower witness exceeds tolerance. Zero residual does not prove valid geometry or compatible baking. No calibrated production thresholds, no automatic approval."
+            ]
+          },
+          "texture_geometry_gaps": [
+            "Actual cached controls and endpoint exports, calibrated tolerances, per-vertex residual data, and normal-map bake assets missing.",
+            "Petal thickness, vein relief, roughness, translucency, cultivar-specific width and microscopic morphology unverified; do not invent measured detail."
+          ],
+          "provenance": {
+            "asset_origin": "original procedural candidate; factual source references only; no imported images",
+            "required": [
+              "source URL/date/scope",
+              "generator/oracle revision and stable organ/vertex/chart IDs",
+              "endpoint/UV/index/cache hashes and numeric serialization precision",
+              "coordinate units, winding, basis and weighting",
+              "material/texture hashes and licenses",
+              "camera, scale, crop, zoom, renderer settings",
+              "exact residual sidecar and conditioning receipts",
+              "reviewer and owner decision"
+            ],
+            "zoom": "native pixels, no upscaled or invented microscope claims",
+            "community": "private contributions to owner for review, no automatic publication; preserve scientific records independently"
+          },
+          "review": {
+            "botanical": "source morphology checked; modeled dimensions provisional",
+            "engine": "upstream synthetic test report only",
+            "art": "pending",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
