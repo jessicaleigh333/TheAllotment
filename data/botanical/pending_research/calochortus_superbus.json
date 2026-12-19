@@ -1,0 +1,471 @@
+{
+  "scientific_name": "Calochortus superbus",
+  "research_date": "2026-12-19",
+  "status": "pending_registry_match",
+  "verification": "source_verified",
+  "observations": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus superbus Purdy ex Howell",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42669-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "taxonomic_rank",
+      "value": "species",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42669-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42669-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "common_names",
+      "value": [
+        "Superb mariposa lily",
+        "Yellow mariposa"
+      ],
+      "source_urls": [
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.132669/Calochortus_superbus"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Mariposa superba",
+        "Calochortus luteus var. citrinus",
+        "Calochortus luteus var. robustus",
+        "Calochortus pratensis",
+        "Calochortus superbus var. pratensis",
+        "Calochortus venustus var. citrinus",
+        "Calochortus venustus var. lilacinus",
+        "Mariposa pratensis"
+      ],
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42669-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "habit",
+      "value": "Bulb-forming perennial herb",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42669-2",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "bulb_coat",
+      "value": "Thin membranous tunic",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "wild_stem_height",
+      "value": {
+        "min": 40,
+        "max": 60
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Basal foliage that dies back around flowering",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": {
+        "min": 20,
+        "max": 30
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "inflorescence_form",
+      "value": "Approximately umbel-shaped",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flowers_per_inflorescence",
+      "value": {
+        "min": 1,
+        "max": 3
+      },
+      "units": "flowers",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "bract_length",
+      "value": {
+        "min": 2,
+        "max": 8
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flower_orientation",
+      "value": "Upward-facing",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flower_form",
+      "value": "Open bell-shaped",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_colors",
+      "value": [
+        "White",
+        "Yellowish",
+        "Lavender"
+      ],
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_markings",
+      "value": "Brown or purple central patch edged in vivid yellow; often purple streaking near the base",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_shape",
+      "value": "Inversely egg-shaped to wedge-shaped, rounded",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_length",
+      "value": {
+        "min": 2,
+        "max": 4
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "nectary",
+      "value": "V-shaped to shallow crescent; level with petal surface; densely short-haired",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_hairs",
+      "value": "A few short hairs around the nectary",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "sepal_shape",
+      "value": "Narrow lance-shaped, tapering",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "sepal_length",
+      "value": {
+        "min": 2,
+        "max": 4
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "filament_length",
+      "value": {
+        "min": 7,
+        "max": 9
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "anther_length",
+      "value": {
+        "min": 8,
+        "max": 10
+      },
+      "units": "mm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "fruit_type",
+      "value": "Vertical narrow angular capsule with pointed tip",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "fruit_length",
+      "value": {
+        "min": 5,
+        "max": 6
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flowering_season",
+      "value": "Late spring through middle of summer",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "native_range",
+      "value": "California",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42669-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "natural_habitat",
+      "value": [
+        "Open hillsides",
+        "Dry meadow",
+        "Grassland",
+        "Woodland",
+        "Pine forest"
+      ],
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "elevation",
+      "value": {
+        "min": 0,
+        "max": 1700
+      },
+      "units": "m",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "chromosome_count_2n",
+      "value": [
+        12,
+        14,
+        20,
+        26
+      ],
+      "units": "chromosomes",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "cultivation_light",
+      "value": "Full sun for outdoor established planting; partial shade for overwintering seed pots",
+      "source_urls": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "cultivation_soil",
+      "value": "Excellent drainage for seed pots",
+      "source_urls": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "cultivation_water",
+      "value": "Keep seed pots slightly moist during winter growth if rainfall is inadequate; stop when leaf tips yellow; resume in fall",
+      "source_urls": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_sowing_season",
+      "value": "Fall",
+      "source_urls": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_stratification_required",
+      "value": false,
+      "source_urls": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_germination_month_regional",
+      "value": 2,
+      "units": "calendar month",
+      "source_urls": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_pot_min_depth",
+      "value": 12.7,
+      "units": "cm",
+      "source_urls": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_min_spacing",
+      "value": 6.35,
+      "units": "mm",
+      "source_urls": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "transplant_to_ground_age",
+      "value": {
+        "min": 3,
+        "max": 4
+      },
+      "units": "years",
+      "source_urls": [
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf"
+      ],
+      "verification": "verified",
+      "modeled": false
+    }
+  ],
+  "notes": [
+    "Stem measurements are wild botanical dimensions, not cultivated mature size. Mature spread, branching frequency and seed morphology omitted pending species-specific evidence.",
+    "USDA guide's first descriptive paragraph concerns C. venustus; its branching and leaf data were not attributed to C. superbus.",
+    "Cultivation guidance is a regional seed/establishment protocol, not a universal watering schedule. Units converted exactly from decimeters and inches where necessary.",
+    "Chromosome counts are reported variants, not modeled ploidy. All eight Kew synonyms listed for matching; no ID assigned."
+  ]
+}
