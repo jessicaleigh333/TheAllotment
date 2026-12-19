@@ -2,19 +2,23 @@ extends RefCounted
 ## Samples the existing garden mesh, including slopes. No terrain changes.
 var triangles: Array[PackedVector3Array] = []
 var obstacles: Array[Rect2] = []
+var sculpt
 var target: Node3D
 var bounds := Rect2()
 var outline := PackedVector2Array()
 var flat_height := NAN
 var shared_boundaries: Array[PackedVector2Array] = []
 
-func from_garden(garden: Node3D) -> void:
+func from_garden(garden: Node3D, fixed_only: bool = false) -> void:
 	target = garden
+	sculpt = garden.get_meta("terrain_sculpt") if garden.has_meta("terrain_sculpt") else null
 	var lawn := garden.get_node("WedgeGround") as MeshInstance3D
-	var raw_vertices: PackedVector3Array = lawn.mesh.surface_get_arrays(0)[Mesh.ARRAY_VERTEX]
+	var raw_vertices: PackedVector3Array = sculpt.source_vertices if is_instance_valid(sculpt) else lawn.mesh.surface_get_arrays(0)[Mesh.ARRAY_VERTEX]
 	var vertices := PackedVector3Array()
 	for vertex in raw_vertices: vertices.append(garden.to_local(lawn.to_global(vertex)))
 	triangles.clear()
+	obstacles.clear()
+	shared_boundaries.clear()
 	var low := Vector2(INF, INF)
 	var high := Vector2(-INF, -INF)
 	for i in range(0, vertices.size(), 3):
@@ -43,10 +47,11 @@ func from_garden(garden: Node3D) -> void:
 		if not is_equal_approx(v.y, flat_height):
 			flat_height = NAN
 			break
-	_gather_obstacles(garden)
+	_gather_obstacles(garden, fixed_only)
 
-func _gather_obstacles(node: Node) -> void:
+func _gather_obstacles(node: Node, fixed_only: bool = false) -> void:
 	for child in node.get_children():
+		if fixed_only and child.name=="PurchasedItems": continue
 		if child is Node3D and child.has_meta("asset_footprint"):
 			var footprint: Vector2 = child.get_meta("asset_footprint")
 			var low := Vector2(INF,INF)
@@ -68,9 +73,11 @@ func _gather_obstacles(node: Node) -> void:
 					low = low.min(Vector2(v.x, v.z))
 					high = high.max(Vector2(v.x, v.z))
 				obstacles.append(Rect2(low, high - low).grow(0.15))
-		_gather_obstacles(child)
+		_gather_obstacles(child, fixed_only)
 
 func sample_height(point: Vector2) -> float:
+	if is_instance_valid(target): sculpt = target.get_meta("terrain_sculpt") if target.has_meta("terrain_sculpt") else null
+	if is_instance_valid(sculpt) and sculpt.enabled: return sculpt.sample_height(point)
 	if is_finite(flat_height):
 		return flat_height if Geometry2D.is_point_in_polygon(point, outline) else NAN
 	for tri in triangles:
@@ -85,7 +92,9 @@ func sample_height(point: Vector2) -> float:
 			return tri[0].y * u + tri[1].y * v + tri[2].y * (1.0 - u - v)
 	return NAN
 
-func contains(point: Vector2) -> bool:
+func contains(point: Vector2, allow_water: bool = false) -> bool:
+	if is_instance_valid(target): sculpt = target.get_meta("terrain_sculpt") if target.has_meta("terrain_sculpt") else null
+	if not allow_water and is_instance_valid(sculpt) and sculpt.ponds!=null and not sculpt.ponds.at(point).is_empty(): return false
 	if not bounds.has_point(point) or not is_finite(sample_height(point)): return false
 	for edge in shared_boundaries:
 		if point.distance_to(Geometry2D.get_closest_point_to_segment(point, edge[0], edge[1])) < 0.75: return false
@@ -94,14 +103,20 @@ func contains(point: Vector2) -> bool:
 	return true
 
 func pick(camera: Camera3D, screen_point: Vector2) -> Variant:
+	if is_instance_valid(target): sculpt = target.get_meta("terrain_sculpt") if target.has_meta("terrain_sculpt") else null
 	var inverse := target.global_transform.affine_inverse()
 	var origin: Vector3 = inverse * camera.project_ray_origin(screen_point)
 	var direction: Vector3 = inverse.basis * camera.project_ray_normal(screen_point)
 	var nearest = null
 	var distance := INF
-	for tri in triangles:
+	for tri in (sculpt.adapter.triangles if is_instance_valid(sculpt) and sculpt.enabled else triangles):
 		var hit = Geometry3D.ray_intersects_triangle(origin, direction, tri[0], tri[1], tri[2])
+		if hit == null: hit = Geometry3D.ray_intersects_triangle(origin, direction, tri[2], tri[1], tri[0])
 		if hit != null and origin.distance_squared_to(hit) < distance:
 			distance = origin.distance_squared_to(hit)
 			nearest = Vector2(hit.x, hit.z)
 	return nearest
+
+func refresh_sculpt_triangles(vertices: PackedVector3Array) -> void:
+	triangles.clear()
+	for i in range(0,vertices.size(),3): triangles.append(PackedVector3Array([vertices[i],vertices[i+1],vertices[i+2]]))

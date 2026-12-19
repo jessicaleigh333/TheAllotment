@@ -73,3 +73,33 @@
 - [First reviewed room capture archive](https://github.com/jessicaleigh333/TheAllotment/tree/chore/visual-playtest-workflow/docs/screenshots/archive/2026-12-16/162200-inventory): preserves the initial RGB spacing and capture-scroll observations before their targeted corrections.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)
+
+## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
+
+- [Before](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/ai-handoff/evidence/terrain-sculpt-92/before.png) · [After](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/ai-handoff/evidence/terrain-sculpt-92/after.png) · [Night](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/ai-handoff/evidence/terrain-sculpt-92/night.png) — actual isolated fixture captures, original PNGs; art approval pending.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)
+
+## [2026-12-17T13:37:55Z · Contained pond preview, fill and drain tested](events/contained-ponds-92-tested.json)
+
+- [Pond](https://github.com/jessicaleigh333/TheAllotment/blob/a873817/docs/ai-handoff/evidence/ponds-92/filled-pond.png) · [Preview](https://github.com/jessicaleigh333/TheAllotment/blob/a873817/docs/ai-handoff/evidence/ponds-92/fill-preview.png) · [Night](https://github.com/jessicaleigh333/TheAllotment/blob/a873817/docs/ai-handoff/evidence/ponds-92/pond-night.png) — actual isolated fixture captures.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)
+
+## [2026-12-17T13:50:16Z · Compact plant care tested above the terrain and pond stack](events/compact-plant-care-68-tested.json)
+
+- [Care menu](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-harvest.png) · [Inspect](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-inspect.png) · [Night](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-night.png) · [960x540](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-compact.png) — actual isolated fixture captures.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)
+
+## [2026-12-17T15:35:49Z · Peaceful pond palette rendered; publication awaiting approval](events/peaceful-water-palette-local-tested.json)
+
+- Local original captures: docs/ai-handoff/evidence/peaceful-water-92/day.png and night.png. No public artifact links exist until publication.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:39:46Z · Owner-approved peaceful water palette published in draft PR 100](events/peaceful-water-palette-approved-published.json)
+
+- [Approved day preview](https://github.com/jessicaleigh333/TheAllotment/blob/e7aa140/docs/ai-handoff/evidence/peaceful-water-92/day.png) · [Night](https://github.com/jessicaleigh333/TheAllotment/blob/e7aa140/docs/ai-handoff/evidence/peaceful-water-92/night.png) — actual original game captures.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)

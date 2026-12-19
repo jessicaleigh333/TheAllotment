@@ -1,0 +1,24 @@
+regressions.log
+verify_ponds PASS
+verify_ponds_restart PASS
+verify_ground_cover PASS
+verify_terrain_sculpt PASS
+verify_terrain_sculpt_restart PASS
+verify_item_catalog PASS
+verify_plant_growth PASS
+verify_woody_growth PASS
+verify_procedural_growth_stage PASS
+verify_procedural_validation PASS
+verify_market PASS
+verify_local_vault PASS
+verify_local_profiles PASS
+verify_weather PASS
+verify_courtyard_decor PASS
+verify_real_scale PASS
+verify_french_collection PASS
+verify_enchanted_collection PASS
+verify_rustic_collection PASS
+verify_woodland_collection PASS
+verify_garden_boundaries PASS
+capture-final.log
+PASS actual pond dry / fill preview / filled / night Compatibility captures

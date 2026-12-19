@@ -236,3 +236,56 @@
 - Extended native fit acceptance for elbow seam/weights/normals, arm/sleeve clearance, new surfaces, retained morph arrays and independent lip colors. Updated implementation/asset docs and primary-session registry.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)
+
+## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
+
+- Existing WedgeGround is subdivided without changing its polygon outline; shared adapters, physics and saved elevations agree.
+- Added collapsible Terrain & Water controls to the existing editor; raise/lower/smooth/level, cursor, radius/strength/level, undo/redo/cancel/save.
+- Current placed items/plants, static footprints, paths, boundaries and the player remain protected. Undo checks newer contents, and retrieval clears dynamic protection.
+- Additive validated terrain records use existing profile-scoped landscaping JSON and vault ZIP backups, with old flat saves and corrupt-file preservation.
+- [Terrain contracts](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/TERRAIN_SCULPT_92.md), [beta checklist](https://github.com/jessicaleigh333/TheAllotment/blob/ee776e1/docs/BETA_READINESS.md), and actual primary-only contribution appended to AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)
+
+## [2026-12-17T13:37:55Z · Contained pond preview, fill and drain tested](events/contained-ponds-92-tested.json)
+
+- Dig pond, Fill, Drain and Apply/Cancel in the existing terrain tool; level edits preserve pond identity.
+- Triangle flood-fill rejects spill and invalid basins; filled terrain and submerged placement are protected.
+- Shared terrain/water history, old-save compatibility and exact separate-process pond reconstruction use the existing landscaping/vault file.
+- Primary-session contribution recorded in AGENT_REGISTRY.md; no subagents delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)
+
+## [2026-12-17T13:50:16Z · Compact plant care tested above the terrain and pond stack](events/compact-plant-care-68-tested.json)
+
+- Original 3–4 icon radial menu, single-word hover/focus labels, accessible names/descriptions, soft status rings/marks and selected-plant tracking.
+- Inspect retains detailed care/botanical information and confirmed Return to Backpack; Move reuses existing transplant behavior.
+- Harvest visibility follows actual readiness and stock capacity; present estimated water is neutral with uncertainty in Inspect. No new scientific thresholds or growth clock.
+- Native GUI clicks are consumed; Tab and directional focus stay in care controls, without walking-camera toggle, keyboard pan or gardener movement.
+- Primary-only contribution appended to AGENT_REGISTRY.md; beta checklist and care contract published.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)
+
+## [2026-12-17T15:35:49Z · Peaceful pond palette rendered; publication awaiting approval](events/peaceful-water-palette-local-tested.json)
+
+- Pond shader palette and surface motion/highlights only; day/night PNG evidence and pond documentation updated.
+- No subagents delegated; local contribution recorded in AGENT_REGISTRY.md.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:39:46Z · Owner-approved peaceful water palette published in draft PR 100](events/peaceful-water-palette-approved-published.json)
+
+- Published the lighter desaturated blue-grey pond material, gentler ripples/highlights and original day/night captures.
+- Updated pond documentation and the primary-only agent registry with owner approval and the resolved publication blocker.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:44:36Z · Terrain, ponds, compact care and approved water palette verified merged into main](events/terrain-pond-care-palette-merged.json)
+
+- [#97](https://github.com/jessicaleigh333/TheAllotment/pull/97) merged at d49379c: protected terrain sculpting, history, physics and saved heights.
+- [#98](https://github.com/jessicaleigh333/TheAllotment/pull/98) merged at 8106e6f: confirmed basin fill/drain, shoreline clipping and stable pond persistence.
+- [#99](https://github.com/jessicaleigh333/TheAllotment/pull/99) merged at 3382ccd: compact care with existing stable-ID actions and input protection.
+- [#100](https://github.com/jessicaleigh333/TheAllotment/pull/100) merged at f294308: owner-approved peaceful lighter pond palette.
+- Living feature docs, beta checklist and primary-only agent registry updated to distinguish merged implementation from remaining beta acceptance.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)

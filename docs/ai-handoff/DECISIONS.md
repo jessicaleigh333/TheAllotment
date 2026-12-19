@@ -205,3 +205,47 @@
 - Keep captures isolated and archive previous images with exact source/date metadata; use the new AL-01-072 body/hand camera fixture explicitly labelled as an inspection fixture.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)
+
+## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
+
+- Reuse current main and existing ground/save/creator systems; open concept PR #93 remains a separate visual reference. No terrain implementation PR or branch existed at inspection.
+- Use current local Garden 01 edit scope, bounded -1.5 to +8 m elevations, protected boundaries/contents and fixed ground rather than automatic object relocation.
+- No subagents spawned. The original checkout was preserved; no other development branches were overwritten or merged.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)
+
+## [2026-12-17T13:37:55Z · Contained pond preview, fill and drain tested](events/contained-ponds-92-tested.json)
+
+- Stack on #97 without automatic merging. Water is bounded level geometry, not full hydrology or a volume ledger.
+- Preserve geometry, growth clocks, inventory and existing profile/vault paths; drain before reshaping filled terrain.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)
+
+## [2026-12-17T13:50:16Z · Compact plant care tested above the terrain and pond stack](events/compact-plant-care-68-tested.json)
+
+- Do not manufacture a red/green moisture diagnosis from the old approximate estimate; explicit verified-classification UI fixtures are not production botanical evidence.
+- Keep dependencies separate: terrain #97, ponds #98 and care #99. Preserve published milestone history, saves and current authoring work; no automatic merges.
+- No subagents delegated; no assumptions about unpublished activity elsewhere.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)
+
+## [2026-12-17T15:35:49Z · Peaceful pond palette rendered; publication awaiting approval](events/peaceful-water-palette-local-tested.json)
+
+- Preserve physical water/terrain behavior and saved pond data; only the visual material changes.
+- Keep publication paused after automatic approval review rejected the push; ask the owner for explicit GitHub publication approval.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:39:46Z · Owner-approved peaceful water palette published in draft PR 100](events/peaceful-water-palette-approved-published.json)
+
+- Owner approval applies to the displayed water palette and GitHub publication; keep the terrain/pond/care/palette stack in draft review without automatic merging.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:44:36Z · Terrain, ponds, compact care and approved water palette verified merged into main](events/terrain-pond-care-palette-merged.json)
+
+- Owner authorization supersedes the earlier draft-only/no-automatic-merge task restriction for these four reviewed increments.
+- Use merge commits to retain ancestry across the PR stack; no unrelated PRs, branches, records or saves altered.
+- No subagents delegated, no release artifacts published and no live service activation.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)

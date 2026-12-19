@@ -1,0 +1,65 @@
+{
+  "title": "Terrain, ponds, compact care and approved water palette verified merged into main",
+  "status": "merged",
+  "pr": 100,
+  "summary": "Following explicit owner merge authorization, #97 terrain, #98 contained ponds, #99 compact plant care and #100 approved peaceful water were merged into main in order. All final source-head CI workflows passed. Fetched main f294308 has exactly the tested stack tree at 52f003f, preserving every source head. No beta release or deployment occurred.",
+  "conversation": [
+    "Owner: explicitly authorized merging the prepared stack.",
+    "Codex: checked PR states/reviews and CI, converted drafts, retargeted dependencies to main, merged with expected head SHAs and verified remote merge state and ancestry."
+  ],
+  "changes": [
+    "[#97](https://github.com/jessicaleigh333/TheAllotment/pull/97) merged at d49379c: protected terrain sculpting, history, physics and saved heights.",
+    "[#98](https://github.com/jessicaleigh333/TheAllotment/pull/98) merged at 8106e6f: confirmed basin fill/drain, shoreline clipping and stable pond persistence.",
+    "[#99](https://github.com/jessicaleigh333/TheAllotment/pull/99) merged at 3382ccd: compact care with existing stable-ID actions and input protection.",
+    "[#100](https://github.com/jessicaleigh333/TheAllotment/pull/100) merged at f294308: owner-approved peaceful lighter pond palette.",
+    "Living feature docs, beta checklist and primary-only agent registry updated to distinguish merged implementation from remaining beta acceptance."
+  ],
+  "tests": [
+    "PASS — both final-head Master item catalog and AI handoff workflows for every PR #97 through #100.",
+    "PASS — verified all four PRs closed/merged via GitHub; source heads reachable from fetched origin/main.",
+    "PASS — git diff --exit-code 52f003f f294308: exact tree match, including code and data.",
+    "Existing final-stack evidence includes 20 Godot suites plus care/pond/terrain separate-process restarts, official creator acceptance and 48 Python tests; this integration reuses that evidence, not a newly claimed runtime rerun.",
+    "PASS — local generated handoff validation and whitespace checks for the merged-status update."
+  ],
+  "decisions": [
+    "Owner authorization supersedes the earlier draft-only/no-automatic-merge task restriction for these four reviewed increments.",
+    "Use merge commits to retain ancestry across the PR stack; no unrelated PRs, branches, records or saves altered.",
+    "No subagents delegated, no release artifacts published and no live service activation."
+  ],
+  "issues": [
+    "Native Windows install/update/interruption/rollback, final beta playthrough, representative hardware performance and physical accessibility acceptance remain open.",
+    "Water remains bounded visual basins, not hydrology; streams/waterfalls, approved soil bands and winter propagation are separate work."
+  ],
+  "next": [
+    "Use current main for the combined terrain/pond/care build; follow docs/BETA_READINESS.md for beta acceptance.",
+    "Review existing soil #80 and owner winter-growing #74 without rebuilding the merged creator/care foundation."
+  ],
+  "backlog": {
+    "terrain-water": "P1 · #97/#98/#100 merged: terrain and contained ponds with approved water palette; streams/native/performance acceptance remain",
+    "compact-plant-care": "P1 · #99 merged: contextual actual actions, input and restart checks; estimated water stays neutral pending verified bands",
+    "pond-water-palette": "Owner-approved visual direction merged in #100; publication blocker resolved",
+    "beta-preparation": "P1 · terrain/pond/care/palette stack merged to main at f294308; Windows/final candidate acceptance and release remain open",
+    "eden-playtest": "P0 · creator/care retained and #97–#100 increments merged; broader #68/#74 and beta acceptance remain"
+  },
+  "id": "terrain-pond-care-palette-merged",
+  "timestamp": "2026-12-17T15:44:36Z",
+  "branch": "docs/terrain-pond-care-merged",
+  "commit": "f29430835f298d7c1374a803572b906cb8eb90b8",
+  "files": [
+    "docs/PONDS_92.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/BACKLOG.md",
+    "docs/ai-handoff/CHANGELOG.md",
+    "docs/ai-handoff/CONVERSATION_LOG.md",
+    "docs/ai-handoff/DECISIONS.md",
+    "docs/ai-handoff/ISSUES.md",
+    "docs/ai-handoff/LATEST.md",
+    "docs/ai-handoff/SCREENSHOTS.md",
+    "docs/ai-handoff/TEST_RESULTS.md",
+    "docs/ai-handoff/events/peaceful-water-palette-approved-published.json",
+    "docs/ai-handoff/events/peaceful-water-palette-local-tested.json",
+    "docs/ai-handoff/evidence/peaceful-water-92/day.png",
+    "docs/ai-handoff/evidence/peaceful-water-92/night.png",
+    "the-allotment-garden-world-v-02/features/garden_editor/terrain/pond.gdshader"
+  ]
+}

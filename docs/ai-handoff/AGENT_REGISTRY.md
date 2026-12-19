@@ -81,6 +81,7 @@ The primary session combined existing #68/#70 code with current main and its gro
 The primary session subsequently verified PR #78 merged at `3a55bb2` after both final-head CI workflows passed, confirmed exact merge-tree equality and ancestry of both development/helper sources, and retained selected real acceptance logs. Main now includes the creator/care increment; future sessions should not rebuild or reintegrate it. No additional gameplay changes or delegated agents were introduced by this merge record.
 
 
+
 ## 2026-12-15 · Reusable actual-game visual playtesting
 
 The primary Codex session confirmed native 1920×1080 Godot rendering before implementing the independent capture workflow, reused the existing playable build, and added isolated screenshot/metadata/archive tooling plus GitHub capture/publication jobs. No subagents were delegated. Shared-desktop click/type controls were unavailable; actual X11/OpenGL viewport rendering was verified on private graphical displays instead. See [the screenshot workflow](../screenshots/README.md), its reviewed latest gallery and the milestone for exact commits/checks/access limitations.
@@ -103,3 +104,33 @@ The primary Codex session implemented the owner's “soft and put together” di
 ## 2026-12-16 · Face/body form and matte finish follow-up
 
 The primary Codex session continued #90's existing rig after the owner identified a blocky, plastic-doll appearance. No subagents were delegated. Work addresses the overextended chin/neck corrective, jaw/lip shape and shading, joined elbow geometry/weights, gathered sleeves, wrist fit and relaxed hand forms while retaining saved customization and Idle/Walk. Native fit/room and existing avatar/profile regressions provide technical gates; targeted actual Full HD captures in #85 provide visual evidence. Final owner art acceptance, production expressions/finger joints/topology/LOD and physical-device testing remain separate.
+
+## 2026-12-17 terrain beta increment
+
+| Agent | Assignment | Status | Deliverables and verification |
+| --- | --- | --- | --- |
+| Codex primary session | Owner-authorized beta preparation; first playable #92 terrain sculpting slice | Tested locally; review pending | `feat/92-terrain-sculpt`; terrain geometry/physics/save/UI, integration and separate-process tests, original day/night render captures, `docs/TERRAIN_SCULPT_92.md` and beta checklist. No subagents were spawned. Unpublished work in other sessions is unavailable; existing PRs were checked rather than inferred as missing implementations. |
+
+## 2026-12-17 contained ponds continuation
+
+Codex primary continued owner-authorized #92 ponds on `feat/92-contained-ponds`, stacked on #97. Actual preview/apply/drain, terrain/placement protection, stable pond save records, restart tests and rendered evidence are included. No subagents delegated. Other sessions' unpublished work remains unavailable; existing PR history is preserved.
+
+## 2026-12-17 compact plant care continuation
+
+Codex primary implemented the owner-requested #68 compact menu on `feat/68-compact-plant-care`, stacked on ponds #98 / terrain #97. Existing stable plant action handlers, Inspect/return/transplant and saves are reused. Actual native-GUI click/focus/restart fixtures and day/night/small-window captures accompany the work. No subagents were spawned; unpublished external session work remains unavailable.
+
+## 2026-12-17 peaceful pond palette
+
+Codex primary applied the owner's requested lighter, less blue-green water on `feat/92-peaceful-water`: material palette, gentle ripples and highlights only, with fresh day/night rendering reviewed. No subagents delegated.
+
+### Peaceful water publication approved
+
+The owner accepted the rendered palette and explicitly approved GitHub publication. Codex primary published `feat/92-peaceful-water` and opened draft PR #100 above #99. The earlier automatic publication blocker is resolved. No subagents, merges or releases.
+
+## 2026-12-17 owner-authorized integration
+
+Codex primary verified all four final PR heads and their successful CI, then merged #97 → #98 → #99 → #100 into main in dependency order using merge commits and expected head SHAs. Final main `f294308` has exactly the same tree as checked palette head `52f003f`; all source histories are retained. No subagents were delegated. No beta release, deployment or unrelated PR merge occurred.
+
+## Issue #82 fitting preview
+
+Codex primary added four Blender outfit previews to the existing Clothing page on PR #90. No subagents were delegated. Playable rig integration remains open.

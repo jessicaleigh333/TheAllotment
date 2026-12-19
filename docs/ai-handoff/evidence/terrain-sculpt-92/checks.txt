@@ -1,0 +1,52 @@
+terrain-publish.log
+PASS terrain sculpt: raise/lower/level/smooth, atomic validation, grade limits, shared picking/placement, physical basin floor, owner/edge/content/path guards, undo/redo/cancel, restore, old saves, UI, vault. 40 numerical dabs + mesh/collision flush: 649269 us; not rendered hardware certification.
+
+terrain-publish-restart.log
+PASS terrain separate-process restart: exact saved elevations, mesh and physics restore
+
+final-regressions.log
+verify_ground_cover PASS
+verify_terrain_sculpt PASS
+verify_terrain_sculpt_restart PASS
+verify_item_catalog PASS
+verify_plant_growth PASS
+verify_woody_growth PASS
+verify_procedural_growth_stage PASS
+verify_procedural_validation PASS
+verify_market PASS
+verify_local_vault PASS
+verify_local_profiles PASS
+verify_weather PASS
+verify_courtyard_decor PASS
+verify_real_scale PASS
+verify_french_collection PASS
+verify_enchanted_collection PASS
+verify_rustic_collection PASS
+verify_woodland_collection PASS
+verify_garden_boundaries PASS
+
+creator.log
+import PASS
+official-write PASS
+official-read PASS
+export PASS
+export-save-limitation PASS
+verify_item_editor PASS
+verify_creator_scale PASS
+verify_workshop PASS
+verify_water_light PASS
+verify_living_sites PASS
+PASS tracked catalog diff, unchanged base catalog and preserved unrelated authored records
+
+python-final.log
+Ran 48 tests in 17.985s
+OK
+
+verify_ground_cover-final.log
+PASS: 83 materials, color/glow parameters, all shapes, borders, terrain conformity, strokes, undo/redo, save roundtrip, malformed saves, owner guards, real wedge confinement and editor integration
+
+verify_local_vault-final.log
+PASS local vault: named profile checkpoints, manual save, validated rotating ZIP backups, last-position/garden/landscaping restore, Settings controls, corrupt-file preservation and profile isolation
+
+verify_hud-final.log
+PASS: all 12 destinations, functional editor/shop/backpack/weather/Settings save, Escape dismissal and camera blocking

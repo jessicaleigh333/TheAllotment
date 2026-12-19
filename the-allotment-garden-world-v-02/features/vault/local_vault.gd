@@ -77,6 +77,8 @@ func _save() -> bool:
  if not FileAccess.file_exists(market.path) and not market._commit(market.data): return fail(market.last_error)
  if world.ground_editor_session != null:
   if not world.ground_editor_session.save_loaded_ok: return fail("Saved landscaping could not be read. Its file was kept unchanged.")
+  var sculpt = world.ground_editor_session.sculpt
+  if sculpt != null and sculpt.transaction: sculpt.commit_stroke()
   var ground = world.ground_editor_session.store
   if ground.transaction: ground.commit_stroke()
   if not ground.save_to(): return fail(ground.last_error)

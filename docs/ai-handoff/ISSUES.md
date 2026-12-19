@@ -195,3 +195,46 @@
 - Historical Blender authoring sources remain absent; this work is reproducible Godot source over the available glTF.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)
+
+## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
+
+- Open #92: contained pond fill/drain, streams/waterfalls, region-local performance optimization, touch/controller editing and owner art review.
+- Native Windows final-candidate install/update/interruption/rollback, target-device performance and combined-beta playthrough remain unverified.
+- Soil/winter #60/#74, radial care #68 and community #96 remain separate tasks; existing #80/#83/#84 and avatar branches need deliberate review/integration.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)
+
+## [2026-12-17T13:37:55Z · Contained pond preview, fill and drain tested](events/contained-ponds-92-tested.json)
+
+- Streams/waterfalls, aquatic placement, swimming, rainfall/volume, target-device performance, touch/controller and native Windows remain outside this increment.
+- Owner visual approval is pending; no release certification.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)
+
+## [2026-12-17T13:50:16Z · Compact plant care tested above the terrain and pond stack](events/compact-plant-care-68-tested.json)
+
+- Native Windows, physical touch/gamepad/screen-reader, crowded-canopy picking/occlusion polish, representative hardware performance and owner visual review remain open.
+- Streams/waterfalls, vetted soil bands and full winter propagation remain separate work; no public beta or live service activation.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)
+
+## [2026-12-17T15:35:49Z · Peaceful pond palette rendered; publication awaiting approval](events/peaceful-water-palette-local-tested.json)
+
+- Remote branch publication and draft PR are blocked pending approval to push feat/92-peaceful-water to jessicaleigh333/TheAllotment.
+- Owner visual approval remains pending; no art sign-off, merge or beta release claimed.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:39:46Z · Owner-approved peaceful water palette published in draft PR 100](events/peaceful-water-palette-approved-published.json)
+
+- Automatic publication approval blocker resolved by explicit owner approval.
+- Broader beta/native Windows and integration acceptance remain tracked separately.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:44:36Z · Terrain, ponds, compact care and approved water palette verified merged into main](events/terrain-pond-care-palette-merged.json)
+
+- Native Windows install/update/interruption/rollback, final beta playthrough, representative hardware performance and physical accessibility acceptance remain open.
+- Water remains bounded visual basins, not hydrology; streams/waterfalls, approved soil bands and winter propagation are separate work.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)

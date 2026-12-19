@@ -151,3 +151,45 @@
 - Primary Codex session inspected the existing mesh/materials and earlier fit corrections. The head already has dense geometry; the main causes were anatomical shaping, the lip material edge, the overextended neck correction, separate oval body parts and uniform skin highlights. No subagents were delegated.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)
+
+## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
+
+- Owner: requested implementation of the current GitHub handoffs toward beta testing.
+- Codex: checked live instructions/issues/PRs and current main, preserved the older checkout, and implemented a focused terrain increment with actual tests and render evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)
+
+## [2026-12-17T13:37:55Z · Contained pond preview, fill and drain tested](events/contained-ponds-92-tested.json)
+
+- Owner: continue ponds and compact plant care toward beta.
+- Codex: implemented contained pond confirmation and persistence with actual world/restart tests and rendered evidence.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)
+
+## [2026-12-17T13:50:16Z · Compact plant care tested above the terrain and pond stack](events/compact-plant-care-68-tested.json)
+
+- Owner: continue ponds and the compact plant care menu.
+- Codex: published pond follow-up #98 and implemented/tested care on a separate branch, preserving existing actions and records.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)
+
+## [2026-12-17T15:35:49Z · Peaceful pond palette rendered; publication awaiting approval](events/peaceful-water-palette-local-tested.json)
+
+- Owner: make the pond water more peaceful and less dark blue/green.
+- Codex: lightened/desaturated shallow and deep colors, slowed/reduced ripples and softened highlights; generated and inspected new in-game previews.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:39:46Z · Owner-approved peaceful water palette published in draft PR 100](events/peaceful-water-palette-approved-published.json)
+
+- Owner: accepted the displayed lighter water and approved proceeding with the pending GitHub publication.
+- Codex: pushed the existing tested branch and opened draft PR #100.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:44:36Z · Terrain, ponds, compact care and approved water palette verified merged into main](events/terrain-pond-care-palette-merged.json)
+
+- Owner: explicitly authorized merging the prepared stack.
+- Codex: checked PR states/reviews and CI, converted drafts, retargeted dependencies to main, merged with expected head SHAs and verified remote merge state and ancestry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)

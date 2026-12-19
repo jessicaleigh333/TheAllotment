@@ -288,3 +288,57 @@
 - PASS — final palm/accessory clearance regression: rays through the palm show its front surface stays at least 5 mm ahead of the existing satchel buckle. The initial capture exposed this overlap and was rejected before publication.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)
+
+## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
+
+- PASS — all 18 Godot catalog/game suites plus separate-process terrain restart; official creator write/read/export, editor/scale/workshop/water-light/living-site acceptance.
+- PASS — final targeted terrain integration/restart, existing ground-cover, local vault and all-12-destination HUD checks.
+- PASS — 48 Python item-catalog/botanical tests after installing the declared missing CairoSVG dependency in an isolated test environment.
+- PASS — actual Godot 4.6.3 Compatibility/llvmpipe 1920x1080 before/after/night fixture captures, visually reviewed.
+- Initial terrain fixtures exposed grade-constraint and collider-lookup defects; corrected and verified raised and lowered physical surfaces, capsule settling and protected undo.
+- PASS — handoff validation and whitespace checks before recording; final remote CI status must be checked on the PR.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/ee776e10d82f02768938bfb3dad55c6def42c3a5)
+
+## [2026-12-17T13:37:55Z · Contained pond preview, fill and drain tested](events/contained-ponds-92-tested.json)
+
+- PASS — all 19 catalog/game Godot suites plus separate-process terrain and pond restarts on Godot 4.6.3 Linux.
+- PASS — actual 1920x1080 Compatibility dry-basin, preview, filled and night captures, visually inspected; initial strong highlights were softened before final captures.
+- PASS — local handoff and whitespace validation. Remote CI status belongs to the current PR head.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/a873817cd73c5d2f9274e86de0d2c8b6eedb7c57)
+
+## [2026-12-17T13:50:16Z · Compact plant care tested above the terrain and pond stack](events/compact-plant-care-68-tested.json)
+
+- PASS — all 20 Godot catalog/game suites and separate-process terrain, pond and care phases.
+- PASS — final targeted care/native-GUI/Tab fixture and restart; existing Eden, living-site, HUD and vault checks. Eden selector now uses the new Water icon while retaining watering/favorite/transplant assertions.
+- PASS — official creator write/read/export, item editor, living scale, workshop, light/water and living-site acceptance.
+- PASS — 48 Python item-catalog/botanical tests. Local handoff/whitespace validation passed; remote status must be checked on the current PR head.
+- PASS — actual Compatibility day/Inspect/night and compact-view screenshots, visually reviewed. Viewport-local GUI event coordinates were corrected in the headless fixture; actual button event dispatch is asserted.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bb110da961685e3f12d5194d5e5a024a16267b24)
+
+## [2026-12-17T15:35:49Z · Peaceful pond palette rendered; publication awaiting approval](events/peaceful-water-palette-local-tested.json)
+
+- PASS — Godot 4.6.3 editor import with no script errors.
+- PASS — actual pond capture fixture (dig, preview, fill, day and night), Compatibility/llvmpipe 1920x1080; images visually reviewed.
+- PASS — whitespace and local handoff validation. No new tests added for this reversible material-only change.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:39:46Z · Owner-approved peaceful water palette published in draft PR 100](events/peaceful-water-palette-approved-published.json)
+
+- Reused the recorded Godot 4.6.3 editor import and actual Compatibility day/night capture evidence at e7aa140; no runtime code changed during publication.
+- PASS — local handoff validation and whitespace checks. GitHub CI status is tracked on PR #100.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e7aa140f746f3c488319ddd15ff8cafbfff607af)
+
+## [2026-12-17T15:44:36Z · Terrain, ponds, compact care and approved water palette verified merged into main](events/terrain-pond-care-palette-merged.json)
+
+- PASS — both final-head Master item catalog and AI handoff workflows for every PR #97 through #100.
+- PASS — verified all four PRs closed/merged via GitHub; source heads reachable from fetched origin/main.
+- PASS — git diff --exit-code 52f003f f294308: exact tree match, including code and data.
+- Existing final-stack evidence includes 20 Godot suites plus care/pond/terrain separate-process restarts, official creator acceptance and 48 Python tests; this integration reuses that evidence, not a newly claimed runtime rerun.
+- PASS — local generated handoff validation and whitespace checks for the merged-status update.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)

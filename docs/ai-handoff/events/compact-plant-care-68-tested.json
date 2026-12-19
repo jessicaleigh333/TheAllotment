@@ -1,0 +1,70 @@
+{
+  "title": "Compact plant care tested above the terrain and pond stack",
+  "status": "tested",
+  "pr": 99,
+  "summary": "PR #99 replaces the default large care card with contextual icons while reusing actual selected-UID water/harvest/transplant/return handlers. Actual GUI, input, persistence and render checks passed locally. Water remains neutral because current moisture lacks verified suitability bands. Stack #97 → #98 → #99 is draft review work, not a released beta.",
+  "conversation": [
+    "Owner: continue ponds and the compact plant care menu.",
+    "Codex: published pond follow-up #98 and implemented/tested care on a separate branch, preserving existing actions and records."
+  ],
+  "changes": [
+    "Original 3–4 icon radial menu, single-word hover/focus labels, accessible names/descriptions, soft status rings/marks and selected-plant tracking.",
+    "Inspect retains detailed care/botanical information and confirmed Return to Backpack; Move reuses existing transplant behavior.",
+    "Harvest visibility follows actual readiness and stock capacity; present estimated water is neutral with uncertainty in Inspect. No new scientific thresholds or growth clock.",
+    "Native GUI clicks are consumed; Tab and directional focus stay in care controls, without walking-camera toggle, keyboard pan or gardener movement.",
+    "Primary-only contribution appended to AGENT_REGISTRY.md; beta checklist and care contract published."
+  ],
+  "tests": [
+    "PASS — all 20 Godot catalog/game suites and separate-process terrain, pond and care phases.",
+    "PASS — final targeted care/native-GUI/Tab fixture and restart; existing Eden, living-site, HUD and vault checks. Eden selector now uses the new Water icon while retaining watering/favorite/transplant assertions.",
+    "PASS — official creator write/read/export, item editor, living scale, workshop, light/water and living-site acceptance.",
+    "PASS — 48 Python item-catalog/botanical tests. Local handoff/whitespace validation passed; remote status must be checked on the current PR head.",
+    "PASS — actual Compatibility day/Inspect/night and compact-view screenshots, visually reviewed. Viewport-local GUI event coordinates were corrected in the headless fixture; actual button event dispatch is asserted."
+  ],
+  "decisions": [
+    "Do not manufacture a red/green moisture diagnosis from the old approximate estimate; explicit verified-classification UI fixtures are not production botanical evidence.",
+    "Keep dependencies separate: terrain #97, ponds #98 and care #99. Preserve published milestone history, saves and current authoring work; no automatic merges.",
+    "No subagents delegated; no assumptions about unpublished activity elsewhere."
+  ],
+  "issues": [
+    "Native Windows, physical touch/gamepad/screen-reader, crowded-canopy picking/occlusion polish, representative hardware performance and owner visual review remain open.",
+    "Streams/waterfalls, vetted soil bands and full winter propagation remain separate work; no public beta or live service activation."
+  ],
+  "screenshots": [
+    "[Care menu](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-harvest.png) · [Inspect](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-inspect.png) · [Night](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-night.png) · [960x540](https://github.com/jessicaleigh333/TheAllotment/blob/bb110da/docs/ai-handoff/evidence/compact-care-68/care-compact.png) — actual isolated fixture captures."
+  ],
+  "next": [
+    "Review the combined playable stack and owner-visible terrain/pond/care results without automatic merging.",
+    "Review existing #80 conserved soil work before integrating vetted water bands and winter-growing #74.",
+    "Continue Windows and final-candidate beta playthrough/performance acceptance per docs/BETA_READINESS.md."
+  ],
+  "backlog": {
+    "compact-plant-care": "P1 · #99 contextual menu tested/draft above #98/#97; native GUI and restart pass, neutral estimated water, owner/native/performance acceptance remains",
+    "eden-playtest": "P0 · existing care/creator retained; #97 terrain, #98 ponds and #99 compact care tested/draft as a stack; broader #68/#74 and combined beta acceptance remain"
+  },
+  "id": "compact-plant-care-68-tested",
+  "timestamp": "2026-12-17T13:50:16Z",
+  "branch": "feat/68-compact-plant-care",
+  "commit": "bb110da961685e3f12d5194d5e5a024a16267b24",
+  "files": [
+    ".github/workflows/item-catalog.yml",
+    "docs/BETA_READINESS.md",
+    "docs/COMPACT_PLANT_CARE_68.md",
+    "docs/ai-handoff/AGENT_REGISTRY.md",
+    "docs/ai-handoff/evidence/compact-care-68/care-compact.png",
+    "docs/ai-handoff/evidence/compact-care-68/care-harvest.png",
+    "docs/ai-handoff/evidence/compact-care-68/care-inspect.png",
+    "docs/ai-handoff/evidence/compact-care-68/care-night.png",
+    "docs/ai-handoff/evidence/compact-care-68/care-water-estimate.png",
+    "docs/ai-handoff/evidence/compact-care-68/checks.txt",
+    "the-allotment-garden-world-v-02/features/avatar/garden_player.gd",
+    "the-allotment-garden-world-v-02/features/market/care/icon.gd",
+    "the-allotment-garden-world-v-02/features/market/care/status.gd",
+    "the-allotment-garden-world-v-02/features/market/plant_actions.gd",
+    "the-allotment-garden-world-v-02/scripts/courtyard_world.gd",
+    "the-allotment-garden-world-v-02/tests/capture_compact_care.gd",
+    "the-allotment-garden-world-v-02/tests/verify_compact_care.gd",
+    "the-allotment-garden-world-v-02/tests/verify_eden.gd",
+    "tools/item_catalog/check_godot.py"
+  ]
+}
