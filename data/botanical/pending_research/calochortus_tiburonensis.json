@@ -1,0 +1,314 @@
+{
+  "scientific_name": "Calochortus tiburonensis",
+  "research_date": "2026-12-19",
+  "status": "pending_registry_match",
+  "verification": "source_verified",
+  "observations": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus tiburonensis A.J.Hill",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42671-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "taxonomic_rank",
+      "value": "species",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42671-2",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=501149"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42671-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "common_names",
+      "value": [
+        "Tiburon mariposa lily"
+      ],
+      "source_urls": [
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=501149"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "synonyms",
+      "value": [],
+      "source_urls": [
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=501149",
+        "https://rareplants.cnps.org/plants/54",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42671-2"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "habit",
+      "value": "Bulbous herbaceous perennial",
+      "source_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42671-2",
+        "https://wildlife.ca.gov/Conservation/Plants/Endangered/Calochortus-tiburonensis"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "wild_stem_height",
+      "value": {
+        "min": 10,
+        "max": 60
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "branching",
+      "value": "Generally branched",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498",
+        "https://wildlife.ca.gov/Conservation/Plants/Endangered/Calochortus-tiburonensis"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Persistent basal foliage",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Flat lance-shaped blade",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": {
+        "min": 10,
+        "max": 70
+      },
+      "units": "cm",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "leaf_surface",
+      "value": "Glossy upper surface, dull green underside; may bronze",
+      "source_urls": [
+        "https://cnpsmarin.org/calochortus-tiburonensis/"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flower_color",
+      "value": "Pale yellow-green with reddish to purple-brown flecks and streaks",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498",
+        "https://wildlife.ca.gov/Conservation/Plants/Endangered/Calochortus-tiburonensis"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flower_form",
+      "value": "Upright open bell",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_shape",
+      "value": "Oblanceolate",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "petal_surface",
+      "value": "Long slender hairs on upper face and margins",
+      "source_urls": [
+        "https://wildlife.ca.gov/Conservation/Plants/Endangered/Calochortus-tiburonensis"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "nectar_gland",
+      "value": "Recessed, with fringed membrane on basal side and at least two rows of short hairs toward tip",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flowers_per_inflorescence",
+      "value": "Two to several",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flowers_per_branch",
+      "value": {
+        "min": 2,
+        "max": 3
+      },
+      "units": "flowers",
+      "source_urls": [
+        "https://wildlife.ca.gov/Conservation/Plants/Endangered/Calochortus-tiburonensis"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "flowering_season",
+      "value": "Late spring to early summer",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "regional_bloom_months",
+      "value": {
+        "min": 3,
+        "max": 6
+      },
+      "units": "month",
+      "source_urls": [
+        "https://rareplants.cnps.org/plants/54"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "fruit_form",
+      "value": "Upright angular capsule with pointed tip",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_color",
+      "value": "Dark brown",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_shape",
+      "value": "Irregular",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "native_habitat",
+      "value": "Serpentinite foothill grassland",
+      "source_urls": [
+        "https://rareplants.cnps.org/plants/54"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "native_substrate",
+      "value": "Serpentinite",
+      "source_urls": [
+        "https://rareplants.cnps.org/plants/54"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "native_elevation",
+      "value": {
+        "min": 50,
+        "max": 150
+      },
+      "units": "m",
+      "source_urls": [
+        "https://rareplants.cnps.org/plants/54"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "chromosome_count_2n",
+      "value": 20,
+      "units": "chromosomes",
+      "source_urls": [
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "conservation_rank",
+      "value": "California 1B.1",
+      "source_urls": [
+        "https://rareplants.cnps.org/plants/54"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "conservation_status",
+      "value": "Federally and California state threatened",
+      "source_urls": [
+        "https://wildlife.ca.gov/Conservation/Plants/Endangered/Calochortus-tiburonensis",
+        "https://rareplants.cnps.org/plants/54"
+      ],
+      "verification": "verified",
+      "modeled": false
+    }
+  ],
+  "notes": [
+    "No synonyms listed by ITIS, Kew or CNPS; registry matching still pending.",
+    "Wild stem height and basal leaf length are not cultivated mature spread. Habitat substrate is not a verified cultivation prescription.",
+    "CNPS regional flowering range and FNA qualitative season retained separately.",
+    "No verified irrigation, cultivated spread or light requirement located. Do not collect protected wild plants; game representation only."
+  ]
+}
