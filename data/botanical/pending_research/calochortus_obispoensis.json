@@ -1,0 +1,299 @@
+{
+  "scientific_name": "Calochortus obispoensis",
+  "common_name": "San Luis mariposa lily",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match_status": "unmatched_at_intake",
+  "observations": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus obispoensis",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42641-2",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "authority",
+      "value": "Lemmon",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42641-2",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "common_name",
+      "value": "San Luis mariposa lily",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42641-2",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Calochortus weedii var. obispoensis (Lemmon) Purdy",
+        "Cyclobothra obispoensis (Lemmon) Hoover"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42641-2",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "habit",
+      "value": "Bulbous geophyte",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42641-2",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "life_cycle",
+      "value": "Perennial",
+      "source_url": "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+obispoensis",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "native_range",
+      "value": "California, San Luis Obispo County",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "wild_stem_height",
+      "value": {
+        "min": 30,
+        "max": 60
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "branching",
+      "value": "Slender upright branched stems",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "bulb_coat",
+      "value": "Fibrous netted tunic",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Basal foliage senesces before or by flowering",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear to lance-shaped",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "basal_leaf_length",
+      "value": {
+        "min": 20,
+        "max": 30
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "flower_count",
+      "value": {
+        "min": 2,
+        "max": 6
+      },
+      "unit": "flowers per inflorescence",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "flower_orientation",
+      "value": "Upward-facing",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "flower_form",
+      "value": "Bell-like to flat spreading",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "flower_color",
+      "value": "Yellow to saturated orange; purple-brown petal tips",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "petal_shape",
+      "value": "Oblong to ovate",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "petal_length",
+      "value": {
+        "min": 10,
+        "max": 20
+      },
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "petal_surface",
+      "value": "Dense hairs with fringed or toothed edges and apical hair tufts",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "nectary",
+      "value": "Circular, shallowly recessed, hairless center encircled by dense fine hairs",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "sepal_shape",
+      "value": "Lance-shaped, often bent backward, tapering tip",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "sepal_length",
+      "value": {
+        "min": 10,
+        "max": 30
+      },
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "filament_length",
+      "value": {
+        "min": 7,
+        "max": 8
+      },
+      "unit": "mm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "flower_season",
+      "value": "Late spring to middle of summer",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "fruit_type",
+      "value": "Upright narrow three-sided capsule with pointed tip",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "fruit_length",
+      "value": {
+        "min": 3,
+        "max": 4
+      },
+      "unit": "cm",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "seed_color",
+      "value": "Translucent pale yellow",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "wild_habitat",
+      "value": "Rocky dry hillsides, canyon and chaparral margins",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "wild_soil_parent_material",
+      "value": "Serpentine",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "wild_elevation",
+      "value": {
+        "min": 100,
+        "max": 500
+      },
+      "unit": "m",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "wild_elevation_regional",
+      "value": {
+        "min": 50,
+        "max": 730
+      },
+      "unit": "m",
+      "source_url": "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+obispoensis",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "conservation_status",
+      "value": "California Rare Plant Rank 1B.2",
+      "source_url": "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+obispoensis",
+      "verification": "verified_source",
+      "modeled": false
+    },
+    {
+      "field": "chromosome_count_diploid",
+      "value": 18,
+      "unit": "chromosomes",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101486",
+      "verification": "verified_source",
+      "modeled": false
+    }
+  ],
+  "notes": [
+    "Wild stem length is not a verified cultivated mature height. Wild soil and moisture context do not establish garden requirements.",
+    "Conservation-sensitive species; do not infer collection permission or horticultural availability.",
+    "Unknown cultivated spread, light, irrigation and soil prescriptions omitted. No modeled values."
+  ]
+}
