@@ -344,6 +344,16 @@
           "https://burkeherbarium.org/pnwflora/checklist.php?ID=130199&Taxon=Calochortus+tolmiei"
         ],
         "verification": "source_verified"
+      },
+      {
+        "field": "taxonomic_conflict",
+        "value": "ITIS assigns C. coeruleus var. maweanus to C. tolmiei, while Kew assigns that variety and C. maweanus (species rank) to C. coeruleus. Do not automatically match either ambiguous name without authority and rank; C. elegans Pursh is not the illegitimate C. elegans Baker.",
+        "sources": [
+          "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=532820",
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A1120397-2",
+          "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532475-1"
+        ],
+        "verification": "source_verified_conflict"
       }
     ],
     "modeled_values": [],
