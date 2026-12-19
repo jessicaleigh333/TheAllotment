@@ -218,6 +218,77 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
 
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- PASS — native 1920×1080 garden render and visual inspection before full workflow implementation: Godot 4.6.3 Compatibility/OpenGL, X11, Mesa llvmpipe.
+- PASS — final reusable command captured 24 actual Full HD viewports with fresh fixture profile/config/cache and unchanged tracked game-source fingerprint. Both game and tool source were clean/committed in the final manifest.
+- PASS — actual title/profile, gardens, greenhouse exterior/interior, avatar, shops/seeds, botanical catalog, Backpack, Creator, workshop, weather/rain/night, help, Diary, Settings, surface editor and explicit standalone/staging captures. Actual click-to-walk moved the avatar; the fixture basil was harvested through the existing store.
+- PASS — all 24 final PNGs inspected; full gallery and dated archive pass image decode/dimension/hash/source/coverage validation. No script/shader failure or missing-texture checkerboard observed; expected unsupported VSync warning retained.
+- PASS — six meaningful gallery tests: preserve old archive on refresh, reject overwrite, preserve latest after invalid capture, reject dirty/headless/missing-core/traversal inputs, preserve pending visual-review semantics, and refuse interrupted publication without inspection.
+- PASS — GitHub connector fetched the manifest and actual base64 PNGs, including the full-HD playable garden. Whitespace-normalized transport displayed correctly; returned blob SHAs matched committed files (atrium 7043f8084b69ce5d96daba235c7bb56f2827c05c, garden 9f9b76d90f33063020cdf4ffa587fb8cf6021490).
+- PASS — no changes to game project files relative to origin/main on this independent workflow branch; shell syntax, generated handoff and whitespace checks. Existing older screenshot evidence remains untouched.
+- Resolved setup limits: this Cloud image lacks Xvfb/sudo/package helper, so the reusable launcher successfully used its existing private Xorg/dummy stack. One preliminary standalone parser check hit a sandbox log error; final import/render checks use the isolated launcher and no player save was changed.
+- LIMIT — GitHub administration permission lookup returned 403; no repository settings were changed. Trusted-main automated publication cannot be exercised before workflow review/merge. Local publication/archive behavior is verified, and final PR CI must be checked separately.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- PASS — 11 Python archive/provenance/path/hash/partial-refresh tests.
+- PASS — all 247 final PNGs are native 1920x1080, nonblank, hash-verified, uniquely identified and from clean recorded source revisions; all capturable registry IDs are present.
+- PASS — actual Godot 4.6.3 X11/OpenGL Compatibility rendering; catalogue/wallet/care/placement/harvest/sale/editor and estate scenes exercised with isolated fixtures.
+- PASS — real official create/edit/duplicate/save verified through distinct/stable IDs, persisted recipe data and a tracked catalog diff in a separate temporary Git copy; checkout, stale-edit and self-ingredient guards captured.
+- PASS — estate free selection/acquisition, boundary opening and displayed-price atrium purchase/placement plus collision-based stair/mezzanine traversal.
+- PASS — individual-ID regeneration replayed settled UI states; previous source/catalog fingerprints and the December 15 archive remain unchanged.
+- Godot import and actual render failures in superseded audit fixtures were excluded; the initial missing temporary Git checkout, disabled walking, search signal and stale cached-stock fixtures were corrected before final selection.
+- Final-head GitHub checks are linked by PR #85; prior workflow head b8080ca had green capture and handoff checks. Native Windows and exhaustive manual playtesting are not claimed.
+- PASS — GitHub connector retrieved the new 269-row index, 247-image manifest and actual Full HD AL-06-007 PNG; remote blob SHAs matched committed local blobs.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:30:15Z · Issue #82 hybrid dressing-room foundation tested with shared garden appearance](events/avatar-dressing-room-foundation-tested.json)
+
+- PASS — native Godot 4.6.3 Compatibility acceptance: viewport-dispatched drag/wheel and keyboard focus isolation, RGB/hex changes, camera zoom bounds, two height extremes, compact landscape layout and injected two-touch gesture logic.
+- PASS — actual Login and Create Account dressing-room buttons, per-profile save/reopen and independent room settings; existing player loaded the exact appearance dictionary; garden exit used the real vault and retained position/ZIP backup.
+- PASS — existing verify_avatar, verify_local_profiles, verify_profile_entry, verify_title, verify_layouts, verify_hud and verify_local_vault regressions in isolated saves.
+- PASS — 12 screenshot workflow integrity/source/archive/dimension tests; all 14 first-run and four targeted-refreshed PNGs were opened at original resolution. Refreshed RGB labels and settled face/body controls are visible.
+- PASS — native avatar acceptance run 49845575513 and catalog run 49845575518 on dc885c9. Final reporting head requires its own live checks; earlier CI gameplay assertions passed but the job failed only because rg was unavailable, now installed explicitly.
+- OBSERVED — dedicated captures report unsupported V-Sync only. Existing native vault regression emitted two GL texture-cleanup leak diagnostics at shutdown. No real player files were opened or copied.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)
+
+## [2026-12-16T16:39:44Z · Avatar preview Tab navigation corrected and native acceptance repeated](events/avatar-dressing-room-tab-tested.json)
+
+- REPRODUCED — native preview focus remained RotateZoomAvatar after Tab before the correction.
+- PASS — after the correction, native Tab moved focus to a real UI button.
+- PASS — complete isolated native Godot 4.6.3 acceptance suite, including actual Login/Create Account entry, GUI drag/wheel/field isolation, RGB/hex, height/compact framing, injected touch logic, profile saves and real garden/vault round trip.
+- RECOVERED — clearing generated local descriptors required a fresh editor import before the full rerun; the fresh import and subsequent native suite passed.
+- PASS — final screenshot PR #85 head 6730514: native capture run 49847423833 and handoff run 49847423822 completed successfully; publisher correctly skipped for an ordinary PR.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e5a57171f44319e54d9c43292623e25725607ffd)
+
+## [2026-12-16T17:40:09Z · Soft avatar lighting, framing and fitted existing details verified](events/avatar-soft-fit-tested.json)
+
+- PASS — native Godot 4.6.3 X11/OpenGL Compatibility fitted-mesh suite: finite/unit normals, clockwise surfaces, quantization-aware normalized skin weights, retained morphs/dyes, actual front/back strap contact, indexed hair underlay, shared immutable meshes, outfit-specific apron and animations.
+- PASS — continuous centerline through the tapered waist and bag free spans; the final side-view render no longer has the lower strap kink observed in the rejected diagnostic capture.
+- PASS — complete isolated native dressing-room acceptance after final geometry fixes: actual GUI drag/wheel/focus/Tab behavior, RGB/hex, zoom/height/compact bounds, injected touch logic, profile save/reopen and real garden/vault round trip.
+- PASS — existing avatar, local-profile, profile-entry, title, layout and HUD regressions during this follow-up. Physical-device input and native Windows/Godot 4.7 remain unverified.
+- PASS — actual private native X11 Full HD diagnostic renders, including hat/face/profile/back/hair/walk and both room stages. Only unsupported V-Sync warning in final dedicated runs.
+- Final-head GitHub checks remain live PR evidence, separate from these local native results.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b4ea73c2c20ca54b9ec599f593fa60d881fee4a2)
+
+## [2026-12-16T18:03:40Z · Softer face/body anatomy and matte skin finish verified](events/avatar-soft-face-body-tested.json)
+
+- PASS — native Godot 4.6.3 X11/OpenGL verify_avatar_fit.gd on final geometry: finite/outward/unit-normal surfaces, quantization-aware normalized skin weights, closed elbow seam with equal normals/weights, arm/sleeve clearance, retained morphs/dyes, fitted accessories and existing options/animation.
+- PASS — complete isolated native verify_dressing_room.gd: actual GUI drag/wheel/focus/Tab, RGB/hex, height/compact/zoom bounds, injected touch logic, profile save/reopen and real garden/vault round trip.
+- PASS — existing verify_avatar.gd, verify_local_profiles.gd, verify_profile_entry.gd, verify_title.gd, verify_layouts.gd and ui/verify_hud.gd with disposable data roots; includes real avatar movement, Idle/Walk, floor/hedge collision and all nine garden entrances.
+- RECOVERED — first body iteration exposed shoulder skin through the old oval sleeves and exceeded the established arm-depth limit; revised gathered sleeves/arm contour passed clearance and silhouette regressions before final selection.
+- Native diagnostic front/profile renders inspected during iteration. Fresh permanent-ID screenshots and final-head CI are reported separately in PR #85 and the live PR checks.
+- PASS — final palm/accessory clearance regression: rays through the palm show its front surface stays at least 5 mm ahead of the existing satchel buckle. The initial capture exposed this overlap and was rejected before publication.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)
+
 ## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
 
 - PASS — all 18 Godot catalog/game suites plus separate-process terrain restart; official creator write/read/export, editor/scale/workshop/water-light/living-site acceptance.
@@ -271,3 +342,17 @@
 - PASS — local generated handoff validation and whitespace checks for the merged-status update.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)
+
+## [2026-12-19T07:21:28Z · Shared gardener outfit previews for issue #82](events/pr90-gardener-fittings.json)
+
+- PASS - Godot verify_fitting.gd checked all four choices, return navigation and unchanged appearance.
+- PASS - verify_avatar_fit.gd and verify_dressing_room.gd checked the existing rig and profile round trip with main incorporated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bf59f2703fba01b1d139621a92f67e6aeb669859)
+
+## [2026-12-19T08:15:11Z · Garden mirror and Atelier access](events/mirror-atelier-avatar.json)
+
+- PASS - verify_dressing_room.gd clicked the mirror and verified the saved position and appearance.
+- PASS - verify_fitting.gd and verify_atelier.gd on the desktop renderer.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/08fb50f8474fe1df1fcda560e77e29003d44c18b)

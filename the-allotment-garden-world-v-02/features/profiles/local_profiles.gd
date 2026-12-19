@@ -59,6 +59,8 @@ func _copy_legacy(id: String) -> bool:
 	var files: Array[String] = []
 	if FileAccess.file_exists("user://avatar/appearance.json"):
 		files.append("avatar/appearance.json")
+	if FileAccess.file_exists("user://avatar/dressing_room.cfg"):
+		files.append("avatar/dressing_room.cfg")
 	for name in ["market.json","session.json","vault/latest.zip","vault/previous.zip"]:
 		if FileAccess.file_exists("user://"+name): files.append(name)
 	if DirAccess.dir_exists_absolute("user://ground_cover"):

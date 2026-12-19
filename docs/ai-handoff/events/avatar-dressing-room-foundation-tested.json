@@ -1,0 +1,66 @@
+{
+  "title": "Issue #82 hybrid dressing-room foundation tested with shared garden appearance",
+  "status": "tested",
+  "summary": "Extended the existing avatar into a two-room hybrid beta in PR #90. French cottage and Waterfall terrace use illustrated backgrounds behind one independent live 3D avatar. Scoped controls, inline colors, local-profile entry, atomic save/reopen and real garden/vault transitions are verified. Fourteen permanent native screenshot states are published through the existing PR #85 workflow with targeted fixes and preserved archives. The full wardrobe and production art remain unfinished.",
+  "pr": 90,
+  "conversation": [
+    "Owner: asked Codex to review the latest available work and begin, preserving existing implementations and the reusable actual-game screenshot workflow.",
+    "Codex: inspected current issues, owner design handoffs, main/local branches and open PRs; selected #82's newest hybrid dressing-room foundation without rebuilding the existing rig, save, catalog, weather or seed-loop work.",
+    "Owner decisions retained from #82: fixed illustrated 2D rooms, independently controlled live 3D avatar, one saved identity across preview/garden, first French interior and waterfall terrace; optional occasional Dino and cosmetic-only ambient/plant interactions later."
+  ],
+  "changes": [
+    "PR #90 extends the existing avatar with independent transparent preview world, data-driven stage IDs/floor anchors/lighting and profile-local room preferences; title/profile and vault-backed garden entry are accessible.",
+    "Existing hair/outfit/accessory/body/face/dye options remain shared with the garden through the existing appearance validator, atomic JSON save and gardener_visual rig. Contextual inline palettes/RGB/hex replace blocking color popups.",
+    "Added native acceptance CI and meaningful GUI/persistence/navigation tests. Fixed the initial CI-only missing-ripgrep dependency and the visually observed RGB-label spacing issue.",
+    "Preserved prior visual handoff events and registry history. docs/AVATAR_DRESSING_ROOM.md records implementation, access, sources, decisions, exact limitations and existing related PRs.",
+    "PR #85 adds permanent AL-01-054–067 scenarios and 1920x1440 compact-layout evidence alongside normal 1920x1080 captures. Its latest mixed-source gallery contains 261 images; original standalone IDs and earlier immutable archives remain unchanged."
+  ],
+  "tests": [
+    "PASS — native Godot 4.6.3 Compatibility acceptance: viewport-dispatched drag/wheel and keyboard focus isolation, RGB/hex changes, camera zoom bounds, two height extremes, compact landscape layout and injected two-touch gesture logic.",
+    "PASS — actual Login and Create Account dressing-room buttons, per-profile save/reopen and independent room settings; existing player loaded the exact appearance dictionary; garden exit used the real vault and retained position/ZIP backup.",
+    "PASS — existing verify_avatar, verify_local_profiles, verify_profile_entry, verify_title, verify_layouts, verify_hud and verify_local_vault regressions in isolated saves.",
+    "PASS — 12 screenshot workflow integrity/source/archive/dimension tests; all 14 first-run and four targeted-refreshed PNGs were opened at original resolution. Refreshed RGB labels and settled face/body controls are visible.",
+    "PASS — native avatar acceptance run 49845575513 and catalog run 49845575518 on dc885c9. Final reporting head requires its own live checks; earlier CI gameplay assertions passed but the job failed only because rg was unavailable, now installed explicitly.",
+    "OBSERVED — dedicated captures report unsupported V-Sync only. Existing native vault regression emitted two GL texture-cleanup leak diagnostics at shutdown. No real player files were opened or copied."
+  ],
+  "decisions": [
+    "Do not model a walkable room or create a second wardrobe/save economy. Reuse one appearance identity, rig and future SKU catalog across the isolated preview and garden; production LOD is still future work.",
+    "Keep all approved dressing-room concepts in the queue; two clean stage plates are integrated first. The derivative French plate and existing procedural avatar remain for owner art approval, not declared final.",
+    "Future cultural clothing needs actual sourced silhouette/fit work and stable template/version/rig/layer/material/approval/source metadata, not recolors presented as completed collections.",
+    "Preserve unrestricted development Item Creator access, create/edit/duplicate/save to the official version-controlled authored catalog, and future merchandise categories beyond lighting.",
+    "Optional Dino should be occasional/peripheral. Future decorative plant watering/ambient/rune layers are cosmetic and must not change growth, inventory, Runes, ownership or rewards; respect offline/accessibility preferences.",
+    "Existing #80 water/soil, #83 approximate rain/wind, #84 harvest-sale-seed loop, #85 visual workflow and #87 GardenScript are implemented branch work to inspect, not rebuild. Exact live weather is not required by the owner's current past-trend approximation instruction."
+  ],
+  "issues": [
+    "#82 stays open: expanded cultural wardrobe/SKUs/templates, production sculpt/animation/fit/LOD, remaining scenes, optional Dino/runes/ambient/cosmetic interactions and physical-device/platform acceptance are unfinished.",
+    "Visual review: face zoom crops the hat crown; existing neck/hair joints and simplified trousers/apron remain visible; the side panel covers much of the waterfall. The 60-frame Full HD software preview sample took 8.96 seconds, not hardware performance acceptance.",
+    "Main integration is not automatic. The feature branch retains the owner's newer seed-market and plant-care design documents without claiming those concepts or #88's new opening/onboarding flow are implemented.",
+    "Current native tests use Godot 4.6.3 and software X11/OpenGL. Project 4.7 marker is preserved; native Windows, physical touch/gamepad, portrait layouts and final art remain separate."
+  ],
+  "screenshots": [
+    "[Latest visual review index on PR #85](https://github.com/jessicaleigh333/TheAllotment/blob/chore/visual-playtest-workflow/docs/screenshots/latest/VISUAL_REVIEW_INDEX.md): AL-01-054–067 identify the new room states; per-image branch/source/tool/date/dimensions/hashes are authoritative.",
+    "[First reviewed room capture archive](https://github.com/jessicaleigh333/TheAllotment/tree/chore/visual-playtest-workflow/docs/screenshots/archive/2026-12-16/162200-inventory): preserves the initial RGB spacing and capture-scroll observations before their targeted corrections."
+  ],
+  "next": [
+    "Review PR #90's playable two-room foundation and art/UI evidence; keep #82's broader wardrobe work explicitly open.",
+    "Review/integrate the already implemented #80/#83/#84/#85 increments deliberately with appropriate combined regressions, rather than duplicating their systems.",
+    "Use the latest approved seed-market/plant-care/#88 briefs to scope the next independent playable slice after reviewing current PRs."
+  ],
+  "backlog": {
+    "avatar-dressing-room": "P1 · first two-room hybrid foundation tested in #90; existing rig/save/garden reused; owner art review, production wardrobe/catalog garments, LOD, optional layers and physical/platform acceptance remain",
+    "visual-playtesting": "P1 · #85 now holds 261 actual native screenshots with 14 new hybrid-room states and targeted recapture; exact per-image provenance and immutable archives preserved; main integration separate",
+    "water-soil": "P0 · existing tested feature-flagged foundation in #80; review/integration and #74 propagation remain, do not rebuild",
+    "environment": "P1 · approximate seasonal rain/wind implemented in #83; owner accepts past-trend approximation, exact live matching not required now; review/integration remains",
+    "harvesting": "P1 · #84 implements tested harvest sale for Runes and earnings-funded seed buy/plant loop; review/integration remains, do not duplicate",
+    "garden-language": "P2 · draft GardenScript v0.1 translator exists in #87; inspect before implementing AI-language interfaces",
+    "game-guides": "P2 · existing Louise/Guide/Diary retained; #88 living opening and resumable first-run local-profile tour remain separately tracked"
+  },
+  "id": "avatar-dressing-room-foundation-tested",
+  "timestamp": "2026-12-16T16:30:15Z",
+  "branch": "feat/82-hybrid-dressing-room",
+  "commit": "211de5394a43e35d8d4cc6a029138973a169f78a",
+  "files": [
+    "docs/AVATAR_DRESSING_ROOM.md",
+    "the-allotment-garden-world-v-02/tests/verify_dressing_room.gd"
+  ]
+}

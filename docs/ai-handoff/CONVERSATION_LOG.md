@@ -109,6 +109,49 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
 
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- Owner: establish reusable Cloud visual playtesting, confirm real Godot rendering first, capture implemented game features, publish high-resolution latest images with date/version/commit, retain dated archives, refresh after significant updates and document issues without interfering with gameplay or saves.
+- Codex: first rendered and inspected a real 1920×1080 garden on private X11/OpenGL. Shared-desktop click/type tools were unavailable, so no interactive shared-viewer control is claimed.
+- Codex: built independent isolated tools, captured and reviewed 24 final actual viewports from the newest tested development checkout, published the gallery/archive to GitHub and verified that the connector can retrieve and display the committed PNGs. Recorded concrete visual and access limitations rather than changing game code.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Owner requested a comprehensive visual inventory of existing screens, interactions, popups, empty/populated states and development tools, using isolated saves and permanent screenshot IDs; no new gameplay or redesign.
+- Codex reused the existing renderer and capture workflow, inspected actual scene access and development branches, captured the implemented UI, and documented missing/inaccessible features rather than fabricating images.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:30:15Z · Issue #82 hybrid dressing-room foundation tested with shared garden appearance](events/avatar-dressing-room-foundation-tested.json)
+
+- Owner: asked Codex to review the latest available work and begin, preserving existing implementations and the reusable actual-game screenshot workflow.
+- Codex: inspected current issues, owner design handoffs, main/local branches and open PRs; selected #82's newest hybrid dressing-room foundation without rebuilding the existing rig, save, catalog, weather or seed-loop work.
+- Owner decisions retained from #82: fixed illustrated 2D rooms, independently controlled live 3D avatar, one saved identity across preview/garden, first French interior and waterfall terrace; optional occasional Dino and cosmetic-only ambient/plant interactions later.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)
+
+## [2026-12-16T16:39:44Z · Avatar preview Tab navigation corrected and native acceptance repeated](events/avatar-dressing-room-tab-tested.json)
+
+- Codex: disclosed the reproduced Tab focus trap during final review, corrected it and added the missing regression before handing off the feature.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e5a57171f44319e54d9c43292623e25725607ffd)
+
+## [2026-12-16T17:40:09Z · Soft avatar lighting, framing and fitted existing details verified](events/avatar-soft-fit-tested.json)
+
+- Owner requested better lighting, a slightly farther camera and corrected appearance/accessories, clarifying: soft and put together.
+- Primary Codex session reused the current rig and inspected front/profile/back/walking views; observed strap clearance and missing hair-underlay indices were corrected before final capture. No subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b4ea73c2c20ca54b9ec599f593fa60d881fee4a2)
+
+## [2026-12-16T18:03:40Z · Softer face/body anatomy and matte skin finish verified](events/avatar-soft-face-body-tested.json)
+
+- Owner asked for better face and body forms because the character still looked blocky and plastic.
+- Primary Codex session inspected the existing mesh/materials and earlier fit corrections. The head already has dense geometry; the main causes were anatomical shaping, the lip material edge, the overextended neck correction, separate oval body parts and uniform skin highlights. No subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)
+
 ## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
 
 - Owner: requested implementation of the current GitHub handoffs toward beta testing.

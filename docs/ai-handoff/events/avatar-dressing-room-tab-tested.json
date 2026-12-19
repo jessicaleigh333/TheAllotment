@@ -1,0 +1,41 @@
+{
+  "title": "Avatar preview Tab navigation corrected and native acceptance repeated",
+  "status": "tested",
+  "summary": "A final native keyboard check reproduced focus staying trapped on the portrait. The preview now consumes only its assigned commands and leaves Tab/default GUI navigation to Godot. The targeted reproduction and full isolated native acceptance suite passed after the correction. PR #90 retains the tested two-room scope; final-head CI remains a live review check.",
+  "pr": 90,
+  "conversation": [
+    "Codex: disclosed the reproduced Tab focus trap during final review, corrected it and added the missing regression before handing off the feature."
+  ],
+  "changes": [
+    "avatar_section.gd leaves unassigned keys/default GUI events available for standard focus navigation; verify_dressing_room.gd asserts Tab leaves the preview after its assigned rotation key is tested.",
+    "Updated docs/AVATAR_DRESSING_ROOM.md and the actual primary-session agent registry; preserved all prior milestone history."
+  ],
+  "tests": [
+    "REPRODUCED — native preview focus remained RotateZoomAvatar after Tab before the correction.",
+    "PASS — after the correction, native Tab moved focus to a real UI button.",
+    "PASS — complete isolated native Godot 4.6.3 acceptance suite, including actual Login/Create Account entry, GUI drag/wheel/field isolation, RGB/hex, height/compact framing, injected touch logic, profile saves and real garden/vault round trip.",
+    "RECOVERED — clearing generated local descriptors required a fresh editor import before the full rerun; the fresh import and subsequent native suite passed.",
+    "PASS — final screenshot PR #85 head 6730514: native capture run 49847423833 and handoff run 49847423822 completed successfully; publisher correctly skipped for an ordinary PR."
+  ],
+  "decisions": [
+    "Keep keyboard focus navigation available around the preview. Do not consume every key or GUI event merely because the portrait has focus.",
+    "The keyboard-only correction does not relabel existing PNGs; each screenshot retains its recorded visual source and date."
+  ],
+  "issues": [
+    "The broader wardrobe/art/LOD/optional-layer/physical-device acceptance scope remains as recorded in the foundation milestone and #82. No automatic main merge."
+  ],
+  "next": [
+    "Check final PR #90 head CI after the correction and review the published feature/art evidence."
+  ],
+  "backlog": {
+    "avatar-dressing-room": "P1 · two-room foundation and native Tab navigation tested in #90; art/wardrobe/catalog/LOD/optional layers and physical/platform acceptance remain"
+  },
+  "id": "avatar-dressing-room-tab-tested",
+  "timestamp": "2026-12-16T16:39:44Z",
+  "branch": "feat/82-hybrid-dressing-room",
+  "commit": "e5a57171f44319e54d9c43292623e25725607ffd",
+  "files": [
+    "the-allotment-garden-world-v-02/features/avatar/avatar_section.gd",
+    "the-allotment-garden-world-v-02/tests/verify_dressing_room.gd"
+  ]
+}

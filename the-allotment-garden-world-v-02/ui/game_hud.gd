@@ -20,7 +20,9 @@ func _ready() -> void:
 	root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	root.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(root)
-	_build_column(root, LEFT, false)
+	var left := LEFT.duplicate()
+	if get_parent().has_method("open_dressing_room"): left.append("dressing_room")
+	_build_column(root, left, false)
 	_build_column(root, RIGHT, true)
 	_build_dialog(root)
 	weather_provider = get_parent().get_node_or_null("GardenWeather")
@@ -41,10 +43,10 @@ func _build_column(root: Control, items: Array, right: bool) -> void:
 		var button := Button.new()
 		button.name = id.to_pascal_case()
 		button.custom_minimum_size = Vector2(76, 76)
-		button.icon = _icon_texture(id)
+		button.icon = preload("res://ui/icons/garden_mirror.svg") if id == "dressing_room" else _icon_texture(id)
 		button.expand_icon = true
 		button.add_theme_constant_override("icon_max_width", 64)
-		button.tooltip_text = TITLES[id]
+		button.tooltip_text = "Dressing room · Save garden and change your look" if id == "dressing_room" else TITLES[id]
 		for state in ["normal", "pressed"]:
 			button.add_theme_stylebox_override(state, StyleBoxEmpty.new())
 		for state in ["hover", "focus"]:
@@ -112,6 +114,10 @@ func _build_dialog(root: Control) -> void:
 
 func _open(id: String, button: Button) -> void:
 	last_button = button
+	if id == "dressing_room":
+		if dialog.visible or is_instance_valid(market_screen): return
+		get_parent().open_dressing_room()
+		return
 	if id in ["shop","inventory"]:
 		_open_market(id)
 		return

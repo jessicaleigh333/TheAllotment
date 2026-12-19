@@ -61,6 +61,12 @@ func _ready() -> void:
 	local_vault.status_changed.connect(func(message: String) -> void: vault_status.text = message)
 	vault_status.text = local_vault.status
 
+func open_dressing_room() -> void:
+	if ui_panel_open or local_vault == null: return
+	if ground_editor_session != null and ground_editor_session.active: return
+	if local_vault.save():
+		get_tree().change_scene_to_file("res://features/avatar/screen.tscn")
+
 func _build_exploration_controls() -> void:
 	var layer := CanvasLayer.new()
 	layer.name = "ExplorationControls"

@@ -80,6 +80,31 @@ The primary session combined existing #68/#70 code with current main and its gro
 
 The primary session subsequently verified PR #78 merged at `3a55bb2` after both final-head CI workflows passed, confirmed exact merge-tree equality and ancestry of both development/helper sources, and retained selected real acceptance logs. Main now includes the creator/care increment; future sessions should not rebuild or reintegrate it. No additional gameplay changes or delegated agents were introduced by this merge record.
 
+
+
+## 2026-12-15 · Reusable actual-game visual playtesting
+
+The primary Codex session confirmed native 1920×1080 Godot rendering before implementing the independent capture workflow, reused the existing playable build, and added isolated screenshot/metadata/archive tooling plus GitHub capture/publication jobs. No subagents were delegated. Shared-desktop click/type controls were unavailable; actual X11/OpenGL viewport rendering was verified on private graphical displays instead. See [the screenshot workflow](../screenshots/README.md), its reviewed latest gallery and the milestone for exact commits/checks/access limitations.
+
+## 2026-12-16 · Comprehensive visual gameplay inventory
+
+The primary Codex session expanded the existing workflow into 247 actual Full HD screenshots with permanent IDs, seven numbered categories, per-image source/version/date metadata and 22 explicit gap/limitation rows. It preserved the earlier archive, verified isolated official catalog writes in a separate temporary Git checkout, tested targeted regeneration and retrieved the published index/manifest/PNG through GitHub. No subagents were delegated. See [the visual index](../screenshots/latest/VISUAL_REVIEW_INDEX.md), [dated findings](../screenshots/AUDIT_NOTES_2026-12-16.md) and [PR #85](https://github.com/jessicaleigh333/TheAllotment/pull/85). Gameplay, original catalog and normal saves are unchanged; main integration, native Windows and owner art acceptance remain separate.
+
+
+## 2026-12-16 · Issue #82 hybrid dressing-room foundation
+
+The primary Codex session inspected the latest owner issue/design handoffs, existing local worktrees and remote development branches, then extended the existing avatar with two illustrated stages and independent preview controls. No subagents were delegated. The existing rig, appearance save, garden player and vault were reused. See [the foundation handoff](../AVATAR_DRESSING_ROOM.md), [PR #90](https://github.com/jessicaleigh333/TheAllotment/pull/90) and [the visual workflow PR #85](https://github.com/jessicaleigh333/TheAllotment/pull/85). Broader wardrobe/catalog garments, optional layers, production art and hardware/platform acceptance remain separate.
+
+The same primary session then reproduced and corrected a Tab focus trap in the preview, added a native regression, refreshed the local Godot import cache after removing generated descriptors, and reran the complete native acceptance suite successfully. No subagents were delegated; screenshot PNGs retain their original visual-source provenance.
+
+## 2026-12-16 · Soft appearance and fitted existing details
+
+The primary Codex session implemented the owner's “soft and put together” direction using the existing rig: gentler room lighting, farther framing and corrected neck/hair, hat, pendant, wrist, satchel, apron and trouser fit. No subagents were delegated. Native mesh/rig/contact/continuity tests and the complete isolated room/profile/garden/vault acceptance suite are the verification gates. Full HD captures AL-01-054–071 retain their own source/date and prior archives in #85. See [the implementation and remaining production scope](../AVATAR_DRESSING_ROOM.md) and [PR #90](https://github.com/jessicaleigh333/TheAllotment/pull/90); owner art review and main integration remain separate.
+
+## 2026-12-16 · Face/body form and matte finish follow-up
+
+The primary Codex session continued #90's existing rig after the owner identified a blocky, plastic-doll appearance. No subagents were delegated. Work addresses the overextended chin/neck corrective, jaw/lip shape and shading, joined elbow geometry/weights, gathered sleeves, wrist fit and relaxed hand forms while retaining saved customization and Idle/Walk. Native fit/room and existing avatar/profile regressions provide technical gates; targeted actual Full HD captures in #85 provide visual evidence. Final owner art acceptance, production expressions/finger joints/topology/LOD and physical-device testing remain separate.
+
 ## 2026-12-17 terrain beta increment
 
 | Agent | Assignment | Status | Deliverables and verification |
@@ -105,3 +130,11 @@ The owner accepted the rendered palette and explicitly approved GitHub publicati
 ## 2026-12-17 owner-authorized integration
 
 Codex primary verified all four final PR heads and their successful CI, then merged #97 → #98 → #99 → #100 into main in dependency order using merge commits and expected head SHAs. Final main `f294308` has exactly the same tree as checked palette head `52f003f`; all source histories are retained. No subagents were delegated. No beta release, deployment or unrelated PR merge occurred.
+
+## Issue #82 fitting preview
+
+Codex primary added four Blender outfit previews to the existing Clothing page on PR #90. No subagents were delegated. Playable rig integration remains open.
+
+## Mirror and Atelier follow-up
+
+Codex primary verified the garden mirror, avatar preview and Atelier draft flow. No subagents were delegated.

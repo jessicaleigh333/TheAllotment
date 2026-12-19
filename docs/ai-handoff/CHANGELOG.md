@@ -182,6 +182,61 @@
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/3a55bb24ce5e0cba9cd9a98679261c0f855af62f)
 
+## [2026-12-15T16:32:27Z · Actual Full HD game gallery and reusable isolated visual playtesting workflow published](events/visual-playtest-gallery-tested.json)
+
+- tools/visual_playtest provides actual Compatibility-renderer capture with disposable XDG data/config/cache, automatic private Xvfb or Xorg/dummy display cleanup, strict script/shader failure detection and game-source before/after fingerprints.
+- The external capture driver reuses actual scenes/buttons/menu handlers, checks avatar movement and fixture harvest, opens the official Item Creator without saving it, and distinguishes regular gameplay, inspection cameras, fictional fixture states, standalone avatar editor and staged atrium.
+- docs/screenshots/latest and archive/2026-12-15/162125-305b0c12b6a8 each contain 24 native 1920×1080 PNGs, README/GALLERY and manifest. Game commit 305b0c12b6a89e32acd00cb4bc8cdd0f4d597ff5; tooling commit 67bb97fe19f9ebec44ac0fb09e13de86cbb9f0ea; capture began 2026-12-15T16:21:25.887899Z; game v0.2 is an application-name label, not a formal release version.
+- The visual-playtest Actions workflow renders read-only PR snapshots/artifacts. Accepted main updates use a separate trusted-main job to commit only screenshot documents on docs/visual-playtest-latest and open/update a review PR; no force push or automatic merge. If PR creation is unavailable, committed images remain on that branch.
+- AGENTS.md now requires actual affected-area evidence after significant updates, while docs/screenshots/README.md explains captures, review status, GitHub retrieval, archives and privacy/source isolation. docs/ai-handoff/AGENT_REGISTRY.md records the primary assignment; no subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/36968ab134ea7fe60b472d224e3093bf9ef13191)
+
+## [2026-12-16T15:41:55Z · Comprehensive permanent-ID visual gameplay inventory captured and published](events/visual-gameplay-inventory-247-tested.json)
+
+- Extended PR #85 with a permanent-ID registry, targeted regeneration, mixed-source per-image metadata, complete dated archive publication and VISUAL_REVIEW_INDEX.md.
+- Preserved earlier screenshots unchanged and made trusted-main CI merge its actual smoke subset into the full inventory instead of discarding other IDs.
+- Added dated rendering/access findings and updated AGENT_REGISTRY.md; no subagents were delegated.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/212eff3323b42564883726f2ad57024a0b563841)
+
+## [2026-12-16T16:30:15Z · Issue #82 hybrid dressing-room foundation tested with shared garden appearance](events/avatar-dressing-room-foundation-tested.json)
+
+- PR #90 extends the existing avatar with independent transparent preview world, data-driven stage IDs/floor anchors/lighting and profile-local room preferences; title/profile and vault-backed garden entry are accessible.
+- Existing hair/outfit/accessory/body/face/dye options remain shared with the garden through the existing appearance validator, atomic JSON save and gardener_visual rig. Contextual inline palettes/RGB/hex replace blocking color popups.
+- Added native acceptance CI and meaningful GUI/persistence/navigation tests. Fixed the initial CI-only missing-ripgrep dependency and the visually observed RGB-label spacing issue.
+- Preserved prior visual handoff events and registry history. docs/AVATAR_DRESSING_ROOM.md records implementation, access, sources, decisions, exact limitations and existing related PRs.
+- PR #85 adds permanent AL-01-054–067 scenarios and 1920x1440 compact-layout evidence alongside normal 1920x1080 captures. Its latest mixed-source gallery contains 261 images; original standalone IDs and earlier immutable archives remain unchanged.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/211de5394a43e35d8d4cc6a029138973a169f78a)
+
+## [2026-12-16T16:39:44Z · Avatar preview Tab navigation corrected and native acceptance repeated](events/avatar-dressing-room-tab-tested.json)
+
+- avatar_section.gd leaves unassigned keys/default GUI events available for standard focus navigation; verify_dressing_room.gd asserts Tab leaves the preview after its assigned rotation key is tested.
+- Updated docs/AVATAR_DRESSING_ROOM.md and the actual primary-session agent registry; preserved all prior milestone history.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/e5a57171f44319e54d9c43292623e25725607ffd)
+
+## [2026-12-16T17:40:09Z · Soft avatar lighting, framing and fitted existing details verified](events/avatar-soft-fit-tested.json)
+
+- Added cached mesh correctives with the existing ProceduralMeshValidator before caching; preserve 44 named mesh parts, skin binds, normalized morphs, material roles, animations and per-avatar dye isolation.
+- Fit the shoulder strap to actual corrected garment triangles, including its edges; preserve the bag body/buckle. Use stitched cloth apron/pocket with distinct skirt/trouser drapes and continuous tapered trouser legs.
+- Lower hat/flowers together, turn flower detail outward, fit pendant, replace bulky wrist/collar details and close the head/neck and hair-parting junctions.
+- Set reset distance 3.95 m and closest zoom 1.95 m; coordinate the supplied Lavender/Woodland lip presets without changing saved/custom colors.
+- Add native fit acceptance and CI script/shader-error guards; correct asset documentation about absent historical Blender sources. Updated primary-session registry and owner decisions.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/b4ea73c2c20ca54b9ec599f593fa60d881fee4a2)
+
+## [2026-12-16T18:03:40Z · Softer face/body anatomy and matte skin finish verified](events/avatar-soft-face-body-tested.json)
+
+- Added cached soft_forms.gd correctives: rounded jaw/chin/cheek transitions, softened lip relief and shared normal treatment across material boundaries while retaining all five original face morph deltas.
+- Restricted the front neck correction to the actual neck junction; retain higher back/side fitting to close the imported boundary.
+- Use the existing portrait UVs for an antialiased lip boundary across skin/lip surfaces, with independent saved skin and lip tints. Skin roughness/specular and eye whites are restrained without replacing the existing lighting or save system.
+- Joined arm seam positions/normals/weights at the elbow, shaped gathered cloth sleeves, fitted narrower cuffs and created relaxed palm/finger silhouettes using the existing forearm binds. No finger-joint animation was added.
+- Extended native fit acceptance for elbow seam/weights/normals, arm/sleeve clearance, new surfaces, retained morph arrays and independent lip colors. Updated implementation/asset docs and primary-session registry.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f1bb2a5d0c8b276871ab60a6eed07f801ef976be)
+
 ## [2026-12-17T13:22:54Z · First playable terrain sculpting increment tested for beta review](events/terrain-sculpt-92-beta-tested.json)
 
 - Existing WedgeGround is subdivided without changing its polygon outline; shared adapters, physics and saved elevations agree.
@@ -234,3 +289,9 @@
 - Living feature docs, beta checklist and primary-only agent registry updated to distinguish merged implementation from remaining beta acceptance.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)
+
+## [2026-12-19T07:21:28Z · Shared gardener outfit previews for issue #82](events/pr90-gardener-fittings.json)
+
+- Added Preview new gardeners under Clothing with both outfits available to both gardeners.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bf59f2703fba01b1d139621a92f67e6aeb669859)
