@@ -191,3 +191,9 @@
 - No subagents delegated, no release artifacts published and no live service activation.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)
+
+## [2026-12-19T08:10:00Z · Garden visitors and wildlife observation pilot](events/wildlife-102-pilot.json)
+
+- Keep aggregate rendering detail independent of steering and leave historical abundance unknown.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6c891953860838de11de815121787d98ff727f7f)

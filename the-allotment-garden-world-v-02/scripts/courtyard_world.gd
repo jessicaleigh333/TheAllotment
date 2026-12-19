@@ -20,6 +20,7 @@ var plant_actions := preload("res://features/market/plant_actions.gd").new()
 var market_garden
 var lighting_button: Button
 var garden_lighting
+var visitors := preload("res://features/wildlife/visitors.gd").new()
 var walking_mode := true
 var exploration_button: Button
 var exploration_hint: Label
@@ -57,6 +58,9 @@ func _ready() -> void:
 	local_vault.name = "LocalSaveVault"
 	add_child(local_vault)
 	local_vault.configure(self)
+	visitors.name = "GardenVisitors"
+	add_child(visitors)
+	visitors.configure(self)
 	player.reset_physics_interpolation()
 	local_vault.status_changed.connect(func(message: String) -> void: vault_status.text = message)
 	vault_status.text = local_vault.status
@@ -118,7 +122,12 @@ func _build_exploration_controls() -> void:
 	toggle.toggle_mode = true
 	toggle.toggled.connect(func(on: bool) -> void: lamp.visible = on)
 	lighting_row.add_child(toggle)
-	box.offset_top = -246
+	var wildlife := Button.new()
+	wildlife.name = "WatchWildlife"
+	wildlife.text = "Watch wildlife"
+	wildlife.pressed.connect(visitors.begin_watch)
+	box.add_child(wildlife)
+	box.offset_top = -286
 	var save_layer := Control.new()
 	layer.add_child(save_layer)
 	save_layer.set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP)
@@ -174,6 +183,7 @@ Right-drag: orbit · Click a plant for care" if enabled else "WASD: pan  •  Wh
 	_update_camera()
 
 func _process(delta: float) -> void:
+	if visitors.watching: return
 	if player == null:
 		super._process(delta)
 		return
@@ -193,6 +203,7 @@ func _process(delta: float) -> void:
 	_update_camera()
 
 func _input(event: InputEvent) -> void:
+	if visitors.watching: return
 	if ui_panel_open or plant_actions.visible or (ground_editor_session != null and ground_editor_session.active): return
 	if get_viewport().gui_get_focus_owner() is LineEdit: return
 	if event is InputEventKey and event.pressed and event.keycode == KEY_TAB:
@@ -200,6 +211,7 @@ func _input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 
 func _unhandled_input(event: InputEvent) -> void:
+	if visitors.watching: return
 	if ui_panel_open: return
 	if ground_editor_session != null and ground_editor_session.active:
 		super._unhandled_input(event)
