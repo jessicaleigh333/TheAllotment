@@ -11283,6 +11283,239 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7858974611",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7858974611",
+        "date": "2026-12-18",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Whole-tree and macro diagnostics with manifest-bound ordered control export pairing, raw byte receipts and stable witness identities.",
+        "pending": [
+          "canonical registry match",
+          "independent geometry digest and exporter provenance",
+          "actual paired exports and round-trip precision",
+          "execution of new upstream fixture",
+          "calibrated residual limits and conditioning checks",
+          "render and owner review"
+        ],
+        "checkpoint_key": "7858974611|Prunus × yedoensis 'Akebono'|r1",
+        "art_spec_comment_id": "7859168187",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7859168187",
+        "candidate_spec": {
+          "checkpoint_key": "7858974611|Prunus × yedoensis 'Akebono'|r1",
+          "engine_comment_id": 7858974611,
+          "engine_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7858974611",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "r1",
+          "canonical_plant_id": null,
+          "checked_on": "2026-12-18",
+          "dependencies": [
+            7857972189,
+            7858280667,
+            7856846147
+          ],
+          "status": "proposed_unrendered_pending_owner_review",
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar",
+              "documented": "Spreading deciduous tree about 8 m high and wide; alternate simple oval doubly serrate leaves 6–10 × 4–6.5 cm; soft pink flowers usually single, some references describe double or semi-double."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "cultivar",
+              "documented": "Rounded broad crown, mature height 30–50 ft; pale pink single flowers fading to white, clusters of 2–5."
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis",
+              "scope": "hybrid, not cultivar-specific",
+              "documented": "Flowers before leaves; pink buds, flowers approximately 3.5 cm wide."
+            }
+          ],
+          "documented_parameters": {
+            "habit": "rounded spreading deciduous",
+            "flower_color": "pale pink fading to white",
+            "cluster_count": [
+              2,
+              5
+            ],
+            "leaf_length_cm": [
+              6,
+              10
+            ],
+            "leaf_width_cm": [
+              4,
+              6.5
+            ],
+            "petal_microstructure": null,
+            "cultivar_petal_dimensions": null
+          },
+          "modeled_parameters": {
+            "height_m": 8,
+            "spread_m": 8,
+            "petals_per_fixture": 5,
+            "petal_length_m": 0.014,
+            "petal_width_m": 0.011,
+            "cup_m": 0.001,
+            "notch_fraction": 0.08,
+            "cluster_count": 3,
+            "pose_ids": [
+              "closed",
+              "open-half",
+              "open"
+            ],
+            "lod_pairs": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "alpha_samples": [
+              0,
+              0.25,
+              0.5,
+              0.75,
+              1
+            ],
+            "alpha_meaning": "LOD blend at fixed biological pose",
+            "uv": "fixed ordered fine topology; distinct upper/under/mirrored charts",
+            "contract": "petal-qUV-bernstein-clockwise-meters-uniform-face-v1",
+            "residual_norm_limits": {
+              "q_m2": null,
+              "U_m_per_uv": null,
+              "V_m_per_uv": null
+            }
+          },
+          "existing_evidence": {
+            "new_engine_candidate": "pair_control_exports Python code and fixture supplied; upstream explicitly says unexecuted. Three assertions and eleven rejection cases are intended, not observed.",
+            "previous_engine_report": "7857972189 reports 6500 synthetic sampled upper-bound comparisons, seven assertions and four rejections; not independently rerun.",
+            "actual_exports_verified": false,
+            "rendered": false,
+            "tests_by_art_worker": false,
+            "performance_verified": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "sRGB PNG beauty; unlit categorical diagnostic PNG; raw JSON bytes and receipt sidecar",
+            "whole_camera": {
+              "projection": "orthographic",
+              "span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 15
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "cluster_span_m": 0.05,
+              "petal_span_m": 0.024,
+              "views": [
+                "upper normal",
+                "grazing 70 degrees from normal",
+                "underside"
+              ],
+              "scale_bar_mm": 5,
+              "depth_of_field": false
+            },
+            "lighting": {
+              "beauty": "5500 K diffuse key at 45 degrees, fill one third key, soft rim, neutral gray",
+              "diagnostics": "unlit, locked exposure; separate grazing-light beauty comparison"
+            },
+            "shots": [
+              {
+                "filename": "akebono_7858974611_r1_whole_bloom.png",
+                "view": "full crown, trunk"
+              },
+              {
+                "filename": "akebono_7858974611_r1_macro_cluster.png",
+                "view": "three blossoms and bud"
+              },
+              {
+                "filename": "akebono_7858974611_r1_macro_upper.png",
+                "view": "same petal upper surface"
+              },
+              {
+                "filename": "akebono_7858974611_r1_macro_under.png",
+                "view": "same petal underside"
+              },
+              {
+                "filename": "akebono_7858974611_r1_macro_grazing.png",
+                "view": "same petal highlight inspection"
+              },
+              {
+                "filename": "akebono_7858974611_r1_macro_chart_identity.png",
+                "view": "unlit organ/chart/vertex ID boundaries"
+              },
+              {
+                "filename": "akebono_7858974611_r1_macro_pairing_receipt.png",
+                "view": "show actual manifest match or rejection, no invented values"
+              },
+              {
+                "filename": "akebono_7858974611_r1_macro_residual_witness.png",
+                "view": "map only actual q/U/V returned witness indices separately to stable triples"
+              }
+            ],
+            "receipt_pattern": "akebono_7858974611_r1_{pose}_lod{from}-{to}_{organ}_receipt.json",
+            "asset_pattern": "akebono_7858974611_r1_{pose}_lod{from}-{to}_{organ}_{alpha}_{view}.png"
+          },
+          "validation": {
+            "gates": [
+              "Before pairing, independently capture ordered raw endpoint geometry bytes, UVs, indices, stable organ/chart/vertex triples and numeric precision; record exporter identity/revision and verify geometry_sha256 against those bytes. Do not trust manifest echo alone.",
+              "Use exact raw UTF-8 manifest bytes and SHA-256; manifest includes geometry_sha256, pose_id, lod_pair, contract, vertex_keys. Reference and engine envelopes echo digest and exact order, distinct roles and expected revisions. Keep original bytes; never reserialize for verification or silently reorder.",
+              "Reference q/U/V controls use explicit rational strings; engine finite numbers decode to represented binary64 (or bounded integer). Record original exporter precision and confirm round-trip from native storage. Retain all three raw SHA-256 values, ordered keys, asset hashes and receipt status; map witness index to stable triple only after passing pairing.",
+              "Proposed negative fixtures: reordered keys, duplicate identity, stale pose/revision, wrong role/hash, missing rows, duplicate JSON keys, invalid reference rational and boolean sign. Add independently checked case of reordered controls under unchanged keys: manifest pairing alone cannot detect it. Require independently recomputed controls and trusted exporter provenance.",
+              "Only after successful pairing run residual checker #7857972189 with separately calibrated norm limits and independent conditioning checks on both sets; retain q/U/V bounds in separate squared units, sign mismatches, witness IDs. Null limits block acceptance. Missing or rejected pairing means no residual overlay, no approval.",
+              "Inspect native 1:1 pixels for silhouette, seams, normal-map orientation, upper and underside and reverse LOD blend with fixed camera/light. LOD5 offline only."
+            ],
+            "limits": [
+              "Upstream candidate restricts each input blob to 32 MiB and 65536 vertices; prior reconstruction limit 30720 indices. Partition by organ with preserved chart identity and distinct manifests if necessary.",
+              "Matching hashes establish byte integrity/association, not signer authenticity, correct exporter calculations or botanical correctness. Dishonest unchanged IDs can hide shuffled values.",
+              "Adjacent LOD pairs only under this contract; no nonadjacent pair claims. Parser/rational cost not fully bounded; trusted offline inputs only. No shader, actual geometry, texture, collision or runtime guarantee."
+            ]
+          },
+          "texture_geometry_gaps": [
+            "Actual endpoint exports, trusted exporter identity, native precision, source hashes and receipts absent.",
+            "Petal width distribution, thickness, vein relief, roughness, translucency and cultivar-specific microscopic structures unverified. No fabricated measured detail."
+          ],
+          "provenance": {
+            "asset_origin": "original procedural proposal, no imported photographs",
+            "required": [
+              "source URL, date and scope",
+              "raw geometry, manifest, reference and engine bytes and SHA-256 receipts",
+              "generator/oracle/exporter revisions, stable IDs, units, basis, weighting and numeric precision",
+              "material and texture hashes and licenses",
+              "camera, crop, scale, zoom, native resolution and renderer settings",
+              "reviewer and owner decision"
+            ],
+            "zoom": "native pixels, no upscaled or inferred microscope detail",
+            "community": "private submissions to owner for approval; no automatic publication; preserve scientific records separately"
+          },
+          "review": {
+            "botanical": "source checked; dimensions provisional",
+            "engine": "new pairing fixture unexecuted",
+            "art": "pending",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
