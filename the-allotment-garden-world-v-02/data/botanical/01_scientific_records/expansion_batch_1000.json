@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 230,
+  "record_count": 231,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -47757,6 +47757,138 @@
       "fruit_type": "Upright narrow angular capsule, 6–7 cm long",
       "natural_habitat": "Woodland, forest openings and spring-moist grasslands",
       "size_note": "Wild stems 40–60 cm; cultivated mature dimensions unverified"
+    },
+    {
+      "id": "species-calochortus-tiburonensis",
+      "scientific_name": "Calochortus tiburonensis",
+      "name": "Tiburon mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42671-2",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=501149",
+        "https://rareplants.cnps.org/plants/54",
+        "https://wildlife.ca.gov/Conservation/Plants/Endangered/Calochortus-tiburonensis",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498",
+        "https://cnpsmarin.org/calochortus-tiburonensis/"
+      ],
+      "evidence_note": "Research only. Wild stem dimensions and habitat substrate are not cultivation parameters. Detailed morphology and threatened status are in pending research. No modeled coefficients.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42671-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/name": {
+          "source_url": "https://rareplants.cnps.org/plants/54",
+          "source_name": "CNPS Rare Plant Inventory",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42671-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/native_range": {
+          "source_url": "https://rareplants.cnps.org/plants/54",
+          "source_name": "CNPS Rare Plant Inventory",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/life_cycle": {
+          "source_url": "https://wildlife.ca.gov/Conservation/Plants/Endangered/Calochortus-tiburonensis",
+          "source_name": "California Department of Fish and Wildlife",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/habit": {
+          "source_url": "https://wildlife.ca.gov/Conservation/Plants/Endangered/Calochortus-tiburonensis",
+          "source_name": "California Department of Fish and Wildlife",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flower_color": {
+          "source_url": "https://wildlife.ca.gov/Conservation/Plants/Endangered/Calochortus-tiburonensis",
+          "source_name": "California Department of Fish and Wildlife",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flowering_season": {
+          "source_url": "https://rareplants.cnps.org/plants/54",
+          "source_name": "CNPS Rare Plant Inventory",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/natural_habitat": {
+          "source_url": "https://rareplants.cnps.org/plants/54",
+          "source_name": "CNPS Rare Plant Inventory",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        }
+      },
+      "family": "Liliaceae",
+      "native_range": "California",
+      "life_cycle": "Perennial",
+      "habit": "Bulbous herbaceous perennial",
+      "leaf_arrangement": "Persistent basal foliage",
+      "leaf_shape": "Flat lance-shaped blade",
+      "flower_color": "Pale yellow-green with reddish to purple-brown markings",
+      "flower_shape": "Upright open bell; petals hairy and fringed",
+      "flowering_season": "March–June in California",
+      "fruit_type": "Upright angular capsule with pointed tip",
+      "natural_habitat": "Serpentinite foothill grassland",
+      "size_note": "Wild stems 10–60 cm; basal leaves 10–70 cm; cultivated mature dimensions unverified"
     }
   ]
 }

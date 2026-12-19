@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1081,
-  "unique_id_count": 1063,
+  "source_record_rows": 1082,
+  "unique_id_count": 1064,
   "records": [
     {
       "plant_id": "apple",
@@ -47051,6 +47051,56 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only. Wild stem dimensions and natural habitat are not cultivation parameters; detailed seed and soil observations remain in pending research. No modeled coefficients."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-tiburonensis",
+      "name": "Tiburon mariposa lily",
+      "scientific_name": "Calochortus tiburonensis",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42671-2",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=501149",
+        "https://rareplants.cnps.org/plants/54",
+        "https://wildlife.ca.gov/Conservation/Plants/Endangered/Calochortus-tiburonensis",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101498",
+        "https://cnpsmarin.org/calochortus-tiburonensis/"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. Wild stem dimensions and habitat substrate are not cultivation parameters. Detailed morphology and threatened status are in pending research. No modeled coefficients."
       }
     }
   ]
