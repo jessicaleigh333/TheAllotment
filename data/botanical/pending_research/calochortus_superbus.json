@@ -460,12 +460,50 @@
       ],
       "verification": "verified",
       "modeled": false
+    },
+    {
+      "field": "seed_shape",
+      "value": "Flattened, lens-like outline",
+      "source_urls": [
+        "https://www.researchgate.net/publication/230852139_Seed_Morphology_and_Taxonomic_Relationships_in_Calochortus_Liliaceae"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_color",
+      "value": "Yellow",
+      "source_urls": [
+        "https://www.researchgate.net/publication/230852139_Seed_Morphology_and_Taxonomic_Relationships_in_Calochortus_Liliaceae"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_coat_sculpture",
+      "value": "Very small wart-like projections; grooved cell margins; round to oval exposed primary wall",
+      "source_urls": [
+        "https://www.researchgate.net/publication/230852139_Seed_Morphology_and_Taxonomic_Relationships_in_Calochortus_Liliaceae"
+      ],
+      "verification": "verified",
+      "modeled": false
+    },
+    {
+      "field": "seed_coat_secondary_wall_coverage",
+      "value": 30,
+      "units": "percent",
+      "source_urls": [
+        "https://www.researchgate.net/publication/230852139_Seed_Morphology_and_Taxonomic_Relationships_in_Calochortus_Liliaceae"
+      ],
+      "verification": "verified",
+      "modeled": false
     }
   ],
   "notes": [
-    "Stem measurements are wild botanical dimensions, not cultivated mature size. Mature spread, branching frequency and seed morphology omitted pending species-specific evidence.",
+    "Stem measurements are wild botanical dimensions, not cultivated mature size. Mature spread and species-specific branching frequency omitted.",
     "USDA guide's first descriptive paragraph concerns C. venustus; its branching and leaf data were not attributed to C. superbus.",
     "Cultivation guidance is a regional seed/establishment protocol, not a universal watering schedule. Units converted exactly from decimeters and inches where necessary.",
-    "Chromosome counts are reported variants, not modeled ploidy. All eight Kew synonyms listed for matching; no ID assigned."
+    "Chromosome counts are reported variants, not modeled ploidy. All eight Kew synonyms listed for matching; no ID assigned.",
+    "Seed coat data from Ness (1989), Systematic Botany 14:495–505, DOI 10.2307/2418993, Table 2. Values are observations of examined material, not modeled constants."
   ]
 }
