@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 229,
+  "record_count": 230,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -47625,6 +47625,138 @@
       "size_note": "Wild stems 40–60 cm; cultivated mature size not verified",
       "seed_shape": "Flattened, lens-like",
       "seed_color": "Yellow"
+    },
+    {
+      "id": "species-calochortus-syntrophus",
+      "scientific_name": "Calochortus syntrophus",
+      "name": "Callahan's mariposa-lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/314340-2",
+        "https://rareplants.cnps.org//Plants/Details/1842",
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1",
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=22",
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21",
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=6"
+      ],
+      "evidence_note": "Research only. Wild stem dimensions and natural habitat are not cultivation parameters; detailed seed and soil observations remain in pending research. No modeled coefficients.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/314340-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/name": {
+          "source_url": "https://rareplants.cnps.org//Plants/Details/1842",
+          "source_name": "CNPS Rare Plant Inventory",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/314340-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/native_range": {
+          "source_url": "https://rareplants.cnps.org//Plants/Details/1842",
+          "source_name": "CNPS Rare Plant Inventory",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/life_cycle": {
+          "source_url": "https://powo.science.kew.org/taxon/314340-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/habit": {
+          "source_url": "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21",
+          "source_name": "Callahan, Herbertia 49 (1993, published 1994)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21",
+          "source_name": "Callahan, Herbertia 49 (1993, published 1994)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/leaf_shape": {
+          "source_url": "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21",
+          "source_name": "Callahan, Herbertia 49 (1993, published 1994)",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flower_color": {
+          "source_url": "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1",
+          "source_name": "Jepson Herbarium description and species evaluation",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flower_shape": {
+          "source_url": "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1",
+          "source_name": "Jepson Herbarium description and species evaluation",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flowering_season": {
+          "source_url": "https://rareplants.cnps.org//Plants/Details/1842",
+          "source_name": "CNPS Rare Plant Inventory",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/fruit_type": {
+          "source_url": "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1",
+          "source_name": "Jepson Herbarium description and species evaluation",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/natural_habitat": {
+          "source_url": "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=6",
+          "source_name": "Species evaluation form",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/size_note": {
+          "source_url": "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1",
+          "source_name": "Jepson Herbarium description and species evaluation",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        }
+      },
+      "family": "Liliaceae",
+      "native_range": "Northern California",
+      "life_cycle": "Perennial",
+      "habit": "Bulbous geophyte; upright clustered growth",
+      "leaf_arrangement": "Usually two basal leaves; nearly opposite stem leaves reduced upward",
+      "leaf_shape": "Linear, keeled, channelled basal leaves",
+      "flower_color": "White with yellow basal half and reddish brown marking; all-yellow populations reported",
+      "flower_shape": "Upright open bell; 1–5 flowers per cluster; petals 30–50 mm",
+      "flowering_season": "May–June",
+      "fruit_type": "Upright narrow angular capsule, 6–7 cm long",
+      "natural_habitat": "Woodland, forest openings and spring-moist grasslands",
+      "size_note": "Wild stems 40–60 cm; cultivated mature dimensions unverified"
     }
   ]
 }

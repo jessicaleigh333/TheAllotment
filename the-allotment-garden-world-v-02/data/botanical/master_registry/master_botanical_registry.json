@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1080,
-  "unique_id_count": 1062,
+  "source_record_rows": 1081,
+  "unique_id_count": 1063,
   "records": [
     {
       "plant_id": "apple",
@@ -47001,6 +47001,56 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only; wild stem size not cultivated mature size. Regional USDA seed establishment protocol and primary seed microscopy observations retained in pending research. No modeled coefficients."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-syntrophus",
+      "name": "Callahan's mariposa-lily",
+      "scientific_name": "Calochortus syntrophus",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/314340-2",
+        "https://rareplants.cnps.org//Plants/Details/1842",
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=1",
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=22",
+        "https://www.pacificbulbsociety.org/pbswiki/files/IBS/Herbertia/Herbertia-1993.pdf#page=21",
+        "https://rareplantfiles.cnps.org/scc/CalochortusSyntrophusSpProfileSCC20211117r.pdf#page=6"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only. Wild stem dimensions and natural habitat are not cultivation parameters; detailed seed and soil observations remain in pending research. No modeled coefficients."
       }
     }
   ]
