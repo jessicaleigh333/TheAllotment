@@ -61,6 +61,12 @@ func _ready() -> void:
 	local_vault.status_changed.connect(func(message: String) -> void: vault_status.text = message)
 	vault_status.text = local_vault.status
 
+func open_dressing_room() -> void:
+	if ui_panel_open or local_vault == null: return
+	if ground_editor_session != null and ground_editor_session.active: return
+	if local_vault.save():
+		get_tree().change_scene_to_file("res://features/avatar/screen.tscn")
+
 func _build_exploration_controls() -> void:
 	var layer := CanvasLayer.new()
 	layer.name = "ExplorationControls"
@@ -88,12 +94,6 @@ func _build_exploration_controls() -> void:
 	plants.text = "Flowers & shrubs · 3D catalog"
 	plants.pressed.connect(_open_plant_catalog)
 	box.add_child(plants)
-	var dressing_room := Button.new()
-	dressing_room.name = "DressingRoom"
-	dressing_room.text = "Your garden self · Dressing room"
-	dressing_room.pressed.connect(func() -> void:
-		if local_vault.save(): get_tree().change_scene_to_file("res://features/avatar/screen.tscn"))
-	box.add_child(dressing_room)
 	var return_title := Button.new()
 	return_title.text = "Return to title"
 	return_title.pressed.connect(func() -> void:
@@ -124,7 +124,7 @@ func _build_exploration_controls() -> void:
 	toggle.toggle_mode = true
 	toggle.toggled.connect(func(on: bool) -> void: lamp.visible = on)
 	lighting_row.add_child(toggle)
-	box.offset_top = -286
+	box.offset_top = -246
 	var save_layer := Control.new()
 	layer.add_child(save_layer)
 	save_layer.set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP)

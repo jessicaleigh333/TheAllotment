@@ -150,7 +150,13 @@ func verify() -> void:
 	var world = current_scene
 	assert(world.player.get_node("Visual").appearance == edited,"Garden did not use the saved identity")
 	world.player.position = Vector3(2,.2,18)
-	world.get_node("ExplorationControls").find_child("DressingRoom",true,false).pressed.emit()
+	var mirror: Button = world.get_node("GameHUD").find_child("DressingRoom",true,false)
+	assert(mirror.visible and mirror.icon != null and mirror.tooltip_text.contains("Dressing room"))
+	if OS.get_environment("MIRROR_CAPTURE") != "":
+		await RenderingServer.frame_post_draw
+		root.get_texture().get_image().save_png(OS.get_environment("MIRROR_CAPTURE"))
+	mouse(mirror.get_global_rect().get_center(),MOUSE_BUTTON_LEFT)
+	mouse(mirror.get_global_rect().get_center(),MOUSE_BUTTON_LEFT,false)
 	await scene_changed
 	await frames(8)
 	room = current_scene

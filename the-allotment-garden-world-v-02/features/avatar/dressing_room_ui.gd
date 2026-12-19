@@ -6,8 +6,11 @@ const GOLD := Color("d4ba7e")
 const INK := Color("fff2d5")
 const SKIN := ["f5d9c6","eac2a7","d9a380","ba8667","a46f50","865a42","65432f","432d26"]
 const COLORS := ["eee5cf","b8a27e","714a33","352c26","667b56","385d82","a19ab8","b78683"]
+var atelier := preload("res://features/avatar/atelier.gd").new()
 var fitting := preload("res://features/avatar/fitting_room.gd").new()
 var fit_button: Button
+var human: Button
+var unique: Button
 var workshop
 var preview: SubViewport
 var preview_input_area: Control
@@ -113,6 +116,12 @@ func build(owner_node: Node) -> void:
 		body.add_child(page)
 		pages.append(page)
 		_label(page,title,23)
+	_label(pages[0],"All gardeners can choose either option.",14)
+	human = _button(pages[0],"Design a human character",func() -> void:
+		show_category(0)
+		preset_choice.grab_focus()
+		workshop.status.text = "Choose a preset or customise your gardener below.")
+	unique = _button(pages[0],"Request a unique character",func() -> void: atelier.open(unique))
 	_label(pages[0],"Garden-inspired presets",14)
 	var presets := OptionButton.new()
 	preset_choice = presets
@@ -166,6 +175,7 @@ func build(owner_node: Node) -> void:
 	workshop.status = _label(action_body,"Your saved garden appearance. Drag the avatar to rotate; wheel to zoom.",13)
 	workshop.status.custom_minimum_size.x = 240
 	show_category(0)
+	add_child(atelier)
 	fitting.setup(self)
 	resized.connect(_layout)
 	call_deferred("_layout")
@@ -353,7 +363,7 @@ func _layout() -> void:
 	header.position = Vector2(16,12)
 	header.size = Vector2(area.x-32,72)
 	category_choice.visible = compact
-	navigation.visible = not compact and not fitting.visible
+	navigation.visible = not compact and not atelier.visible and not fitting.visible
 	navigation.position = Vector2(16,100)
 	navigation.size = Vector2(210,bottom-116)
 	context.position = Vector2(right,100)
