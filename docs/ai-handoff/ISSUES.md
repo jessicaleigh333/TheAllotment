@@ -238,3 +238,9 @@
 - Water remains bounded visual basins, not hydrology; streams/waterfalls, approved soil bands and winter propagation are separate work.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)
+
+## [2026-12-19T08:15:11Z · Garden mirror and Atelier access](events/mirror-atelier-avatar.json)
+
+- The published request alias is visible to players. The form opens a local email draft. Delivery was not tested.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/08fb50f8474fe1df1fcda560e77e29003d44c18b)

@@ -349,3 +349,10 @@
 - PASS - verify_avatar_fit.gd and verify_dressing_room.gd checked the existing rig and profile round trip with main incorporated.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/bf59f2703fba01b1d139621a92f67e6aeb669859)
+
+## [2026-12-19T08:15:11Z · Garden mirror and Atelier access](events/mirror-atelier-avatar.json)
+
+- PASS - verify_dressing_room.gd clicked the mirror and verified the saved position and appearance.
+- PASS - verify_fitting.gd and verify_atelier.gd on the desktop renderer.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/08fb50f8474fe1df1fcda560e77e29003d44c18b)

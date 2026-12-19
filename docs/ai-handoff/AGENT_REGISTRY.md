@@ -134,3 +134,7 @@ Codex primary verified all four final PR heads and their successful CI, then mer
 ## Issue #82 fitting preview
 
 Codex primary added four Blender outfit previews to the existing Clothing page on PR #90. No subagents were delegated. Playable rig integration remains open.
+
+## Mirror and Atelier follow-up
+
+Codex primary verified the garden mirror, avatar preview and Atelier draft flow. No subagents were delegated.

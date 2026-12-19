@@ -1,0 +1,40 @@
+{
+  "title": "Garden mirror and Atelier access",
+  "status": "tested",
+  "pr": 90,
+  "summary": "The garden hand mirror checkpoints the current garden before opening the shared dressing room. The optional Atelier lets players compose a character request and see Mosswick.",
+  "tests": [
+    "PASS - verify_dressing_room.gd clicked the mirror and verified the saved position and appearance.",
+    "PASS - verify_fitting.gd and verify_atelier.gd on the desktop renderer."
+  ],
+  "issues": [
+    "The published request alias is visible to players. The form opens a local email draft. Delivery was not tested."
+  ],
+  "next": [
+    "Owner visual review and rigging of the sample outfits."
+  ],
+  "id": "mirror-atelier-avatar",
+  "timestamp": "2026-12-19T08:15:11Z",
+  "branch": "codex/fitting-90",
+  "commit": "08fb50f8474fe1df1fcda560e77e29003d44c18b",
+  "files": [
+    "the-allotment-garden-world-v-02/assets/characters/mosswick/Mosswick.glb",
+    "the-allotment-garden-world-v-02/assets/characters/mosswick/Mosswick.glb.import",
+    "the-allotment-garden-world-v-02/features/avatar/atelier.gd",
+    "the-allotment-garden-world-v-02/features/avatar/atelier.gd.uid",
+    "the-allotment-garden-world-v-02/features/avatar/atelier_terrace.gdshader",
+    "the-allotment-garden-world-v-02/features/avatar/atelier_terrace.gdshader.uid",
+    "the-allotment-garden-world-v-02/features/avatar/dressing_room_ui.gd",
+    "the-allotment-garden-world-v-02/features/avatar/mosswick_display.gd",
+    "the-allotment-garden-world-v-02/features/avatar/mosswick_display.gd.uid",
+    "the-allotment-garden-world-v-02/features/avatar/terrace_breeze.gd",
+    "the-allotment-garden-world-v-02/features/avatar/terrace_breeze.gd.uid",
+    "the-allotment-garden-world-v-02/scripts/courtyard_world.gd",
+    "the-allotment-garden-world-v-02/tests/verify_atelier.gd",
+    "the-allotment-garden-world-v-02/tests/verify_atelier.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_dressing_room.gd",
+    "the-allotment-garden-world-v-02/ui/game_hud.gd",
+    "the-allotment-garden-world-v-02/ui/icons/garden_mirror.svg",
+    "the-allotment-garden-world-v-02/ui/icons/garden_mirror.svg.import"
+  ]
+}
