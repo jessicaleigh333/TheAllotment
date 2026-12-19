@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "generated_from_branch": "feature/botanical-knowledge-library-v1",
-  "source_record_rows": 1079,
-  "unique_id_count": 1061,
+  "source_record_rows": 1080,
+  "unique_id_count": 1062,
   "records": [
     {
       "plant_id": "apple",
@@ -46952,6 +46952,55 @@
         "model_3d": "not_started",
         "gameplay": "not_integrated",
         "owner_notes": "Research only; wild dimensions not cultivated size. Synonym, detailed flower and seed observations, and source-specific ranges retained in pending research. No modeled coefficients."
+      }
+    },
+    {
+      "plant_id": "species-calochortus-superbus",
+      "name": "Superb mariposa lily",
+      "scientific_name": "Calochortus superbus",
+      "family": "Liliaceae",
+      "category": "perennial_flowers",
+      "record_types": [
+        "species_profile"
+      ],
+      "source_files": [
+        "01_scientific_records/expansion_batch_1000.json"
+      ],
+      "source_review_status": [
+        {
+          "source": "01_scientific_records/expansion_batch_1000.json",
+          "status": "partial_academic_evidence"
+        }
+      ],
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42669-2",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf",
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.132669/Calochortus_superbus",
+        "https://www.researchgate.net/publication/230852139_Seed_Morphology_and_Taxonomic_Relationships_in_Calochortus_Liliaceae"
+      ],
+      "duplicate_source_count": 0,
+      "artwork": {
+        "hero_art_path": null,
+        "thumbnail_art_path": null,
+        "stage_art_paths": {},
+        "art_status": "missing",
+        "art_review_notes": "",
+        "art_source": null
+      },
+      "visual_3d": {
+        "model_family_id": null,
+        "base_model_id": null,
+        "stage_assets": {},
+        "model_status": "not_started",
+        "review_notes": ""
+      },
+      "review": {
+        "botanical": "needs_review",
+        "artwork": "missing",
+        "model_3d": "not_started",
+        "gameplay": "not_integrated",
+        "owner_notes": "Research only; wild stem size not cultivated mature size. Regional USDA seed establishment protocol and primary seed microscopy observations retained in pending research. No modeled coefficients."
       }
     }
   ]

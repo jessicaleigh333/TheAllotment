@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 228,
+  "record_count": 229,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -47447,6 +47447,184 @@
       "size_note": "Wild stems 10–60 cm; cultivated mature size not verified",
       "seed_shape": "Flattened, 5–6 mm",
       "seed_color": "Light beige"
+    },
+    {
+      "id": "species-calochortus-superbus",
+      "scientific_name": "Calochortus superbus",
+      "name": "Superb mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42669-2",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+        "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf",
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.132669/Calochortus_superbus",
+        "https://www.researchgate.net/publication/230852139_Seed_Morphology_and_Taxonomic_Relationships_in_Calochortus_Liliaceae"
+      ],
+      "evidence_note": "Research only; wild stem size not cultivated mature size. Regional USDA seed establishment protocol and primary seed microscopy observations retained in pending research. No modeled coefficients.",
+      "environment": {
+        "light": "Full sun for established outdoor planting; partial shade for overwintering seed pots",
+        "soil": "Excellent drainage for seed pots",
+        "ph_range": null,
+        "water": "Regional seed establishment: keep slightly moist in winter growth; stop when leaf tips yellow; resume in fall",
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42669-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42669-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42669-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42669-2",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/name": {
+          "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.132669/Calochortus_superbus",
+          "source_name": "NatureServe Explorer",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/life_cycle": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101497",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/environment/light": {
+          "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf",
+          "source_name": "USDA NRCS Plant Guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "Regional cultivation/establishment guidance; not a universal runtime coefficient."
+        },
+        "/environment/soil": {
+          "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf",
+          "source_name": "USDA NRCS Plant Guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "Regional cultivation/establishment guidance; not a universal runtime coefficient."
+        },
+        "/environment/water": {
+          "source_url": "https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_casu3.pdf",
+          "source_name": "USDA NRCS Plant Guide",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "Regional cultivation/establishment guidance; not a universal runtime coefficient."
+        },
+        "/seed_shape": {
+          "source_url": "https://www.researchgate.net/publication/230852139_Seed_Morphology_and_Taxonomic_Relationships_in_Calochortus_Liliaceae",
+          "source_name": "Ness (1989), Systematic Botany, DOI 10.2307/2418993",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "SEM study, Table 2 and mariposoid seed description."
+        },
+        "/seed_color": {
+          "source_url": "https://www.researchgate.net/publication/230852139_Seed_Morphology_and_Taxonomic_Relationships_in_Calochortus_Liliaceae",
+          "source_name": "Ness (1989), Systematic Botany, DOI 10.2307/2418993",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "SEM study, Table 2 and mariposoid seed description."
+        }
+      },
+      "family": "Liliaceae",
+      "native_range": "California",
+      "life_cycle": "Perennial",
+      "habit": "Bulbous geophyte",
+      "leaf_arrangement": "Basal foliage withering around flowering",
+      "leaf_shape": "Linear",
+      "leaf_length_m": [
+        0.2,
+        0.3
+      ],
+      "flower_color": "White, yellowish or lavender; brown or purple blotch bordered in yellow",
+      "flower_shape": "Upward-facing open bell; 1–3 flowers per cluster; petals 2–4 cm",
+      "flowering_season": "Late spring to midsummer",
+      "fruit_type": "Upright narrow angular capsule, 5–6 cm long",
+      "natural_habitat": "Open slopes, dry meadows, grassland and woodland to pine forest",
+      "size_note": "Wild stems 40–60 cm; cultivated mature size not verified",
+      "seed_shape": "Flattened, lens-like",
+      "seed_color": "Yellow"
     }
   ]
 }
