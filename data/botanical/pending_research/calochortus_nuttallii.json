@@ -1,0 +1,369 @@
+{
+  "scientific_name": "Calochortus nuttallii",
+  "research_date": "2026-12-18",
+  "status": "pending_research",
+  "registry_match": "unmatched",
+  "modeled_values": [],
+  "candidate_fields": [
+    {
+      "field": "scientific_name",
+      "value": "Calochortus nuttallii Torr.",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532447-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "alternate_scientific_authority",
+      "value": "Calochortus nuttallii Torr. & A. Gray",
+      "source_url": "https://www.wildflower.org/plants/result.php?id_plant=CANU3",
+      "verification": "source_verified"
+    },
+    {
+      "field": "common_name",
+      "value": "Sego lily",
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified"
+    },
+    {
+      "field": "alternate_common_name",
+      "value": "Nuttall's mariposa",
+      "source_url": "https://www.nps.gov/arch/learn/nature/liliaceae_calochortus_nuttallii.htm",
+      "verification": "source_verified"
+    },
+    {
+      "field": "family",
+      "value": "Liliaceae",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532447-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "synonyms",
+      "value": [
+        "Calochortus luteus Nutt. (illegitimate later homonym)",
+        "Calochortus rhodothecus Clokey",
+        "Calochortus watsonii M.E.Jones"
+      ],
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532447-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "habit",
+      "value": "Bulbous perennial herb",
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_range",
+      "value": "Central and west-central USA",
+      "source_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532447-1",
+      "verification": "source_verified"
+    },
+    {
+      "field": "stem_height",
+      "value": {
+        "min": 15,
+        "max": 45
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified",
+      "unit": "cm",
+      "scope": "Wild stems; converted from dm"
+    },
+    {
+      "field": "stem_height",
+      "value": {
+        "min": 14,
+        "max": 44
+      },
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified",
+      "unit": "cm",
+      "scope": "South Dakota description"
+    },
+    {
+      "field": "stem_height",
+      "value": {
+        "min": 8,
+        "max": 50
+      },
+      "source_url": "https://www.nps.gov/arch/learn/nature/liliaceae_calochortus_nuttallii.htm",
+      "verification": "source_verified",
+      "unit": "cm",
+      "scope": "Arches National Park description"
+    },
+    {
+      "field": "branching",
+      "value": "Normally unbranched; upright",
+      "source_url": "https://www.nps.gov/cebr/learn/nature/sego-lilly.htm",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Alternate, simple leaves; 2–4",
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_arrangement",
+      "value": "Basal foliage withers; linear blades",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_shape",
+      "value": "Linear, margins curl inward",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_cross_section",
+      "value": "Rounded U-shaped channel",
+      "source_url": "https://extension.usu.edu/rangeplants/forbs-herbaceous/sego-lily",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_length",
+      "value": {
+        "min": 8,
+        "max": 16
+      },
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified",
+      "unit": "cm",
+      "scope": "South Dakota description"
+    },
+    {
+      "field": "leaf_width",
+      "value": {
+        "min": 1,
+        "max": 2
+      },
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified",
+      "unit": "mm"
+    },
+    {
+      "field": "leaf_length_gradient",
+      "value": "Shorter toward the stem apex",
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified"
+    },
+    {
+      "field": "leaf_venation",
+      "value": "Parallel",
+      "source_url": "https://www.nps.gov/arch/learn/nature/liliaceae_calochortus_nuttallii.htm",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_color",
+      "value": "White, sometimes lilac or magenta; yellow base and reddish-brown to purple markings",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flower_form",
+      "value": "Upright open bell",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flowers_per_inflorescence",
+      "value": {
+        "min": 1,
+        "max": 4
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified",
+      "unit": "count"
+    },
+    {
+      "field": "flower_diameter",
+      "value": 3,
+      "source_url": "https://extension.usu.edu/rangeplants/forbs-herbaceous/sego-lily",
+      "verification": "source_verified",
+      "unit": "in",
+      "scope": "Up to"
+    },
+    {
+      "field": "petal_count",
+      "value": 3,
+      "source_url": "https://www.nps.gov/arch/learn/nature/liliaceae_calochortus_nuttallii.htm",
+      "verification": "source_verified",
+      "unit": "count"
+    },
+    {
+      "field": "sepal_count",
+      "value": 3,
+      "source_url": "https://www.nps.gov/arch/learn/nature/liliaceae_calochortus_nuttallii.htm",
+      "verification": "source_verified",
+      "unit": "count"
+    },
+    {
+      "field": "petal_shape",
+      "value": "Broadly obovate with wedge-shaped base",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified"
+    },
+    {
+      "field": "petal_length",
+      "value": {
+        "min": 30,
+        "max": 45
+      },
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified",
+      "unit": "mm"
+    },
+    {
+      "field": "petal_width",
+      "value": {
+        "min": 27,
+        "max": 38
+      },
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified",
+      "unit": "mm"
+    },
+    {
+      "field": "nectary",
+      "value": "Round depressed gland, fringed rim and short hairs",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flowering_season",
+      "value": "Late spring through late summer",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified"
+    },
+    {
+      "field": "flowering_months",
+      "value": [
+        6,
+        7
+      ],
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified",
+      "unit": "calendar_month",
+      "scope": "Western South Dakota"
+    },
+    {
+      "field": "flowering_months",
+      "value": [
+        4,
+        5,
+        6
+      ],
+      "source_url": "https://www.nps.gov/arch/learn/nature/liliaceae_calochortus_nuttallii.htm",
+      "verification": "source_verified",
+      "unit": "calendar_month",
+      "scope": "Arches National Park"
+    },
+    {
+      "field": "fruit_type",
+      "value": "Upright three-angled capsule, tapering to pointed tip",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified"
+    },
+    {
+      "field": "fruit_length",
+      "value": {
+        "min": 3,
+        "max": 5
+      },
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified",
+      "unit": "cm"
+    },
+    {
+      "field": "seed_shape",
+      "value": "Flat",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seed_color",
+      "value": "Yellowish",
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified"
+    },
+    {
+      "field": "light",
+      "value": "Full sun",
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified"
+    },
+    {
+      "field": "water",
+      "value": "Prefers dry conditions; keep dry during dormancy",
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified"
+    },
+    {
+      "field": "soil",
+      "value": "Well drained, drier soil",
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified"
+    },
+    {
+      "field": "natural_soil",
+      "value": "Dry sandy ground",
+      "source_url": "https://extension.usu.edu/rangeplants/forbs-herbaceous/sego-lily",
+      "verification": "source_verified"
+    },
+    {
+      "field": "native_elevation",
+      "value": {
+        "min": 700,
+        "max": 3300
+      },
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified",
+      "unit": "m"
+    },
+    {
+      "field": "seed_cold_treatment",
+      "value": {
+        "min": 60,
+        "max": 90
+      },
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified",
+      "unit": "days",
+      "scope": "For spring sowing"
+    },
+    {
+      "field": "seed_sowing_season",
+      "value": "Autumn sowing gives good germination",
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified"
+    },
+    {
+      "field": "vegetative_propagation",
+      "value": "Established bulbs can be transplanted during dormancy",
+      "source_url": "https://openprairie.sdstate.edu/nativeplant/46/",
+      "verification": "source_verified"
+    },
+    {
+      "field": "pollinators",
+      "value": "Insects",
+      "source_url": "https://www.nps.gov/arch/learn/nature/liliaceae_calochortus_nuttallii.htm",
+      "verification": "source_verified"
+    },
+    {
+      "field": "chromosome_count",
+      "value": "2n = 16",
+      "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101485",
+      "verification": "source_verified"
+    },
+    {
+      "field": "seasonal_dieback",
+      "value": "Above-ground growth dries soon after flowering",
+      "source_url": "https://extension.usu.edu/rangeplants/forbs-herbaceous/sego-lily",
+      "verification": "source_verified"
+    }
+  ],
+  "notes": [
+    "Calochortus luteus Nutt. is a later homonym, not the accepted C. luteus Douglas ex Lindl.; do not merge based on bare binomial.",
+    "Height and flowering vary by source and region; cultivated mature spread not established."
+  ]
+}
