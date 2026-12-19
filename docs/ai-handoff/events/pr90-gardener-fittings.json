@@ -1,0 +1,35 @@
+{
+  "title": "Shared gardener outfit previews for issue #82",
+  "status": "tested",
+  "pr": 90,
+  "summary": "Clothing previews Hazel and Rowan in the walking waistcoat and camomile apron. The four stills leave the saved avatar unchanged.",
+  "changes": [
+    "Added Preview new gardeners under Clothing with both outfits available to both gardeners."
+  ],
+  "tests": [
+    "PASS - Godot verify_fitting.gd checked all four choices, return navigation and unchanged appearance.",
+    "PASS - verify_avatar_fit.gd and verify_dressing_room.gd checked the existing rig and profile round trip with main incorporated."
+  ],
+  "next": [
+    "Review outfit shapes and fit the approved designs to the playable rig before adding wardrobe items."
+  ],
+  "id": "pr90-gardener-fittings",
+  "timestamp": "2026-12-19T07:21:28Z",
+  "branch": "codex/fitting-90",
+  "commit": "bf59f2703fba01b1d139621a92f67e6aeb669859",
+  "files": [
+    "the-allotment-garden-world-v-02/assets/characters/fittings/hazel-apron.png",
+    "the-allotment-garden-world-v-02/assets/characters/fittings/hazel-apron.png.import",
+    "the-allotment-garden-world-v-02/assets/characters/fittings/hazel-vest.png",
+    "the-allotment-garden-world-v-02/assets/characters/fittings/hazel-vest.png.import",
+    "the-allotment-garden-world-v-02/assets/characters/fittings/rowan-apron.png",
+    "the-allotment-garden-world-v-02/assets/characters/fittings/rowan-apron.png.import",
+    "the-allotment-garden-world-v-02/assets/characters/fittings/rowan-vest.png",
+    "the-allotment-garden-world-v-02/assets/characters/fittings/rowan-vest.png.import",
+    "the-allotment-garden-world-v-02/features/avatar/dressing_room_ui.gd",
+    "the-allotment-garden-world-v-02/features/avatar/fitting_room.gd",
+    "the-allotment-garden-world-v-02/features/avatar/fitting_room.gd.uid",
+    "the-allotment-garden-world-v-02/tests/verify_fitting.gd",
+    "the-allotment-garden-world-v-02/tests/verify_fitting.gd.uid"
+  ]
+}
