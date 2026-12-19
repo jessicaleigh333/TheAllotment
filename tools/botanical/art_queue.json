@@ -12217,6 +12217,231 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7861995682",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7861995682",
+        "date": "2026-12-19",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Whole-tree and matched native-pixel macro pairs at shared LOD levels; preserve capture provenance and independently validate midpoint sharing and visual continuity.",
+        "pending": [
+          "canonical registry match",
+          "actual target-build captures and per-join tolerances",
+          "midpoint topology and renderer validation",
+          "actual renders and owner approval"
+        ],
+        "checkpoint_key": "7861995682|Prunus × yedoensis 'Akebono'|r1",
+        "art_spec_comment_id": "7862280646",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7862280646",
+        "candidate_spec": {
+          "checkpoint_key": "7861995682|Prunus × yedoensis 'Akebono'|r1",
+          "engine_comment_id": 7861995682,
+          "engine_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7861995682",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "r1",
+          "canonical_plant_id": null,
+          "checked_on": "2026-12-19",
+          "status": "proposed_unrendered_pending_owner_review",
+          "dependencies": [
+            7861521332,
+            7861232245,
+            7860460498,
+            7847578796
+          ],
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar",
+              "documented": "Deciduous tree, approximately 8 m high and equally wide; simple alternate oval leaves 6–10 by 4–6.5 cm with double serration; soft pink single blossoms, with other references reporting double or semi-double."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "cultivar",
+              "documented": "Rounded spreading crown, mature height 30–50 ft; single pale pink flowers fading white, clusters of 2–5."
+            },
+            {
+              "url": "https://hoytarboretum.gardenexplorer.org/taxon-789.aspx",
+              "scope": "cultivar",
+              "documented": "Wide-spreading branches, pink semi-double flowers fading with age; retain conflicting form descriptions."
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis",
+              "scope": "hybrid, not cultivar-specific",
+              "documented": "Flowers precede foliage; pink buds and nearly white expanded blossoms. Do not transfer hybrid measurements as cultivar measurements."
+            }
+          ],
+          "documented_parameters": {
+            "habit": "spreading deciduous tree",
+            "leaf_length_cm": [
+              6,
+              10
+            ],
+            "leaf_width_cm": [
+              4,
+              6.5
+            ],
+            "cluster_count": [
+              2,
+              5
+            ],
+            "flower_color": "pale pink fading white",
+            "height_reports": "OSU ~8 m; NPS 30–50 ft",
+            "flower_form": "single selected for fixture; conflicting semi-double/double reports retained",
+            "cultivar_petal_dimensions": null,
+            "microstructure": null
+          },
+          "modeled_parameters": {
+            "height_m": 8,
+            "spread_m": 8,
+            "petal_count": 5,
+            "petal_length_mm": 14,
+            "petal_width_mm": 11,
+            "cup_depth_mm": 1,
+            "cluster_count": 3,
+            "poses": [
+              "half",
+              "open"
+            ],
+            "shared_levels": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "alpha_meaning": "LOD interpolation at fixed biological pose",
+            "contract": "petal-qUV-bernstein-clockwise-meters-uniform-face-v1",
+            "native_precision": null,
+            "position_tol_m": null,
+            "uv_tol": null,
+            "diagnostic_alpha_left": [
+              0.95,
+              1
+            ],
+            "diagnostic_alpha_right": [
+              0,
+              0.05
+            ]
+          },
+          "existing_evidence": {
+            "upstream_report": "Engine comment post-save reports draft PR #94 commit 076593a0b565b170be3efd5f2484a4506a56ca1f, blob f3c666e3caac1fba2b7506abc66295f6ade95565; Python 3.13.5 isolated single-parent synthetic fixture with copied four helper definitions exited 0, 8 positive assertions and 14 expected rejections. Not independently run or commit-verified by art worker.",
+            "godot": "Upstream reports executable unavailable; production capture and renderer remain untested.",
+            "actual_mesh_verified": false,
+            "renderer_verified": false,
+            "rendered": false,
+            "tests_by_art_worker": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "sRGB lossless PNG beauty; unlit lossless diagnostics; raw binary and JSON receipts separate",
+            "whole_camera": {
+              "projection": "orthographic",
+              "span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 15,
+              "target": "full tree crown and trunk in bloom"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "cluster_span_m": 0.07,
+              "petal_span_m": 0.024,
+              "views": [
+                "upper normal",
+                "underside",
+                "grazing 70 degrees from normal"
+              ],
+              "scale_bar_mm": 5,
+              "lock_camera_exposure": true,
+              "depth_of_field": false
+            },
+            "lighting": {
+              "beauty": "5500 K diffuse upper-left key, 2:1 key/fill, neutral gray background, soft rim; fixed exposure",
+              "diagnostic": "unlit UV grid and stable chart ID colors; matched camera, crop, resolution; no blur"
+            },
+            "shots": [
+              {
+                "filename": "akebono_7861995682_r1_whole_bloom.png",
+                "view": "whole flowering tree"
+              },
+              {
+                "filename": "akebono_7861995682_r1_macro_cluster.png",
+                "view": "three flowers and bud, attachments"
+              },
+              {
+                "filename": "akebono_7861995682_r1_macro_half_join1_left_a100_upper.png",
+                "view": "left transition fine endpoint"
+              },
+              {
+                "filename": "akebono_7861995682_r1_macro_half_join1_right_a000_upper.png",
+                "view": "right transition coarse-shaped fine topology, same camera"
+              },
+              {
+                "filename": "akebono_7861995682_r1_macro_half_join1_left_a100_under.png",
+                "view": "underside left endpoint"
+              },
+              {
+                "filename": "akebono_7861995682_r1_macro_half_join1_right_a000_under.png",
+                "view": "underside right start"
+              },
+              {
+                "filename": "akebono_7861995682_r1_macro_half_join1_left_a100_grazing.png",
+                "view": "left specular silhouette"
+              },
+              {
+                "filename": "akebono_7861995682_r1_macro_half_join1_right_a000_grazing.png",
+                "view": "right specular silhouette"
+              },
+              {
+                "filename": "akebono_7861995682_r1_macro_join_audit.png",
+                "view": "actual receipt and matched crop comparison; absent results marked not run; no invented residual map"
+              }
+            ],
+            "variant_pattern": "akebono_7861995682_r1_macro_{pose}_join{level}_{organ}_{left|right}_a{095|100|000|005}_{view}.png",
+            "receipt_pattern": "akebono_7861995682_r1_{pose}_join{level}_{organ}_{left_manifest|right_manifest|join_receipt|visual_review}.json",
+            "sidecar_pattern": "akebono_7861995682_r1_{pose}_lod{from}-{to}_{organ}_{start|finish|uv|indices}.bin"
+          },
+          "validation": {
+            "gates": [
+              "At each fixed pose and chart, capture adjacent transitions independently from the same frozen generator state, with identical transforms, meter basis, seed, material and exporter revision. Archive each untouched JSON, raw endpoint/UV/index sidecar and SHA-256; first reconcile sidecars and run build_reference for each capture with independently known expectations.",
+              "Audit shared levels 1–4: compare left finish to right start at canonical child corners (a,ab,ca),(ab,b,bc),(ca,bc,c),(ab,bc,ca), preserving ordered faces and stable inherited keys, same precision, organ and chart. Never nearest-point remap. Verify canonical face count 10*4^LOD for applicable petal topology separately; generic synthetic fixture does not enforce this.",
+              "Supply separately calibrated rational Euclidean position tolerance in meters and UV tolerance in normalized chart units; do not reuse synthetic 1/8 m threshold or set a production threshold from this fixture. Preserve reported squared maxima, tolerances, checked corner count, inherited vertex count and both capture hashes. Missing or failed receipts block approval.",
+              "Independently validate midpoint sharing and seam manifoldness: the audit checks each corner and inherited IDs, but could accept duplicate coincident midpoint vertices with different IDs, causing normals/tangent or later deformation discontinuity. Check shared-edge incidence within each chart, intentional seam duplication separately, and normal/tangent/handedness and texture mip continuity across topology swap.",
+              "Render matched left alpha=1 and right alpha=0 at each join, plus 0.95 and 0.05 on respective sides, forward and reverse, fixed pose and locked camera/exposure. Compare silhouette, attachment, seams, UV grid and grazing highlight at native pixels; record real image differences only, no fabricated spatial heatmap. Geometry receipt join_geometry_uv_only is not visual certification. Keep LOD5 offline only."
+            ],
+            "limits": [
+              "Each capture obeys prior <=32 MiB JSON, <=65536 vertices, <=30720 indices (10240 triangles); split per organ preserving chart and canonical face identity; no new limits imposed on gameplay.",
+              "Synthetic fixtures do not establish real topology, source authenticity, GPU packing, normal continuity, texture filtering, performance or scientific accuracy. Independent provenance and renderer receipts required.",
+              "Production position/UV thresholds and actual asset measurements unknown; no tests or renders by art worker."
+            ]
+          },
+          "texture_geometry_gaps": [
+            "Midpoint key generation and edge sharing in real generator unverified; intentional seams need explicit ownership; cross-join normal/tangent/mip diagnostics absent.",
+            "Petal thickness, microscopic relief, vein geometry, roughness and translucency unmeasured; procedural approximations labeled; no invented microscopy."
+          ],
+          "provenance": {
+            "asset_origin": "original procedural proposal, no imported photos",
+            "required": [
+              "source URL/date/scope",
+              "generator seed/build/revision, frozen snapshot ID, pose/LOD/chart, ordered keys, coordinate units, precision, both raw capture hashes and untouched manifests",
+              "sidecar and reference receipts, join receipt and independent topology/renderer/visual checks",
+              "texture/material hashes and licenses",
+              "camera/crop/zoom/native resolution and settings",
+              "reviewer and owner approval"
+            ],
+            "zoom": "native pixels only, no upscaling as evidence",
+            "community": "Private contribution delivery to owner for review required; not implemented or verified; no auto-publication; scientific records separate and unchanged."
+          },
+          "review": {
+            "botanical": "source checked, modeled dimensions provisional",
+            "engine": "upstream synthetic pass reported; actual Godot and mesh pending",
+            "art": "pending",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
