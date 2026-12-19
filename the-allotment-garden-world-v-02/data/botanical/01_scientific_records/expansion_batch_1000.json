@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 225,
+  "record_count": 226,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -46962,6 +46962,166 @@
       "seed_note": "Pale yellow and translucent",
       "natural_habitat": "Dry rocky hills and canyons, chaparral margins, serpentine substrate; 100–500 m elevation in FNA",
       "size_note": "Wild flowering stems 30–60 cm; cultivated dimensions unverified"
+    },
+    {
+      "id": "species-calochortus-palmeri",
+      "scientific_name": "Calochortus palmeri",
+      "name": "Palmer's mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/532450-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+        "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=42829&source=to_print",
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.135629/Calochortus_palmeri",
+        "https://rareplants.cnps.org/Plants/Details/1597"
+      ],
+      "evidence_note": "Research only; wild dimensions not cultivated size. Variety-level traits and synonyms retained in pending research, not treated as whole-species traits. Cultivation guidance from Theodore Payne Foundation retained in pending research. No modeled coefficients.",
+      "environment": {
+        "light": null,
+        "soil": null,
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": null,
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/532450-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/532450-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/scientific_synonyms": {
+          "source_url": "https://powo.science.kew.org/taxon/532450-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/532450-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/532450-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/name": {
+          "source_url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=42829&source=to_print",
+          "source_name": "Integrated Taxonomic Information System",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/life_cycle": {
+          "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.135629/Calochortus_palmeri",
+          "source_name": "NatureServe Explorer",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/leaf_length_m": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild botanical measurements; SI conversion where applicable."
+        },
+        "/branching": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/fruit_type": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101487",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Wild botanical measurements; SI conversion where applicable."
+        },
+        "/flowering_season": {
+          "source_url": "https://rareplants.cnps.org/Plants/Details/1597",
+          "source_name": "California Native Plant Society",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18",
+          "scope_note": "Var. palmeri only; var. munzii separately documented in pending research."
+        },
+        "/natural_habitat": {
+          "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.135629/Calochortus_palmeri",
+          "source_name": "NatureServe Explorer",
+          "classification": "academically_verified",
+          "accessed": "2026-12-18"
+        }
+      },
+      "family": "Liliaceae",
+      "scientific_synonyms": [
+        "Mariposa palmeri (S.Watson) Hoover"
+      ],
+      "native_range": "California",
+      "life_cycle": "Perennial",
+      "habit": "Bulbous geophyte",
+      "leaf_arrangement": "Basal foliage withers by flowering",
+      "leaf_shape": "Linear, narrowing gradually",
+      "leaf_length_m": [
+        0.1,
+        0.2
+      ],
+      "branching": "Straight, usually branched stems",
+      "flower_color": "White to lavender; occasional brown petal markings",
+      "flower_shape": "Upward-facing broad open bell; petals 2–3 cm, typically yellow-haired near nectary; 1–4 flowers per cyme",
+      "flowering_season": "April–July (var. palmeri)",
+      "fruit_type": "Upright, slender capsule with angular cross-section, approximately 5 cm long",
+      "natural_habitat": "Seasonally moist sites including meadows, seeps, stream margins, conifer woodland and chaparral; 195–2530 m",
+      "size_note": "Wild flowering stems 30–60 cm; mature cultivated spread unverified"
     }
   ]
 }
