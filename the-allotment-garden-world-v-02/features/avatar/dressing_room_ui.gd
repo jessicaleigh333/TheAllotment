@@ -6,6 +6,8 @@ const GOLD := Color("d4ba7e")
 const INK := Color("fff2d5")
 const SKIN := ["f5d9c6","eac2a7","d9a380","ba8667","a46f50","865a42","65432f","432d26"]
 const COLORS := ["eee5cf","b8a27e","714a33","352c26","667b56","385d82","a19ab8","b78683"]
+var fitting := preload("res://features/avatar/fitting_room.gd").new()
+var fit_button: Button
 var workshop
 var preview: SubViewport
 var preview_input_area: Control
@@ -128,6 +130,7 @@ func build(owner_node: Node) -> void:
 	_build_appearance(pages[0])
 	_choice(pages[1],"Hair style","hair_style",["long","bob","braids","bun"],["Long soft waves","Wavy bob","Garden braids","Romantic bun"])
 	_color_buttons(pages[1],[["Hair","hair_color"]])
+	fit_button = _button(pages[2],"Preview new gardeners",func() -> void: fitting.open(fit_button))
 	_choice(pages[2],"Outfit","outfit_style",["dress","trousers"],["Floral garden dress","Waistcoat & trousers"])
 	_color_buttons(pages[2],[["Dress / waistcoat","outfit_color"],["Blouse / apron","blouse_color"]])
 	_label(pages[2],"The current garden wardrobe. More garment shapes and cultural collections are in development.",14)
@@ -163,6 +166,7 @@ func build(owner_node: Node) -> void:
 	workshop.status = _label(action_body,"Your saved garden appearance. Drag the avatar to rotate; wheel to zoom.",13)
 	workshop.status.custom_minimum_size.x = 240
 	show_category(0)
+	fitting.setup(self)
 	resized.connect(_layout)
 	call_deferred("_layout")
 
@@ -349,7 +353,7 @@ func _layout() -> void:
 	header.position = Vector2(16,12)
 	header.size = Vector2(area.x-32,72)
 	category_choice.visible = compact
-	navigation.visible = not compact
+	navigation.visible = not compact and not fitting.visible
 	navigation.position = Vector2(16,100)
 	navigation.size = Vector2(210,bottom-116)
 	context.position = Vector2(right,100)
