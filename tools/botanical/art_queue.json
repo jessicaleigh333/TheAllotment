@@ -13644,6 +13644,257 @@
             "publication": "blocked"
           }
         }
+      },
+      {
+        "comment_id": "7866673286",
+        "url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7866673286",
+        "date": "2026-12-19",
+        "plant_record_ids": [],
+        "status": "proposed_registry_pending_unrendered_untested_owner_asset_review",
+        "catalog_action": "Whole tree and native-pixel macros; independent physical front-direction witnesses, declared basis and actual renderer culling review.",
+        "pending": [
+          "canonical registry match",
+          "independent witness manifest and exact native capture",
+          "actual composed transform, GPU culling, angle/area/conditioning calibration and Godot validation",
+          "actual renders and owner approval"
+        ],
+        "checkpoint_key": "7866673286|Prunus × yedoensis 'Akebono'|r1",
+        "art_spec_comment_id": "7867012468",
+        "art_spec_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7867012468",
+        "candidate_spec": {
+          "checkpoint_key": "7866673286|Prunus × yedoensis 'Akebono'|r1",
+          "engine_comment_id": 7866673286,
+          "engine_url": "https://github.com/jessicaleigh333/TheAllotment/issues/61#issuecomment-7866673286",
+          "scientific_name": "Prunus × yedoensis 'Akebono'",
+          "revision": "r1",
+          "canonical_plant_id": null,
+          "checked_on": "2026-12-19",
+          "status": "proposed_unrendered_pending_owner_review",
+          "dependencies": [
+            7866088646,
+            7865766996,
+            7865262129,
+            7864508903,
+            7863734314,
+            7863077547,
+            7862280646,
+            7861521332
+          ],
+          "sources": [
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis-akebono",
+              "scope": "cultivar",
+              "documented": "Deciduous spreading crown about 8 m high and wide; alternate simple oval doubly serrate leaves 6–10 by 4–6.5 cm; soft pink single flowers, with alternative double/semi-double reports."
+            },
+            {
+              "url": "https://www.nps.gov/subjects/cherryblossom/types-of-trees.htm",
+              "scope": "cultivar",
+              "documented": "Rounded broad crown, mature height 30–50 ft; single pale pink flowers fading white, groups of 2–5."
+            },
+            {
+              "url": "https://landscapeplants.oregonstate.edu/plants/prunus-yedoensis",
+              "scope": "hybrid, not cultivar-specific measurement",
+              "documented": "Flowers precede leaves; hybrid flower size not transferable as a cultivar measurement."
+            },
+            {
+              "url": "https://docs.godotengine.org/en/stable/classes/class_arraymesh.html",
+              "scope": "technical",
+              "documented": "Clockwise triangle winding defines front faces."
+            }
+          ],
+          "documented_parameters": {
+            "habit": "deciduous spreading crown",
+            "height_reports": "OSU ~8 m; NPS 30–50 ft",
+            "leaf_length_cm": [
+              6,
+              10
+            ],
+            "leaf_width_cm": [
+              4,
+              6.5
+            ],
+            "flower_cluster_count": [
+              2,
+              5
+            ],
+            "flower_form": "Single with conflicting double/semi-double reports retained",
+            "color": "soft pale pink fading white",
+            "petal_dimensions_mm": null,
+            "petal_microstructure": null
+          },
+          "modeled_parameters": {
+            "height_m": 8,
+            "spread_m": 8,
+            "petals_per_single_flower": 5,
+            "petal_length_mm": 14,
+            "petal_width_mm": 11,
+            "cup_depth_mm": 1,
+            "cluster_count": 3,
+            "poses": [
+              "half",
+              "open"
+            ],
+            "shared_levels": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "left_alpha": [
+              0.95,
+              1
+            ],
+            "right_alpha": [
+              0,
+              0.05
+            ],
+            "alpha_meaning": "LOD interpolation at fixed biological pose",
+            "contract": "petal-qUV-bernstein-clockwise-meters-uniform-face-v1",
+            "expected_det_sign": 1,
+            "witness_plan": "Preapprove target-space reference directions for independently keyed triangles near attachment, center and rim of every petal chart at each exact pose and endpoint; add witnesses where curvature or fold risk changes; never infer reference from capture.",
+            "position_tol_m": null,
+            "uv_tol": null,
+            "angle_tol_deg": null,
+            "min_triangle_area_m2": null,
+            "basis_condition_limit": null,
+            "diagnostic_palette": {
+              "positive": "teal",
+              "nonpositive": "magenta",
+              "unwitnessed": "gray",
+              "missing_evidence": "unlocalized, no overlay"
+            }
+          },
+          "existing_evidence": {
+            "upstream_report": "Engine comment reports draft PR #94 commit 74c28418d3c076163e1f4a4e7d2105497139174e, blob 8cc866d8a4aff45eb2fc46f5900a4e5ce2d16c7d, Python 3.13.5 standalone fixture 9 comparison assertions and 9 expected input rejections passed; mirror, displaced coordinates, collapse/perpendicular, singular basis and malformed input cases. Not independently executed or commit-verified by art worker.",
+            "actual_mesh_verified": false,
+            "godot_verified": false,
+            "rendered": false,
+            "tests_by_art_worker": false
+          },
+          "render": {
+            "resolution_px": [
+              4096,
+              4096
+            ],
+            "format": "sRGB PNG beauty; lossless unlit PNG diagnostics; native exact buffers and JSON receipts separate",
+            "whole_camera": {
+              "projection": "orthographic",
+              "span_m": 11,
+              "azimuth_deg": 35,
+              "elevation_deg": 15,
+              "target": "whole flowering crown and trunk"
+            },
+            "macro_camera": {
+              "projection": "orthographic",
+              "cluster_span_m": 0.07,
+              "petal_span_m": 0.024,
+              "detail_span_m": 0.004,
+              "views": [
+                "upper normal",
+                "underside",
+                "70 degrees from normal grazing"
+              ],
+              "scale_bar_mm": 5,
+              "detail_scale_bar_mm": 1,
+              "depth_of_field": false,
+              "lock_camera_exposure": true
+            },
+            "lighting": {
+              "beauty": "5500 K diffuse upper-left key, 2:1 key/fill, neutral gray background, soft rim",
+              "diagnostic": "unlit categorical masks, identical camera, no interpolation of labels; separate cull-back/cull-front/no-cull comparisons on same mesh"
+            },
+            "shots": [
+              {
+                "filename": "akebono_7866673286_r1_whole_bloom.png",
+                "view": "full crown"
+              },
+              {
+                "filename": "akebono_7866673286_r1_macro_cluster.png",
+                "view": "three modeled blossoms and bud attachments"
+              },
+              {
+                "filename": "akebono_7866673286_r1_macro_join_left100.png",
+                "view": "left endpoint"
+              },
+              {
+                "filename": "akebono_7866673286_r1_macro_join_right000.png",
+                "view": "right endpoint"
+              },
+              {
+                "filename": "akebono_7866673286_r1_macro_witness_upper.png",
+                "view": "upper view of preapproved witness locations and target arrows"
+              },
+              {
+                "filename": "akebono_7866673286_r1_macro_witness_under.png",
+                "view": "underside view of physical front orientation"
+              },
+              {
+                "filename": "akebono_7866673286_r1_macro_witness_rim_detail.png",
+                "view": "4 mm grazing crop of rim witness, fold or nonpositive result if present"
+              },
+              {
+                "filename": "akebono_7866673286_r1_macro_witness_attachment.png",
+                "view": "attachment witness crop"
+              },
+              {
+                "filename": "akebono_7866673286_r1_macro_cull_back.png",
+                "view": "back-face culled comparison"
+              },
+              {
+                "filename": "akebono_7866673286_r1_macro_cull_front.png",
+                "view": "front-face culled comparison"
+              },
+              {
+                "filename": "akebono_7866673286_r1_macro_cull_none.png",
+                "view": "two-sided control"
+              },
+              {
+                "filename": "akebono_7866673286_r1_macro_basis_mirror_control.png",
+                "view": "explicit diagnostic-only negative determinant fixture; never substitute for beauty asset"
+              }
+            ],
+            "variant_pattern": "akebono_7866673286_r1_{pose}_level{level}_{organ}_{side}_{alpha}_{view}.png",
+            "receipt_pattern": "akebono_7866673286_r1_{pose}_level{level}_{organ}_{side}_{alpha}_{sidecar|join|topology|vertex_link|chart|identity|face_lineage|front_direction|gpu_cull|visual}.json"
+          },
+          "validation": {
+            "gates": [
+              "Retain all prior exact native capture, join, topology, component identity and oriented face lineage gates; use same organ, pose, snapshot, LOD, revision, full stable split-seam keys and exact decoded positions.",
+              "Independently approve witness triples, coverage and target-space directions before capture. Archive actual composed source-to-render basis columns, determinant expectation and coordinate conventions; no circular derivation from captured geometry. Clockwise front uses reversed conventional cross product; translation cancels only for edge differences, not spatial location.",
+              "Require upstream receipt.match true and reject invalid inputs. Archive determinant, exact signed dots, witness count, nonpositive keys, complete witness coverage manifest and errors. A negative determinant is a diagnostic control unless independently approved; approval of sign does not repair direction. Do not use positive-dot receipt alone as angular or area tolerance; calibrate independent angular, minimum area and conditioning thresholds before production approval.",
+              "Compare actual GPU-applied transform, front/back culling, shader displacement and shading normal/tangent evidence separately. Render identical camera/exposure across back/front/no-cull passes; a two-sided material can conceal wrong physical fronts. Mark unwitnessed faces unknown, never green by inference; if mapping absent report unlocalized failure.",
+              "Check both zoom directions at fixed half/open pose, left .95/1 and right 0/.05 for shared LOD 1–4. Retain prior seam, UV, positions, degeneracy, intersection and visual continuity gates. LOD5 offline only. Production thresholds and owner signoff required."
+            ],
+            "limits": [
+              "Synthetic fixture is reported upstream; no native capture or full suite, actual renderer transform/culling, or performance verified.",
+              "Positive witness dot tests only hemisphere at selected triangles; near-degenerate triangles, near-singular basis, unwitnessed folds, incorrect but mutually consistent references, GPU changes and shading can still pass. No measured cultivar microgeometry.",
+              "No code, rendering or tests by art worker."
+            ]
+          },
+          "texture_geometry_gaps": [
+            "Independent witness manifest, native capture, actual composed transform and GPU culling/shader receipt absent or unverified.",
+            "Cultivar-specific petal thickness, dimensions, vein maps, microrelief, roughness/translucency unmeasured; no fabricated microscopy."
+          ],
+          "provenance": {
+            "asset_origin": "original procedural proposal; no imported photos",
+            "required": [
+              "source URL/date/scope",
+              "generator seed/build/revision, native buffer hashes, stable keys, snapshot and coordinate basis/transform",
+              "independent chart/component/oriented face/witness manifest hashes",
+              "camera/crop/zoom/native resolution, material license and hashes",
+              "all prior receipts plus determinant/signed dots, coverage, GPU cull and visual receipts",
+              "reviewer and owner decision"
+            ],
+            "zoom": "native pixels only; no upscaling as proof",
+            "community": "Private community contribution delivery to owner for review required, not implemented/verified; no auto-publication; preserve scientific records separately unchanged."
+          },
+          "review": {
+            "botanical": "sources checked; conflict retained; measurements provisional",
+            "engine": "upstream synthetic fixture pass reported; integration pending",
+            "art": "pending",
+            "owner": "pending",
+            "publication": "blocked"
+          }
+        }
       }
     ]
   },
