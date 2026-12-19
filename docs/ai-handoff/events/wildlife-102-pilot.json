@@ -1,0 +1,42 @@
+{
+  "title": "Garden visitors and wildlife observation pilot",
+  "status": "tested",
+  "summary": "Local #102 pilot with real-time garden clock scheduling, three British species and a separate simulated dusk playtest. Visual approval and historic abundance research remain open.",
+  "changes": [
+    "Watch wildlife tracks a shared flock or lone owl and offers a pond view for a mallard pair."
+  ],
+  "tests": [
+    "PASS - verify_wildlife.gd on the source branch and local playable project, including saved pond reload and camera restoration.",
+    "PASS - captured a 384-frame Godot demonstration and checked video size and frame count."
+  ],
+  "decisions": [
+    "Keep aggregate rendering detail independent of steering and leave historical abundance unknown."
+  ],
+  "issues": [
+    "The simulation uses the existing garden twilight and approximates distant flight in groups."
+  ],
+  "id": "wildlife-102-pilot",
+  "timestamp": "2026-12-19T08:10:00Z",
+  "branch": "codex/garden-visitors-102",
+  "commit": "6c891953860838de11de815121787d98ff727f7f",
+  "files": [
+    "the-allotment-garden-world-v-02/features/wildlife/README.md",
+    "the-allotment-garden-world-v-02/features/wildlife/air.gd",
+    "the-allotment-garden-world-v-02/features/wildlife/air.gd.uid",
+    "the-allotment-garden-world-v-02/features/wildlife/flight.gdshader",
+    "the-allotment-garden-world-v-02/features/wildlife/flight.gdshader.uid",
+    "the-allotment-garden-world-v-02/features/wildlife/mallard.gd",
+    "the-allotment-garden-world-v-02/features/wildlife/mallard.gd.uid",
+    "the-allotment-garden-world-v-02/features/wildlife/motion.gd",
+    "the-allotment-garden-world-v-02/features/wildlife/motion.gd.uid",
+    "the-allotment-garden-world-v-02/features/wildlife/species.gd",
+    "the-allotment-garden-world-v-02/features/wildlife/species.gd.uid",
+    "the-allotment-garden-world-v-02/features/wildlife/visitors.gd",
+    "the-allotment-garden-world-v-02/features/wildlife/visitors.gd.uid",
+    "the-allotment-garden-world-v-02/features/wildlife/watch_sky.gdshader",
+    "the-allotment-garden-world-v-02/features/wildlife/watch_sky.gdshader.uid",
+    "the-allotment-garden-world-v-02/scripts/courtyard_world.gd",
+    "the-allotment-garden-world-v-02/tests/verify_wildlife.gd",
+    "the-allotment-garden-world-v-02/tests/verify_wildlife.gd.uid"
+  ]
+}

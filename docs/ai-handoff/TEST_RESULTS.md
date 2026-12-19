@@ -271,3 +271,10 @@
 - PASS — local generated handoff validation and whitespace checks for the merged-status update.
 
 [Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/f29430835f298d7c1374a803572b906cb8eb90b8)
+
+## [2026-12-19T08:10:00Z · Garden visitors and wildlife observation pilot](events/wildlife-102-pilot.json)
+
+- PASS - verify_wildlife.gd on the source branch and local playable project, including saved pond reload and camera restoration.
+- PASS - captured a 384-frame Godot demonstration and checked video size and frame count.
+
+[Source commit](https://github.com/jessicaleigh333/TheAllotment/commit/6c891953860838de11de815121787d98ff727f7f)

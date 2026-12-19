@@ -105,3 +105,7 @@ The owner accepted the rendered palette and explicitly approved GitHub publicati
 ## 2026-12-17 owner-authorized integration
 
 Codex primary verified all four final PR heads and their successful CI, then merged #97 → #98 → #99 → #100 into main in dependency order using merge commits and expected head SHAs. Final main `f294308` has exactly the same tree as checked palette head `52f003f`; all source histories are retained. No subagents were delegated. No beta release, deployment or unrelated PR merge occurred.
+
+## Wildlife #102 local pilot
+
+Codex primary implemented and tested flock observation and pond visitors. No subagents were delegated. Owner visual review remains open.
