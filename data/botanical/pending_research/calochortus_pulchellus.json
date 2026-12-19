@@ -35,10 +35,11 @@
         "value": "Calochortus rhodothecus Clokey",
         "source_urls": [
           "https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=42867",
-          "https://www.wildflower.org/plants/result.php?id_plant=CAPU2"
+          "https://www.wildflower.org/plants/result.php?id_plant=CAPU2",
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A42657-2"
         ],
-        "verification": "source_verified",
-        "scope": "Reported by ITIS and Wildflower Center, not listed by Kew; candidate for duplicate checking."
+        "verification": "conflicting_taxonomic_sources",
+        "scope": "ITIS and Wildflower Center report this synonym, but Kew assigns the same name to Calochortus nuttallii; do not automatically match."
       },
       {
         "field": "family",
@@ -366,6 +367,15 @@
           "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+pulchellus"
         ],
         "verification": "source_verified"
+      },
+      {
+        "field": "excluded_infraspecific_name",
+        "value": "Calochortus pulchellus var. parviflorus Regel",
+        "source_urls": [
+          "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A532438-1"
+        ],
+        "verification": "source_verified",
+        "scope": "Kew treats this as Calochortus monophyllus; not a duplicate of the species Calochortus pulchellus."
       }
     ]
   }
