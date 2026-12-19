@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "record_count": 231,
+  "record_count": 232,
   "purpose": "Research intake candidates; not scientific verification or runtime approval",
   "records": [
     {
@@ -47889,6 +47889,164 @@
       "fruit_type": "Upright angular capsule with pointed tip",
       "natural_habitat": "Serpentinite foothill grassland",
       "size_note": "Wild stems 10–60 cm; basal leaves 10–70 cm; cultivated mature dimensions unverified"
+    },
+    {
+      "id": "species-calochortus-tolmiei",
+      "scientific_name": "Calochortus tolmiei",
+      "name": "Tolmie's mariposa lily",
+      "category": "perennial_flowers",
+      "record_type": "species_profile",
+      "research_status": "partial_academic_evidence",
+      "reference_urls": [
+        "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532475-1",
+        "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499",
+        "https://www.bentonswcd.org/mariposa-tulip-calochortus-tolmiei",
+        "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+tolmiei",
+        "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.157251/Calochortus_tolmiei",
+        "https://itis.gov/servlet/SingleRpt/SingleRpt?print_version=PRT&search_topic=TSN&search_value=42873"
+      ],
+      "evidence_note": "Research only. Flora-wide stem range differs from regional horticultural height. Cultivation water and spread unverified. Disputed maweanus synonym and morphology retained in pending research. No modeled coefficients.",
+      "environment": {
+        "light": "Full sun to shade; regional Oregon guidance",
+        "soil": "Good drainage; sandy soil preferred",
+        "ph_range": null,
+        "water": null,
+        "hardiness_zones": null,
+        "heat_note": null
+      },
+      "growth": {
+        "mature_height_m": [
+          0.1016,
+          0.3556
+        ],
+        "mature_width_m": null,
+        "maturity_days": null
+      },
+      "propagation": null,
+      "ecology": null,
+      "safety": null,
+      "publication_status": "research_only",
+      "field_evidence": {
+        "/scientific_name": {
+          "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532475-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/name": {
+          "source_url": "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.157251/Calochortus_tolmiei",
+          "source_name": "NatureServe",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/family": {
+          "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532475-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/native_range": {
+          "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532475-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "Kew and Burke disagree about historical Washington specimens; see queued research"
+        },
+        "/life_cycle": {
+          "source_url": "https://www.bentonswcd.org/mariposa-tulip-calochortus-tolmiei",
+          "source_name": "Benton Soil and Water Conservation District",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/habit": {
+          "source_url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532475-1",
+          "source_name": "Royal Botanic Gardens, Kew",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/leaf_arrangement": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/leaf_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flower_color": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flower_shape": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/flowering_season": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "Regional March–July range separately sourced to Benton district"
+        },
+        "/fruit_type": {
+          "source_url": "https://www.burkeherbarium.org/imagecollection/taxon.php?Taxon=Calochortus+tolmiei",
+          "source_name": "University of Washington Burke Herbarium",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/natural_habitat": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/size_note": {
+          "source_url": "https://efloras.org/florataxon.aspx?flora_id=1&taxon_id=242101499",
+          "source_name": "Flora of North America",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19"
+        },
+        "/environment/light": {
+          "source_url": "https://www.bentonswcd.org/mariposa-tulip-calochortus-tolmiei",
+          "source_name": "Benton Soil and Water Conservation District",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "Regional Willamette Valley guidance"
+        },
+        "/environment/soil": {
+          "source_url": "https://www.bentonswcd.org/mariposa-tulip-calochortus-tolmiei",
+          "source_name": "Benton Soil and Water Conservation District",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "Regional guidance"
+        },
+        "/growth/mature_height_m": {
+          "source_url": "https://www.bentonswcd.org/mariposa-tulip-calochortus-tolmiei",
+          "source_name": "Benton Soil and Water Conservation District",
+          "classification": "academically_verified",
+          "accessed": "2026-12-19",
+          "scope_note": "Regional 4–14 inches converted exactly to metres; not growth coefficients"
+        }
+      },
+      "family": "Liliaceae",
+      "native_range": "California and Oregon; historical Washington occurrence disputed",
+      "life_cycle": "Perennial",
+      "habit": "Bulbous herbaceous perennial",
+      "leaf_arrangement": "Persistent basal foliage; reduced bractlike stem leaves",
+      "leaf_shape": "Flat lanceolate blade narrowing basally",
+      "flower_color": "White to pink or purple",
+      "flower_shape": "Open bell, upright or outward-facing; densely hairy inner petals",
+      "flowering_season": "Mid-spring to mid-summer; March–July in Oregon regional guidance",
+      "fruit_type": "Hanging elliptic capsule with three wings",
+      "natural_habitat": "Open grassy slopes and woodland; often dry soils",
+      "size_note": "Wild stems and basal leaves 10–40 cm; petals 12–25 mm; capsules 2–3 cm."
     }
   ]
 }
