@@ -1,0 +1,90 @@
+{
+  "checkpoint_key": "seed-art:lavender:v1",
+  "plant_id": "lavender",
+  "canonical_registry_path": "the-allotment-garden-world-v-02/data/botanical/master_registry/master_botanical_registry.json",
+  "canonical_registry_blob_sha": "ebc89a48cee5dd4325309e40c99ead29f2979b12",
+  "common_name": "English lavender",
+  "scientific_name": "Lavandula angustifolia",
+  "cultivar": null,
+  "catalog_items_verified": [
+    "lavender",
+    "lavender@seed",
+    "lavender@seedling",
+    "lavender@young"
+  ],
+  "catalog_link_status": "legacy_profile_match_unverified",
+  "propagule": {
+    "type": "nutlet (one of the small dry one-seeded fruit units typical of the mint family)",
+    "dimensions_mm": {
+      "length": [2, 2.5],
+      "width": [0.8, 1.2],
+      "thickness": [0.5, 0.8]
+    },
+    "verified_morphology": "Oval, dark brown and shiny with subtle longitudinal lines and a white seed-attachment area; lacks the two flat faces present in some other mint-family nutlets.",
+    "scale_treatment": "Magnified group macro without a scale bar. Documented dimensions are metadata only; the illustration is not a calibrated measurement plate."
+  },
+  "assets": [
+    {
+      "role": "seed_macro",
+      "filename": "seed.jpg",
+      "media_type": "image/jpeg",
+      "pixels": [1254, 1254],
+      "sha256": "952e49ee94b09fb36fb9a12de2456a4f4450560ad808bf4614e353ceac184918",
+      "method": "Original generated draft botanical illustration using the built-in ChatGPT image generator; no source image supplied or copied.",
+      "rights": "Generated original draft for project use; no third-party photograph embedded. Retain generated-draft label and review against current OpenAI output terms before distribution.",
+      "status": "draft_needs_botanical_and_owner_review",
+      "validation_notes": "The image reflects the documented oval dark-brown glossy nutlet, longitudinal lines and pale attachment area. Some specimens appear too plump, reddish or strongly scarred for a generic seed-identification reference; proportions, color and attachment-scar size require review at native zoom."
+    },
+    {
+      "role": "mature_identification",
+      "filename": "mature.jpg",
+      "media_type": "image/jpeg",
+      "pixels": [1254, 1254],
+      "sha256": "e29d1a606ccc5a4636936312cd041cc8c45dc0091562d941951218183d456f59",
+      "method": "Original generated draft botanical illustration using the built-in ChatGPT image generator; no source image supplied or copied.",
+      "rights": "Generated original draft for project use; no third-party photograph embedded. Retain generated-draft label and review against current OpenAI output terms before distribution.",
+      "status": "draft_needs_botanical_and_owner_review",
+      "validation_notes": "Shows the documented compact mounded subshrub, woody base, narrow grey-green foliage and unbranched stalks with dense terminal purple flower spikes. It is not cultivar-specific; exact flower density, foliage color and plant proportions require botanical review."
+    }
+  ],
+  "morphology_sources": [
+    {
+      "url": "https://idtools.org/seedimages/index.cfm?entityID=61700&packageID=2289",
+      "publisher": "SeedImages / USDA ITP",
+      "scope": "Lavandula angustifolia planting unit, dimensions, shape, color, shine, longitudinal lines and white attachment area.",
+      "checked_utc": "2026-12-19"
+    },
+    {
+      "url": "https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/",
+      "publisher": "NC State Extension",
+      "scope": "Accepted taxon, propagation by seed, compact mounded habit, narrow grey-green foliage and terminal flower spikes.",
+      "checked_utc": "2026-12-19"
+    },
+    {
+      "url": "https://www.rhs.org.uk/plants/91398/lavandula-angustifolia/details",
+      "publisher": "Royal Horticultural Society",
+      "scope": "Compact bushy habit, narrow aromatic grey-green leaves, unbranched stalks and short dense purple flower spikes.",
+      "checked_utc": "2026-12-19"
+    },
+    {
+      "url": "https://powo.science.kew.org/taxon/449008-1",
+      "publisher": "Royal Botanic Gardens, Kew — Plants of the World Online",
+      "scope": "Accepted scientific name, subshrub life form and native range.",
+      "checked_utc": "2026-12-19"
+    }
+  ],
+  "coordination": {
+    "issue_89_prior_checkpoints_checked": [
+      "seed-art:basil:v1",
+      "seed-art:sunflower:v1",
+      "seed-art:cosmos:v1"
+    ],
+    "duplicate_avoided": true,
+    "issue_61": "Latest returned #61 work remains unrendered Akebono cherry LOD/topology candidates; no reusable validated Lavandula angustifolia mature asset was found.",
+    "scientific_data_edited": false,
+    "economics_edited": false,
+    "merged_to_main": false
+  },
+  "review_status": "generated_draft_saved_isolated_branch",
+  "created_utc": "2026-12-19"
+}
