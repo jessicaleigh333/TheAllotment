@@ -1,0 +1,3 @@
+# Terrain & Water interface concept
+
+Owner request #92. See [concept artwork](terrain-water-concept.jpg) for the approved-direction preview (pending owner visual feedback). This is original AI-assisted concept art, not an actual Godot capture or proof of terrain functionality. Existing garden-editor and terrain paint UI remain intact. The concept depicts intended raise/lower/smooth/level, dig pond, fill/drain, circular brush, contour overlay and undo/redo. Implement actual deterministic terrain and contained water in reviewed milestones as defined in #92. Preserve existing saves, paths, structures and protected neighboring land. No changes to live gameplay in this design-only commit.
